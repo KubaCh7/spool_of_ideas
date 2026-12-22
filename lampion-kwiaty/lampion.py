@@ -1,13 +1,14 @@
-"""Lampion "laka noca" na swieczke LED: 4 azurowe scianki z kwiatami, podstawa i gora. Wymiary w mm.
+"""Lampion "laka noca" na swieczke LED: klosz z jednego kawalka z wycietymi kwiatami i podstawka. Wymiary w mm.
 
+Bez kleju i bez papieru: swiatlo wychodzi przez kwiaty i rysuje je na scianach i suficie.
 pip install numpy scipy shapely trimesh manifold3d lxml networkx
-python lampion.py  ->  lampion.3mf (wszystkie czesci na jednym stole)
+python lampion.py  ->  lampion.3mf (klosz i podstawka na jednym stole)
 """
 from pathlib import Path
 import numpy as np
 import trimesh
 from manifold3d import CrossSection, Manifold, OpType
-from scipy.interpolate import splev, splprep
+from scipy.interpolate import PchipInterpolator, splev, splprep
 from shapely import affinity
 from shapely.geometry import Point, Polygon, box
 from shapely.geometry.polygon import orient
@@ -15,16 +16,17 @@ from shapely.ops import unary_union
 
 # ---- do zmiany ----
 SWIECZKA_D = 38.0       # srednica swieczki LED
-L, H = 72.0, 100.0      # szerokosc i wysokosc scianki
-LUZ = 0.2               # luz scianki w rowku na strone
+SCIANKA = 2.0           # grubosc klosza
+LUZ = 0.6               # luz klosza na podstawce (na strone)
+MOSTEK = 1.3            # najwezszy pasek plastiku miedzy dziurami
 # -------------------
-T = 2.4                 # grubosc ramki scianki
-RAMA_X, RAMA_Y = 4.0, 6.5
-ROWEK = 3.0
-S = L + T               # scianki sklada sie "w wiatrak"
-BOK = S + 5.6           # bok podstawy
+# zewnetrzny ksztalt klosza (z, promien); kopula najwyzej ok. 45 stopni, wiec bez podpor
+PROFIL = [(0, 42.0), (18, 44.5), (42, 46.0), (66, 44.5), (82, 38.5), (96, 27.0), (108, 14.0), (112, 9.8)]
+H = PROFIL[-1][0]
+R0 = 44.0
+OBWOD = 2 * np.pi * R0
 OUT = Path(__file__).parent
-G_LODYGA, G_PLATEK, G_SRODEK = 1.6, 2.2, 3.0
+promien = PchipInterpolator(*zip(*PROFIL))
 
 
 # ---------- rysowanie ----------
@@ -37,184 +39,115 @@ def curve(pts, n=40):
 def stroke(pts, w0, w1=None):
     w1 = w0 if w1 is None else w1
     c = curve(pts)
-    discs = [Point(p).buffer(w / 2, 12) for p, w in zip(c, np.linspace(w0, w1, len(c)))]
+    discs = [Point(p).buffer(w / 2, 8) for p, w in zip(c, np.linspace(w0, w1, len(c)))]
     return unary_union([unary_union(d).convex_hull for d in zip(discs, discs[1:])])
 
 
-def place(g, x, y, rot=0.0, s=1.0):
-    return affinity.translate(affinity.rotate(affinity.scale(g, s, s, origin=(0, 0)), rot, origin=(0, 0)), x, y)
+def place(g, x, y, rot=0.0):
+    return affinity.translate(affinity.rotate(g, rot, origin=(0, 0)), x, y)
 
 
 def leaf(length, width):
     """Lisc wzdluz +y, z podstawa w (0, 0)."""
     t = np.linspace(0, 1, 30)
     w = width / 2 * np.sin(np.pi * t ** 0.8)
-    return Polygon(np.r_[np.c_[w, t * length], np.c_[-w, t * length][::-1]]).buffer(0.35).buffer(0)
+    return Polygon(np.r_[np.c_[w, t * length], np.c_[-w, t * length][::-1]]).buffer(0.3).buffer(0)
 
 
 def ring(shape, n, start=0.0):
-    return unary_union([affinity.rotate(shape, start + 360 * k / n, origin=(0, 0)) for k in range(n)])
+    return [affinity.rotate(shape, start + 360 * k / n, origin=(0, 0)) for k in range(n)]
 
 
-class Scianka:
-    """Zbiera ksztalty na trzech wysokosciach i dziury na wylot."""
+def klin_platka(n, r):
+    """Miejsce na jeden z n platkow, z polowa mostka po obu stronach."""
+    a = np.pi / n
+    return Polygon([(0, 0), (2 * r * np.sin(a), 2 * r * np.cos(a)), (0, 3 * r), (-2 * r * np.sin(a), 2 * r * np.cos(a))]).buffer(-MOSTEK / 2 - 0.02)
+
+
+class Laka:
+    """Dziury na rozwinietym obwodzie klosza. Pierwszenstwo ma to, co dodane wczesniej."""
 
     def __init__(self):
-        self.low, self.mid, self.top, self.holes = [], [], [], []
+        self.dziury = []
 
-    def stem(self, *pts, w=1.7, leaves=()):
-        """Lodyga od dolu; leaves: (gdzie 0..1, strona, dlugosc)."""
-        self.low.append(stroke(pts, w + 0.3, w - 0.2))
+    def add(self, *shapes):
+        """Dodaje dziury, a miedzy nimi i wczesniejszymi zostawia mostek."""
+        for g in shapes:
+            for d in self.dziury:
+                for dx in (-OBWOD, 0, OBWOD):
+                    q = affinity.translate(d, dx, 0)
+                    if g.distance(q) < MOSTEK:
+                        g = g.difference(q.buffer(MOSTEK, 8))
+            g = g.buffer(-0.45).buffer(0.45, 8)
+            self.dziury += [p for p in getattr(g, "geoms", [g]) if p.area > 2.2]
+
+    def stokrotka(self, x, y, r, n=11, rot=0.0):
+        """Platki az do srodka, w srodku pelne oczko z kropka."""
+        r0 = r * 0.36
+        w = 2 * np.pi * (r0 + (r - r0) * 0.55) / n - MOSTEK
+        self.add(place(Point(0, 0).buffer(r0 - MOSTEK - 0.2), x, y))
+        self.add(*[place(q, x, y, rot) for q in ring(affinity.translate(leaf(r - r0, w), 0, r0).intersection(klin_platka(n, r)), n)])
+
+    def kosmos(self, x, y, r, n=8, rot=0.0):
+        """Szerokie platki; brzeg bez zabkow, bo te zaczynalyby sie w powietrzu."""
+        a = np.pi / n
+        r0 = r * 0.27
+        tip = [(r * np.sin(q) * k, r * np.cos(q) * k) for q, k in zip(np.linspace(a, -a, 7), (0.84, 0.94, 0.985, 1.0, 0.985, 0.94, 0.84))]
+        p = Polygon([(-r0 * np.sin(a), r0), (r0 * np.sin(a), r0)] + tip)
+        self.add(place(Point(0, 0).buffer(r0 - MOSTEK * 0.8), x, y))
+        self.add(*[place(q, x, y, rot) for q in ring(p.intersection(klin_platka(n, r)), n)])
+
+    def tulipan(self, x, y, r, rot=0.0):
+        mid = Polygon(np.vstack([curve([(0, -0.8), (0.4, -0.1), (0.36, 0.55), (0, 1.12)]), curve([(0, 1.12), (-0.36, 0.55), (-0.4, -0.1), (0, -0.8)])])).buffer(0)
+        bok = Polygon(np.vstack([curve([(0, -1), (0.68, -0.72), (0.9, 0.05), (0.82, 1.0)]), [(0, 0.2)]])).buffer(0)
+        self.add(*[place(affinity.scale(g, r * s, r, origin=(0, 0)), x, y, rot) for g, s in ((mid, 1), (bok, 1), (bok, -1))])
+
+    def motyl(self, x, y, s, rot=0.0):
+        up = Polygon(curve([(0.1, 0.1), (0.35, 0.75), (0.95, 0.98), (1.05, 0.5), (0.7, 0.1), (0.1, 0.02)])).buffer(0)
+        dn = Polygon(curve([(0.1, -0.05), (0.6, -0.1), (0.82, -0.4), (0.5, -0.85), (0.2, -0.5), (0.1, -0.12)])).buffer(0)
+        for m in (-1, 1):
+            self.add(*[place(affinity.translate(affinity.scale(g, s * m, s, origin=(0, 0)), m * 0.5, 0), x, y, rot) for g in (up, dn)])
+
+    def lodyga(self, *pts, w=1.7, liscie=()):
+        """Lodyga od dolu; liscie: (gdzie 0..1, strona, dlugosc)."""
         c = curve(pts, 101)
-        for at, sd, ln in leaves:
+        self.add(stroke(pts, w + 0.3, w))
+        for at, sd, ln in liscie:
             i = int(at * 100)
             d = c[min(i + 2, 100)] - c[max(i - 2, 0)]
-            a = np.degrees(np.arctan2(d[1], d[0])) - 90
-            lf = leaf(ln, ln * 0.34)
-            vein = stroke([(0, ln * 0.28), (0, ln * 0.8)], 0.9, 0.7)
-            self.low.append(place(lf, *c[i], a - sd * 42))
-            if ln > 11:
-                self.holes.append(place(vein, *c[i], a - sd * 42))
+            self.add(place(leaf(ln, ln * 0.36), *c[i], np.degrees(np.arctan2(d[1], d[0])) - 90 - sd * 40))
 
-    def grass(self, *blades):
-        for x, h, dx in blades:
-            self.low.append(stroke([(x, 3), (x + dx * 0.25, h * 0.55), (x + dx, h)], 2.2, 1.0))
+    def trawa(self, *zdzbla):
+        for x, h, dx in zdzbla:
+            self.add(place(leaf(h, 2.8), x, 9, -dx))
 
-    def daisy(self, x, y, r, n=13, rot=0.0):
-        p = affinity.translate(leaf(r * 0.8, max(3.2 * r / n - 1.3, 1.5)), 0, r * 0.2)
-        self.mid += [place(ring(p, n), x, y, rot), place(Point(0, 0).buffer(r * 0.42), x, y)]
-        self.top.append(place(Point(0, 0).buffer(r * 0.30, 24), x, y))
-
-    def cosmos(self, x, y, r, n=8, rot=0.0):
-        a = np.pi / n * 0.74
-        tip = [(r * np.sin(q) * k, r * np.cos(q) * k) for q, k in zip(np.linspace(a, -a, 7), (0.88, 0.99, 0.93, 1.0, 0.93, 0.99, 0.88))]
-        p = Polygon([(-0.9, r * 0.1), (0.9, r * 0.1)] + tip).buffer(0.3)
-        slit = stroke([(0, r * 0.45), (0, r * 0.78)], 0.9, 0.8)
-        self.mid += [place(ring(p, n), x, y, rot), place(Point(0, 0).buffer(r * 0.34), x, y)]
-        self.holes.append(place(ring(slit, n), x, y, rot))
-        self.top.append(place(Point(0, 0).buffer(r * 0.22, 24), x, y))
-
-    def poppy(self, x, y, r, rot=0.0):
-        """Mak z boku: szeroki kielich z pofalowanym brzegiem."""
-        edge = curve([(-1.0, 0.62), (-0.72, 0.98), (-0.38, 0.86), (0.02, 1.08), (0.4, 0.88), (0.74, 1.0), (1.0, 0.6)])
-        bowl = curve([(1.0, 0.6), (0.86, 0.12), (0.42, -0.22), (0, -0.3), (-0.42, -0.22), (-0.86, 0.12), (-1.0, 0.6)])
-        g = Polygon(np.vstack([edge, bowl])).buffer(0)
-        cuts = [stroke(np.array(q) * r, 1.1, 0.8) for q in
-                ([(-0.36, 0.62), (-0.34, 0.25), (-0.16, -0.02)], [(0.38, 0.64), (0.36, 0.25), (0.17, -0.02)],
-                 [(-0.74, 0.62), (-0.68, 0.32), (-0.5, 0.1)], [(0.75, 0.62), (0.69, 0.32), (0.51, 0.1)],
-                 [(0.01, 0.8), (0.0, 0.5), (0.0, 0.24)])]
-        self.mid.append(place(affinity.scale(g, r, r, origin=(0, 0)), x, y, rot))
-        self.holes += [place(c, x, y, rot) for c in cuts]
-        self.top.append(place(Point(0, -0.2 * r).buffer(r * 0.17), x, y, rot))
-
-    def pod(self, x, y, r=3.4, rot=0.0):
-        """Makowka."""
-        g = affinity.scale(Point(0, 0).buffer(r), 0.88, 1).union(box(-r * 0.75, r * 0.75, r * 0.75, r * 1.25).buffer(0.4))
-        self.mid.append(place(g, x, y, rot))
-        self.holes.append(place(stroke([(0, -r * 0.45), (0, r * 0.4)], 0.9), x, y, rot))
-
-    def tulip(self, x, y, r, rot=0.0):
-        side = Polygon(np.vstack([curve([(0, -1), (0.62, -0.72), (0.8, 0.05), (0.72, 1.0)]), curve([(0.72, 1.0), (0.3, 0.55), (0.02, 0.1)]), [(0, -1)]])).buffer(0)
-        g = unary_union([side, affinity.scale(side, -1, 1, origin=(0, 0)),
-                         Polygon(np.vstack([curve([(-0.5, 0.0), (-0.32, 0.6), (0, 1.08)]), curve([(0, 1.08), (0.32, 0.6), (0.5, 0.0)]), [(0, -0.9)]])).buffer(0)])
-        self.mid.append(place(affinity.scale(g, r, r, origin=(0, 0)).buffer(0.3), x, y, rot))
-        for m in (-1, 1):
-            self.holes.append(place(stroke(np.array([(m * 0.5, 0.42), (m * 0.42, 0.0), (m * 0.16, -0.5)]) * r, 1.0, 0.8), x, y, rot))
-
-    def lavender(self, x0, x1, h, n=7, w=2.7):
-        c = curve([(x0, 3), ((x0 + x1) / 2 - 0.8, h * 0.5), (x1, h)], 101)
-        self.low.append(stroke([(x0, 3), ((x0 + x1) / 2 - 0.8, h * 0.5), (x1, h)], 1.8, 1.3))
-        for k in range(n):
-            p = c[max(100 - int(k * 510 / h), 0)]
-            for m in (-1, 1):
-                self.mid.append(place(leaf(4.8, w), *p, -m * 38))
-        self.mid.append(place(leaf(5, w), *c[99]))
-
-    def fern(self, *pts, n=9, ln=8.0):
-        c = curve(pts, 101)
-        self.low.append(stroke(pts, 1.9, 1.1))
-        for k in range(n):
-            i = int(22 + k * 74 / n)
-            d = c[min(i + 2, 100)] - c[i - 2]
-            a = np.degrees(np.arctan2(d[1], d[0])) - 90
-            q = ln * (1 - 0.62 * k / n)
-            for m in (-1, 1):
-                self.low.append(place(leaf(q, q * 0.2 + 0.4), *c[i], a - m * 55))
-
-    def butterfly(self, x, y, s, rot=0.0):
-        up = Polygon(np.vstack([curve([(0, 0.05), (0.35, 0.75), (0.95, 0.98), (1.05, 0.5), (0.7, 0.05), (0, -0.05)])])).buffer(0)
-        dn = Polygon(np.vstack([curve([(0, 0.0), (0.6, -0.02), (0.82, -0.4), (0.5, -0.85), (0.15, -0.5), (0, -0.1)])])).buffer(0)
-        wing = unary_union([up, dn])
-        g = unary_union([wing, affinity.scale(wing, -1, 1, origin=(0, 0)), stroke([(0, 0.45), (0, -0.6)], 0.2, 0.12)])
-        self.mid.append(place(affinity.scale(g, s, s, origin=(0, 0)), x, y, rot))
-        for m in (-1, 1):
-            hole = unary_union([place(leaf(0.52 * s, 0.26 * s), m * 0.36 * s, 0.26 * s, -m * 48), Point(m * 0.45 * s, -0.36 * s).buffer(0.13 * s)])
-            self.holes.append(place(hole, x, y, rot))
-        self.top.append(place(affinity.scale(Point(0, 0).buffer(1), 0.09 * s, 0.5 * s), x, y, rot))
-
-    def layers(self):
-        """(ksztalt, wysokosc) od najnizszej."""
-        pole = box(0, 0, L, H)
-        rama = pole.difference(box(RAMA_X, RAMA_Y, L - RAMA_X, H - RAMA_Y).buffer(-3).buffer(3))
-        okno = box(RAMA_X, RAMA_Y, L - RAMA_X, H - RAMA_Y)
-        holes = unary_union(self.holes).intersection(okno)
-        low = unary_union(self.low + self.mid + self.top).intersection(pole).difference(holes)
-        low = unary_union([low, rama]).buffer(0.25).buffer(-0.25)            # zaokragla ostre katy
-        mid = unary_union(self.mid + self.top).intersection(okno).difference(holes).intersection(low)
-        top = unary_union(self.top).intersection(okno).intersection(low)
-        return [(low, G_LODYGA), (rama, T), (mid, G_PLATEK), (top, G_SRODEK)]
+    def kropki(self, *pts):
+        self.add(*[Point(x, y).buffer(r) for x, y, r in pts])
 
 
-# ---------- cztery obrazki ----------
-def stokrotki():
-    s = Scianka()
-    s.stem((30, 3), (31, 30), (26, 66), leaves=((0.3, 1, 15), (0.52, -1, 14)))
-    s.stem((46, 3), (50, 26), (51, 46), leaves=((0.45, 1, 13),))
-    s.stem((17, 3), (13.5, 20), (17, 36), leaves=((0.5, -1, 9),))
-    s.stem((38, 3), (41, 40), (52, 74), w=1.5, leaves=((0.72, -1, 9),))
-    s.daisy(25, 75, 16, 13); s.daisy(51.5, 48, 12.5, 11, 8); s.daisy(17, 39, 9.8, 9); s.daisy(54.5, 80, 10, 9, 5)
-    s.grass((8, 24, -2), (23, 25, 3), (56, 30, 4), (62, 20, 3), (35, 20, -3))
-    return s
-
-
-def maki():
-    s = Scianka()
-    s.stem((34, 3), (31, 32), (37, 68), leaves=((0.26, -1, 15), (0.42, 1, 14)))
-    s.stem((20, 3), (15, 26), (18.5, 43), leaves=((0.4, -1, 9),))
-    s.stem((48, 3), (54, 22), (53, 36), leaves=((0.45, 1, 10),))
-    s.stem((41, 3), (45, 45), (60, 69), w=1.5)
-    s.stem((26, 3), (22, 45), (12, 73), w=1.5)
-    s.poppy(37.5, 72, 14.5, -4); s.poppy(18.5, 46, 11, 8); s.poppy(53, 39, 11.5, -8)
-    s.pod(61.5, 72.5, 3.6, -26); s.pod(11, 76.5, 3.6, 22)
-    s.grass((9, 22, -2), (60, 26, 4), (30, 18, -3), (65, 17, 1))
-    return s
-
-
-def tulipany():
-    s = Scianka()
-    s.stem((36, 3), (37, 35), (35, 64)); s.stem((20, 3), (21, 25), (17, 43)); s.stem((51, 3), (50, 28), (55, 50))
-    for x, ln, r in ((33, 40, 9), (40, 34, -13), (17, 27, 11), (24, 30, -10), (48, 30, 10), (55, 28, -14)):
-        s.low.append(place(leaf(ln, 6.2), x, 3, r)); s.holes.append(place(stroke([(0, ln * 0.35), (0, ln * 0.75)], 1.0, 0.8), x, 3, r))
-    s.tulip(35, 73, 12.5, 3); s.tulip(16.5, 51.5, 10.5, 9); s.tulip(56, 58, 10.5, -8)
-    s.lavender(28, 15.5, 84); s.lavender(44, 55, 85);
-    s.stem((58, 3), (62, 18), (60.5, 33), w=1.5); s.pod(60.8, 35.5, 3.4, 6)
-    return s
-
-
-def kosmos():
-    s = Scianka()
-    s.stem((38, 3), (36, 28), (45, 60), leaves=((0.35, 1, 12),))
-    s.stem((24, 3), (26, 20), (21, 38), leaves=((0.45, 1, 9),))
-    s.stem((36, 3), (30, 50), (19.5, 76), w=1.5)
-    s.cosmos(46, 68, 15, 8, 10); s.cosmos(20.5, 42, 11.5, 8)
-    s.butterfly(18.5, 79, 10, 16)
-    s.fern((54, 3), (58, 25), (54, 47), n=7, ln=10)
-    s.fern((13, 3), (10, 14), (12, 26), n=4, ln=6.5)
-    s.grass((44, 27, 3), (31, 20, 2), (65, 24, 2))
-    return s
-
-
-SCIANKI = {"stokrotki": stokrotki, "maki": maki, "tulipany": tulipany, "kosmos": kosmos}
+def laka():
+    """Dwa razy ten sam zestaw szesciu kwiatow (138 mm), na przeciwnych stronach klosza."""
+    s = Laka()
+    for x in (0, OBWOD / 2):
+        s.stokrotka(x + 20, 57, 15.5, 12)
+        s.kosmos(x + 66, 55, 14, 8, 8)
+        s.tulipan(x + 43.5, 41, 9.5, 4)
+        s.stokrotka(x + 112.5, 58, 14.5, 11, 6)
+        s.tulipan(x + 90, 43.5, 9.5, -4)
+        s.kosmos(x + 128, 31.5, 9, 7)
+        s.motyl(x + 89, 68, 7.5, 14)
+        s.motyl(x + 43, 66, 7, -14)
+        s.tulipan(x + 6, 33.5, 5.8, 2)
+        s.lodyga((x + 24, 9), (x + 25, 24), (x + 21, 40), liscie=((0.35, 1, 12), (0.55, -1, 10)))
+        s.lodyga((x + 43, 9), (x + 42, 18), (x + 43, 30), liscie=((0.3, 1, 11), (0.3, -1, 9)))
+        s.lodyga((x + 64, 9), (x + 63, 24), (x + 66, 38), liscie=((0.45, 1, 13), (0.35, -1, 11)))
+        s.lodyga((x + 88, 9), (x + 87, 20), (x + 89, 33), liscie=((0.25, 1, 14), (0.4, -1, 13)))
+        s.lodyga((x + 107, 9), (x + 108, 26), (x + 112.5, 42), liscie=((0.35, 1, 11), (0.55, -1, 12)))
+        s.lodyga((x + 126.5, 9), (x + 128, 21), liscie=())
+        s.lodyga((x + 6.5, 9), (x + 6, 26), liscie=((0.4, 1, 9),))
+        s.trawa((x + 14.5, 13, 6), (x + 34.5, 12, -6), (x + 54, 12, 5), (x + 75.5, 14, -5), (x + 98.5, 13, 5), (x + 119, 12, -6), (x + 136.5, 12, 3))
+        s.kropki((x + 1.5, 66, 1.6), (x + 131, 51, 1.7), (x + 137.5, 47, 1.2), (x + 54.5, 73, 1.3), (x + 76.5, 73, 1.3), (x + 100, 75, 1.2), (x + 32, 74, 1.4), (x + 126.5, 73, 1.6), (x + 0.5, 48, 1.4))
+    return s.dziury
 
 
 # ---------- 3D ----------
@@ -229,44 +162,45 @@ def prism(g, z0, z1):
     return Manifold.extrude(cross(g.simplify(0.01)), z1 - z0).translate((0, 0, z0))
 
 
-def scianka(nazwa):
-    """Lezy na stole gladka strona w dol; relief kwiatow idzie na zewnatrz lampionu."""
-    return Manifold.batch_boolean([prism(g, 0, h) for g, h in SCIANKI[nazwa]().layers() if not g.is_empty], OpType.Add)
+def nawin(g):
+    """Zamienia plaski ksztalt (dlugosc obwodu, wysokosc) w dziure prostopadla do osi klosza."""
+    m = prism(g, 0, 1).refine_to_length(1.2)
+
+    def w(v):
+        a, r = v[:, 0] / R0, promien(np.clip(v[:, 1], 0, H)) + 3 - 9 * (1 - v[:, 2])
+        return np.c_[r * np.cos(a), r * np.sin(a), v[:, 1]]
+
+    return m.warp_batch(w)
 
 
-def kwadrat(bok, r=0.0):
-    q = box(-bok / 2, -bok / 2, bok / 2, bok / 2)
-    return q.buffer(-r).buffer(r, 24) if r else q
+def obrot(prof):
+    return CrossSection([np.array(prof, float)]).revolve(256)
 
 
-def rowek():
-    """Rowek na cztery scianki."""
-    return kwadrat(S + 2 * LUZ).difference(kwadrat(S - 2 * T - 2 * LUZ))
+def klosz():
+    z = np.linspace(0, H, 90)
+    r = promien(z)
+    sk = np.sqrt(1 + promien(z, 1) ** 2)                                   # rowna grubosc takze na kopule
+    m = obrot(np.r_[np.c_[r, z], np.c_[r - SCIANKA * sk, z][::-1]])
+    m += obrot([(38.8, 0), (42.3, 0), (43, 0.7), (43, 3.2), (42.3, 4.2), (39.8, 5.2), (39.8, 5)])   # mocniejszy dol
+    dziury = [nawin(g) for g in laka()]
+    # kopula: kwiat, ktory rysuje sie na suficie
+    n = 12
+    for k in range(n):
+        x = k * OBWOD / n
+        dziury.append(nawin(affinity.translate(leaf(25, 13), x, 81)))
+    return m - Manifold.batch_boolean(dziury, OpType.Add)
 
 
-def plyta(z):
-    """Plyta z faza przy stole i u gory."""
-    k = kwadrat(BOK, 5)
-    return Manifold.batch_hull([prism(k.buffer(-0.5), 0, 0.01), prism(k, 0.5, z - 0.8), prism(k.buffer(-0.8), z - 0.01, z)])
-
-
-def podstawa():
-    z = 2.0 + ROWEK
-    m = plyta(z) - prism(rowek(), 2.0, z + 1)
+def podstawka():
+    """Kwiatek z kolnierzem w srodku klosza i gniazdem na swieczke."""
+    a = np.linspace(0, 2 * np.pi, 721)[:-1]
+    f = Polygon(np.c_[np.cos(a), np.sin(a)] * (45.5 + 5.5 * np.abs(np.sin(6 * a)) ** 0.7)[:, None]).buffer(-1.2).buffer(2.4).buffer(-1.2)
+    m = Manifold.batch_boolean([prism(f.buffer(-0.5 + 0.25 * k), 0.25 * k, 3.0) for k in range(3)], OpType.Add)
+    wn = 38.8 - LUZ
+    m += obrot([(wn - 2, 2.9), (wn, 2.9), (wn, 5.0), (wn - 0.8, 6.0), (wn - 2, 6.0)])
     r = SWIECZKA_D / 2 + 0.6
-    m -= prism(kwadrat(S - 2 * T - 6, 4), 2.0, z + 1)                      # wybranie, mniej filamentu
-    return m + prism(Point(0, 0).buffer(r + 1.6, 64).difference(Point(0, 0).buffer(r, 64)), 1.9, z)
-
-
-def gora():
-    """Gora lezy na stole wierzchem w dol; kwiat z przeswitami rzuca cien na sufit."""
-    z = 2.4 + ROWEK
-    m = plyta(z) - prism(rowek(), 2.4, z + 1) - prism(kwadrat(S - 2 * T - 6, 4), 2.4, z + 1)
-    platek = affinity.translate(leaf(19.0, 5.8), 0, 9.5)
-    maly = affinity.translate(leaf(6.5, 2.0), 0, 21)
-    dziura = unary_union([ring(platek, 12), ring(maly, 12, 15), Point(0, 0).buffer(1.6)]
-                         + [Point(5.6 * np.cos(k), 5.6 * np.sin(k)).buffer(0.9) for k in np.arange(8) * np.pi / 4])
-    return m - prism(dziura, -1, 9)
+    return m + obrot([(r, 2.9), (r + 1.8, 2.9), (r + 1.8, 6.0), (r + 0.6, 6.0), (r, 5.4)])
 
 
 def to_trimesh(m):
@@ -274,26 +208,12 @@ def to_trimesh(m):
     return trimesh.Trimesh(g.vert_properties[:, :3], g.tri_verts, process=True)
 
 
-def zlozony():
-    """Zlozony lampion, tylko do podgladu i sprawdzenia pasowania."""
-    out = {"podstawa": podstawa()}
-    for k, n in enumerate(SCIANKI):
-        m = scianka(n).rotate((90, 0, 0)).translate((-S / 2, -S / 2 + T, 2.0))   # lico patrzy w -y
-        out[n] = m.rotate((0, 0, 90 * k))
-    out["gora"] = gora().rotate((180, 0, 0)).translate((0, 0, 2.0 + H + 2.4))
-    return out
-
-
 if __name__ == "__main__":
-    dx, dy = L + 5, H + 5
-    uklad = [(n, scianka(n), p) for n, p in zip(SCIANKI, ((0, 0), (dx, 0), (2 * dx, 0), (0, dy)))]
-    uklad += [("podstawa", podstawa(), (dx + BOK / 2, dy + BOK / 2)), ("gora", gora(), (dx + BOK * 1.5 + 5, dy + BOK / 2))]
     scene = trimesh.Scene()
-    for n, m, (x, y) in uklad:
-        czesci = [q for q in m.simplify(0.003).decompose() if q.volume() > 0.05]
+    for n, m, x in (("klosz", klosz(), -52), ("podstawka", podstawka(), 52)):
+        czesci = [q for q in m.simplify(0.005).decompose() if q.volume() > 0.05]
         assert len(czesci) == 1, f"{n}: {len(czesci)} czesci"
         t = to_trimesh(czesci[0])
         print(n, t.extents.round(1), "szczelny", t.is_watertight, "trojkaty", len(t.faces))
-        scene.add_geometry(t.apply_translation((x, y, -t.bounds[0][2])), geom_name=n)
-    print("stol", scene.extents.round(1))
+        scene.add_geometry(t.apply_translation((x, 0, -t.bounds[0][2])), geom_name=n)
     scene.export(OUT / "lampion.3mf")

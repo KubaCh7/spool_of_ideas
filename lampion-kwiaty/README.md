@@ -1,20 +1,20 @@
 # Lampion „łąka nocą"
 
-![Lampion z boku, z góry i części na stole](podglad.jpg)
+![Lampion w ciemnym pokoju, z bliska i części na stole](podglad.jpg)
 
-*To rendery, nie zdjęcia wydruku.*
+*To rendery, nie zdjęcia wydruku. Światło na ścianie to symulacja, prawdziwa świeczka LED świeci słabiej.*
 
-**Co to:** lampion na świeczkę LED. Ma cztery różne ścianki (stokrotki, maki, tulipany z lawendą, kosmosy z motylem) i kwiat wycięty w górze.
+**Co to:** okrągły lampion na świeczkę LED z wyciętymi stokrotkami, tulipanami, kosmosami i motylami. Światło wychodzi przez kwiaty i rysuje je na ścianach, a kopuła rzuca płatki na sufit.
 
-**Po co:** klimatyczne światło na stół, półkę albo prezent. Wystarczy sam czarny filament, bo kolor robi światło za papierem.
+**Po co:** klimatyczne światło na stół, półkę albo prezent. Wystarczy sam czarny filament.
 
-**Wymiary:** 80 x 80 x 104 mm. Gniazdo na świeczkę LED o średnicy 38 mm.
+**Wymiary:** ok. 100 x 100 x 115 mm z podstawką. Gniazdo na świeczkę LED o średnicy 38 mm.
 
-> **Tylko świeczka LED.** Prawdziwy ogień stopi plastik i może zapalić papier.
+> **Tylko świeczka LED.** Prawdziwy ogień stopi plastik.
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz `lampion.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku: otwórz, kliknij **Slice plate** i drukuj. Sześć części leży na jednym plate (zajmują 242 x 205 mm).
+Otwórz `lampion.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku: otwórz, kliknij **Slice plate** i drukuj. Na plate są dwie części: klosz i podstawka.
 
 | Ustawienie | Wartość |
 |---|---|
@@ -24,20 +24,21 @@ Otwórz `lampion.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku: otw�
 | Ściany | 3 |
 | Wypełnienie | 15% |
 | Podpory | wyłączone |
-| Brim | wyłączony (nie zmieści się między częściami) |
-| Zużycie | ok. 71 g, ok. 2 h 55 min |
+| Brim | wyłączony |
+| Zużycie | ok. 70 g, ok. 3 h 5 min |
 
 ## Składanie
 
-Potrzebujesz kropelki (klej CA) i kartki papieru do pieczenia.
+Bez kleju i bez papieru.
 
-1. Wstaw cztery ścianki na sucho w rowek podstawy, wypukłymi kwiatami na zewnątrz. Układa się je „w wiatrak": każda jednym bokiem zachodzi na sąsiednią.
-2. Sklej ścianki ze sobą na rogach, od środka. **Nie klej ich do podstawy.**
-3. Posmaruj rowek w górnej części i nałóż ją na ścianki.
-4. Wytnij pasek papieru do pieczenia 276 x 93 mm, zegnij co 69 mm i włóż od spodu do środka, żeby przylegał do ścianek.
-5. Postaw świeczkę LED w gnieździe podstawy i nałóż na nią lampion. Żeby ją włączyć, po prostu go podnieś.
+1. Postaw świeczkę LED w kółku na podstawce i włącz ją.
+2. Nałóż klosz.
+
+Klosz stoi luźno na podstawce, więc przenoś lampion, trzymając za podstawkę.
+
+Najlepiej działa w ciemnym pokoju, blisko ściany (20 do 50 cm). Im mniejsza i jaśniejsza dioda, tym ostrzejsze kwiaty.
 
 ## Pliki
 
 - `lampion.3mf`: do druku
-- `lampion.py`: źródło; średnicę świeczki i wymiary zmienisz na górze pliku
+- `lampion.py`: źródło; średnicę świeczki, grubość i kształt zmienisz na górze pliku

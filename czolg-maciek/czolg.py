@@ -1,5 +1,5 @@
 """Czolg MACIEK: brelok. Wiezyczka 360 stopni, lufa gora/dol. Bez kleju: lufa na bagnet,
-wiezyczke trzyma kolek od gory i klips wciskany z boku. Wymiary w mm.
+wiezyczke trzyma jeden zatrzask wciskany od gory. Wymiary w mm.
 
 pip install numpy shapely trimesh manifold3d matplotlib lxml networkx
 python czolg.py  ->  czolg_maciek.3mf (wszystkie czesci na stole) + osobne STL
@@ -21,8 +21,7 @@ from shapely.ops import unary_union
 NAPIS = "MACIEK"
 NAPIS_DL, NAPIS_WYS, NAPIS_GLEB = 33.0, 8.0, 0.8
 OCZKO_R = 2.1           # promien otworu na kolko
-LUZ = 0.2               # luz kolka na strone
-LUZ_BEBNA = 0.12        # luz lufy miedzy policzkami
+LUZ_BEBNA = 0.15        # luz lufy miedzy policzkami
 TARCIE = 0.08           # o tyle na strone sprezynuje beben, zeby lufa nie opadala (wiecej = ciezej chodzi)
 # -------------------
 W = 12.3                # polowa szerokosci czolgu
@@ -30,9 +29,10 @@ GAS = 5.2               # szerokosc gasienicy
 Z_GAS = 9.6             # gora gasienic
 POKLAD = 13.6
 OBROT_X = 2.0           # srodek wiezyczki
-KOLEK_R, SZYJKA_R = 2.8, 2.0
-KLIPS_Z, KLIPS_H = 11.55, 1.7               # srodek i grubosc klipsa
-KLIPS_X0, KLIPS_X1 = SZYJKA_R + 0.15, 3.85  # ramie klipsa: od srodka kolka
+OTWOR_R = 3.0           # otwor na zatrzask w wiezyczce
+STUDNIA_R = 3.1         # i w kadlubie; nizej komora, w ktorej rozchodza sie zaczepy
+KOMORA_R, KOMORA_Z0, KOMORA_Z1 = 4.15, 2.4, 7.4
+KIESZEN = 0.6           # glowa zatrzasku wpuszczona w dach
 CZOP_R, CZOP_L = 2.2, 1.3                   # czopy lufy
 CZOP_GORA = 0.4                             # czop sciety od gory: przechodzi przez kanal tylko z lufa w dol
 OS_X, OS_Z = 7.7, 4.4   # oska lufy wzgledem wiezyczki
@@ -178,38 +178,39 @@ def hull():
             t = t.difference(box(c.x - 0.45, q.bounds[1] - 1, c.x + 0.45, c.y))
     h -= prism(affinity.scale(t, -1, 1, origin=(0, 0)), -1, NAPIS_GLEB)
 
-    # studnia na kolek (od gory, spod zostaje pelny) i dwa kanaly na ramiona klipsa
-    h -= cyl(KOLEK_R + LUZ, KOLEK_R + LUZ, KOLEK_DOL - 0.4, POKLAD + 1, OBROT_X)
-    for a, b in ((-KLIPS_X1 - 0.75, -KLIPS_X0 + 0.65), (KLIPS_X0 - 0.65, KLIPS_X1 + 0.75)):
-        h -= cube(OBROT_X + a, OBROT_X + b, -20, 5.2, KLIPS_Z - KLIPS_H / 2 - 0.12, KLIPS_Z + KLIPS_H / 2 + 0.18)
+    # studnia na zatrzask, w srodku szersza komora z prawie plaskim progiem (15 stopni: trzyma i drukuje sie bez podpor)
+    prog = (KOMORA_R - STUDNIA_R) * np.tan(np.radians(15))
+    h -= cyl(STUDNIA_R, STUDNIA_R, KOMORA_Z0, POKLAD + 1, OBROT_X)
+    h -= cyl(KOMORA_R, KOMORA_R, KOMORA_Z0, KOMORA_Z1, OBROT_X) + cyl(KOMORA_R, STUDNIA_R, KOMORA_Z1, KOMORA_Z1 + prog, OBROT_X)
+    h -= cyl(STUDNIA_R + 0.5, STUDNIA_R, POKLAD - 0.5, POKLAD + 0.001, OBROT_X).mirror((0, 0, 1)).translate((0, 0, 2 * POKLAD - 0.5))
     return h
 
 
-# ---------- kolek i klips ----------
-KOLEK_DOL = 8.9                                                            # dol kolka po zlozeniu
-GLOWA_R, GLOWA_H = 3.2, 1.7
+# ---------- zatrzask ----------
+ZATRZASK_T = 4.0                                                           # grubosc
+GLOWA_L, GLOWA_H = 8.4, 1.6
 
 
-def pin():
-    """Do druku glowa w dol. Glowa udaje wlaz dowodcy, szyjke lapie klips."""
-    g = GLOWA_H
-    do = lambda z: g + POKLAD + WIEZA_H - z                                # wysokosc w czolgu -> wysokosc na stole
-    z0, z1 = do(KLIPS_Z + KLIPS_H / 2 + 0.25), do(KLIPS_Z - KLIPS_H / 2 - 0.1)
-    k = do(KOLEK_DOL)
-    p = cyl(GLOWA_R - 0.4, GLOWA_R, 0, 0.4) + cyl(GLOWA_R, GLOWA_R, 0.4, g) + cyl(KOLEK_R, KOLEK_R, g - 0.1, z0)
-    p += cyl(SZYJKA_R, SZYJKA_R, z0 - 0.1, z1 + 0.1) + cyl(SZYJKA_R + 0.3, KOLEK_R, z1, z1 + 0.5)
-    p += cyl(KOLEK_R, KOLEK_R, z1 + 0.5, k - 0.6) + cyl(KOLEK_R, KOLEK_R - 0.6, k - 0.6, k)
-    return p - (cyl(2.1, 2.1, -1, 0.4) - cyl(1.5, 1.5, -2, 1))             # ryska wokol wlazu
-
-
-def clip():
-    """Widelec z zaczepami; ramiona rozchylaja sie na szyjce i przeskakuja za nia. Druk na plasko."""
-    x0, x1 = KLIPS_X0, KLIPS_X1
-    ramie = Polygon([(x0, -11.5), (x0, 0.6), (1.5, 1.75), (1.5, 2.3), (2.5, 4.4), (x1 - 0.2, 4.4), (x1, 4.1), (x1, -11.5)])
-    glowa = rnd(box(-5.6, -12.4, 5.6, -11.0), 0.3)
-    g = unary_union([ramie, affinity.scale(ramie, -1, 1, origin=(0, 0)), glowa])
-    g = g.buffer(0.4).buffer(-0.4)                                         # zaokraglone wewnetrzne katy: ramiona nie pekaja
-    return prism(g.buffer(-0.15), 0, 0.2) + prism(g, 0.2, KLIPS_H)
+def latch():
+    """Druk na lezaco, zeby nogi byly mocne: warstwy ida wzdluz nich. Os w kierunku +x, glowa przy x=0."""
+    dol = POKLAD + WIEZA_H - KIESZEN                                       # spod glowy po zlozeniu
+    zab = dol - (KOMORA_Z1 - 0.2)                                          # gora zaczepow
+    kon = dol - (KOMORA_Z0 + 0.5)
+    w, s, zw, c = 2.5, 1.05, 3.6, 2.0                                                      # pol szerokosci trzonu i szczeliny
+    noga = Polygon([(-0.5, s), (-0.5, w), (zab, w), (zab, zw), (zab + 0.7, zw), (kon, 2.0), (kon, s)])
+    trzon = unary_union([noga, affinity.scale(noga, 1, -1, origin=(0, 0)), box(-0.5, -w, c, w)])
+    trzon = trzon.difference(Point(c, 0).buffer(s, 24))                  # okragle dno szczeliny: nie peka
+    f, t = 0.7, ZATRZASK_T
+    # scieta krawedz wzdluz trzonu, zeby pasowal do okraglego otworu
+    m = prism(trzon, f, t - f)
+    for a, b in ((0, f), (t - f, t)):
+        for k in range(5):                                                 # schodki
+            d = f * (1 - (k + 0.5) / 5)
+            z = a + (b - a) * k / 5 if a == 0 else b - (b - a) * (k + 1) / 5
+            m += prism(trzon.intersection(box(-1, -w + d, zab, w - d)).union(trzon.intersection(box(zab - 0.01, -(zw - 1.2 * d), 40, zw - 1.2 * d))), z, z + (b - a) / 5 + 0.001)
+    g = rnd(box(-GLOWA_H, -GLOWA_L / 2, 0, GLOWA_L / 2), 0.35)
+    g = g.difference(box(-GLOWA_H - 1, -0.25, -GLOWA_H + 0.4, 0.25))       # ryska: dwie klapy wlazu
+    return m + prism(g.buffer(-0.2), 0, 0.2) + prism(g, 0.2, t - 0.2) + prism(g.buffer(-0.2), t - 0.2, t)
 
 
 # ---------- wiezyczka ----------
@@ -231,17 +232,18 @@ def turret():
     base = rnd(half([(11.6, 5.2), (5, 8.8), (-5, 8.8), (-11.8, 5.6)]), 2.2)
     top = rnd(half([(9.4, 4.2), (3.8, 6.7), (-4.2, 6.7), (-9.9, 4.3)]), 1.7)
     t = loft(base.buffer(-0.4), 0, base, 0.4) + loft(base, 0.4, base, 1.8) + loft(base, 1.8, top, h)
-    # wlaz ladowniczego i wentylatory; wlaz dowodcy to glowa kolka
+    # wlaz ladowniczego i wentylatory; duzy wlaz to glowa zatrzasku
     t += cyl(2.0, 1.8, h - 0.5, h + 0.8, -6.2, 0)
     for y in (-3.9, 3.9):
-        t += cyl(1.0, 0.7, h - 0.5, h + 0.8, 3.4, y, 48)
+        t += cyl(1.0, 0.7, h - 0.5, h + 0.8, 3.7, y, 48)
 
-    t -= cyl(KOLEK_R + LUZ, KOLEK_R + LUZ, -1, h + 5)                      # kolek przechodzi na wylot
+    t -= cyl(OTWOR_R, OTWOR_R, -1, h + 5)                                  # zatrzask przechodzi na wylot
+    t -= cube(-ZATRZASK_T / 2 - 0.12, ZATRZASK_T / 2 + 0.12, -GLOWA_L / 2 - 0.12, GLOWA_L / 2 + 0.12, h - KIESZEN, h + 5)
     w = BEBEN_W / 2 + LUZ_BEBNA                                            # szczelina na beben lufy
     t -= cube(OS_X - BEBEN_R - 0.3, 20, -w, w, -1, OS_Z + BEBEN_R + 0.3)
-    c = w + CZOP_L + 0.15                                                  # gniazda czopow i kanaly od spodu
-    t -= side(Point(OS_X, OS_Z).buffer(CZOP_R + 0.12, 32), -c, c)
-    t -= cube(OS_X - LUFA_PLASKO - 0.15, OS_X + CZOP_GORA + 0.15, -c, c, -1, OS_Z)
+    c = w + CZOP_L + 0.2                                                  # gniazda czopow i kanaly od spodu
+    t -= side(Point(OS_X, OS_Z).buffer(CZOP_R + 0.16, 32), -c, c)
+    t -= cube(OS_X - LUFA_PLASKO - 0.2, OS_X + CZOP_GORA + 0.2, -c, c, -1, OS_Z)
     return t
 
 
@@ -263,7 +265,9 @@ def barrel():
         a, d = sorted((k * (w - 0.2), k * (c + TARCIE)))
         b += side(Point(-2.1, 0).buffer(1.0, 24).union(box(-3.1, -LUFA_PLASKO, -1.1, 0)).intersection(Point(0, 0).buffer(BEBEN_R - 0.1, 48)), a, d)
         a, d = sorted((k * (w - 0.2), k * (c + CZOP_L)))
-        b += side(Point(0, 0).buffer(CZOP_R, 32).intersection(box(-9, -LUFA_PLASKO, 9, CZOP_GORA)), a, d)
+        b += side(Point(0, 0).buffer(CZOP_R, 32).intersection(box(-9, 0.3 - LUFA_PLASKO, 9, CZOP_GORA)), a, d)
+        a, d = sorted((k * (w - 0.2), k * (c + CZOP_L - 0.3)))             # cofnieta pierwsza warstwa: brim i "slon" nie blokuja czopa
+        b += side(box(-1.0, -LUFA_PLASKO, 1.0, 0.31 - LUFA_PLASKO), a, d)
     return b.translate((0, 0, LUFA_PLASKO))
 
 
@@ -277,12 +281,9 @@ def top(rot=0.0, elev=0.0, lift=0.0):
     return (turret() + gun(elev)).rotate((0, 0, rot)).translate((OBROT_X, 0, POKLAD + lift))
 
 
-def pin_in_place(lift=0.0):
-    return pin().rotate((180, 0, 0)).translate((OBROT_X, 0, POKLAD + WIEZA_H + GLOWA_H + 0.05 + lift))
-
-
-def clip_in_place(back=0.0):
-    return clip().translate((OBROT_X, -back, KLIPS_Z - KLIPS_H / 2))
+def latch_in_place(lift=0.0, rot=0.0):
+    m = latch().translate((0, 0, -ZATRZASK_T / 2)).rotate((0, 90, 0))      # os w dol, szerokosc wzdluz y
+    return m.rotate((0, 0, rot)).translate((OBROT_X, 0, POKLAD + WIEZA_H - KIESZEN + 0.02 + lift))
 
 
 def to_trimesh(m):
@@ -293,8 +294,7 @@ def to_trimesh(m):
 if __name__ == "__main__":
     scene = trimesh.Scene()
     for name, m, pos in (("kadlub", hull(), (0, 0, 0)), ("wiezyczka", turret(), (-14, 36, 0)),
-                         ("lufa", barrel(), (14, 28, 0)), ("kolek", pin(), (24, 48, 0)),
-                         ("klips", clip(), (47, 52, 0))):
+                         ("lufa", barrel(), (14, 28, 0)), ("zatrzask", latch(), (15, 48, 0))):
         parts = [p for p in m.simplify(0.005).trim_by_plane((0, 0, 1), 0.002).translate((0, 0, -0.002)).decompose() if p.volume() > 0.05]
         assert len(parts) == 1, f"{name}: {len(parts)} czesci"
         t = to_trimesh(parts[0])
@@ -303,4 +303,4 @@ if __name__ == "__main__":
         scene.add_geometry(t.copy().apply_translation(pos), geom_name=name)
     scene.export(OUT / "czolg_maciek.3mf")
     if len(sys.argv) > 1:                                                  # zlozony, tylko do podgladu: plik, obrot, lufa
-        to_trimesh(hull() + top(float(sys.argv[2]), float(sys.argv[3])) + pin_in_place() + clip_in_place()).export(sys.argv[1])
+        to_trimesh(hull() + top(float(sys.argv[2]), float(sys.argv[3])) + latch_in_place()).export(sys.argv[1])

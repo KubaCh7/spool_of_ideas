@@ -12,7 +12,7 @@
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz `czolg_maciek.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku: otwórz, kliknij **Slice plate** i drukuj. Pięć części leży już na jednym plate, każda osobno, z odstępem na brim.
+Otwórz `czolg_maciek.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku: otwórz, kliknij **Slice plate** i drukuj. Cztery części leżą już na jednym plate, każda osobno, z odstępem na brim.
 
 | Ustawienie | Wartość |
 |---|---|
@@ -22,19 +22,20 @@ Otwórz `czolg_maciek.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku:
 | Ściany | 3 |
 | Wypełnienie | 15% |
 | Podpory | wyłączone |
-| Brim | tylko przy lufie i klipsie (małe, mogą się odkleić) |
+| Brim | tylko przy lufie i zatrzasku (małe, mogą się odkleić) |
 | Zużycie | ok. 10 g, ok. 1 h 10 min |
 
 ## Składanie (bez kleju)
 
-![Składanie: lufa od spodu, lufa do przodu, kołek i klips](skladanie.jpg)
+![Składanie: lufa od spodu, lufa do przodu, zatrzask, przekrój](skladanie.jpg)
+
+Najpierw oderwij cienką obwódkę (brim) z lufy i zatrzasku.
 
 1. **Lufa:** odwróć wieżyczkę do góry nogami. Trzymaj lufę pionowo, płaską stroną do okrągłej dziury, i wsuń ją czopami w wycięcia.
 2. **Blokada lufy:** połóż lufę do przodu. Od tej chwili nie wypadnie, bo czopy wychodzą tylko wtedy, gdy lufa jest pionowo.
-3. **Wieżyczka:** postaw ją na kadłubie i wsuń kołek od góry, do końca. Jego głowa to właz.
-4. **Klips:** wciśnij go w dwa otwory z prawego boku kadłuba, aż kliknie. Trzyma kołek, a wieżyczka dalej się kręci.
+3. **Wieżyczka:** postaw ją na kadłubie i wciśnij zatrzask od góry, aż kliknie. Jego głowa to właz.
 
-Rozkładanie: podważ klips i wyciągnij go z boku.
+Zatrzask jest na stałe, więc zanim go wciśniesz, sprawdź, czy lufa siedzi i się rusza.
 
 Lufa chodzi za luźno albo za ciężko: zmień `TARCIE` na górze `czolg.py`.
 
@@ -57,6 +58,6 @@ Na plate są zapasowe rozmiary. Kołek: 1 nacięcie na stopie to najluźniejszy,
 ## Pliki
 
 - `czolg_maciek.3mf`: wszystko do druku
-- `czolg_kadlub.stl`, `czolg_wiezyczka.stl`, `czolg_lufa.stl`, `czolg_kolek.stl`, `czolg_klips.stl`: osobne części
+- `czolg_kadlub.stl`, `czolg_wiezyczka.stl`, `czolg_lufa.stl`, `czolg_zatrzask.stl`: osobne części
 - `naprawa.3mf`, `naprawa.py`: części do naprawy pierwszej wersji
 - `czolg.py`: źródło; napis i luzy zmienisz na górze pliku

@@ -1,6 +1,6 @@
 # Czołg MACIEK: brelok
 
-![Czołg z przodu, z tyłu z oczkiem i od spodu z napisem](podglad.jpg)
+![Czołg z boku, z przodu, z tyłu i od spodu](podglad.jpg)
 
 *To rendery, nie zdjęcia wydruku.*
 

@@ -3,7 +3,7 @@
 Dwie IDENTYCZNE polowki bez kleju: spina je klin na jaskolczy ogon wsuwany od gory
 przez oczko, a klin blokuje zalozone kolko od kluczy.
 pip install numpy scipy shapely trimesh manifold3d matplotlib lxml networkx
-python balbo.py  ->  balbo.3mf (2 polowki, 2 kolki i 2 kliny: zwykly oraz ciasny)
+python balbo.py  ->  balbo.3mf (2 polowki, 2 kolki i klin)
 """
 import sys
 from pathlib import Path
@@ -28,6 +28,7 @@ BOK_OD, BOK_DO = -0.6, 27.0   # gladki kawalek boku: policzek i ucho (y)
 KOLEK_D, KOLEK_GL = 4.0, 3.0  # kolki ustalajace: srednica i glebokosc w polowce
 KOLKI = [(-9.0, -7.0), (9.0, -7.0)]
 KOLEK_LUZ = 0.1         # luz kolka na strone
+ZEBRO = 0.05            # o tyle zeberka klina sa za duze i zgniataja sie przy wciskaniu (wiecej = ciasniej)
 KLIN_LUZ = 0.12         # luz klina na strone (mniej = ciasniej)
 OCZKO_GR = 3.2          # grubosc oczka w jednej polowce
 BAZA = 3.0              # grubosc przy krawedzi
@@ -272,9 +273,9 @@ def wzdluz_y(pts, y0, y1):
     return Manifold.extrude(cross(Polygon(pts)), y1 - y0).rotate((90, 0, 0)).translate((0, y1, 0))
 
 
-def klin(ciasniej=0.0):
-    """Przekroj muszki; na z=0 linia styku polowek. Ciasny klin ma kropke na koncu."""
-    a, b, z = KLIN_A + ciasniej, KLIN_B + ciasniej, KLIN_Z
+def klin():
+    """Przekroj muszki; na z=0 linia styku polowek. Sam klin wchodzi luzno, siedzi na zeberkach."""
+    a, b, z = KLIN_A - 0.05, KLIN_B - 0.05, KLIN_Z
     pts = [(-b, -z), (b, -z), (a, 0), (b, z), (-b, z), (-a, 0)]
     m = wzdluz_y(pts, KLIN_DOL + 0.3, KLIN_GORA)
     # sciety czubek latwo trafia w rowek
@@ -282,8 +283,15 @@ def klin(ciasniej=0.0):
     czubek = [Manifold.batch_hull([wzdluz_y(q, KLIN_DOL + 1.8, KLIN_DOL + 1.81), wzdluz_y([(x * 0.8, z2 * 0.85) for x, z2 in q], KLIN_DOL + 0.3, KLIN_DOL + 0.31)])
               for q in ([(-b, -z), (b, -z), (a, 0), (-a, 0)], [(-a, 0), (a, 0), (b, z), (-b, z)])]
     m = (m ^ Manifold.cube((20, 60, 20)).translate((-10, KLIN_DOL + 1.8, -10))) + czubek[0] + czubek[1]
-    if ciasniej:
-        m -= prism(Point(0, KLIN_GORA - 3).buffer(0.9, 24), z - 0.6, z + 1)
+    k = (b - a) / z
+    n = np.hypot(1, k)
+    wys = KLIN_LUZ + 0.05 / n + ZEBRO                                      # prostopadle do skosu: luz + zgniot
+    for sx in (-1, 1):
+        for sz in (-1, 1):
+            def zebro(h):
+                q = [(a + k * 0.75 - 0.3, 0.75), (a + k * 0.75, 0.75), (a + k * 1.05 + h / n, 1.05 - h * k / n), (a + k * 1.35, 1.35), (a + k * 1.35 - 0.3, 1.35)]
+                return [(sx * x, sz * y) for x, y in q]
+            m += Manifold.batch_hull([wzdluz_y(zebro(0.01), KLIN_GORA - 15, KLIN_GORA - 14.99), wzdluz_y(zebro(wys), KLIN_GORA - 11, KLIN_GORA - 1)])
     return m
 
 
@@ -335,8 +343,7 @@ if __name__ == "__main__":
     scene = trimesh.Scene()
     for name, x in (("polowka_1", -36), ("polowka_2", 36)):
         scene.add_geometry(m.copy().apply_translation((x, 0, 0)), geom_name=name)
-    for name, c, x in (("klin", 0.0, -6.0), ("klin_ciasny", 0.06, 6.0)):
-        scene.add_geometry(to_trimesh(klin(c)).apply_translation((x, 0, KLIN_Z)), geom_name=name)
+    scene.add_geometry(to_trimesh(klin()).apply_translation((0, 0, KLIN_Z)), geom_name="klin")
     for i, y in enumerate((26, 38), 1):
         scene.add_geometry(to_trimesh(kolek()).apply_translation((0, y, 0)), geom_name=f"kolek_{i}")
     scene.export(OUT / "balbo.3mf")

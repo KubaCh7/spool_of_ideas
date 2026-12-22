@@ -12,7 +12,7 @@
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz `balbo.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku: otwórz, kliknij **Slice plate** i drukuj. Na plate są dwie połówki, dwa kołki i dwa kliny (jeden zapasowy, ciaśniejszy).
+Otwórz `balbo.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku: otwórz, kliknij **Slice plate** i drukuj. Na plate są dwie połówki, dwa kołki i klin. Wszystkie części są potrzebne.
 
 | Ustawienie | Wartość |
 |---|---|
@@ -23,7 +23,7 @@ Otwórz `balbo.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku: otwór
 | Wypełnienie | 15% |
 | Podpory | wyłączone |
 | Brim | tylko przy kołkach |
-| Zużycie | ok. 15 g, ok. 2 h 10 min |
+| Zużycie | ok. 14 g, ok. 2 h 10 min |
 
 Symulacja warstw: po lewej 0,12 mm, po prawej 0,08 mm.
 
@@ -39,7 +39,7 @@ Połówki spina klin na jaskółczy ogon, a klin blokuje kółko od kluczy. Dop�
 2. Wsuń klin od góry, przez oczko, ściętym końcem do przodu, aż przestanie zasłaniać otwór.
 3. Przełóż kółko przez otwór.
 
-Na plate są dwa kliny. Zacznij od zwykłego. Jeśli lata, weź ciasny (ten z kropką).
+Pod koniec klin stawia lekki opór: ma cienkie żeberka, które zgniatają się na wymiar. Jeśli i tak chodzi za luźno albo za ciężko, zmień `ZEBRO` na górze `balbo.py`.
 
 Rozkładanie: zdejmij kółko i wypchnij klin od dołu czymś cienkim (do 2 mm), przez dziurkę w brodzie.
 

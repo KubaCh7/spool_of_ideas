@@ -6,7 +6,7 @@ Mały brelok z twarzą Balbo, maine coona. Do kluczy, plecaka albo na prezent. O
 
 ## Wersja 1: dwustronna
 
-![Brelok dwustronny, widok z ukosa i z boku](podglad_2stronny.jpg)
+![Brelok dwustronny, widok z ukosa i oba boki](podglad_2stronny.jpg)
 
 Twarz z obu stron, napis BALBO na obu bokach. Wymiary: ok. 47 x 59 x 18 mm, zużycie ok. 11 g.
 
@@ -34,10 +34,14 @@ Otwórz plik `.3mf` w Bambu Studio. Modele są już ułożone płaską stroną d
 |---|---|
 | Filament | PLA albo PETG, czarny |
 | Dysza | 0,4 mm |
-| Warstwa | 0,12 mm (przy 0,20 widać schodki na pysku) |
+| Warstwa | 0,08 mm (0,12 szybciej, ale z widocznymi schodkami) |
 | Ściany | 3 |
 | Wypełnienie | 15% |
 | Podpory | wyłączone |
+
+Symulacja warstw: po lewej 0,12 mm, po prawej 0,08 mm.
+
+![Symulacja warstw 0,12 i 0,08 mm](warstwy.jpg)
 
 ## Zmiany
 

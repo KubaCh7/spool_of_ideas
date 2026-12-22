@@ -194,7 +194,7 @@ GLOWA_L, GLOWA_H = 8.4, 1.6
 def latch():
     """Druk na lezaco, zeby nogi byly mocne: warstwy ida wzdluz nich. Os w kierunku +x, glowa przy x=0."""
     dol = POKLAD + WIEZA_H - KIESZEN                                       # spod glowy po zlozeniu
-    zab = dol - (KOMORA_Z1 - 0.2)                                          # gora zaczepow
+    zab = dol - (KOMORA_Z1 - 0.35)                                         # gora zaczepow
     kon = dol - (KOMORA_Z0 + 0.5)
     w, s, zw, c = 2.5, 1.05, 3.6, 2.0                                                      # pol szerokosci trzonu i szczeliny
     noga = Polygon([(-0.5, s), (-0.5, w), (zab, w), (zab, zw), (zab + 0.7, zw), (kon, 2.0), (kon, s)])

@@ -27,13 +27,15 @@ Otwórz `czolg_maciek.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku:
 
 ## Składanie (bez kleju)
 
-![Składanie: lufa od spodu, lufa do przodu, zatrzask, przekrój](skladanie.jpg)
-
 Najpierw oderwij cienką obwódkę (brim) z lufy i zatrzasku.
 
 1. **Lufa:** odwróć wieżyczkę do góry nogami. Trzymaj lufę pionowo, płaską stroną do okrągłej dziury, i wsuń ją czopami w wycięcia.
 2. **Blokada lufy:** połóż lufę do przodu. Od tej chwili nie wypadnie, bo czopy wychodzą tylko wtedy, gdy lufa jest pionowo.
 3. **Wieżyczka:** postaw ją na kadłubie i wciśnij zatrzask od góry, aż kliknie. Jego głowa to właz.
+
+![Lufa krok po kroku](skladanie_1_lufa.jpg)
+
+![Wieżyczka i zatrzask krok po kroku](skladanie_2_wiezyczka.jpg)
 
 Zatrzask jest na stałe, więc zanim go wciśniesz, sprawdź, czy lufa siedzi i się rusza.
 

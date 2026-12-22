@@ -12,18 +12,18 @@
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz `czolg_maciek.3mf` w Bambu Studio. Cztery części leżą już na jednym plate, każda osobno, z odstępem na brim.
+Otwórz `czolg_maciek.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku: otwórz, kliknij **Slice plate** i drukuj. Cztery części leżą już na jednym plate, każda osobno, z odstępem na brim.
 
 | Ustawienie | Wartość |
 |---|---|
-| Filament | PLA albo PETG (PETG mocniejszy do kluczy) |
+| Filament | PLA (PETG jest mocniejszy do kluczy, ale wtedy zmień filament w Bambu Studio) |
 | Dysza | 0,4 mm |
 | Warstwa | 0,12 mm |
 | Ściany | 3 |
 | Wypełnienie | 15% |
 | Podpory | wyłączone |
-| Brim | włączony dla lufy i kołka (małe, mogą się odkleić) |
-| Zużycie | ok. 10 g |
+| Brim | tylko przy lufie i kołku (małe, mogą się odkleić) |
+| Zużycie | ok. 10 g, ok. 1 h 10 min |
 
 ## Składanie
 

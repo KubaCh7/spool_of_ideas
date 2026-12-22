@@ -98,10 +98,10 @@ def track():
         p, q = ring.interpolate(k), ring.interpolate((k + 0.1) % ring.length)
         a = np.degrees(np.arctan2(q.y - p.y, q.x - p.x))
         a = (a + 90) % 180 - 90
-        if p.y < 5.8 and 10 < abs(a) < 70:                         # dolne skosy: zabki nie zwisaja
-            a = np.sign(a) * 100
         n = affinity.translate(affinity.rotate(box(-0.55, -0.65, 0.55, 0.65), a, origin=(0, 0)), p.x, p.y)
-        if p.y < Z_GAS - 0.1:                                             # pod blotnikiem bez rowkow
+        if p.y < 6.6 and abs(a) > 3:                                      # dolne skosy: naciecia tylko z bokow, ciagly srodek
+            t -= side(n, y_out - 1, y_out + 0.9) + side(n, y_in - 0.9, y_in + 1)    # trzyma ogniwa, nic nie startuje w powietrzu
+        elif p.y < Z_GAS - 0.1:                                           # pod blotnikiem bez rowkow
             t -= side(n, y_out - 1, y_in + 1)
         k += step
     d = 1.6                                                                # wneka na kola, sufit 45 stopni

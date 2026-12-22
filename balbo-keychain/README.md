@@ -12,29 +12,36 @@
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz `balbo.3mf` w Bambu Studio. Obie połówki leżą już na jednym plate, płaską stroną do stołu.
+Otwórz `balbo.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku: otwórz, kliknij **Slice plate** i drukuj. Na plate są dwie połówki, dwa kołki i dwa kliny (jeden zapasowy, ciaśniejszy).
 
 | Ustawienie | Wartość |
 |---|---|
-| Filament | PLA albo PETG, czarny, najlepiej matowy |
+| Filament | PLA, czarny, najlepiej matowy |
 | Dysza | 0,4 mm |
 | Warstwa | 0,08 mm (0,12 szybciej, ale z widocznymi schodkami) |
 | Ściany | 3 |
 | Wypełnienie | 15% |
 | Podpory | wyłączone |
-| Zużycie | ok. 11 g |
+| Brim | tylko przy kołkach |
+| Zużycie | ok. 15 g, ok. 2 h 10 min |
 
 Symulacja warstw: po lewej 0,12 mm, po prawej 0,08 mm.
 
 ![Symulacja warstw 0,12 i 0,08 mm](warstwy.jpg)
 
-## Sklejanie
+## Składanie (bez kleju)
 
-Połówki są identyczne.
+![Składanie: kołki, klin, kółko](skladanie.jpg)
 
-1. Utnij 2 kawałki filamentu 1,75 mm, po ok. 5,5 mm. To kołki, które ustawiają połówki równo.
-2. Włóż je w otwory w jednej połówce i sprawdź na sucho, czy wszystko się schodzi.
-3. Posmaruj płaską stronę klejem CA (kropelka), złóż i dociśnij.
+Połówki spina klin na jaskółczy ogon, a klin blokuje kółko od kluczy. Dopóki kółko jest założone, brelok się nie rozłoży.
+
+1. Włóż dwa kołki w otwory jednej połówki i nałóż na nie drugą.
+2. Wsuń klin od góry, przez oczko, ściętym końcem do przodu, aż przestanie zasłaniać otwór.
+3. Przełóż kółko przez otwór.
+
+Na plate są dwa kliny. Zacznij od zwykłego. Jeśli lata, weź ciasny (ten z kropką).
+
+Rozkładanie: zdejmij kółko i wypchnij klin od dołu czymś cienkim (do 2 mm), przez dziurkę w brodzie.
 
 ## Pliki
 

@@ -14,7 +14,7 @@
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz `lampion.3mf` w Bambu Studio. Sześć części leży na jednym plate (zajmują 242 x 205 mm).
+Otwórz `lampion.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku: otwórz, kliknij **Slice plate** i drukuj. Sześć części leży na jednym plate (zajmują 242 x 205 mm).
 
 | Ustawienie | Wartość |
 |---|---|
@@ -25,7 +25,7 @@ Otwórz `lampion.3mf` w Bambu Studio. Sześć części leży na jednym plate (za
 | Wypełnienie | 15% |
 | Podpory | wyłączone |
 | Brim | wyłączony (nie zmieści się między częściami) |
-| Zużycie | ok. 70 g |
+| Zużycie | ok. 71 g, ok. 2 h 55 min |
 
 ## Składanie
 

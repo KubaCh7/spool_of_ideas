@@ -1,8 +1,9 @@
 """Balbo: dwustronny brelok z twarza maine coona, BALBO na bokach. Wymiary w mm.
 
-Dwie IDENTYCZNE polowki do sklejenia (plaskim do plaskiego).
+Dwie IDENTYCZNE polowki bez kleju: spina je klin na jaskolczy ogon wsuwany od gory
+przez oczko, a klin blokuje zalozone kolko od kluczy.
 pip install numpy scipy shapely trimesh manifold3d matplotlib lxml networkx
-python balbo.py  ->  balbo.3mf (obie polowki na stole)
+python balbo.py  ->  balbo.3mf (2 polowki, 2 kolki i 2 kliny: zwykly oraz ciasny)
 """
 import sys
 from pathlib import Path
@@ -24,9 +25,11 @@ NAPIS_DL = 25.0         # dlugosc napisu wzdluz boku
 NAPIS_WYS = 4.2         # wysokosc liter (scianka ma ok. 6 mm)
 NAPIS_GLEB = 0.7
 BOK_OD, BOK_DO = -0.6, 27.0   # gladki kawalek boku: policzek i ucho (y)
-KOLEK_D, KOLEK_GL = 2.0, 3.0  # otwory na kawalki filamentu 1,75
-KOLKI = [(0, 8.0), (0, -13.8)]
-OCZKO_GR = 2.0          # grubosc oczka w jednej polowce
+KOLEK_D, KOLEK_GL = 4.0, 3.0  # kolki ustalajace: srednica i glebokosc w polowce
+KOLKI = [(-9.0, -7.0), (9.0, -7.0)]
+KOLEK_LUZ = 0.1         # luz kolka na strone
+KLIN_LUZ = 0.12         # luz klina na strone (mniej = ciasniej)
+OCZKO_GR = 3.2          # grubosc oczka w jednej polowce
 BAZA = 3.0              # grubosc przy krawedzi
 OCZKO_OTWOR = 4.5       # srednica otworu na kolko
 # -------------------
@@ -198,7 +201,7 @@ def face():
     """Sama twarz: bryla z plaskim spodem na z=0 i jej obrys."""
     sil = outline()
     ring_c = OCZKO
-    lug = unary_union([Point(ring_c).buffer(OCZKO_OTWOR / 2 + 2.4, 64),
+    lug = unary_union([Point(ring_c).buffer(OCZKO_OTWOR / 2 + 2.9, 64),
                        Polygon([(-4.6, 17), (4.6, 17), (6.2, 12), (-6.2, 12)])])
     lug = lug.buffer(1).buffer(-1)
     full = unary_union([sil, lug]).buffer(0.8).buffer(-0.8)
@@ -258,15 +261,62 @@ def side_text(full):
     return solid.warp(wrap)
 
 
+# ---------- klin ----------
+KLIN_A, KLIN_B, KLIN_Z = 1.9, 3.0, 1.9    # polowa szerokosci przy linii styku i w glebi, glebokosc w polowce
+KLIN_GORA = OCZKO[1] - OCZKO_OTWOR / 2 - 0.2                               # konczy sie tuz pod otworem na kolko
+KLIN_DOL = -17.0
+
+
+def wzdluz_y(pts, y0, y1):
+    """Profil (x, z) wyciagniety od y0 do y1."""
+    return Manifold.extrude(cross(Polygon(pts)), y1 - y0).rotate((90, 0, 0)).translate((0, y1, 0))
+
+
+def klin(ciasniej=0.0):
+    """Przekroj muszki; na z=0 linia styku polowek. Ciasny klin ma kropke na koncu."""
+    a, b, z = KLIN_A + ciasniej, KLIN_B + ciasniej, KLIN_Z
+    pts = [(-b, -z), (b, -z), (a, 0), (b, z), (-b, z), (-a, 0)]
+    m = wzdluz_y(pts, KLIN_DOL + 0.3, KLIN_GORA)
+    # sciety czubek latwo trafia w rowek
+    waski = wzdluz_y([(x * 0.8, q * 0.85) for x, q in pts], KLIN_DOL + 0.3, KLIN_DOL + 0.31)
+    czubek = [Manifold.batch_hull([wzdluz_y(q, KLIN_DOL + 1.8, KLIN_DOL + 1.81), wzdluz_y([(x * 0.8, z2 * 0.85) for x, z2 in q], KLIN_DOL + 0.3, KLIN_DOL + 0.31)])
+              for q in ([(-b, -z), (b, -z), (a, 0), (-a, 0)], [(-a, 0), (a, 0), (b, z), (-b, z)])]
+    m = (m ^ Manifold.cube((20, 60, 20)).translate((-10, KLIN_DOL + 1.8, -10))) + czubek[0] + czubek[1]
+    if ciasniej:
+        m -= prism(Point(0, KLIN_GORA - 3).buffer(0.9, 24), z - 0.6, z + 1)
+    return m
+
+
+def rowek():
+    """Miejsce na klin w jednej polowce: od gory przez oczko, u dolu dziurka do wypchniecia."""
+    c, a, b, z = KLIN_LUZ, KLIN_A, KLIN_B, KLIN_Z
+    k = (b - a) / z
+    d = c * np.hypot(1, k)                                                 # luz prostopadle do skosu
+    top = z + 0.2
+    g = wzdluz_y([(-a - d + k, -1), (a + d - k, -1), (a + d + k * top, top), (-a - d - k * top, top)], KLIN_DOL, 40)
+    g += wzdluz_y([(-a - d - 0.3, -0.01), (a + d + 0.3, -0.01), (a + d + k * 0.3, 0.3), (-a - d - k * 0.3, 0.3)], KLIN_DOL, 40)
+    otwor = Manifold.cylinder(20, 1.1, 1.1, 24).rotate((90, 0, 0)).translate((0, KLIN_DOL + 0.5, 0))
+    return g + otwor
+
+
 def half():
     body, full, lug = face()
     body -= prism(lug, OCZKO_GR, 20)
     text = side_text(full)
     body -= text
     body -= text.rotate((0, 180, 0))                                       # drugi bok
+    r = OCZKO_OTWOR / 2                                                    # sfazowany otwor: kolko latwiej wchodzi
+    body -= Manifold.cylinder(1.01, r, r + 0.4, 64).translate((*OCZKO, OCZKO_GR - 0.4))
     for x, y in KOLKI:
-        body -= prism(Point(x, y).buffer(KOLEK_D / 2, 32), -1, KOLEK_GL)
-    return body
+        body -= prism(Point(x, y).buffer(KOLEK_D / 2 + KOLEK_LUZ, 48), -1, KOLEK_GL)
+    return body - rowek()
+
+
+def kolek():
+    """Walec ze scietymi koncami; dwa takie nie daja polowkom sie przesuwac."""
+    r, h, f = KOLEK_D / 2, 2 * KOLEK_GL - 0.5, 0.4
+    return (Manifold.cylinder(f, r - f, r, 48) + Manifold.cylinder(h - 2 * f, r, r, 48).translate((0, 0, f))
+            + Manifold.cylinder(f, r, r - f, 48).translate((0, 0, h - f)))
 
 
 def to_trimesh(m):
@@ -283,8 +333,12 @@ if __name__ == "__main__":
     print("polowka", m.extents.round(1), "| szczelna", m.is_watertight, "| trojkaty", len(m.faces))
     print("calosc grubosc", round(2 * m.extents[2], 1))
     scene = trimesh.Scene()
-    for name, x in (("polowka_1", -30), ("polowka_2", 30)):
+    for name, x in (("polowka_1", -36), ("polowka_2", 36)):
         scene.add_geometry(m.copy().apply_translation((x, 0, 0)), geom_name=name)
+    for name, c, x in (("klin", 0.0, -6.0), ("klin_ciasny", 0.06, 6.0)):
+        scene.add_geometry(to_trimesh(klin(c)).apply_translation((x, 0, KLIN_Z)), geom_name=name)
+    for i, y in enumerate((26, 38), 1):
+        scene.add_geometry(to_trimesh(kolek()).apply_translation((0, y, 0)), geom_name=f"kolek_{i}")
     scene.export(OUT / "balbo.3mf")
     if len(sys.argv) > 1:                                                  # zlozony, tylko do podgladu
         to_trimesh(h + h.rotate((0, 180, 0))).export(sys.argv[1])

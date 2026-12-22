@@ -48,6 +48,10 @@ Masz wydrukowany starszy czołg, z okrągłymi dziurkami z boku, i wypada z nieg
 2. Wciśnij kołek żeberkami w dziurę pod wieżyczką, do oporu. Ścięty bok kołka pasuje do ściętego boku dziury.
 3. Włóż wieżyczkę w kadłub i wciśnij spinkę w dwie dziurki z boku.
 
+Spinka przechodzi po obu stronach szyjki bolca, tuż nad jego grubą stopą, więc bolec się kręci, ale nie wyjdzie:
+
+![Przekrój: spinka blokuje bolec w kadłubie](naprawa_przekroj.jpg)
+
 Na plate są zapasowe rozmiary. Kołek: 1 nacięcie na stopie to najluźniejszy, 3 to najciaśniejszy, zacznij od 2. Spinka i oś: ciaśniejsza jest ta bardziej wygięta.
 
 ## Pliki

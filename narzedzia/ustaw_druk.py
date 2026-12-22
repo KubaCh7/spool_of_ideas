@@ -23,6 +23,8 @@ WSPOLNE = {"wall_loops": "3", "sparse_infill_density": "15%", "enable_support": 
 BRIM = {"brim_type": "outer_only", "brim_width": "4"}
 PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojedynczych czesci)
     "balbo-keychain/balbo.3mf": ("0.08mm High Quality @BBL P2S", {}, {"kolek_1": BRIM, "kolek_2": BRIM}),
+    "balbo-keychain/balbo_x4.3mf": ("0.08mm High Quality @BBL P2S", {}, dict.fromkeys(
+        [f"kolek_{k}_nr{i}" for i in range(1, 5) for k in (1, 2)], BRIM)),
     "czolg-maciek/czolg_maciek.3mf": ("0.12mm High Quality @BBL P2S", {}, {"lufa": BRIM, "zatrzask": BRIM}),
     "czolg-maciek/naprawa.3mf": ("0.12mm High Quality @BBL P2S", {}, dict.fromkeys(
         ("spinka_luzna", "spinka_ciasna", "oska_luzna", "oska_ciasna"), BRIM)),

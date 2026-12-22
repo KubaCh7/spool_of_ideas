@@ -29,6 +29,12 @@ Symulacja warstw: po lewej 0,12 mm, po prawej 0,08 mm.
 
 ![Symulacja warstw 0,12 i 0,08 mm](warstwy.jpg)
 
+### Cztery naraz
+
+`balbo_x4.3mf` to cztery takie same breloki na jednym plate: 8 połówek, 4 kliny i 8 kołków. Zużycie ok. 56 g, ok. 8 h 10 min. Najpierw wydrukuj jeden z `balbo.3mf` i sprawdź, czy klin dobrze siedzi.
+
+![Plate z czterema kompletami](plate_x4.jpg)
+
 ## Składanie (bez kleju)
 
 ![Składanie: kołki, klin, kółko](skladanie.jpg)
@@ -45,5 +51,6 @@ Rozkładanie: zdejmij kółko i wypchnij klin od dołu czymś cienkim (do 2 mm),
 
 ## Pliki
 
-- `balbo.3mf`: do druku
+- `balbo.3mf`: do druku, jeden brelok
+- `balbo_x4.3mf`: do druku, cztery breloki
 - `balbo.py`: źródło; napis, wymiary i otwór zmienisz na górze pliku

@@ -347,5 +347,17 @@ if __name__ == "__main__":
     for i, y in enumerate((26, 38), 1):
         scene.add_geometry(to_trimesh(kolek()).apply_translation((0, y, 0)), geom_name=f"kolek_{i}")
     scene.export(OUT / "balbo.3mf")
+    # cztery komplety na jednym plate: polowki w dwoch rzedach, kliny i kolki miedzy nimi
+    kl = to_trimesh(klin()).apply_translation((0, 0, KLIN_Z))
+    kl.apply_translation(-kl.bounds.mean(axis=0) * [1, 1, 0]).apply_transform(trimesh.transformations.rotation_matrix(np.pi / 2, (0, 0, 1)))
+    scene = trimesh.Scene()
+    for i in range(4):
+        x = (i - 1.5) * 54
+        czesci = [("polowka_1", m, x, 48), ("polowka_2", m, x, -48), ("klin", kl, x, -7), ("kolek_1", to_trimesh(kolek()), x - 10, 8), ("kolek_2", to_trimesh(kolek()), x + 10, 8)]
+        for name, t, px, py in czesci:
+            t = t.copy()
+            t.apply_translation(np.array([px, py, 0]) - t.bounds.mean(axis=0) * [1, 1, 0])
+            scene.add_geometry(t, geom_name=f"{name}_nr{i + 1}")
+    scene.export(OUT / "balbo_x4.3mf")
     if len(sys.argv) > 1:                                                  # zlozony, tylko do podgladu
         to_trimesh(h + h.rotate((0, 180, 0))).export(sys.argv[1])

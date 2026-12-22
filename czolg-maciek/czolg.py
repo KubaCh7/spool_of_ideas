@@ -17,24 +17,25 @@ from shapely.geometry.polygon import orient
 
 # ---- do zmiany ----
 NAPIS = "MACIEK"
-NAPIS_DL, NAPIS_WYS, NAPIS_GLEB = 45.0, 5.2, 0.8
-OCZKO_R = 2.4           # promien otworu na kolko
+NAPIS_DL, NAPIS_WYS, NAPIS_GLEB = 33.0, 8.0, 0.8
+OCZKO_R = 2.1           # promien otworu na kolko
 LUZ = 0.3               # luz czesci ruchomych na strone
 LUZ_BEBNA = 0.12        # luz lufy miedzy policzkami (mniej = ciezej chodzi)
-OSKA_D = 2.0            # otwor na oske z filamentu 1,75
+OSKA_D = 2.0            # otwory na kawalki filamentu 1,75
 # -------------------
-COKOL = 7.5             # wysokosc cokolu z napisem
-W = 15.0                # polowa szerokosci czolgu
-GAS = 6.0               # szerokosc gasienicy
-Z_GAS = COKOL + 11.0    # gora gasienic
-POKLAD = 23.5
-OBROT_X = 3.0           # srodek wiezyczki
-KOLEK_R = 3.0
-GNIAZDO = 6.0           # jak gleboko kolek wchodzi w wiezyczke
-LUZ_PION = 0.25         # luz wiezyczki w pionie
-OS_X, OS_Z = 8.8, 5.2   # oska lufy wzgledem wiezyczki
-BEBEN_R, BEBEN_W = 4.0, 7.0
-LUFA_R, LUFA_PLASKO = 2.5, 2.0
+W = 12.3                # polowa szerokosci czolgu
+GAS = 5.2               # szerokosc gasienicy
+Z_GAS = 9.6             # gora gasienic
+POKLAD = 13.6
+OBROT_X = 2.0           # srodek wiezyczki
+KOLEK_R, STOPA_R = 2.6, 3.7
+GNIAZDO = 5.5           # jak gleboko kolek wchodzi w wiezyczke
+BLOK_Z = 11.6           # wysokosc filamentow blokujacych kolek
+BLOK_X = KOLEK_R + 0.2 + 0.875
+OS_X, OS_Z = 7.7, 4.4   # oska lufy wzgledem wiezyczki
+BEBEN_R, BEBEN_W = 3.4, 5.8
+LUFA_R, LUFA_PLASKO = 2.2, 1.75
+WIEZA_H = 9.0
 OUT = Path(__file__).parent
 
 
@@ -83,8 +84,8 @@ def napis():
 
 
 # ---------- kadlub ----------
-TRACK = affinity.translate(rnd(Polygon([(-19.5, 0), (19.5, 0), (26.5, 6.4), (26.5, 8), (23, 11), (-23, 11), (-26.5, 8), (-26.5, 6.4)]), 1.2), 0, COKOL)
-WHEELS = [(x, COKOL + 5.2, 3.95) for x in (-16.8, -8.4, 0, 8.4, 16.8)] + [(-22.9, COKOL + 7.1, 2.4), (22.9, COKOL + 7.1, 2.4)]
+TRACK = rnd(Polygon([(-17.5, 0), (17.5, 0), (24, 6), (24, 7.2), (21, 9.6), (-21, 9.6), (-24, 7.2), (-24, 6)]), 1.1)
+WHEELS = [(x, 4.75, 3.45) for x in (-14.8, -7.4, 0, 7.4, 14.8)] + [(-20.4, 6.3, 2.1), (20.4, 6.3, 2.1)]
 
 
 def track():
@@ -97,14 +98,14 @@ def track():
         p, q = ring.interpolate(k), ring.interpolate((k + 0.1) % ring.length)
         a = np.degrees(np.arctan2(q.y - p.y, q.x - p.x))
         a = (a + 90) % 180 - 90
-        if p.y < COKOL + 6.5 and 10 < abs(a) < 70:                         # dolne skosy: zabki nie zwisaja
+        if p.y < 5.8 and 10 < abs(a) < 70:                         # dolne skosy: zabki nie zwisaja
             a = np.sign(a) * 100
         n = affinity.translate(affinity.rotate(box(-0.55, -0.65, 0.55, 0.65), a, origin=(0, 0)), p.x, p.y)
         if p.y < Z_GAS - 0.1:                                             # pod blotnikiem bez rowkow
             t -= side(n, y_out - 1, y_in + 1)
         k += step
-    d = 1.8                                                                # wneka na kola, sufit 45 stopni
-    well = TRACK.buffer(-1.7)
+    d = 1.6                                                                # wneka na kola, sufit 45 stopni
+    well = TRACK.buffer(-1.5)
     deep = well.intersection(affinity.translate(well, 0, -d))
     t -= Manifold.batch_hull([side(well, y_out - 0.1, y_out + 0.01), side(deep, y_out + d - 0.01, y_out + d)])
     for x, z, r in WHEELS:
@@ -118,67 +119,73 @@ def track():
     return t
 
 
-def hull():
-    # cokol z napisem i oczkiem
-    base = rnd(box(-28, -16, 28, 16), 2)
-    lug = Point(-32.3, 0).buffer(OCZKO_R + 2.8, 48).union(box(-32.3, -OCZKO_R - 2.8, -27, OCZKO_R + 2.8))
-    h = loft(base.buffer(-0.3), 0, base, 0.3) + prism(base, 0.3, COKOL - 0.5) + loft(base, COKOL - 0.5, base.buffer(-0.5), COKOL)
-    h += loft(lug.buffer(-0.3), 0, lug, 0.3) + prism(lug, 0.3, 4.2)
-    h -= cyl(OCZKO_R, OCZKO_R, -1, 9, -32.3)
-    txt = side(affinity.translate(napis(), 0, COKOL / 2 - 0.1), -17, -16 + NAPIS_GLEB)
-    h -= txt + txt.rotate((0, 0, 180))
+def oczko():
+    """Ucho na kolko na srodku tylnej plyty; spod skosny, zeby drukowalo sie bez podpor."""
+    x, z, ro, a = -24.6, 11.4, OCZKO_R + 1.9, np.radians(35)
+    px, pz = x - ro * np.sin(a), z - ro * np.cos(a)                        # styczna pod 35 stopni
+    g = Point(x, z).buffer(ro, 48)
+    g = g.union(Polygon([(px, pz), (-20.6, pz - (-20.6 - px) * np.tan(a)), (-19, 6), (-19, 12.5), (x, z + ro)]))
+    return side(g.difference(Point(x, z).buffer(OCZKO_R, 48)), -2, 2)
 
+
+def hull():
     right = track()
-    h += right + right.mirror((0, 1, 0))
+    h = right + right.mirror((0, 1, 0))
     yi = W - GAS + 0.2
-    c = COKOL
-    h += side(Polygon([(-19, c - 1), (19.5, c - 1), (19.5, c), (26.3, c + 8), (24.4, Z_GAS + 1), (-24.4, Z_GAS + 1), (-25.0, c + 7), (-19, c)]), -yi, yi)
+    h += side(Polygon([(-17.5, 0), (17.5, 0), (23.6, 7), (22.2, Z_GAS + 1), (-22.2, Z_GAS + 1), (-22.8, 6.2)]), -yi, yi)
     # blotniki
     for y in (-1, 1):
         a, b = sorted((y * (W + 0.2), y * (yi - 1)))
-        h += loft(rnd(box(-23, a, 23, b), 0.8), Z_GAS - 0.4, rnd(box(-24.4, a, 24.4, b), 0.8), Z_GAS + 0.9)
+        h += loft(rnd(box(-21, a, 21, b), 0.6), Z_GAS - 0.4, rnd(box(-22.2, a, 22.2, b), 0.6), Z_GAS + 0.8)
     # pochyly pancerz
-    lo, hi = box(-24.2, -13.6, 24.2, 13.6), box(-21.5, -10.6, 16.5, 10.6)
-    h += loft(lo, Z_GAS + 0.8, hi, POKLAD)
+    lo, hi = box(-22, -11.2, 22, 11.2), box(-19, -8.8, 14.5, 8.8)
+    h += loft(lo, Z_GAS + 0.7, hi, POKLAD)
 
     # beczki paliwa na bokach z tylu
     for y in (-1, 1):
-        drum = cyl(1.6, 2.1, 0, 0.5, n=48) + cyl(2.1, 2.1, 0.5, 9.5, n=48) + cyl(2.1, 1.6, 9.5, 10, n=48)
-        for k in (3, 6.4):
-            drum -= cyl(3, 3, k, k + 0.6, n=48) - cyl(1.75, 1.75, k - 1, k + 2, n=48)
-        h += drum.rotate((0, 90, 0)).translate((-20.5, y * 13.0, Z_GAS + 2.6))
-        # skrzynka z przodu na blotniku
-        a, b = sorted((y * 14.4, y * 10.5))
-        h += prism(box(3, a, 10, b), Z_GAS, Z_GAS + 2.6)
+        drum = cyl(1.3, 1.75, 0, 0.45, n=48) + cyl(1.75, 1.75, 0.45, 8, n=48) + cyl(1.75, 1.3, 8, 8.45, n=48)
+        for k in (2.5, 5.3):
+            drum -= cyl(3, 3, k, k + 0.6, n=48) - cyl(1.4, 1.4, k - 1, k + 2, n=48)
+        h += drum.rotate((0, 90, 0)).translate((-17.5, y * 10.6, Z_GAS + 2.2))
 
     # krata silnika
-    for x in np.arange(-19.8, -13, 1.9):
-        h -= cube(x, x + 0.95, -6.5, 6.5, POKLAD - 0.8, POKLAD + 1)
-    # przednia plyta: wlaz kierowcy, km, reflektor
-    dx, dz = 24.2 - 16.5, POKLAD - Z_GAS - 0.8
+    for x in np.arange(-17.6, -11.5, 1.8):
+        h -= cube(x, x + 0.9, -5.5, 5.5, POKLAD - 0.8, POKLAD + 1)
+    # przednia plyta: wlaz kierowcy, km, reflektory
+    dx, dz = 22 - 14.5, POKLAD - Z_GAS - 0.7
     ang = np.degrees(np.arctan2(dz, dx))
 
     def glacis(m, t, y):
-        return m.rotate((0, ang, 0)).translate((16.5 + dx * t, y, POKLAD - dz * t))
-    h += glacis(loft(rnd(box(-2.6, -3, 2.6, 3), 0.5), -0.6, rnd(box(-2.1, -2.5, 2.1, 2.5), 0.5), 0.9), 0.47, 4.2)
-    h -= glacis(cube(-1.3, -0.4, -1.8, 1.8, 0.3, 3), 0.47, 4.2)
-    h += glacis(cyl(2.2, 1.5, -0.6, 1.2), 0.5, -4.6) + glacis(cyl(0.9, 0.9, 0, 2.2, n=24), 0.5, -4.6)
-    for y in (-9.7, 9.7):
-        h += glacis(cyl(1.6, 1.4, -0.6, 1.3), 0.62, y)
-    # rury wydechowe z tylu
-    for y in (-5, 5):
-        h += (cyl(1.5, 1.3, -2, 1.2) - cyl(0.7, 0.8, 0.2, 2)).rotate((0, -55, 0)).translate((-22.7, y, Z_GAS + 3))
+        return m.rotate((0, ang, 0)).translate((14.5 + dx * t, y, POKLAD - dz * t))
+    h += glacis(loft(rnd(box(-2.2, -2.5, 2.2, 2.5), 0.4), -0.6, rnd(box(-1.8, -2.1, 1.8, 2.1), 0.4), 0.8), 0.47, 3.4)
+    h -= glacis(cube(-1.1, -0.3, -1.5, 1.5, 0.25, 3), 0.47, 3.4)
+    h += glacis(cyl(1.8, 1.3, -0.6, 1.0), 0.5, -3.6) + glacis(cyl(0.8, 0.8, 0, 1.9, n=24), 0.5, -3.6)
+    for y in (-8.0, 8.0):
+        h += glacis(cyl(1.35, 1.2, -0.6, 1.1), 0.6, y)
+    # tyl: oczko na kolko, po bokach rury wydechowe
+    h += oczko()
+    for y in (-5.4, 5.4):
+        h += (cyl(1.35, 1.2, -1.5, 1.1) - cyl(0.65, 0.7, 0.2, 2)).rotate((0, -50, 0)).translate((-20.4, y, Z_GAS + 2.3))
 
-    # przelot na kolek od spodu, stozek zamiast plaskiego sufitu
-    r = KOLEK_R + LUZ
-    h -= cyl(KOLEK_R + 2.4, KOLEK_R + 2.4, -1, 16, OBROT_X)
-    h -= cyl(KOLEK_R + 2.4, r, 16, 16 + 2.4 - LUZ, OBROT_X) + cyl(r, r, 18, POKLAD + 1, OBROT_X)
+    # napis na spodzie, lustrzany: czyta sie po odwroceniu czolgu
+    t = napis()
+    for q in list(t.geoms):                                                # mostek w "A", zeby srodek nie byl luzna wysepka
+        for i in q.interiors:
+            c = Polygon(i).centroid
+            t = t.difference(box(c.x - 0.45, q.bounds[1] - 1, c.x + 0.45, c.y))
+    h -= prism(affinity.scale(t, -1, 1, origin=(0, 0)), -1, NAPIS_GLEB)
+
+    # studnia na kolek (od gory, spod zostaje pelny) i dwa przeloty na filament, ktory go blokuje
+    h -= cyl(STOPA_R + LUZ, STOPA_R + LUZ, KOLEK_Z - 0.4, POKLAD + 1, OBROT_X)
+    for x in (-BLOK_X, BLOK_X):
+        h -= side(Point(OBROT_X + x, BLOK_Z).buffer(OSKA_D / 2, 24), -20, 7)
     return h
 
 
 # ---------- kolek trzymajacy wiezyczke ----------
-KOLEK_Z = 14.4          # wysokosc, na ktorej glowka opiera sie o stozek
-KOLEK_L = POKLAD + LUZ_PION + GNIAZDO - KOLEK_Z
+KOLEK_L = 14.0
+KOLEK_Z = POKLAD + GNIAZDO - KOLEK_L                                       # dol kolka po zlozeniu
+STOPA_H = BLOK_Z - 0.875 - 0.22 - KOLEK_Z                                  # 0,22 mm luzu w pionie
 
 
 def d_profile(r, flat):
@@ -186,11 +193,11 @@ def d_profile(r, flat):
 
 
 def pin():
-    """Glowka na stole; gora scieta w D, zeby po sklejeniu krecila sie z wiezyczka."""
-    p = cyl(KOLEK_R + 1.8, KOLEK_R + 2, 0, 0.3) + cyl(KOLEK_R + 2, KOLEK_R + 2, 0.3, 2) + cyl(KOLEK_R + 2, KOLEK_R, 2, 4)
+    """Szeroka stopa na stole; gora scieta w D, zeby po sklejeniu krecila sie z wiezyczka."""
+    p = cyl(STOPA_R - 0.25, STOPA_R, 0, 0.3) + cyl(STOPA_R, STOPA_R, 0.3, STOPA_H)
     zd = KOLEK_L - GNIAZDO
-    p += cyl(KOLEK_R, KOLEK_R, 3.9, zd) + prism(d_profile(KOLEK_R, 2.2), zd - 0.1, KOLEK_L - 0.4)
-    return p + prism(d_profile(KOLEK_R - 0.3, 1.9), KOLEK_L - 0.5, KOLEK_L)
+    p += cyl(KOLEK_R, KOLEK_R, 1, zd) + prism(d_profile(KOLEK_R, 1.9), zd - 0.1, KOLEK_L - 0.4)
+    return p + prism(d_profile(KOLEK_R - 0.3, 1.6), KOLEK_L - 0.5, KOLEK_L)
 
 
 # ---------- wiezyczka ----------
@@ -206,19 +213,23 @@ def along_x(g, x0, x1):
 
 
 def turret():
-    half = lambda p: Polygon(p + [(x, -y) for x, y in reversed(p)])
-    base = rnd(half([(13.2, 6.0), (6, 10.4), (-6, 10.4), (-14, 6.6)]), 2.5)
-    top = rnd(half([(10.4, 4.8), (4.5, 7.8), (-5, 7.8), (-11.6, 5.0)]), 2)
-    t = loft(base.buffer(-0.4), 0, base, 0.4) + loft(base, 0.4, base, 2.2) + loft(base, 2.2, top, 10.6)
+    def half(p):
+        return Polygon(p + [(x, -y) for x, y in reversed(p)])
+    h = WIEZA_H
+    base = rnd(half([(11.6, 5.2), (5, 8.8), (-5, 8.8), (-11.8, 5.6)]), 2.2)
+    top = rnd(half([(9.4, 4.2), (3.8, 6.7), (-4.2, 6.7), (-9.9, 4.3)]), 1.7)
+    t = loft(base.buffer(-0.4), 0, base, 0.4) + loft(base, 0.4, base, 1.8) + loft(base, 1.8, top, h)
     # wiezyczka dowodcy, wlaz ladowniczego, wentylatory
-    t += cyl(3.7, 3.4, 10, 12.8, -4.2, 3.4) - cyl(2.5, 2.5, 12.3, 14, -4.2, 3.4) + cyl(1.9, 1.7, 12, 13.1, -4.2, 3.4, 48)
-    t += cyl(2.7, 2.4, 10, 11.6, -4.2, -4.2) + cyl(1.4, 0.9, 10, 11.6, 3.4, -4.4, 48) + cyl(1.4, 0.9, 10, 11.6, 3.4, 4.4, 48)
+    t += cyl(3.0, 2.8, h - 0.5, h + 1.7, -3.6, 2.9) - cyl(2.0, 2.0, h + 1.2, h + 3, -3.6, 2.9) + cyl(1.45, 1.3, h + 1, h + 2, -3.6, 2.9, 48)
+    t += cyl(2.2, 2.0, h - 0.5, h + 0.8, -3.6, -3.5)
+    for y in (-3.6, 3.6):
+        t += cyl(1.1, 0.8, h - 0.5, h + 0.8, 3.0, y, 48)
 
-    t -= prism(d_profile(KOLEK_R + 0.12, 2.32), -1, GNIAZDO)               # gniazdo kolka
-    t -= cyl(KOLEK_R + 0.6, KOLEK_R, -0.01, 0.6)
+    t -= prism(d_profile(KOLEK_R + 0.12, 2.02), -1, GNIAZDO)               # gniazdo kolka
+    t -= cyl(KOLEK_R + 0.5, KOLEK_R, -0.01, 0.5)
     w = BEBEN_W / 2 + LUZ_BEBNA                                            # szczelina na beben lufy
     t -= cube(OS_X - BEBEN_R - 0.3, 20, -w, w, -1, OS_Z + BEBEN_R + 0.3)
-    t -= side(Point(OS_X, OS_Z).buffer(OSKA_D / 2, 24), -20, w + 3.0)       # oska: przelot z prawej, slepo z lewej
+    t -= side(Point(OS_X, OS_Z).buffer(OSKA_D / 2, 24), -20, w + 2.2)       # oska: przelot z prawej, slepo z lewej
     return t
 
 
@@ -227,13 +238,13 @@ def barrel():
     w = BEBEN_W / 2
     drum = Point(0, 0).buffer(BEBEN_R, 48).intersection(box(-9, -LUFA_PLASKO, 9, 9))
     b = side(drum, -w, w)
-    b += Manifold.batch_hull([along_x(barrel_profile(3.3), 2.0, 2.1), along_x(barrel_profile(LUFA_R), 7.5, 7.6)])
-    b += along_x(barrel_profile(LUFA_R), 2, 24)
-    b += along_x(barrel_profile(3.3), 21.5, 27.5)                          # hamulec wylotowy
+    b += Manifold.batch_hull([along_x(barrel_profile(2.8), 2.0, 2.1), along_x(barrel_profile(LUFA_R), 7, 7.1)])
+    b += along_x(barrel_profile(LUFA_R), 2, 21)
+    b += along_x(barrel_profile(2.75), 19.5, 24.5)                         # hamulec wylotowy
     for s in (-1, 1):
-        a, c = sorted((s * 2.0, s * 9))
-        b -= cube(23.4, 24.8, a, c, -9, 9)
-    b -= along_x(Point(0, 0).buffer(1.3, 24), 22.5, 30)
+        a, c = sorted((s * 1.7, s * 9))
+        b -= cube(21.2, 22.4, a, c, -9, 9)
+    b -= along_x(Point(0, 0).buffer(1.1, 24), 20.5, 30)
     b -= side(Point(0, 0).buffer(OSKA_D / 2 - 0.05, 24), -9, 9)
     return b.translate((0, 0, LUFA_PLASKO))
 
@@ -249,7 +260,7 @@ def top(rot=0.0, elev=0.0, lift=0.0):
 
 
 def pin_in_place(lift=0.0):
-    return pin().translate((OBROT_X, 0, KOLEK_Z - LUZ_PION + lift))
+    return pin().translate((OBROT_X, 0, KOLEK_Z + lift))
 
 
 def to_trimesh(m):
@@ -259,8 +270,8 @@ def to_trimesh(m):
 
 if __name__ == "__main__":
     scene = trimesh.Scene()
-    for name, m, pos in (("kadlub", hull(), (0, 0, 0)), ("wiezyczka", turret(), (-12, 33, 0)),
-                         ("lufa", barrel(), (10, 28, 0)), ("kolek", pin(), (16, 40, 0))):
+    for name, m, pos in (("kadlub", hull(), (0, 0, 0)), ("wiezyczka", turret(), (-10, 26, 0)),
+                         ("lufa", barrel(), (9, 21, 0)), ("kolek", pin(), (14, 31, 0))):
         parts = [p for p in m.simplify(0.005).trim_by_plane((0, 0, 1), 0.002).translate((0, 0, -0.002)).decompose() if p.volume() > 0.05]
         assert len(parts) == 1, f"{name}: {len(parts)} czesci"
         t = to_trimesh(parts[0])

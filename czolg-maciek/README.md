@@ -12,7 +12,7 @@
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz `czolg_maciek.3mf` w Bambu Studio. Cztery części są już ułożone na stole.
+Otwórz `czolg_maciek.3mf` w Bambu Studio. Cztery części leżą już na jednym plate, każda osobno, z odstępem na brim.
 
 | Ustawienie | Wartość |
 |---|---|

@@ -270,8 +270,8 @@ def to_trimesh(m):
 
 if __name__ == "__main__":
     scene = trimesh.Scene()
-    for name, m, pos in (("kadlub", hull(), (0, 0, 0)), ("wiezyczka", turret(), (-10, 26, 0)),
-                         ("lufa", barrel(), (9, 21, 0)), ("kolek", pin(), (14, 31, 0))):
+    for name, m, pos in (("kadlub", hull(), (0, 0, 0)), ("wiezyczka", turret(), (-14, 36, 0)),
+                         ("lufa", barrel(), (14, 28, 0)), ("kolek", pin(), (24, 48, 0))):
         parts = [p for p in m.simplify(0.005).trim_by_plane((0, 0, 1), 0.002).translate((0, 0, -0.002)).decompose() if p.volume() > 0.05]
         assert len(parts) == 1, f"{name}: {len(parts)} czesci"
         t = to_trimesh(parts[0])

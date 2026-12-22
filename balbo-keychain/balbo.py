@@ -1,8 +1,10 @@
-"""Balbo: brelok z twarza maine coona. Wymiary w mm.
+"""Balbo: dwustronny brelok z twarza maine coona, BALBO na bokach. Wymiary w mm.
 
+Dwie IDENTYCZNE polowki do sklejenia (plaskim do plaskiego).
 pip install numpy scipy shapely trimesh manifold3d matplotlib lxml networkx
-python balbo_keychain.py   ->  balbo_keychain.stl, balbo_keychain.3mf
+python balbo.py  ->  balbo.3mf (obie polowki na stole)
 """
+import sys
 from pathlib import Path
 import numpy as np
 import trimesh
@@ -10,21 +12,23 @@ from manifold3d import CrossSection, Manifold, Mesh
 from matplotlib.font_manager import FontProperties
 from matplotlib.textpath import TextPath
 from scipy.interpolate import splev, splprep
-from scipy.ndimage import gaussian_filter
+from scipy.ndimage import gaussian_filter, gaussian_filter1d
 from shapely import affinity
-from shapely.geometry import Point, Polygon, box
+from shapely.geometry import LineString, Point, Polygon, box
 from shapely.geometry.polygon import orient
 from shapely.ops import unary_union
 
 # ---- do zmiany ----
 NAPIS = "BALBO"
-NAPIS_SZER = 31.0       # szerokosc napisu
-NAPIS_Y = -8.5          # srodek napisu w pionie
-NAPIS_GLEB = 0.8        # glebokosc grawera z tylu
-MOSTEK = 0.9            # szerokosc mostkow w literach
+NAPIS_DL = 25.0         # dlugosc napisu wzdluz boku
+NAPIS_WYS = 4.2         # wysokosc liter (scianka ma ok. 6 mm)
+NAPIS_GLEB = 0.7
+BOK_OD, BOK_DO = -0.6, 27.0   # gladki kawalek boku: policzek i ucho (y)
+KOLEK_D, KOLEK_GL = 2.0, 3.0  # otwory na kawalki filamentu 1,75
+KOLKI = [(0, 8.0), (0, -13.8)]
+OCZKO_GR = 2.0          # grubosc oczka w jednej polowce
 BAZA = 3.0              # grubosc przy krawedzi
 OCZKO_OTWOR = 4.5       # srednica otworu na kolko
-SKALA = 1.0             # 1.0 = ok. 47 mm szerokosci
 # -------------------
 GRID = 0.15
 OCZKO = (0, 17.4)
@@ -190,17 +194,6 @@ def text_flat(width):
     return g
 
 
-def text_shape():
-    g = text_flat(NAPIS_SZER)
-    # mostki jak w szablonie: srodki liter nie sa luznymi wysepkami na 1. warstwie
-    for p in list(getattr(g, "geoms", [g])):
-        holes = [Polygon(h).centroid for h in p.interiors]
-        if holes:
-            x, top = np.mean([c.x for c in holes]), max(c.y for c in holes)
-            g = g.difference(box(x - MOSTEK / 2, p.bounds[1] - 1, x + MOSTEK / 2, top))
-    return affinity.translate(mirror(g), 0, NAPIS_Y)                       # lustro: czytane od tylu
-
-
 def face():
     """Sama twarz: bryla z plaskim spodem na z=0 i jej obrys."""
     sil = outline()
@@ -234,21 +227,64 @@ def face():
     return body, full, box(-7, 13, 7, 26).difference(sil.buffer(-0.02))
 
 
-def build():
-    body, full, _ = face()
-    body -= prism(text_shape(), -1, NAPIS_GLEB)
-    for z, inset in ((0.0, 0.4), (0.2, 0.2)):                              # faza od stolu
-        body -= prism(full.buffer(2).difference(full.buffer(-inset)), z - (z == 0), z + 0.2)
-    return body.scale((SKALA,) * 3)
+def side_text(full):
+    """Napis owiniety wokol prawej scianki; z=0 to linia sklejenia."""
+    pts = np.array(full.exterior.coords)
+    # lekko wygladzona kopia scianki: bez ostrego zalamania ucho/policzek
+    pts = pts[(pts[:, 0] > 15) & (pts[:, 1] > BOK_OD - 2) & (pts[:, 1] < BOK_DO + 1.2)]
+    line = LineString(pts[np.argsort(pts[:, 1])])
+    raw = np.array([line.interpolate(s).coords[0] for s in np.arange(0, line.length, 0.1)])
+    wall = LineString(gaussian_filter1d(raw, 10, axis=0, mode="nearest"))
+    s0, s1 = (wall.project(Point(20.5, y)) for y in (BOK_OD, BOK_DO))
+    mid = (s0 + s1) / 2
+
+    g = text_flat(NAPIS_DL)
+    h = g.bounds[3] - g.bounds[1]
+    g = affinity.scale(g, 1, NAPIS_WYS / h, origin=(0, 0)).buffer(0.04)
+    solid = Manifold.extrude(cross(g), 2 + NAPIS_GLEB).translate((0, 0, -NAPIS_GLEB)).refine_to_length(0.4)
+
+    def at(s):
+        p = wall.interpolate(s)
+        return np.array([p.x, p.y])
+
+    def wrap(v):
+        s, t, n = v
+        s += mid
+        tan = at(s + 0.6) - at(s - 0.6)
+        tan /= np.linalg.norm(tan)
+        x, y = at(s) + n * np.array([tan[1], -tan[0]])                     # normalna na zewnatrz
+        return x, y, t
+
+    return solid.warp(wrap)
+
+
+def half():
+    body, full, lug = face()
+    body -= prism(lug, OCZKO_GR, 20)
+    text = side_text(full)
+    body -= text
+    body -= text.rotate((0, 180, 0))                                       # drugi bok
+    for x, y in KOLKI:
+        body -= prism(Point(x, y).buffer(KOLEK_D / 2, 32), -1, KOLEK_GL)
+    return body
+
+
+def to_trimesh(m):
+    g = m.to_mesh()
+    return trimesh.Trimesh(g.vert_properties[:, :3], g.tri_verts, process=True)
 
 
 if __name__ == "__main__":
-    m = build()
-    parts = [p for p in m.decompose() if p.volume() > 0.5]
-    assert len(parts) == 1, f"model rozpadl sie na {len(parts)} czesci"
-    g = parts[0].to_mesh()
-    mesh = trimesh.Trimesh(g.vert_properties[:, :3], g.tri_verts, process=True)
-    print("wymiary", mesh.extents.round(1), "| trojkaty", len(mesh.faces),
-          "| szczelny", mesh.is_watertight, "| masa PLA pelna g", round(mesh.volume * 1.24e-3, 1))
-    mesh.export(OUT / "balbo_keychain.stl")
-    mesh.export(OUT / "balbo_keychain.3mf")
+    h = half()
+    parts = [p for p in h.decompose() if p.volume() > 0.5]
+    assert len(parts) == 1, f"polowka rozpadla sie na {len(parts)} czesci"
+    h = parts[0]
+    m = to_trimesh(h)
+    print("polowka", m.extents.round(1), "| szczelna", m.is_watertight, "| trojkaty", len(m.faces))
+    print("calosc grubosc", round(2 * m.extents[2], 1))
+    scene = trimesh.Scene()
+    for name, x in (("polowka_1", -30), ("polowka_2", 30)):
+        scene.add_geometry(m.copy().apply_translation((x, 0, 0)), geom_name=name)
+    scene.export(OUT / "balbo.3mf")
+    if len(sys.argv) > 1:                                                  # zlozony, tylko do podgladu
+        to_trimesh(h + h.rotate((0, 180, 0))).export(sys.argv[1])

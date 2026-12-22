@@ -31,7 +31,7 @@ Symulacja warstw: po lewej 0,12 mm, po prawej 0,08 mm.
 
 ### Cztery naraz
 
-`balbo_x4.3mf` to cztery takie same breloki na jednym plate: 8 połówek, 4 kliny i 8 kołków. Zużycie ok. 56 g, ok. 8 h 10 min. Najpierw wydrukuj jeden z `balbo.3mf` i sprawdź, czy klin dobrze siedzi.
+`balbo_x4.3mf` to cztery takie same breloki na jednym plate: 8 połówek, 4 kliny i 8 kołków. Zużycie ok. 57 g, ok. 8 h 20 min. Najpierw wydrukuj jeden z `balbo.3mf` i sprawdź, czy klin dobrze siedzi.
 
 ![Plate z czterema kompletami](plate_x4.jpg)
 
@@ -39,15 +39,16 @@ Symulacja warstw: po lewej 0,12 mm, po prawej 0,08 mm.
 
 ![Składanie: kołki, klin, kółko](skladanie.jpg)
 
-Połówki spina klin na jaskółczy ogon, a klin blokuje kółko od kluczy. Dopóki kółko jest założone, brelok się nie rozłoży.
+Klin na jaskółczy ogon spina połówki i ma na końcu własne oczko. Kółko od kluczy przechodzi przez trzy oczka naraz: dwa z połówek i jedno z klina. Dopóki kółko jest założone, nic się nie rozłoży.
 
-1. Włóż dwa kołki w otwory jednej połówki i nałóż na nie drugą.
-2. Wsuń klin od góry, przez oczko, ściętym końcem do przodu, aż przestanie zasłaniać otwór.
-3. Przełóż kółko przez otwór.
+1. Włóż dwa kołki w otwory jednej połówki i nałóż na nią drugą.
+2. Wsuń klin od góry między oczka, ściętym końcem do przodu.
+3. Dociśnij do oporu, aż trzy otwory będą w jednej linii.
+4. Przełóż kółko przez wszystkie trzy.
 
 Pod koniec klin stawia lekki opór: ma cienkie żeberka, które zgniatają się na wymiar. Jeśli i tak chodzi za luźno albo za ciężko, zmień `ZEBRO` na górze `balbo.py`.
 
-Rozkładanie: zdejmij kółko i wypchnij klin od dołu czymś cienkim (do 2 mm), przez dziurkę w brodzie.
+Rozkładanie: zdejmij kółko i wyciągnij klin za wystający czubek oczka. Jak nie chce wyjść, wypchnij go od dołu czymś cienkim (do 2 mm), przez dziurkę w brodzie.
 
 ## Pliki
 

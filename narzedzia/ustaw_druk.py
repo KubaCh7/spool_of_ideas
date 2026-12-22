@@ -24,6 +24,8 @@ BRIM = {"brim_type": "outer_only", "brim_width": "4"}
 PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojedynczych czesci)
     "balbo-keychain/balbo.3mf": ("0.08mm High Quality @BBL P2S", {}, {"kolek_1": BRIM, "kolek_2": BRIM}),
     "czolg-maciek/czolg_maciek.3mf": ("0.12mm High Quality @BBL P2S", {}, {"lufa": BRIM, "klips": BRIM}),
+    "czolg-maciek/naprawa.3mf": ("0.12mm High Quality @BBL P2S", {}, dict.fromkeys(
+        ("spinka_luzna", "spinka_ciasna", "oska_luzna", "oska_ciasna"), BRIM)),
     "lampion-kwiaty/lampion.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
 }
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",

@@ -43,6 +43,8 @@ Najpierw oderwij cienką obwódkę (brim) z lufy i zatrzasku.
 
 Zatrzask jest na stałe, więc zanim go wciśniesz, sprawdź, czy lufa siedzi i się rusza.
 
+Wieżyczka klika co 30 stopni (12 pozycji) i stoi tam, gdzie ją ustawisz. W kadłubie są ząbki, a sprężynujące nogi zatrzasku po nich przeskakują. Klik jest za twardy albo za słaby: zmień `ZABEK` na górze `czolg.py` (więcej = twardszy).
+
 Lufa chodzi za luźno albo za ciężko: zmień `TARCIE` na górze `czolg.py`.
 
 ## Naprawa pierwszej wersji

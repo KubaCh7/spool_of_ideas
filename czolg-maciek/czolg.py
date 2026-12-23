@@ -31,7 +31,8 @@ POKLAD = 13.6
 OBROT_X = 2.0           # srodek wiezyczki
 OTWOR_R = 3.0           # otwor na zatrzask w wiezyczce
 STUDNIA_R = 3.1         # i w kadlubie; nizej komora, w ktorej rozchodza sie zaczepy
-KOMORA_R, KOMORA_Z0, KOMORA_Z1 = 4.15, 2.4, 7.4
+KOMORA_R, KOMORA_Z0, KOMORA_Z1 = 4.0, 2.4, 7.4
+ZABKI, ZABEK = 12, 0.5  # klikniecia na obrot (parzyste) i wysokosc zabka (wiecej = twardszy klik)
 KIESZEN = 0.6           # glowa zatrzasku wpuszczona w dach
 CZOP_R, CZOP_L = 2.2, 1.3                   # czopy lufy
 CZOP_GORA = 0.4                             # czop sciety od gory: przechodzi przez kanal tylko z lufa w dol
@@ -181,7 +182,10 @@ def hull():
     # studnia na zatrzask, w srodku szersza komora z prawie plaskim progiem (15 stopni: trzyma i drukuje sie bez podpor)
     prog = (KOMORA_R - STUDNIA_R) * np.tan(np.radians(15))
     h -= cyl(STUDNIA_R, STUDNIA_R, KOMORA_Z0, POKLAD + 1, OBROT_X)
-    h -= cyl(KOMORA_R, KOMORA_R, KOMORA_Z0, KOMORA_Z1, OBROT_X) + cyl(KOMORA_R, STUDNIA_R, KOMORA_Z1, KOMORA_Z1 + prog, OBROT_X)
+    komora = cyl(KOMORA_R, KOMORA_R, KOMORA_Z0, KOMORA_Z1, OBROT_X) + cyl(KOMORA_R, STUDNIA_R, KOMORA_Z1, KOMORA_Z1 + prog, OBROT_X)
+    a = np.linspace(0, 2 * np.pi, 361)[:-1]                                # zabki: noski zatrzasku przeskakuja z dolka do dolka
+    zeby = Polygon(np.c_[np.cos(a), np.sin(a)] * (KOMORA_R - ZABEK / 2 * (1 - np.cos(ZABKI * a)))[:, None])
+    h -= komora ^ prism(zeby, KOMORA_Z0 - 1, KOMORA_Z1 + 1).translate((OBROT_X, 0, 0))
     h -= cyl(STUDNIA_R + 0.5, STUDNIA_R, POKLAD - 0.5, POKLAD + 0.001, OBROT_X).mirror((0, 0, 1)).translate((0, 0, 2 * POKLAD - 0.5))
     return h
 
@@ -196,18 +200,19 @@ def latch():
     dol = POKLAD + WIEZA_H - KIESZEN                                       # spod glowy po zlozeniu
     zab = dol - (KOMORA_Z1 - 0.35)                                         # gora zaczepow
     kon = dol - (KOMORA_Z0 + 0.5)
-    w, s, zw, c = 2.5, 1.05, 3.6, 2.0                                                      # pol szerokosci trzonu i szczeliny
-    noga = Polygon([(-0.5, s), (-0.5, w), (zab, w), (zab, zw), (zab + 0.7, zw), (kon, 2.0), (kon, s)])
-    trzon = unary_union([noga, affinity.scale(noga, 1, -1, origin=(0, 0)), box(-0.5, -w, c, w)])
-    trzon = trzon.difference(Point(c, 0).buffer(s, 24))                  # okragle dno szczeliny: nie peka
-    f, t = 0.7, ZATRZASK_T
-    # scieta krawedz wzdluz trzonu, zeby pasowal do okraglego otworu
-    m = prism(trzon, f, t - f)
-    for a, b in ((0, f), (t - f, t)):
-        for k in range(5):                                                 # schodki
-            d = f * (1 - (k + 0.5) / 5)
-            z = a + (b - a) * k / 5 if a == 0 else b - (b - a) * (k + 1) / 5
-            m += prism(trzon.intersection(box(-1, -w + d, zab, w - d)).union(trzon.intersection(box(zab - 0.01, -(zw - 1.2 * d), 40, zw - 1.2 * d))), z, z + (b - a) / 5 + 0.001)
+    w, s, c, t = 2.5, 1.05, 2.0, ZATRZASK_T                                # pol szerokosci trzonu i szczeliny, poczatek szczeliny
+    nos, bark = KOMORA_R - 0.1, KOMORA_R - ZABEK - 0.15                    # promien noska (w dolku) i reszty haka (mija zabki)
+    m, n = Manifold(), 40
+    for k in range(n):                                                     # plastry w poprzek grubosci
+        z0, z1 = t * k / n, t * (k + 1) / n
+        q = abs((z0 + z1) / 2 - t / 2)
+        ws = w - max(0, q - (t / 2 - 0.7))                                 # sciete krawedzie: pasuje do okraglego otworu
+        zw = max(np.sqrt(bark ** 2 - q ** 2), min(nos, nos - (q - 0.25)))  # nosek o bokach 45 stopni
+        zk = min(2.0, zw - 0.5)
+        noga = Polygon([(-0.5, s), (-0.5, ws), (zab, ws), (zab, zw), (zab + 0.7, zw), (kon, zk), (kon, s)])
+        trzon = unary_union([noga, affinity.scale(noga, 1, -1, origin=(0, 0)), box(-0.5, -ws, c, ws)])
+        trzon = trzon.difference(Point(c, 0).buffer(s, 24))                # okragle dno szczeliny: nie peka
+        m += prism(trzon, z0, z1 + (0.001 if k < n - 1 else 0))
     g = rnd(box(-GLOWA_H, -GLOWA_L / 2, 0, GLOWA_L / 2), 0.35)
     g = g.difference(box(-GLOWA_H - 1, -0.25, -GLOWA_H + 0.4, 0.25))       # ryska: dwie klapy wlazu
     return m + prism(g.buffer(-0.2), 0, 0.2) + prism(g, 0.2, t - 0.2) + prism(g.buffer(-0.2), t - 0.2, t)

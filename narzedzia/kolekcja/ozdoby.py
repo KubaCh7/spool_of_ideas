@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 from manifold3d import Mesh
 from skimage.measure import marching_cubes
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "narzedzia"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from bryly import Manifold, Point, Polygon, affinity, box, fala, obrot, prism, skret  # noqa: E402
 
 

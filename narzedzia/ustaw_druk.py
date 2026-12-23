@@ -36,7 +36,7 @@ PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojed
     "auto-terenowe/auto.3mf": ("0.16mm Standard @BBL P2S", {}, {"kolo_z_oska_1": BRIM, "kolo_z_oska_2": BRIM}),
     "lampion-kwiaty/lampion.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
 }
-# kolekcja: nazwa -> (warstwa, zmiany)
+# rzeczy z narzedzia/kolekcja: nazwa -> (warstwa, zmiany)
 _W = {12: "0.12mm High Quality @BBL P2S", 16: "0.16mm Standard @BBL P2S", 20: "0.20mm Standard @BBL P2S"}
 for _n, (_w, _z) in {
     "spinner": (16, {}), "przekladnia": (16, {}), "sruba": (20, {}), "spirala": (20, {}), 
@@ -47,7 +47,7 @@ for _n, (_w, _z) in {
     "kable": (20, {"bottom_shell_layers": "90"}), 
     "kaczka": (16, {}), "kot": (16, {}), "maine_coon": (16, BRIM), "gyroid": (20, {}), "menger": (20, {}), "wazon": (20, {}), "rakieta": (16, BRIM),
 }.items():
-    PROJEKTY[f"kolekcja/{_n}.3mf"] = (_W[_w], _z, {})
+    PROJEKTY[f"{_n.replace('_', '-')}/{_n}.3mf"] = (_W[_w], _z, {})
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",
         "compatible_printers", "compatible_prints", "compatible_printers_condition", "compatible_prints_condition"}
 

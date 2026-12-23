@@ -1,9 +1,10 @@
-"""Buduje pliki kolekcji: python buduj.py [nazwa ...]  ->  <nazwa>.3mf obok skryptu. Potem ustawienia: ../narzedzia/ustaw_druk.py"""
+"""Buduje fidgety, gry, rzeczy na biurko i ozdoby: python buduj.py [nazwa ...]  ->  <folder projektu>/<nazwa>.3mf
+Potem ustawienia druku: ../ustaw_druk.py"""
 import importlib
 import sys
 from pathlib import Path
 TU = Path(__file__).resolve().parent
-sys.path[:0] = [str(TU), str(TU.parent / "narzedzia")]
+sys.path[:0] = [str(TU), str(TU.parent)]
 from bryly import zapisz  # noqa: E402
 
 WSZYSTKIE = {}
@@ -13,4 +14,4 @@ for modul in ("fidgety", "gry", "przydatne", "ozdoby", "figurki"):
 
 if __name__ == "__main__":
     for n in sys.argv[1:] or WSZYSTKIE:
-        zapisz(TU / f"{n}.3mf", WSZYSTKIE[n]())
+        zapisz(TU.parent.parent / n.replace("_", "-") / f"{n}.3mf", WSZYSTKIE[n]())

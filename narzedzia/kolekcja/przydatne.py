@@ -2,7 +2,7 @@
 import sys
 from pathlib import Path
 import numpy as np
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "narzedzia"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from bryly import Manifold, Point, LineString, Polygon, affinity, box, fala, fazowany, obrot, prism, skret, unary_union  # noqa: E402
 
 

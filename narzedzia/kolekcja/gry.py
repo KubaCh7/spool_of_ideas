@@ -3,7 +3,7 @@ import sys
 from functools import lru_cache
 from pathlib import Path
 import numpy as np
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "narzedzia"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from bryly import Manifold, Point, LineString, Polygon, affinity, box, fazowany, napis, prism, uloz, unary_union  # noqa: E402
 import trimesh  # noqa: E402
 

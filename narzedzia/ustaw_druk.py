@@ -39,13 +39,13 @@ PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojed
 # kolekcja: nazwa -> (warstwa, zmiany)
 _W = {12: "0.12mm High Quality @BBL P2S", 16: "0.16mm Standard @BBL P2S", 20: "0.20mm Standard @BBL P2S"}
 for _n, (_w, _z) in {
-    "spinner": (16, {}), "zyroskop": (16, {}), "przekladnia": (16, {}), "sruba": (20, {}), "spirala": (20, {}), "choinka": (20, {}),
-    "waz": (16, {}), "rekin": (16, {}), "krokodyl": (16, {}), "osmiornica": (16, {}), "kulka": (16, {}), "baczki": (16, BRIM), "kamien": (12, {}),
-    "lancuch": (12, BRIM), "jojo": (20, {}), "deskorolka": (12, BRIM),
+    "spinner": (16, {}), "przekladnia": (16, {}), "sruba": (20, {}), "spirala": (20, {}), 
+    "waz": (16, {}), "rekin": (16, {}), "krokodyl": (16, {}), "osmiornica": (16, {}), "kulka": (16, {}), "baczki": (16, BRIM), 
+    "jojo": (20, {}), 
     "kosci": (12, {}), "tangram": (20, {}), "hanoi": (20, {}), "kolko_krzyzyk": (20, {}), "soma": (20, {}), "pentomino": (20, {}),
-    "stojak_telefon": (20, {}), "klips": (16, {}), "pudelko": (20, {}), "kubek": (20, {}), "karty": (20, {}),
-    "kable": (20, {"bottom_shell_layers": "90"}), "stojak_sluchawki": (20, {}),
-    "kaczka": (16, {}), "kot": (16, {}), "gyroid": (20, {}), "menger": (20, {}), "wazon": (20, {}), "rakieta": (16, BRIM),
+    "klips": (16, {}), "pudelko": (20, {}), "kubek": (20, {}), 
+    "kable": (20, {"bottom_shell_layers": "90"}), 
+    "kaczka": (16, {}), "kot": (16, {}), "maine_coon": (16, BRIM), "gyroid": (20, {}), "menger": (20, {}), "wazon": (20, {}), "rakieta": (16, BRIM),
 }.items():
     PROJEKTY[f"kolekcja/{_n}.3mf"] = (_W[_w], _z, {})
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",

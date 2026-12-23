@@ -62,10 +62,11 @@ def kot():
         q = lambda c, r: ((np.abs((X - c[0]) / r[0]) ** 2.8 + np.abs((Y - c[1]) / r[1]) ** 2.8 + np.abs((Z - c[2]) / r[2]) ** 2.8) ** (1 / 2.8) - 1) * min(r)
         d = q((-3, 0, 14), (31, 18.5, 16))
         d = sklej(d, E((17, 0, 32), (13.5, 15.5, 12.5)), 5)
-        for s in (-1, 1):                                                 # uszy: stozki
-            t = np.clip((Z - 37) / 13, 0, 1)
-            ucho = np.sqrt(((X - 15) / .7) ** 2 + (Y - s * (8.4 + 1.8 * t)) ** 2) - 7.4 * (1 - t) - 1.0
-            d = sklej(d, np.maximum(ucho * .62, np.maximum(35 - Z, Z - 47.5)), 1.8)
+        for s in (-1, 1):                                                 # uszy: pelne stozki z zaokraglonym czubkiem
+            def ucho(x0, y0, z0, z1, r0, r1):
+                t = np.clip((Z - z0) / (z1 - z0), 0, 1)
+                return (np.sqrt(((X - x0 + 2.0 * t) / .72) ** 2 + (Y - s * (y0 + 2.6 * t)) ** 2 + (np.maximum(Z - z1, 0) + np.maximum(z0 - Z, 0)) ** 2) - r0 - (r1 - r0) * t ** .9) * .68
+            d = sklej(d, ucho(15, 8.2, 37, 52, 7.6, 1.1), 1.8)
             d = sklej(d, E((25, s * 8, 6), (8.5, 6, 6)), 2)                # lapki
         a = np.linspace(-2.6, -.75, 16)                                   # ogon owiniety przy boku
         for i in range(15):
@@ -86,7 +87,7 @@ def kot():
                 d = np.maximum(d, -kreska(pkt, r))
         d = np.minimum(d, E((30.3, 0, 30.2), (1.7, 2.1, 1.5)))
         return np.maximum(d, 1.2 - Z)
-    return [("kot", z_pola(f, (-40, -28, .5), (38, 24, 53), .42), (0, 0))]
+    return [("kot", z_pola(f, (-40, -28, .5), (38, 24, 56), .4), (0, 0))]
 
 
 def gyroid():

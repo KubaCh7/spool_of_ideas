@@ -32,20 +32,6 @@ def spinner():
     return [("spinner", m + srodek, (0, 0), 2)]
 
 
-def zyroskop():
-    h, r, s = 14.0, 31.0, 3.6
-    out, poprz = Manifold(), None
-    n = 0
-    while r > 9:
-        k = Manifold.sphere(r, 160).trim_by_plane((0, 0, 1), -h / 2).trim_by_plane((0, 0, -1), -h / 2)
-        wew = r - s
-        k -= Manifold.sphere(wew, 160) if wew - L > 9 else Manifold.cylinder(40, 4.5, 4.5, 6, True)
-        if poprz is not None:
-            assert luz(poprz, k) > .3
-        out, poprz, n, r = out + k, k, n + 1, wew - L
-    return [("zyroskop", out, (0, 0), n)]
-
-
 def przekladnia():
     zs, zp, n, mod, t, luzz = 10, 8, 4, 1.95, 12.0, .16
     zr = zs + 2 * zp
@@ -113,18 +99,6 @@ def spirala():
     return [("precik", b, (0, 0)), ("pierscien", r, (46, 0))]
 
 
-def choinka():
-    g = fala(20, 5.0, 7)
-    h, tw = 88.0, 150.0
-    zew = skret(g, h, tw, .06)
-    sk = lambda d: skret(g.buffer(-d), h * (1 - d / 25), tw * (1 - d / 25), .06)
-    wn = 2.4
-    skorupa = zew - sk(wn).translate((0, 0, -.01))
-    srodek = sk(wn + 1.0)
-    assert luz(skorupa, srodek) > .3, luz(skorupa, srodek)
-    return [("choinka", skorupa + srodek, (0, 0), 2)]
-
-
 def kulka():
     z0, rz, rw, rk = -15.4, 22.0, 18.2, 13.6
     k = Manifold.sphere(rz, 160) - Manifold.sphere(rw, 160)
@@ -150,33 +124,6 @@ def baczki():
     return [("baczek_1", a, (0, 0)), ("baczek_2", b, (46, 0))]
 
 
-def kamien():
-    g = affinity.scale(Point(0, 0).buffer(1, 90), 23, 17)
-    warstwy = [(2.6 * (1 - z / 3) ** 2, z) for z in np.linspace(0, 3, 9)] + [(5.2 * (1 - np.cos(a)), 4 + 5.5 * np.sin(a)) for a in np.linspace(0, np.pi / 2, 14)]
-    m = Manifold.batch_hull([prism(g.buffer(-d), z, z + .01) for d, z in warstwy])
-    m -= Manifold.sphere(1, 400).scale((40, 28, 40)).translate((0, 0, 5.6 + 40))
-    return [("kamien", m, (0, 0))]
-
-
-def lancuch():
-    gr, dl, sz, n = 3.2, 21.0, 13.0, 12
-    o = box(-dl / 2 + sz / 2, -.01, dl / 2 - sz / 2, .01).buffer(sz / 2, 12)
-    g = o.difference(o.buffer(-gr))
-    og = fazowany(g, -gr / 2, gr / 2, .5)
-    krok = dl - 2 * gr - .9
-    m, poprz, ogniwa = Manifold(), None, []
-    for i in range(n):
-        q = og.rotate((45 if i % 2 else -45, 0, 0)).translate((krok * i, 0, 0))
-        ogniwa.append(q)
-        if poprz is not None:
-            assert luz(poprz, q) > .3, luz(poprz, q)
-        poprz = q
-    dol = ogniwa[0].bounding_box()[2] + .45                               # splaszczony spod trzyma sie stolu
-    for q in ogniwa:
-        m += q.trim_by_plane((0, 0, 1), dol)
-    return [("lancuch", m, (0, 0), n)]
-
-
 def jojo():
     def polowa():
         return obrot([(0, 0), (20, 0), (25, 1.6), (27, 4.5), (27, 8), (25.5, 9.6), (13, 11), (0, 11)])
@@ -189,31 +136,6 @@ def jojo():
         w = np.radians(45 + 90 * i)
         b += Manifold.cylinder(8.4, .5, .5, 24).translate(((3.9 - .17 + .5) * np.cos(w), (3.9 - .17 + .5) * np.sin(w), 1.5))
     return [("polowa_z_oska", a, (0, 0)), ("polowa_z_dziura", b, (60, 0))]
-
-
-def deskorolka():
-    sz, tr = 27.0, 11.0
-    # profil z boku: deska z zadartymi koncami i dwa wozki; drukowana na boku, wiec oski wychodza okragle
-    os_ = LineString([(-49, 6.2), (-46, 4.4), (-37, .6), (-34, 0), (34, 0), (37, .6), (46, 4.4), (49, 6.2)]).buffer(1.35, 12)
-    d = prism(os_, 0, sz)
-    plan = Polygon([(-52, 9), (-43, 0), (43, 0), (52, 9), (52, sz - 9), (43, sz), (-43, sz), (-52, sz - 9)])
-    d ^= prism(plan, -20, 20).rotate((90, 0, 0))
-    for x in (-26, 26):
-        w = prism(Polygon([(x - 7, 0), (x + 7, 0), (x + 3.8, -8), (x + 2.4, -9.6), (x - 2.4, -9.6), (x - 3.8, -8)]), 0, sz)
-        kl = prism(Polygon([(0, 1), (sz, 1), (sz - 8, -8), (sz - 8, -12), (8, -12), (8, -8)]), -80, 80).rotate((0, 90, 0)).rotate((0, 0, 0))
-        kl = Manifold.batch_hull([prism(box(-80, 0, 80, .02), 0, sz), prism(box(-80, -7.99, 80, -7.98), 8, sz - 8), prism(box(-80, -12, 80, -11.99), 8, sz - 8)])
-        d += (w ^ kl) - prism(Point(x, -6.4).buffer(2.05, 32), -5, 60)
-    czesci = [("deska", d, (0, 0))]
-    for i in range(4):
-        k = fazowany(Point(0, 0).buffer(5.0, 48), 0, 6.4, .8)
-        if i % 2:
-            k += Manifold.cylinder(tr + .8 + 5.2, 1.8, 1.8, 48).translate((0, 0, 6.3)) + Manifold.cylinder(.5, 1.8, 1.4, 48).translate((0, 0, 6.3 + tr + 6.0))
-        else:
-            k -= Manifold.cylinder(10, 1.92, 1.92, 48).translate((0, 0, 1.0))
-            for a in np.radians((90, 210, 330)):
-                k += Manifold.cylinder(4.8, .4, .4, 20).translate(((1.8 - .12 + .4) * np.cos(a), (1.8 - .12 + .4) * np.sin(a), .9))
-        czesci.append((f"kolko_{'z_oska' if i % 2 else 'bez_oski'}_{i // 2 + 1}", k, (-27 + 18 * i, 26)))
-    return czesci
 
 
 # ---------- zwierzaki na stawach ----------
@@ -370,5 +292,5 @@ def osmiornica():
     return [("osmiornica", out, (0, 0), 1 + 8 * (n - 1))]
 
 
-PROJEKTY = {f.__name__: f for f in (spinner, zyroskop, przekladnia, sruba, spirala, choinka, waz, rekin, krokodyl, osmiornica,
-                                    kulka, baczki, kamien, lancuch, jojo, deskorolka)}
+PROJEKTY = {f.__name__: f for f in (spinner, przekladnia, sruba, spirala, waz, rekin, krokodyl, osmiornica,
+                                    kulka, baczki, jojo)}

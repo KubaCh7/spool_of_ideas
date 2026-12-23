@@ -7,7 +7,7 @@ sys.path[:0] = [str(TU), str(TU.parent / "narzedzia")]
 from bryly import zapisz  # noqa: E402
 
 WSZYSTKIE = {}
-for modul in ("fidgety", "gry", "przydatne", "ozdoby"):
+for modul in ("fidgety", "gry", "przydatne", "ozdoby", "figurki"):
     if (TU / f"{modul}.py").exists():
         WSZYSTKIE.update(importlib.import_module(modul).PROJEKTY)
 

@@ -47,26 +47,9 @@ Wieżyczka klika co 30 stopni (12 pozycji) i stoi tam, gdzie ją ustawisz. W kad
 
 Lufa chodzi za luźno albo za ciężko: zmień `TARCIE` na górze `czolg.py`.
 
-## Naprawa pierwszej wersji
-
-Masz wydrukowany starszy czołg, z okrągłymi dziurkami z boku, i wypada z niego lufa albo wieżyczka? Nie drukuj go od nowa. Wydrukuj `naprawa.3mf` (2 g, ok. 25 min) i wciśnij części w stary wydruk, bez kleju i bez filamentu.
-
-![Naprawa: oś lufy, kołek, spinka](naprawa.jpg)
-
-1. Włóż lufę w wieżyczkę, płaską stroną w dół, i wciśnij oś w dziurkę z boku wieżyczki.
-2. Wciśnij kołek żeberkami w dziurę pod wieżyczką, do oporu. Ścięty bok kołka pasuje do ściętego boku dziury.
-3. Włóż wieżyczkę w kadłub i wciśnij spinkę w dwie dziurki z boku.
-
-Spinka przechodzi po obu stronach szyjki bolca, tuż nad jego grubą stopą, więc bolec się kręci, ale nie wyjdzie:
-
-![Przekrój: spinka blokuje bolec w kadłubie](naprawa_przekroj.jpg)
-
-Na plate są zapasowe rozmiary. Kołek: 1 nacięcie na stopie to najluźniejszy, 3 to najciaśniejszy, zacznij od 2. Spinka i oś: ciaśniejsza jest ta bardziej wygięta.
-
 ## Pliki
 
 - `czolg_maciek.gcode.3mf`: pocięty plik prosto do drukarki, z pendrive'a
 - `czolg_maciek.3mf`: wszystko do druku
 - `czolg_kadlub.stl`, `czolg_wiezyczka.stl`, `czolg_lufa.stl`, `czolg_zatrzask.stl`: osobne części
-- `naprawa.3mf`, `naprawa.py`: części do naprawy pierwszej wersji
 - `czolg.py`: źródło; napis i luzy zmienisz na górze pliku

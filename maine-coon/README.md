@@ -14,7 +14,7 @@
 
 Otwórz `maine_coon.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,16 mm, bez podpór. Zużycie: ok. 32 g, ok. 2 h 42 min.
 
-Bambu Studio pokaże „floating regions”. To końcówki futra mniejsze niż 0,2 mm², można drukować bez podpór. Na koniec oderwij cienką obwódkę (brim).
+Na koniec oderwij cienką obwódkę (brim).
 
 ## Pliki
 

@@ -25,7 +25,7 @@ Projekty do druku 3D na Bambu Lab P2S. Każdy plik `.3mf` ma w środku gotowe us
 | <img src="kulka/podglad.jpg" width="320" alt="Kulka w kuli"> | [Kulka w kuli](kulka/) | Kulka uwięziona w środku (17 g, 54 min) |
 | <img src="baczki/podglad.jpg" width="320" alt="Bączki"> | [Bączki](baczki/) | Dwa różne bączki (15 g, 59 min) |
 | <img src="jojo/podglad.jpg" width="320" alt="Jojo"> | [Jojo](jojo/) | Dwie połówki na wcisk (21 g, 57 min) |
-| <img src="kosci/podglad.jpg" width="320" alt="Kości do gry"> | [Kości do gry](kosci/) | k6, k8, k12 i k20 (14 g, 1 h 26 min) |
+| <img src="kosci/podglad.jpg" width="320" alt="Kości do gry"> | [Kości do gry](kosci/) | k6, k8, k12 i k20 (14 g, 1 h 27 min) |
 | <img src="tangram/podglad.jpg" width="320" alt="Tangram"> | [Tangram](tangram/) | Siedem klocków z tacką (43 g, 1 h 13 min) |
 | <img src="hanoi/podglad.jpg" width="320" alt="Wieże Hanoi"> | [Wieże Hanoi](hanoi/) | Sześć krążków na trzech słupkach (36 g, 1 h 26 min) |
 | <img src="kolko-krzyzyk/podglad.jpg" width="320" alt="Kółko i krzyżyk"> | [Kółko i krzyżyk](kolko-krzyzyk/) | Plansza i dziesięć pionków (37 g, 1 h 14 min) |
@@ -36,7 +36,7 @@ Projekty do druku 3D na Bambu Lab P2S. Każdy plik `.3mf` ma w środku gotowe us
 | <img src="kubek/podglad.jpg" width="320" alt="Kubek na długopisy"> | [Kubek na długopisy](kubek/) | Łamany ośmiokąt (74 g, 2 h 00 min) |
 | <img src="kable/podglad.jpg" width="320" alt="Organizer kabli"> | [Organizer kabli](kable/) | Trzyma pięć kabli na biurku (48 g, 1 h 18 min) |
 | <img src="kaczka/podglad.jpg" width="320" alt="Kaczka"> | [Kaczka](kaczka/) | Klasyczna, na biurko (20 g, 1 h 00 min) |
-| <img src="kot/podglad.jpg" width="320" alt="Kot chlebek"> | [Kot chlebek](kot/) | Śpiący, prosty i gładki (24 g, 1 h 05 min) |
+| <img src="kot/podglad.jpg" width="320" alt="Kot chlebek"> | [Kot chlebek](kot/) | Śpiący, z napisem PURRMAGEDDON na spodzie (23 g, 2 h 48 min) |
 | <img src="maine-coon/podglad.jpg" width="320" alt="Maine coon"> | [Maine coon](maine-coon/) | Siedzący, z futrem i pędzelkami na uszach (32 g, 2 h 42 min) |
 | <img src="gyroid/podglad.jpg" width="320" alt="Gyroid"> | [Gyroid](gyroid/) | Matematyczna kostka (50 g, 2 h 47 min) |
 | <img src="menger/podglad.jpg" width="320" alt="Kostka Mengera"> | [Kostka Mengera](menger/) | Fraktal (44 g, 1 h 48 min) |

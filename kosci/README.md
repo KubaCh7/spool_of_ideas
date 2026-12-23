@@ -12,9 +12,9 @@
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz `kosci.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,12 mm, bez podpór. Zużycie: ok. 14 g, ok. 1 h 26 min.
+Otwórz `kosci.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,12 mm, bez podpór. Zużycie: ok. 14 g, ok. 1 h 27 min.
 
-Bambu Studio pokaże „floating regions” przy k20. To brzegi cyfr mniejsze niż 0,3 mm², można drukować. Losowość nie była mierzona, do poważnej gry weź kupne.
+Losowość nie była mierzona, do poważnej gry weź kupne.
 
 ## Pliki
 

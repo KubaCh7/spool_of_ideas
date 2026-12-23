@@ -12,7 +12,7 @@
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz `wazon.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór. Zużycie: ok. 65 g, ok. 2 h 25 min.
+Otwórz `wazon.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór. Zużycie: ok. 65 g, ok. 2 h 29 min.
 
 ## Pliki
 

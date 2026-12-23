@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from bryly import bez_wysepek  # noqa: E402
 from rzezba import Rzezba, baza, jedn  # noqa: E402
 
 LP = (-1, 1)
@@ -165,7 +166,7 @@ def maine_coon():
                 m.linia(q, [.55, .6, .6, .55, .45, .35, .2], 0, True)
     m.sciana(0)
     m.bez_wiszacych()
-    return [("maine_coon", m.bryla(.015), (0, 0))]
+    return [("maine_coon", bez_wysepek(m.bryla(.015), .16).rotate((0, 0, -90)), (0, 0))]
 
 
 PROJEKTY = {f.__name__: f for f in (maine_coon,)}

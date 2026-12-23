@@ -4,7 +4,7 @@ Kwiat to lista (ksztalt, poziom): wypukle platki od najnizszych do najwyzszych, 
 """
 import numpy as np
 import trimesh
-from manifold3d import CrossSection, Manifold
+from manifold3d import CrossSection, Manifold, OpType
 from matplotlib.font_manager import FontProperties
 from matplotlib.textpath import TextPath
 from shapely import affinity
@@ -208,3 +208,33 @@ def relief(kwiat, z0, h, skok):
         b = p.bounds
         m += poduszka(p, z0, z0 + h + skok * i, min(h * .9, .3 * min(b[2] - b[0], b[3] - b[1])))
     return m
+
+
+def bez_wysepek(m, h, sciezka=.42):
+    """Scina to, co przy warstwie h zaczyna sie w powietrzu (Studio chce wtedy podpory): kazda wyspa przekroju musi lezec na nizszej warstwie."""
+    t = to_trimesh(m)
+    dol = t.bounds[0][2]
+    zz = dol + np.r_[.1, np.arange(.2 + h / 2, t.extents[2], h)]
+    poprz, noze = None, []
+    for z, s in zip(zz, t.section_multiplane((0, 0, 0), (0, 0, 1), zz)):
+        if s is None:
+            continue
+        surowe = unary_union([Polygon(q.exterior, q.interiors) for q in s.polygons_full])
+        zostaje = []
+        for k in getattr(surowe, "geoms", [surowe]):                      # cale wyspy
+            if poprz is None or k.intersects(poprz):
+                zostaje.append(k)
+            else:
+                noze.append(prism(k.buffer(.08), z - h / 2 - .01, z + h / 2 + .01))
+        g = unary_union(zostaje)
+        for o in (.5, .4, .3, .2):                                                # i takie, ktore od reszty oddziela przesmyk cienszy niz sciezka
+            r = g.buffer(-sciezka * o, 4).buffer(sciezka * o, 4)
+            zle = [k for k in getattr(r, "geoms", [r]) if poprz is not None and not k.is_empty and not k.intersects(poprz)]
+            for k in zle:
+                noze.append(prism(k.buffer(.08), z - h / 2 - .01, z + h / 2 + .01))
+                g = g.difference(k.buffer(.08))
+        poprz = g
+    if not noze:
+        return m
+    m = (m - Manifold.batch_boolean(noze, OpType.Add)).simplify(.01)
+    return Manifold.batch_boolean([k for k in m.decompose() if k.volume() > .05], OpType.Add)

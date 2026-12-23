@@ -20,6 +20,7 @@ FILAMENT = "Generic PLA @BBL P2S"
 WERSJA = "02.03.01.51"                 # celowo starsza: nowsze Studio nie marudzi, ze plik jest z przyszlosci
 STOL = 256
 WSPOLNE = {"wall_loops": "3", "sparse_infill_density": "15%", "enable_support": "0", "brim_type": "no_brim"}
+TYL = {"seam_position": "back"}         # szew (kropki w podgladzie) z tylu, a nie na wierzchu i z przodu
 BRIM = {"brim_type": "outer_only", "brim_width": "4"}
 PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojedynczych czesci)
     "balbo-keychain/balbo.3mf": ("0.08mm High Quality @BBL P2S", {}, {"kolek_1": BRIM, "kolek_2": BRIM}),
@@ -30,22 +31,22 @@ PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojed
     "podstawka-zegarek/podstawka.3mf": ("0.20mm Standard @BBL P2S", {}, {"podstawka": {"bottom_shell_layers": "60"}}),   # pelna w srodku: ma wazyc
     "stojak-watch/stojak.3mf": ("0.20mm Standard @BBL P2S", {}, {"stojak": {"bottom_shell_layers": "40", "wall_loops": "4"}}),   # podstawa pelna
     "obrazek-kwiaty/obrazek.3mf": ("0.20mm Standard @BBL P2S", {}, {"stojak": {"bottom_shell_layers": "70"}}),   # stojak pelny: ma wazyc
-    "miseczka-kwiat/miseczka.3mf": ("0.16mm Standard @BBL P2S", {}, {}),
+    "miseczka-kwiat/miseczka.3mf": ("0.16mm Standard @BBL P2S", TYL, {}),
     "brelok-kwiat/breloki.3mf": ("0.12mm High Quality @BBL P2S", {}, {}),
     "podkladki-kwiaty/podkladki.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
     "auto-terenowe/auto.3mf": ("0.16mm Standard @BBL P2S", {}, {"kolo_z_oska_1": BRIM, "kolo_z_oska_2": BRIM}),
-    "lampion-kwiaty/lampion.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
+    "lampion-kwiaty/lampion.3mf": ("0.20mm Standard @BBL P2S", TYL, {}),
 }
 # rzeczy z narzedzia/kolekcja: nazwa -> (warstwa, zmiany)
-_W = {12: "0.12mm High Quality @BBL P2S", 16: "0.16mm Standard @BBL P2S", 20: "0.20mm Standard @BBL P2S"}
+_W = {8: "0.08mm High Quality @BBL P2S", 12: "0.12mm High Quality @BBL P2S", 16: "0.16mm Standard @BBL P2S", 20: "0.20mm Standard @BBL P2S"}
 for _n, (_w, _z) in {
-    "spinner": (16, {}), "przekladnia": (16, {}), "sruba": (20, {}), "spirala": (20, {}), 
-    "waz": (16, {}), "rekin": (16, {}), "krokodyl": (16, {}), "osmiornica": (16, {}), "kulka": (16, {}), "baczki": (16, BRIM), 
-    "jojo": (20, {}), 
-    "kosci": (12, {}), "tangram": (20, {}), "hanoi": (20, {}), "kolko_krzyzyk": (20, {}), "soma": (20, {}), "pentomino": (20, {}),
-    "klips": (16, {}), "pudelko": (20, {}), "kubek": (20, {}), 
+    "spinner": (16, TYL), "przekladnia": (16, {}), "sruba": (20, TYL), "spirala": (20, TYL), 
+    "waz": (16, TYL), "rekin": (16, TYL), "krokodyl": (16, TYL), "osmiornica": (16, TYL), "kulka": (16, TYL), "baczki": (16, {**BRIM, **TYL}), 
+    "jojo": (20, TYL), 
+    "kosci": (12, {}), "tangram": (20, {}), "hanoi": (20, TYL), "kolko_krzyzyk": (20, {}), "soma": (20, {}), "pentomino": (20, {}),
+    "klips": (16, {}), "pudelko": (20, {}), "kubek": (20, TYL), 
     "kable": (20, {"bottom_shell_layers": "90"}), 
-    "kaczka": (16, {}), "kot": (16, {}), "maine_coon": (16, BRIM), "gyroid": (20, {}), "menger": (20, {}), "wazon": (20, {}), "rakieta": (16, BRIM),
+    "kaczka": (16, TYL), "kot": (8, TYL), "maine_coon": (16, {**BRIM, **TYL}), "gyroid": (20, TYL), "menger": (20, {}), "wazon": (20, TYL), "rakieta": (16, {**BRIM, **TYL}),
 }.items():
     PROJEKTY[f"{_n.replace('_', '-')}/{_n}.3mf"] = (_W[_w], _z, {})
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",

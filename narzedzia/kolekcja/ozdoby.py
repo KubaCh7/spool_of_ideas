@@ -5,7 +5,9 @@ import numpy as np
 from manifold3d import Mesh
 from skimage.measure import marching_cubes
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from bryly import Manifold, Point, Polygon, affinity, box, fala, obrot, prism, skret  # noqa: E402
+from bryly import Manifold, Point, Polygon, affinity, box, fala, napis, obrot, prism, skret  # noqa: E402
+
+from rzezba import Rzezba  # noqa: E402
 
 
 def z_pola(f, lo, hi, krok=.6):
@@ -53,10 +55,23 @@ def kaczka():
         for s in (-1, 1):
             d = np.minimum(d, E((18.6, s * 8.0, 45.5), (2.6, 2.6, 2.9)))
         return np.maximum(d, 2.0 - Z)
-    return [("kaczka", z_pola(f, (-34, -25, 1), (34, 25, 57)), (0, 0))]
+    return [("kaczka", z_pola(f, (-34, -25, 1), (34, 25, 57)).rotate((0, 0, -90)), (0, 0))]
 
 
-def kot():
+def podpisz(k, wiersze):
+    """Wglebiony napis na spodzie, w lustrze (czyta sie po odwroceniu kota). wiersze: (tekst, najwieksza szerokosc, wysokosc liter, linia pisma)."""
+    q = k.bounding_box()
+    for tekst, szer, wys, y in wiersze:
+        g = napis(tekst, wys)
+        g = affinity.scale(g, min(1, szer / (g.bounds[2] - g.bounds[0])), 1, origin=(0, 0))
+        g = affinity.translate(affinity.scale(affinity.translate(g, -1.6, y), 1, -1, origin=(0, 0)), (q[0] + q[3]) / 2, (q[1] + q[4]) / 2)
+        zapas = prism(g.buffer(.6), .05, .07) - k
+        assert zapas.volume() < 1e-3, f"napis {tekst} wystaje poza spod: {zapas.volume() / .02:.2f} mm2"
+        k -= prism(g, -1, .6)
+    return k
+
+
+def kot(napis_na_spodzie=(("MÓW NA MNIE", 34.0, 3.8, 1.4), ("PURRMAGEDDON", 42.0, 6.8, -7.2), ("miauuuuuuuu", 28.0, 3.4, -12.4))):
     def f(X, Y, Z):
         E = lambda c, r: elipsa(X, Y, Z, c, r)
         q = lambda c, r: ((np.abs((X - c[0]) / r[0]) ** 2.8 + np.abs((Y - c[1]) / r[1]) ** 2.8 + np.abs((Z - c[2]) / r[2]) ** 2.8) ** (1 / 2.8) - 1) * min(r)
@@ -68,26 +83,40 @@ def kot():
                 return (np.sqrt(((X - x0 + 2.0 * t) / .72) ** 2 + (Y - s * (y0 + 2.6 * t)) ** 2 + (np.maximum(Z - z1, 0) + np.maximum(z0 - Z, 0)) ** 2) - r0 - (r1 - r0) * t ** .9) * .68
             d = sklej(d, ucho(15, 8.2, 37, 52, 7.6, 1.1), 1.8)
             d = sklej(d, E((25, s * 8, 6), (8.5, 6, 6)), 2)                # lapki
-        a = np.linspace(-2.6, -.75, 16)                                   # ogon owiniety przy boku
-        for i in range(15):
-            p = lambda w: (-3 + 33 * np.cos(w), 21 * np.sin(w), 5.2)
-            d = sklej(d, kapsula(X, Y, Z, p(a[i]), p(a[i + 1]), 4.6), 1.0)
-        lico = d.copy()                                                   # buzia: rowki 1.1 mm w glab powierzchni, rysowane od przodu
+        a = np.linspace(-2.6, -.75, 41)                                   # ogon owiniety przy boku, gladki: karby robily na gorze kropki ze szwow
+        p = [(-3 + 33 * np.cos(w), 21 * np.sin(w), 5.2) for w in a]
+        ogon = kapsula(X, Y, Z, p[0], p[1], 4.75)
+        for i in range(1, 40):
+            ogon = np.minimum(ogon, kapsula(X, Y, Z, p[i], p[i + 1], 4.75))
+        d = sklej(d, ogon, 1.0)
+        return d
 
-        def kreska(pkt, r):
-            q = np.full(Y.shape, 9.0)
-            for (y0, z0), (y1, z1) in zip(pkt, pkt[1:]):
-                w = np.clip(((Y - y0) * (y1 - y0) + (Z - z0) * (z1 - z0)) / ((y1 - y0) ** 2 + (z1 - z0) ** 2), 0, 1)
-                q = np.minimum(q, np.hypot(Y - y0 - w * (y1 - y0), Z - z0 - w * (z1 - z0)) - r)
-            return np.maximum(np.maximum(q, -(lico + 1.1)), 15 - X)
+    m = Rzezba((-40, -28, 0), (38, 28, 56), .25)
+    X, Y, Z = np.meshgrid(*[(m.lo[i] + m.k * np.arange(m.n[i])).astype(np.float32) for i in range(3)], indexing="ij")
+    m.d = f(X, Y, Z).astype(np.float32)
+
+    # mina: liczona po jednej stronie i odbijana, wiec jest rowna
+    def przod(y, z):
+        t = np.linspace(40, 12, 561)
+        v = m.wart(np.c_[t, np.full(561, y), np.full(561, z)])
+        i = np.argmax(v < 0)
+        return t[i - 1] + (t[i] - t[i - 1]) * v[i - 1] / (v[i - 1] - v[i])
+    u, w, t = np.linspace(-1, 1, 17), np.linspace(0, np.pi, 15), np.linspace(0, 1, 14)
+    rowki = [([(6.6 + 3.3 * q, 32.7 + 1.9 * q * q) for q in u], .62 + .14 * (1 - u ** 2)),                                   # oko
+             ([(0, 28.3), (0, 27.9)] + [(1.75 - 1.75 * np.cos(q), 27.9 - 1.25 * np.sin(q)) for q in w], np.r_[.5, .5, np.linspace(.55, .45, 15)]),   # pyszczek
+             ([(9.4 + 5 * q, 29.5 + 1.2 * q - .2 * np.sin(np.pi * q)) for q in t], .55 - .2 * t),                             # wasy
+             ([(9.4 + 5 * q, 27.2 - .5 * q - .2 * np.sin(np.pi * q)) for q in t], .55 - .2 * t)]
+    rowki = [(np.array([(przod(y, z) - .1, y, z) for y, z in pkt]), r) for pkt, r in rowki]
+    nos = przod(0, 30.3) + .1
+    for pkt, r in rowki:
         for s in (-1, 1):
-            u = np.linspace(-1, 1, 9)
-            for pkt, r in (([(s * 6.4 + 2.9 * v, 33.0 + 1.6 * v * v) for v in u], .62), ([(s * 9.2, 29.6), (s * 14.5, 30.6)], .45), ([(s * 9.2, 27.4), (s * 14.5, 26.8)], .45),
-                           ([(0, 28.6), (s * 1.2, 27.2), (s * 2.8, 27.0), (s * 3.8, 28.0)], .5)):
-                d = np.maximum(d, -kreska(pkt, r))
-        d = np.minimum(d, E((30.3, 0, 30.2), (1.7, 2.1, 1.5)))
-        return np.maximum(d, 1.2 - Z)
-    return [("kot", z_pola(f, (-40, -28, .5), (38, 24, 56), .4), (0, 0))]
+            m.linia(pkt * (1, s, 1), r, .15, True)
+    for q in np.linspace(0, 1, 9):                                        # spod noska schodzi skosem w glab pyska: nie wisi, wiec nie chce podpory
+        m.elipsa((nos - 1.7 * q, 0, 30.4 - 1.9 * q), (1.5 - .5 * q, 2.0 - 1.1 * q, 1.4 - .6 * q), .4 if q == 0 else .1)
+    m.sciana(1.2)
+    k = m.bryla(.008)
+    k = k.translate((0, 0, -k.bounding_box()[2]))
+    return [("kot", podpisz(k, napis_na_spodzie).rotate((0, 0, -90)), (0, 0))]    # mina do przodu stolu: szew z ustawienia "back" idzie po plecach
 
 
 def gyroid():

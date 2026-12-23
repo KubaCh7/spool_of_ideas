@@ -4,7 +4,7 @@ from functools import lru_cache
 from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from bryly import Manifold, Point, LineString, Polygon, affinity, box, fazowany, napis, prism, uloz, unary_union  # noqa: E402
+from bryly import Manifold, bez_wysepek, Point, LineString, Polygon, affinity, box, fazowany, napis, prism, uloz, unary_union  # noqa: E402
 import trimesh  # noqa: E402
 
 ZL = (1 + 5 ** .5) / 2
@@ -42,8 +42,13 @@ def kosc(wierzch, r, wys, etykiety=None):
         for w in [q for p in getattr(cy, "geoms", [cy]) for q in p.interiors]:       # mostek w 0, 6, 8, 9: srodek nie jest luzna wysepka
             c = Polygon(w).centroid
             cy = cy.difference(box(c.x - .35, c.y, c.x + .35, wys))
-        k = prism(cy, -(.25 if n @ dol > .5 else .32) if .1 < n @ dol < .99 else -.7, 2)               # sciany pochylone w dol: plycej, zeby nic nie wisialo
-        M = np.c_[x, y, n, na.mean(0)]
+        gl, os = .7, n
+        if .1 < n @ dol < .99:                                             # sciany pochylone w dol: ciecie poziomo i lekko w gore, zeby krawedz cyfry nie wisiala
+            gl, os = .4, n - (n @ dol) * dol
+            os = os / np.linalg.norm(os) - .12 * dol
+            os = os / (os @ n)
+        k = prism(cy, -gl, 2)
+        M = np.c_[x, y, os, na.mean(0)]
         m -= k.transform(M)
     o = np.cross(dol, [0, 0, -1.0])                                       # poloz na scianie
     s, c = np.linalg.norm(o), -dol[2]
@@ -61,7 +66,8 @@ def kosci():
     dwun = szes + [q for a in (-1, 1) for b in (-1, 1) for q in ((0, a / ZL, b * ZL), (a / ZL, b * ZL, 0), (a * ZL, 0, b / ZL))]
     dwud = [q for a in (-1, 1) for b in (-1, 1) for q in ((0, a, b * ZL), (a, b * ZL, 0), (a * ZL, 0, b))]
     s = Manifold.sphere(12.6, 96)
-    return uloz([("k6", kosc(szes, 14.7, 9) ^ s, (0, 0)), ("k8", kosc(osm, 15.5, 6.5), (30, 0)), ("k12", kosc(dwun, 14.5, 5.2), (0, 32)), ("k20", kosc(dwud, 15.5, 4.6), (32, 32))], 70)
+    czesci = [("k6", kosc(szes, 14.7, 9) ^ s, (0, 0)), ("k8", kosc(osm, 15.5, 6.5), (30, 0)), ("k12", kosc(dwun, 14.5, 5.2), (0, 32)), ("k20", kosc(dwud, 15.5, 4.6), (32, 32))]
+    return uloz([(n, bez_wysepek(k, .12), p) for n, k, p in czesci], 70)
 
 
 def tangram():

@@ -47,7 +47,14 @@ Wieżyczka klika co 30 stopni (12 pozycji) i stoi tam, gdzie ją ustawisz. W kad
 
 Lufa chodzi za luźno albo za ciężko: zmień `TARCIE` na górze `czolg.py`.
 
+## Wieżyczka lata luźno? Podkładka
+
+![Podkładka wsuwana między wieżyczkę a kadłub](podkladki.jpg)
+
+Do złożonego czołgu, bez rozbierania. Wydrukuj `podkladki.3mf` (ok. 10 min, 0,3 g): cztery grubości, od 0,3 do 0,6 mm, oznaczone dziurkami od 1 do 4. Unieś lekko wieżyczkę i wsuń jedną z boku, wycięciem do środka, aż przeskoczy przez trzon zatrzasku. Zostaw najgrubszą, z którą wieżyczka jeszcze się obraca.
+
 ## Pliki
+- `podkladki.3mf`, `podkladki.gcode.3mf`, `podkladki.py`: podkładki dociskające wieżyczkę
 
 - `czolg_maciek.gcode.3mf`: pocięty plik prosto do drukarki, z pendrive'a
 - `czolg_maciek.3mf`: wszystko do druku

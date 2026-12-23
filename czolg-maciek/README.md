@@ -25,6 +25,10 @@ Otwórz `czolg_maciek.3mf` w Bambu Studio. Ustawienia są już zapisane w pliku:
 | Brim | tylko przy lufie i zatrzasku (małe, mogą się odkleić) |
 | Zużycie | ok. 10 g, ok. 1 h 10 min |
 
+### Bez komputera
+
+`czolg_maciek.gcode.3mf` jest już pocięty dla P2S (dysza 0,4, PLA, płyta Textured PEI), więc Bambu Studio nie jest potrzebne. Skopiuj go z telefonu na pendrive (FAT32 lub exFAT), włóż do drukarki i wybierz plik na jej ekranie. Plik działa tylko na P2S.
+
 ## Składanie (bez kleju)
 
 Najpierw oderwij cienką obwódkę (brim) z lufy i zatrzasku.
@@ -59,6 +63,7 @@ Na plate są zapasowe rozmiary. Kołek: 1 nacięcie na stopie to najluźniejszy,
 
 ## Pliki
 
+- `czolg_maciek.gcode.3mf`: pocięty plik prosto do drukarki, z pendrive'a
 - `czolg_maciek.3mf`: wszystko do druku
 - `czolg_kadlub.stl`, `czolg_wiezyczka.stl`, `czolg_lufa.stl`, `czolg_zatrzask.stl`: osobne części
 - `naprawa.3mf`, `naprawa.py`: części do naprawy pierwszej wersji

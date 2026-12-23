@@ -26,6 +26,7 @@ PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojed
     "balbo-keychain/balbo_x4.3mf": ("0.08mm High Quality @BBL P2S", {}, dict.fromkeys(
         [f"kolek_{k}_nr{i}" for i in range(1, 5) for k in (1, 2)], BRIM)),
     "czolg-maciek/czolg_maciek.3mf": ("0.12mm High Quality @BBL P2S", {}, {"lufa": BRIM, "zatrzask": BRIM}),
+    "podstawka-zegarek/podstawka.3mf": ("0.20mm Standard @BBL P2S", {}, {"podstawka": {"bottom_shell_layers": "60"}}),   # pelna w srodku: ma wazyc
     "lampion-kwiaty/lampion.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
 }
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",

@@ -14,5 +14,6 @@ Projekty do druku 3D na Bambu Lab P2S. Każdy plik `.3mf` ma w środku gotowe us
 | <img src="brelok-kwiat/podglad.jpg" width="320" alt="Breloki kwiaty"> | [Breloki kwiaty](brelok-kwiat/) | Trzy kwiaty, można dodać napis |
 | <img src="podkladki-kwiaty/podglad.jpg" width="320" alt="Podkładki pod kubek"> | [Podkładki pod kubek](podkladki-kwiaty/) | Cztery różne kwiaty |
 | <img src="auto-terenowe/podglad.jpg" width="320" alt="Terenówka"> | [Terenówka](auto-terenowe/) | Auto z kręcącymi się kołami, bez kleju |
+| <img src="kolekcja/podglad.jpg" width="320" alt="Kolekcja 35 rzeczy"> | [Kolekcja: 35 rzeczy](kolekcja/) | Fidgety, gry, rzeczy na biurko i ozdoby, od 5 do 76 g |
 
 Ustawienia w plikach zapisuje [`narzedzia/ustaw_druk.py`](narzedzia/ustaw_druk.py) na podstawie oficjalnych profili Bambu Studio.

@@ -67,10 +67,11 @@ def to_trimesh(m):
 
 
 def zapisz(sciezka, czesci):
-    """czesci: (nazwa, bryla, (x, y) na stole)."""
+    """czesci: (nazwa, bryla, (x, y) na stole[, z ilu ruchomych kawalkow])."""
     scene = trimesh.Scene()
-    for nazwa, m, (x, y) in czesci:
-        assert len(m.decompose()) == 1, f"{nazwa}: {len(m.decompose())} kawalkow"
+    for nazwa, m, (x, y), *ile in czesci:
+        n = len([k for k in m.decompose() if k.volume() > 0.05])
+        assert n == (ile[0] if ile else 1), f"{nazwa}: {n} kawalkow"
         t = to_trimesh(m)
         assert t.is_watertight, nazwa
         b = t.bounds
@@ -78,6 +79,53 @@ def zapisz(sciezka, czesci):
         print(f"  {nazwa}: {t.extents.round(1)}, {t.volume / 1000:.1f} cm3")
         scene.add_geometry(t, geom_name=nazwa)
     scene.export(sciezka)
+
+
+def obrot(punkty, n=128):
+    """Bryla obrotowa z profilu (promien, z)."""
+    return Manifold.revolve(CrossSection([np.array(orient(Polygon(punkty), 1.0).exterior.coords)[:-1]]), n)
+
+
+def skret(g, h, stopnie, skala=1.0, co=0.4):
+    """Ksztalt wyciagniety w gore ze skretem."""
+    out = Manifold()
+    for p in getattr(g, "geoms", [g]):
+        p = orient(p, 1.0)
+        out += Manifold.extrude(CrossSection([np.array(r.coords)[:-1] for r in (p.exterior, *p.interiors)]), h, max(1, int(h / co)), stopnie, (skala, skala))
+    return out
+
+
+def fala(r, e, n, k=360):
+    """Kolo z n lagodnymi garbami."""
+    a = np.linspace(0, 2 * np.pi, k, endpoint=False)
+    rr = r + e * np.cos(n * a)
+    return Polygon(np.c_[rr * np.cos(a), rr * np.sin(a)])
+
+
+def luz(a, b, zasieg=2.0):
+    """Najmniejsza odleglosc miedzy brylami."""
+    return a.min_gap(b, zasieg)
+
+
+def uloz(czesci, szer=215.0, odstep=5.0):
+    """Rozklada czesci na stole w rzedach: (nazwa, bryla) -> (nazwa, bryla, (x, y))."""
+    x = y = rzad = 0.0
+    out = []
+    for nazwa, m, *_ in czesci:
+        b = m.bounding_box()
+        w, h = b[3] - b[0], b[4] - b[1]
+        if x and x + w > szer:
+            x, y, rzad = 0.0, y + rzad + odstep, 0.0
+        out.append((nazwa, m, (x + w / 2, y + h / 2)))
+        x, rzad = x + w + odstep, max(rzad, h)
+    assert y + rzad < 245, "nie miesci sie na stole"
+    return out
+
+
+def szesciokat(r):
+    """Szesciokat wpisany w kolo r, z lekko zaokraglonymi rogami."""
+    a = np.radians(np.arange(0, 360, 60))
+    return Polygon(np.c_[r * np.cos(a), r * np.sin(a)]).buffer(-1.5).buffer(1.5, 12)
 
 
 # ---------- napisy ----------

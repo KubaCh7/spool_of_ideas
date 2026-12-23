@@ -119,6 +119,11 @@ def kot(napis_na_spodzie=(("MÓW NA MNIE", 34.0, 3.8, 1.4), ("PURRMAGEDDON", 42.
     return [("kot", podpisz(k, napis_na_spodzie).rotate((0, 0, -90)), (0, 0))]    # mina do przodu stolu: szew z ustawienia "back" idzie po plecach
 
 
+def kot_3x():
+    """Dodatkowy: ten sam kot, 3 razy wiekszy w kazda strone."""
+    return [("KOT_3x_DODATKOWY", kot()[0][1].scale((3, 3, 3)), (0, 0))]
+
+
 def gyroid():
     a, k = 25.0, 2 * np.pi / 21
 
@@ -186,4 +191,4 @@ def rakieta():
     return [("rakieta", m, (0, 0))]
 
 
-PROJEKTY = {f.__name__: f for f in (kaczka, kot, gyroid, menger, wazon, rakieta)}
+PROJEKTY = {f.__name__: f for f in (kaczka, kot, kot_3x, gyroid, menger, wazon, rakieta)}

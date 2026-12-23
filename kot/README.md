@@ -18,7 +18,14 @@ Otwórz `kot.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia s
 
 Przed drukiem przetrzyj płytę: napis drukuje się na samym stole.
 
+## Dodatkowo: kot 3x większy
+
+`kot_3x.3mf` to ten sam kot, **3 razy większy w każdą stronę**: 209 x 133 x 156 mm. W Bambu Studio nazywa się `KOT_3x_DODATKOWY`.
+
+Ma własne ustawienia: warstwa 0,20 mm, 2 ścianki, 8% wypełnienia, bez podpór. Zużycie: ok. 262 g, ok. 6 h 51 min.
+
 ## Pliki
 
-- `kot.3mf`: do druku
+- `kot.3mf`: do druku, zwykły rozmiar
+- `kot_3x.3mf`: **dodatkowy, 3x większy** (262 g, prawie 7 h)
 - [`../narzedzia/kolekcja/ozdoby.py`](../narzedzia/kolekcja/ozdoby.py): źródło, funkcja `kot`

@@ -7,6 +7,7 @@ TU = Path(__file__).resolve().parent
 sys.path[:0] = [str(TU), str(TU.parent)]
 from bryly import zapisz  # noqa: E402
 
+FOLDER = {"kot_3x": "kot"}               # dodatkowe wersje leza obok zwyklej
 WSZYSTKIE = {}
 for modul in ("fidgety", "gry", "przydatne", "ozdoby", "figurki"):
     if (TU / f"{modul}.py").exists():
@@ -14,4 +15,4 @@ for modul in ("fidgety", "gry", "przydatne", "ozdoby", "figurki"):
 
 if __name__ == "__main__":
     for n in sys.argv[1:] or WSZYSTKIE:
-        zapisz(TU.parent.parent / n.replace("_", "-") / f"{n}.3mf", WSZYSTKIE[n]())
+        zapisz(TU.parent.parent / FOLDER.get(n, n.replace("_", "-")) / f"{n}.3mf", WSZYSTKIE[n]())

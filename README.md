@@ -36,7 +36,7 @@ Projekty do druku 3D na Bambu Lab P2S. Każdy plik `.3mf` ma w środku gotowe us
 | <img src="kubek/podglad.jpg" width="320" alt="Kubek na długopisy"> | [Kubek na długopisy](kubek/) | Łamany ośmiokąt (74 g, 2 h 00 min) |
 | <img src="kable/podglad.jpg" width="320" alt="Organizer kabli"> | [Organizer kabli](kable/) | Trzyma pięć kabli na biurku (48 g, 1 h 18 min) |
 | <img src="kaczka/podglad.jpg" width="320" alt="Kaczka"> | [Kaczka](kaczka/) | Klasyczna, na biurko (20 g, 1 h 00 min) |
-| <img src="kot/podglad.jpg" width="320" alt="Kot chlebek"> | [Kot chlebek](kot/) | Śpiący, z napisem PURRMAGEDDON na spodzie (23 g, 2 h 48 min) |
+| <img src="kot/podglad.jpg" width="320" alt="Kot chlebek"> | [Kot chlebek](kot/) | Śpiący, z napisem PURRMAGEDDON na spodzie (23 g, 2 h 48 min). Dodatkowo wersja 3x większa (262 g, 6 h 51 min) |
 | <img src="maine-coon/podglad.jpg" width="320" alt="Maine coon"> | [Maine coon](maine-coon/) | Siedzący, z futrem i pędzelkami na uszach (32 g, 2 h 42 min) |
 | <img src="gyroid/podglad.jpg" width="320" alt="Gyroid"> | [Gyroid](gyroid/) | Matematyczna kostka (50 g, 2 h 47 min) |
 | <img src="menger/podglad.jpg" width="320" alt="Kostka Mengera"> | [Kostka Mengera](menger/) | Fraktal (44 g, 1 h 48 min) |

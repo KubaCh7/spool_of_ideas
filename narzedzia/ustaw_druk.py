@@ -29,6 +29,11 @@ PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojed
     "czolg-maciek/podkladki.3mf": ("0.12mm High Quality @BBL P2S", {"layer_height": "0.1", "initial_layer_print_height": "0.2"}, {}),   # grubosci co 0,1
     "podstawka-zegarek/podstawka.3mf": ("0.20mm Standard @BBL P2S", {}, {"podstawka": {"bottom_shell_layers": "60"}}),   # pelna w srodku: ma wazyc
     "stojak-watch/stojak.3mf": ("0.20mm Standard @BBL P2S", {}, {"stojak": {"bottom_shell_layers": "40", "wall_loops": "4"}}),   # podstawa pelna
+    "obrazek-kwiaty/obrazek.3mf": ("0.20mm Standard @BBL P2S", {}, {"stojak": {"bottom_shell_layers": "70"}}),   # stojak pelny: ma wazyc
+    "miseczka-kwiat/miseczka.3mf": ("0.16mm Standard @BBL P2S", {}, {}),
+    "brelok-kwiat/breloki.3mf": ("0.12mm High Quality @BBL P2S", {}, {}),
+    "podkladki-kwiaty/podkladki.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
+    "auto-terenowe/auto.3mf": ("0.16mm Standard @BBL P2S", {}, {"kolo_z_oska_1": BRIM, "kolo_z_oska_2": BRIM}),
     "lampion-kwiaty/lampion.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
 }
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",

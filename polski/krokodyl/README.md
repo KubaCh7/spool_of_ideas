@@ -2,6 +2,8 @@
 
 ![Krokodyl](podglad.jpg)
 
+![Widok z tyłu](tyl.jpg)
+
 *To rendery, nie zdjęcia wydruku.*
 
 **Co to:** krokodyl z siedmiu ruchomych segmentów.

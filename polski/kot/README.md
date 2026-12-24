@@ -4,6 +4,8 @@
 
 ![MÓW NA MNIE PURRMAGEDDON, miauuuuuuuu](spod.jpg)
 
+![Widok z tyłu](tyl.jpg)
+
 *To rendery, nie zdjęcia wydruku.*
 
 **Co to:** kot zwinięty w chlebek, z zamkniętymi oczami, wąsami i ogonem przy boku. Na spodzie ma wgłębiony napis „MÓW NA MNIE PURRMAGEDDON, miauuuuuuuu”.

@@ -4,6 +4,8 @@
 
 ![CALL ME PURRMAGEDDON, meowwwwwww](bottom.jpg)
 
+![Back view](render_back_4x3.jpg)
+
 *These are renders, not photos of a print.*
 
 **What it is:** a cat curled up into a loaf, with closed eyes, whiskers and its tail wrapped around its side. The engraving on the bottom says "CALL ME PURRMAGEDDON, meowwwwwww".

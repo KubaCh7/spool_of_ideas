@@ -2,6 +2,8 @@
 
 ![Ośmiornica](podglad.jpg)
 
+![Widok z tyłu](tyl.jpg)
+
 *To rendery, nie zdjęcia wydruku.*
 
 **Co to:** ośmiornica z uśmiechem i mackami, z których każda ma trzy stawy.

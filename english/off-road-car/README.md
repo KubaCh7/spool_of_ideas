@@ -2,6 +2,8 @@
 
 ![Off-Road Car](preview.jpg)
 
+![Back view](render_back_4x3.jpg)
+
 *These are renders, not photos of a print.*
 
 **What it is:** a small off-road car with wheels that spin. Assembles without glue.

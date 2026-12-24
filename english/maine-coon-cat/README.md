@@ -2,6 +2,8 @@
 
 ![Maine Coon Cat](preview.jpg)
 
+![Back view](render_back_4x3.jpg)
+
 *These are renders, not photos of a print.*
 
 **What it is:** a sitting cat with sculpted fur, a ruff, whiskers and a fluffy tail.

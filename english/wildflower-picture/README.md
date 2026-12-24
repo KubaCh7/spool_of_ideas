@@ -2,6 +2,8 @@
 
 ![Wildflower Picture](preview.jpg)
 
+![Back view](render_back_4x3.jpg)
+
 *These are renders, not photos of a print.*
 
 **What it is:** a round cut-out picture with flowers and grass that slots into a heavy stand.

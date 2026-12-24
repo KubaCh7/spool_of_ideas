@@ -4,7 +4,7 @@ Copy and paste. The steps are in [MAKERWORLD.md](../MAKERWORLD.md).
 
 **File to upload:** `ball_in_a_ball.3mf`
 
-**Model images (renders):** `render_4x3.jpg`, `render_3x4.jpg`
+**Model images (renders):** `render_4x3.jpg`
 
 ## Model name
 

@@ -2,6 +2,8 @@
 
 ![Kaczka](podglad.jpg)
 
+![Widok z tyłu](tyl.jpg)
+
 *To rendery, nie zdjęcia wydruku.*
 
 **Co to:** kaczka jak do wanny, tylko czarna.

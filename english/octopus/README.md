@@ -2,6 +2,8 @@
 
 ![Octopus](preview.jpg)
 
+![Back view](render_back_4x3.jpg)
+
 *These are renders, not photos of a print.*
 
 **What it is:** a smiling octopus with tentacles that have three joints each.

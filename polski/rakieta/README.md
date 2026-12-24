@@ -2,6 +2,8 @@
 
 ![Rakieta](podglad.jpg)
 
+![Widok z tyłu](tyl.jpg)
+
 *To rendery, nie zdjęcia wydruku.*
 
 **Co to:** rakieta w stylu retro z czterema statecznikami i oknami.

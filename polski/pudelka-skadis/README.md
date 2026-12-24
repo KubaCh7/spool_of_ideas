@@ -2,6 +2,8 @@
 
 ![Haki na pudełka SKÅDIS](podglad.jpg)
 
+![Widok z tyłu](tyl.jpg)
+
 *To rendery, nie zdjęcia wydruku.*
 
 **Co to:** haki na pudełka po elektronice, na tablicę perforowaną IKEA SKÅDIS 36 x 56 cm. Każde pudełko stoi na dwóch hakach.

@@ -2,6 +2,8 @@
 
 ![Rekin](podglad.jpg)
 
+![Widok z tyłu](tyl.jpg)
+
 *To rendery, nie zdjęcia wydruku.*
 
 **Co to:** rekin z płetwami, skrzelami i ruchomym ogonem.

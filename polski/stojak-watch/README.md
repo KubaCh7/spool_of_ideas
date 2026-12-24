@@ -2,6 +2,8 @@
 
 ![Stojak na Apple Watch](podglad.jpg)
 
+![Widok z tyłu](tyl.jpg)
+
 *To rendery, nie zdjęcia wydruku.*
 
 **Co to:** stojak do ładowania Apple Watcha w jednym kawałku, z grawerowanym logo i napisem WATCH.

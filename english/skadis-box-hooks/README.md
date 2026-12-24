@@ -2,6 +2,8 @@
 
 ![SKÅDIS Box Hooks](preview.jpg)
 
+![Back view](render_back_4x3.jpg)
+
 *These are renders, not photos of a print.*
 
 **What it is:** hooks for electronics boxes on the IKEA SKÅDIS 36 x 56 cm pegboard. Each box stands on two hooks.

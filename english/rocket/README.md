@@ -2,6 +2,8 @@
 
 ![Rocket](preview.jpg)
 
+![Back view](render_back_4x3.jpg)
+
 *These are renders, not photos of a print.*
 
 **What it is:** a retro rocket with four fins and windows.

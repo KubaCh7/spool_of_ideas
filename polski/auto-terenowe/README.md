@@ -2,6 +2,8 @@
 
 ![Terenówka](podglad.jpg)
 
+![Widok z tyłu](tyl.jpg)
+
 *To rendery, nie zdjęcia wydruku.*
 
 **Co to:** małe auto terenowe z kołami, które się kręcą. Składa się bez kleju.

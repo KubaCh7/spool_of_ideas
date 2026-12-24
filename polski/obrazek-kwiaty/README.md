@@ -2,6 +2,8 @@
 
 ![Obrazek z polnymi kwiatami](podglad.jpg)
 
+![Widok z tyłu](tyl.jpg)
+
 *To rendery, nie zdjęcia wydruku.*
 
 **Co to:** okrągła wycinanka z kwiatami i trawą, wstawiana w ciężki stojak.

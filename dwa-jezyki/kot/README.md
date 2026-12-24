@@ -18,7 +18,7 @@ Oba: 23 g, 2 h 47 min, warstwa 0,08 mm, bez podpór. Ustawienia są w plikach.
 | **Web/App cover: 4:3** (obowiązkowe) | Twoje prawdziwe zdjęcie kota, poziome |
 | **App prefers 3:4 cover** | Twoje prawdziwe zdjęcie kota, pionowe |
 | **Model video** | puste, nie jest potrzebne |
-| **Real photos** (obowiązkowe, co najmniej 3) | tylko zdjęcia wydruku: przód, bok albo tył, spód z napisem |
+| **Real photos** (obowiązkowe, co najmniej 3) | tylko zdjęcia wydruku: przód, tył, spód z napisem |
 | **Model images** | cztery rendery z folderu [`model-images`](model-images/), w kolejności od 1 do 4 |
 | **Model name, Category, Description, Tags** | teksty poniżej |
 | **Share step-by-step instructions** | wyłączone, nie ma czego składać |
@@ -31,7 +31,7 @@ Renderów nigdy nie dawaj w **Real photos** ani na okładkę. Jeśli masz wydruk
 
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
-| ![1](model-images/1_front_4x3.jpg) | ![2](model-images/2_front_3x4.jpg) | ![3](model-images/3_bottom_EN.jpg) | ![4](model-images/4_bottom_PL.jpg) |
+| ![1](model-images/1_front_4x3.jpg) | ![2](model-images/2_back_4x3.jpg) | ![3](model-images/3_bottom_EN.jpg) | ![4](model-images/4_bottom_PL.jpg) |
 
 ## Teksty do skopiowania
 
@@ -41,7 +41,7 @@ Renderów nigdy nie dawaj w **Real photos** ani na okładkę. Jeśli masz wydruk
 PURRMAGEDDON: Sleepy Loaf Cat (No Supports)
 ```
 
-**Category:** Art (jak jest coś o zwierzętach, wybierz to)
+**Category:** wpisz `figurines` albo `animals` i wybierz coś z figurkami lub zwierzętami. Nie „3D Printer Accessories”, bo to części do drukarki.
 
 **Description**
 

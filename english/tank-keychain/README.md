@@ -2,6 +2,8 @@
 
 ![MACIEK Tank Keychain](preview.jpg)
 
+![Back view](render_back_4x3.jpg)
+
 *These are renders, not photos of a print.*
 
 **What it is:** a small T-34 style tank. The turret turns 360° and the barrel lifts from 0° to approx. 20°. MACIEK is written under the hull, the key ring eyelet is on the rear plate. Assembles without glue.

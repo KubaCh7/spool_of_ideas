@@ -2,6 +2,8 @@
 
 ![Podstawka pod stojak na Apple Watch](podglad.jpg)
 
+![Widok z tyłu](tyl.jpg)
+
 *To rendery, nie zdjęcia wydruku.*
 
 **Co to:** ciężka podstawka z logo i napisem WATCH oraz poprzeczka, do stojaka „Modern Apple Watch Charging Stand" (autor: LemonArts, MakerWorld). Samego stojaka tu nie ma, pobierz go u autora.

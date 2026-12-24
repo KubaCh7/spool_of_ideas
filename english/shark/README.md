@@ -2,6 +2,8 @@
 
 ![Shark](preview.jpg)
 
+![Back view](render_back_4x3.jpg)
+
 *These are renders, not photos of a print.*
 
 **What it is:** a shark with fins, gills and a moving tail.

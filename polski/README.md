@@ -1,5 +1,7 @@
 # Szpula pomysłów
 
+[100 pomysłów na wydruki](POMYSLY.md)
+
 | Podgląd | Projekt | Co to |
 |---|---|---|
 | <img src="brelok-balbo/podglad.jpg" width="320" alt="Brelok z kotem Balbo"> | [Brelok z kotem Balbo](brelok-balbo/) | Dwustronny brelok z twarzą maine coona, BALBO na bokach, składany bez kleju |

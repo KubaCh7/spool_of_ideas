@@ -1,5 +1,7 @@
 # Spool of Ideas
 
+[100 print ideas](IDEAS.md)
+
 | Preview | Project | What it is |
 |---|---|---|
 | <img src="balbo-cat-keychain/preview.jpg" width="320" alt="Balbo Cat Keychain"> | [Balbo Cat Keychain](balbo-cat-keychain/) | Double-sided keychain with a maine coon face, BALBO on the sides, assembles without glue |

@@ -1,6 +1,6 @@
 # Spool of Ideas
 
-[Wersja polska jest niżej](#szpula-pomysłów) | [Two languages / Dwa języki](#dwa-języki)
+[Wersja polska jest niżej](#szpula-pomysłów) | [100 print ideas](english/IDEAS.md) | [Two languages / Dwa języki](#dwa-języki)
 
 | Preview | Project | What it is |
 |---|---|---|
@@ -51,6 +51,8 @@
 
 **License:** for personal use only, not for sale. See [LICENSE.md](english/LICENSE.md).
 
+**What to print next:** [100 ideas](english/IDEAS.md).
+
 **Publishing on MakerWorld:** see [MAKERWORLD.md](english/MAKERWORLD.md).
 
 <br><br>
@@ -62,7 +64,7 @@
 
 # Szpula pomysłów
 
-[English version at the top](#spool-of-ideas)
+[English version at the top](#spool-of-ideas) | [100 pomysłów na wydruki](polski/POMYSLY.md)
 
 | Podgląd | Projekt | Co to |
 |---|---|---|
@@ -112,6 +114,8 @@
 Projekty do druku 3D na Bambu Lab P2S. Każdy plik `.3mf` ma w środku gotowe ustawienia (P2S, dysza 0,4 mm, czarny PLA, płyta Textured PEI): otwórz w Bambu Studio, kliknij **Slice plate** i drukuj. W nawiasie jest zużycie i czas.
 
 **Licencja:** tylko do użytku własnego, nie na sprzedaż. Szczegóły: [LICENCJA.md](polski/LICENCJA.md).
+
+**Co wydrukować dalej:** [100 pomysłów](polski/POMYSLY.md).
 
 **Wrzucanie na MakerWorld:** [MAKERWORLD.md](polski/MAKERWORLD.md).
 

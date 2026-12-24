@@ -36,6 +36,7 @@ PLIKI = {                              # folder PL: (folder EN, {plik PL: plik E
     "podkladki-kwiaty": ("flower-coasters", {"podkladki.3mf": "flower_coasters.3mf"}),
     "podstawka-zegarek": ("watch-stand-base", {"podstawka.3mf": "watch_stand_base.3mf"}),
     "przekladnia": ("planetary-gear", {"przekladnia.3mf": "planetary_gear.3mf"}),
+    "organizer-parapet": ("windowsill-organizer", {"organizer_parapet.3mf": "windowsill_organizer.3mf"}),
     "pudelka-skadis": ("skadis-box-hooks", {"haki_skadis.3mf": "skadis_box_hooks.3mf"}),
     "pudelko": ("screw-top-box", {"pudelko.3mf": "screw_top_box.3mf"}),
     "rakieta": ("rocket", {"rakieta.3mf": "rocket.3mf"}),

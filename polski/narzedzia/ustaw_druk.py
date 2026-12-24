@@ -35,6 +35,7 @@ PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojed
     "brelok-kwiat/breloki.3mf": ("0.12mm High Quality @BBL P2S", {}, {}),
     "podkladki-kwiaty/podkladki.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
     "auto-terenowe/auto.3mf": ("0.16mm Standard @BBL P2S", {}, {"kolo_z_oska_1": BRIM, "kolo_z_oska_2": BRIM}),
+    "organizer-parapet/organizer_parapet.3mf": ("0.20mm Standard @BBL P2S", TYL, {}),
     "pudelka-skadis/haki_skadis.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
     "lampion-kwiaty/lampion.3mf": ("0.20mm Standard @BBL P2S", TYL, {}),
 }

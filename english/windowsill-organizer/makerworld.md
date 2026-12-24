@@ -29,13 +29,13 @@ COMPARTMENTS
 - Front: 114 x 30 mm, 123 x 30 mm
 
 PRINT INFO
-- Size: 240 x 130 x 64 mm
+- Size: 240 x 130 x 43 mm
 - Material: PLA, one color, no AMS needed
 - Nozzle: 0.4 mm
 - Layer height: 0.20 mm
 - Supports: none
-- Filament: about 95 g
-- Time: about 3 h 59 min on a Bambu Lab P2S
+- Filament: about 51 g
+- Time: about 3 h 15 min on a Bambu Lab P2S
 
 TIPS
 - Radiator under the windowsill? Print it in PETG, PLA softens from about 55 °C.

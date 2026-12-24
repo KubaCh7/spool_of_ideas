@@ -7,15 +7,15 @@ from bryly import Polygon, box, prism, zapisz
 
 W = 240.0                              # szerokosc
 S = 0.87                               # scianka: dwie linie dyszy 0,4
-DNO = 1.0
-PRZOD, TYL = 30.0, 64.0                # wysokosc z przodu i z tylu, miedzy nimi skos
+DNO = 0.8
+PRZOD, TYL = 19.0, 43.0                # wysokosc z przodu i z tylu, miedzy nimi skos
 RZEDY = [                              # od przodu: (glebokosc, [(nazwa, szerokosc), ...]); ostatnia w rzedzie bierze reszte
     (30, [("chusteczki", 114), ("drobiazgi", 0)]),
     (56, [("miarka", 74), ("czolowka", 104), ("male", 0)]),
     (40, [("sciereczki", 122), ("prawa", 0)]),
 ]
 D = sum(g for g, _ in RZEDY) + S * (len(RZEDY) + 1)
-AZUR_DNO = {"miarka", "czolowka", "sciereczki"}
+PELNE_DNO = {"drobiazgi", "male", "srubokret", "dlugopisy", "nozyczki"}   # male rzeczy by wypadly, a ostre rysowalyby parapet
 
 
 def przegrody():
@@ -35,16 +35,17 @@ def przegrody():
         y += g + S
 
 
-def romby(x0, z0, x1, zg, a=21.0, h=30.0, p=5.0):
-    """Romby w scianie: boki strome, wiec drukuja sie bez podpor. zg(x) = wysokosc gornej krawedzi."""
-    out, dx, dz = [], a + p * 1.25, h + p * 1.7
-    n = int((x1 - x0 + dx - a) // dx)
-    s = x0 + (x1 - x0 - (n * dx - (dx - a))) / 2
-    for r in range(12):
-        for i in range(n if r % 2 == 0 else n - 1):
-            x, z = s + a / 2 + i * dx + (r % 2) * dx / 2, z0 + h / 2 + r * dz / 2
-            if z + h / 2 <= min(zg(x - a / 2), zg(x + a / 2)):
-                out.append(Polygon([(x - a / 2, z), (x, z - h / 2), (x + a / 2, z), (x, z + h / 2)]))
+def romby(x0, z0, x1, zg, a=15.0, p=2.6, k=1.45):
+    """Siatka rombow miedzy z0 a zg(x), przycieta do ramki. Boki strome, wiec bez podpor; p = grubosc zeberka."""
+    ram = Polygon([(x0, z0), (x1, z0), (x1, zg(x1)), (x0, zg(x0))])
+    h, dx, dz = a * k, a + p * 1.22, (a * k) + p * 1.75
+    out, sx = [], (x0 + x1) / 2
+    for r in range(-1, 60):
+        for i in range(-40, 41):
+            x, z = sx + i * dx + (r % 2) * dx / 2, z0 + h / 2 + r * dz / 2
+            q = Polygon([(x - a / 2, z), (x, z - h / 2), (x + a / 2, z), (x, z + h / 2)]).intersection(ram)
+            if q.area > 12:
+                out.append(q)
     return out
 
 
@@ -58,21 +59,22 @@ def organizer():
     for n, b in przegrody():
         g = box(*b).buffer(-2.5).buffer(2.5, 8).intersection(zew)
         m -= prism(g, DNO, TYL + 5)
-        if n in AZUR_DNO:
+        if n not in PELNE_DNO:
             x0, y0, x1, y1 = b
-            for r in romby(x0 + 6, y0 + 5, x1 - 6, lambda x: y1 - 5):
+            for r in romby(x0 + 3, y0 + 3, x1 - 3, lambda x: y1 - 3, 17, 2.8, 1.2):
                 m -= prism(r, -1, DNO + 1)
-    for r in romby(12, 6, W - 12, lambda x: PRZOD - 5, 13, 19, 4.5):
+    B, R = 4.0, 3.2                     # pelny pas przy dnie i rant u gory
+    for r in romby(10, B, W - 10, lambda x: PRZOD - R, 11, 2.6):
         m -= prism(r, -1, S + .2).transform(XZ)
-    for r in romby(12, 6, W - 12, lambda x: TYL - 6):
+    for r in romby(10, B, W - 10, lambda x: TYL - R):
         m -= prism(r, D - S - .2, D + 1).transform(XZ)
-    for r in romby(12, 6, D - 12, lambda y: z(y) - 5, 13, 19, 5):
+    for r in romby(10, B, D - 10, lambda y: z(y) - R, 13):
         for a, c in ((-1, S + .2), (W - S - .2, W + 1)):
             m -= prism(r, a, c).transform(YZ)
     y = S
     for g, r in RZEDY[:-1]:             # sciany miedzy rzedami
         y += g
-        for q in romby(12, 6, W - 12, lambda x, y=y: z(y) - 4, *((13, 19, 5) if y < 40 else (21, 30, 5))):
+        for q in romby(6, B, W - 6, lambda x, y=y: z(y) - R, 13):
             m -= prism(q, y - .2, y + S + .2).transform(XZ)
         y += S
     return m

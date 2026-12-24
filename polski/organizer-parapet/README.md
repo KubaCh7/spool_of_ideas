@@ -4,11 +4,11 @@
 
 *To rendery, nie zdjęcia wydruku.*
 
-**Co to:** niska skrzynka w jednym kawałku z dziewięcioma przegródkami. Z przodu niższa, z tyłu wyższa.
+**Co to:** niska skrzynka w jednym kawałku z dziewięcioma przegródkami. Z przodu niższa, z tyłu wyższa. Ażurowa, żeby zużyć mało filamentu, a dno jest pełne pod ostrymi i małymi rzeczami.
 
 **Po co:** drobiazgi z parapetu mają swoje miejsce, a do otwarcia okna podnosisz wszystko naraz.
 
-**Wymiary:** 240 x 130 mm, wysokość od 30 mm z przodu do 64 mm z tyłu.
+**Wymiary:** 240 x 130 mm, wysokość od 19 mm z przodu do 43 mm z tyłu.
 
 ## Przegródki
 
@@ -27,7 +27,7 @@ Ostre rzeczy wkładaj szpicem w dół.
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz `organizer_parapet.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór. Zużycie: ok. 95 g, ok. 3 h 59 min.
+Otwórz `organizer_parapet.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór. Zużycie: ok. 51 g, ok. 3 h 15 min.
 
 Jeśli pod parapetem jest kaloryfer i parapet robi się gorący, drukuj z PETG. PLA mięknie od ok. 55 stopni.
 

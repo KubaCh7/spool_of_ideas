@@ -43,7 +43,7 @@
 | <img src="english/vase/preview.jpg" width="320" alt="Vase"> | [Vase](english/vase/) | Twisted, for dried flowers (65 g, 2 h 25 min) |
 | <img src="english/rocket/preview.jpg" width="320" alt="Rocket"> | [Rocket](english/rocket/) | Retro, 11 cm (25 g, 1 h 44 min) |
 | <img src="english/skadis-box-hooks/preview.jpg" width="320" alt="SKÅDIS Box Hooks"> | [SKÅDIS Box Hooks](english/skadis-box-hooks/) | For the IKEA 36x56 pegboard: MacBook, iPhone, watch and AirPods boxes, no glue (53 g, 1 h 50 min) |
-| <img src="english/windowsill-organizer/preview.jpg" width="320" alt="Windowsill Organizer"> | [Windowsill Organizer](english/windowsill-organizer/) | Nine compartments for scissors, tape measure, headlamp, wipes and small things (95 g, 3 h 59 min) |
+| <img src="english/windowsill-organizer/preview.jpg" width="320" alt="Windowsill Organizer"> | [Windowsill Organizer](english/windowsill-organizer/) | Nine compartments for scissors, tape measure, headlamp, wipes and small things (51 g, 3 h 15 min) |
 
 ## Info
 
@@ -105,7 +105,7 @@
 | <img src="polski/wazon/podglad.jpg" width="320" alt="Wazon"> | [Wazon](polski/wazon/) | Skręcony, na suche kwiaty (65 g, 2 h 25 min) |
 | <img src="polski/rakieta/podglad.jpg" width="320" alt="Rakieta"> | [Rakieta](polski/rakieta/) | Retro, 11 cm (25 g, 1 h 44 min) |
 | <img src="polski/pudelka-skadis/podglad.jpg" width="320" alt="Haki na pudełka SKÅDIS"> | [Haki na pudełka SKÅDIS](polski/pudelka-skadis/) | Na tablicę IKEA 36x56: pudełka po MacBooku, iPhone'ach, zegarku i AirPodsach, bez kleju (53 g, 1 h 50 min) |
-| <img src="polski/organizer-parapet/podglad.jpg" width="320" alt="Organizer na parapet"> | [Organizer na parapet](polski/organizer-parapet/) | Dziewięć przegródek na nożyczki, miarkę, czołówkę, ściereczki i drobiazgi (95 g, 3 h 59 min) |
+| <img src="polski/organizer-parapet/podglad.jpg" width="320" alt="Organizer na parapet"> | [Organizer na parapet](polski/organizer-parapet/) | Dziewięć przegródek na nożyczki, miarkę, czołówkę, ściereczki i drobiazgi (51 g, 3 h 15 min) |
 
 ## Info
 

@@ -4,11 +4,11 @@
 
 *These are renders, not photos of a print.*
 
-**What it is:** a low one-piece box with nine compartments. Lower at the front, taller at the back.
+**What it is:** a low one-piece box with nine compartments. Lower at the front, taller at the back. The lattice saves filament, and the floor is solid under sharp and small things.
 
 **What it's for:** small things on the windowsill get their own place, and to open the window you lift everything at once.
 
-**Size:** 240 x 130 mm, from 30 mm tall at the front to 64 mm at the back.
+**Size:** 240 x 130 mm, from 19 mm tall at the front to 43 mm at the back.
 
 ## Compartments
 
@@ -27,7 +27,7 @@ Put sharp things in with the point down.
 
 ## Printing (Bambu Lab P2S)
 
-Open `windowsill_organizer.3mf` in Bambu Studio, click **Slice plate** and print. The settings are in the file: PLA, 0.4 nozzle, 0.20 mm layers, no supports. Usage: approx. 95 g, approx. 3 h 59 min.
+Open `windowsill_organizer.3mf` in Bambu Studio, click **Slice plate** and print. The settings are in the file: PLA, 0.4 nozzle, 0.20 mm layers, no supports. Usage: approx. 51 g, approx. 3 h 15 min.
 
 If there is a radiator under the windowsill and it gets hot, print it in PETG. PLA softens from approx. 55 °C.
 

@@ -41,7 +41,7 @@
 | <img src="wazon/podglad.jpg" width="320" alt="Wazon"> | [Wazon](wazon/) | Skręcony, na suche kwiaty (65 g, 2 h 25 min) |
 | <img src="rakieta/podglad.jpg" width="320" alt="Rakieta"> | [Rakieta](rakieta/) | Retro, 11 cm (25 g, 1 h 44 min) |
 | <img src="pudelka-skadis/podglad.jpg" width="320" alt="Haki na pudełka SKÅDIS"> | [Haki na pudełka SKÅDIS](pudelka-skadis/) | Na tablicę IKEA 36x56: pudełka po MacBooku, iPhone'ach, zegarku i AirPodsach, bez kleju (53 g, 1 h 50 min) |
-| <img src="organizer-parapet/podglad.jpg" width="320" alt="Organizer na parapet"> | [Organizer na parapet](organizer-parapet/) | Dziewięć przegródek na nożyczki, miarkę, czołówkę, ściereczki i drobiazgi (95 g, 3 h 59 min) |
+| <img src="organizer-parapet/podglad.jpg" width="320" alt="Organizer na parapet"> | [Organizer na parapet](organizer-parapet/) | Dziewięć przegródek na nożyczki, miarkę, czołówkę, ściereczki i drobiazgi (51 g, 3 h 15 min) |
 
 ## Info
 

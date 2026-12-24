@@ -23,12 +23,9 @@ Zmierz grubość pudełek przed drukiem. Cieńsze pasują, bo dno haka opada do 
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz plik w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór.
+Wszystkie 15 części jest w jednym pliku i mieści się na jednym stole. Otwórz `haki_skadis.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór. Zużycie: ok. 53 g, ok. 1 h 50 min.
 
-- `1_macbook.3mf`: ok. 20 g, ok. 47 min
-- `2_reszta.3mf`: ok. 33 g, ok. 1 h 11 min
-
-Zacznij od `1_macbook.3mf` i sprawdź, czy zęby pasują do otworów. Zrobione pod otwory 5 x 15 mm i tablicę grubości 5 mm, na wydruku jeszcze niesprawdzone.
+Na próbę możesz najpierw wydrukować sam `haczyk_na_karte`: usuń w Bambu Studio resztę ze stołu i sprawdź, czy ząb pasuje do otworu. Zrobione pod otwory 5 x 15 mm i tablicę grubości 5 mm, na wydruku jeszcze niesprawdzone.
 
 ## Montaż
 
@@ -38,8 +35,7 @@ Ramiona są na **puste** pudełko po laptopie. Tablica musi być przykręcona do
 
 ## Pliki
 
-- `1_macbook.3mf`: ramiona na MacBooka
-- `2_reszta.3mf`: pozostałe haki
+- `haki_skadis.3mf`: do druku, wszystkie haki i ramiona
 - [`../narzedzia/pudelka_skadis.py`](../narzedzia/pudelka_skadis.py): źródło, na górze są wymiary do zmiany
 
 ## Licencja

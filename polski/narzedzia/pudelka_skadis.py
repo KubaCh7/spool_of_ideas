@@ -1,7 +1,7 @@
 """Haki na pudelka (iPhone, Watch, AirPods, MacBook) na tablice IKEA SKADIS: otwory 5 x 15 mm, co 40 mm, rzedy co 20 mm z przesunieciem 20.
 
 Kazde pudelko stoi na dwoch hakach drukowanych na plask (warstwy ida wzdluz sily, bez podpor).
-Przekroj: y od tablicy do przodu (tablica to -5..0), z w gore. python pudelka_skadis.py -> ../pudelka-skadis/*.3mf"""
+Przekroj: y od tablicy do przodu (tablica to -5..0), z w gore. python pudelka_skadis.py -> ../pudelka-skadis/haki_skadis.3mf"""
 from pathlib import Path
 import numpy as np
 from bryly import Polygon, prism, zapisz
@@ -49,17 +49,21 @@ def wieszak():
     return prism(gladko(p, .5), 0, SZER) + prism(zab(), 0, HAK)
 
 
-def pliki():
-    c = []
-    for i in range(6):
-        c.append((f"iphone_hak_{i + 1}", hak(MIEJSCE["iphone"]), (62 * (i % 3), 46 * (i // 3))))
-    for j, n in enumerate(("watch", "airpods", "pudelko")):
-        for i in range(2):
-            c.append((f"{n}_hak_{i + 1}", hak(MIEJSCE[n]), ((0, 70, 150)[j], 92 + 46 * i)))
-    c.append(("haczyk_na_karte", wieszak(), (195, 10)))
-    return {"1_macbook": [("ramie_lewe", ramie_macbook(), (0, 0)), ("ramie_prawe", ramie_macbook(), (0, 85))], "2_reszta": c}
+STOL = {                               # srodek x, y, obrot: wszystko na jednym stole, odstepy 4 mm
+    "ramie_lewe": (54.3, 44.5, 0), "ramie_prawe": (75.3, 44.5, 180), "haczyk_na_karte": (132.8, 10.4, 180),
+    "pudelko_hak_1": (167.3, 17.8, 180), "pudelko_hak_2": (176.3, 41.8, 180), "airpods_hak_1": (189.3, 65.8, 180),
+    "airpods_hak_2": (111.3, 83.8, 180), "watch_hak_1": (204.8, 89.8, 180), "watch_hak_2": (39.8, 92.8, 0),
+    "iphone_hak_1": (26.4, 104.8, 180), "iphone_hak_2": (131.3, 107.8, 180), "iphone_hak_3": (74.3, 119.8, 0),
+    "iphone_hak_4": (173.3, 125.8, 0), "iphone_hak_5": (191.3, 128.8, 180), "iphone_hak_6": (53.4, 131.8, 180),
+}
+
+
+def czesc(n):
+    if n.startswith("ramie"):
+        return ramie_macbook()
+    return wieszak() if n == "haczyk_na_karte" else hak(MIEJSCE[n.split("_")[0]])
 
 
 if __name__ == "__main__":
-    for n, c in pliki().items():
-        zapisz(Path(__file__).resolve().parent.parent / "pudelka-skadis" / f"{n}.3mf", c)
+    zapisz(Path(__file__).resolve().parent.parent / "pudelka-skadis" / "haki_skadis.3mf",
+           [(n, czesc(n).rotate((0, 0, r)), (x, y)) for n, (x, y, r) in STOL.items()])

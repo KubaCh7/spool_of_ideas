@@ -40,7 +40,7 @@
 | <img src="menger-sponge/preview.jpg" width="320" alt="Menger Sponge"> | [Menger Sponge](menger-sponge/) | Fractal (44 g, 1 h 48 min) |
 | <img src="vase/preview.jpg" width="320" alt="Vase"> | [Vase](vase/) | Twisted, for dried flowers (65 g, 2 h 25 min) |
 | <img src="rocket/preview.jpg" width="320" alt="Rocket"> | [Rocket](rocket/) | Retro, 11 cm (25 g, 1 h 44 min) |
-| <img src="skadis-box-hooks/preview.jpg" width="320" alt="SKÅDIS Box Hooks"> | [SKÅDIS Box Hooks](skadis-box-hooks/) | For the IKEA 36x56 pegboard: MacBook, iPhone, watch and AirPods boxes, no glue (53 g, 1 h 58 min) |
+| <img src="skadis-box-hooks/preview.jpg" width="320" alt="SKÅDIS Box Hooks"> | [SKÅDIS Box Hooks](skadis-box-hooks/) | For the IKEA 36x56 pegboard: MacBook, iPhone, watch and AirPods boxes, no glue (53 g, 1 h 50 min) |
 
 ## Info
 

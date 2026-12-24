@@ -23,12 +23,9 @@ Measure your boxes before printing. Thinner ones fit too, because the hook slope
 
 ## Printing (Bambu Lab P2S)
 
-Open a file in Bambu Studio, click **Slice plate** and print. The settings are in the file: PLA, 0.4 nozzle, 0.20 mm layers, no supports.
+All 15 parts are in one file and fit on one plate. Open `skadis_box_hooks.3mf` in Bambu Studio, click **Slice plate** and print. The settings are in the file: PLA, 0.4 nozzle, 0.20 mm layers, no supports. Usage: approx. 53 g, approx. 1 h 50 min.
 
-- `1_macbook_brackets.3mf`: approx. 20 g, approx. 47 min
-- `2_other_hooks.3mf`: approx. 33 g, approx. 1 h 11 min
-
-Start with the first file and check that the teeth fit the holes. Designed for 5 x 15 mm holes and a 5 mm thick board, not yet tested on a real print.
+To test the fit first, print only `hook_for_card`: delete the other parts from the plate in Bambu Studio and check that the tooth fits the hole. Designed for 5 x 15 mm holes and a 5 mm thick board, not yet tested on a real print.
 
 ## Mounting
 
@@ -38,8 +35,7 @@ The brackets are meant for an **empty** laptop box. The board must be screwed to
 
 ## Files
 
-- `1_macbook_brackets.3mf`: MacBook brackets
-- `2_other_hooks.3mf`: all the other hooks
+- `skadis_box_hooks.3mf`: for printing, all the hooks and brackets
 - [`pudelka_skadis.py`](../../polski/narzedzia/pudelka_skadis.py): source, the sizes to change are at the top
 
 ## License

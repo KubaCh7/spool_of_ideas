@@ -1,6 +1,6 @@
 # Spool of Ideas
 
-[Wersja polska jest na dole](#szpula-pomysłów)
+[Wersja polska jest niżej](#szpula-pomysłów) | [Two languages / Dwa języki](#dwa-języki)
 
 | Preview | Project | What it is |
 |---|---|---|
@@ -42,7 +42,7 @@
 | <img src="english/menger-sponge/preview.jpg" width="320" alt="Menger Sponge"> | [Menger Sponge](english/menger-sponge/) | Fractal (44 g, 1 h 48 min) |
 | <img src="english/vase/preview.jpg" width="320" alt="Vase"> | [Vase](english/vase/) | Twisted, for dried flowers (65 g, 2 h 25 min) |
 | <img src="english/rocket/preview.jpg" width="320" alt="Rocket"> | [Rocket](english/rocket/) | Retro, 11 cm (25 g, 1 h 44 min) |
-| <img src="english/skadis-box-hooks/preview.jpg" width="320" alt="SKÅDIS Box Hooks"> | [SKÅDIS Box Hooks](english/skadis-box-hooks/) | For the IKEA 36x56 pegboard: MacBook, iPhone, watch and AirPods boxes, no glue (53 g, 1 h 58 min) |
+| <img src="english/skadis-box-hooks/preview.jpg" width="320" alt="SKÅDIS Box Hooks"> | [SKÅDIS Box Hooks](english/skadis-box-hooks/) | For the IKEA 36x56 pegboard: MacBook, iPhone, watch and AirPods boxes, no glue (53 g, 1 h 50 min) |
 
 ## Info
 
@@ -103,7 +103,7 @@
 | <img src="polski/menger/podglad.jpg" width="320" alt="Kostka Mengera"> | [Kostka Mengera](polski/menger/) | Fraktal (44 g, 1 h 48 min) |
 | <img src="polski/wazon/podglad.jpg" width="320" alt="Wazon"> | [Wazon](polski/wazon/) | Skręcony, na suche kwiaty (65 g, 2 h 25 min) |
 | <img src="polski/rakieta/podglad.jpg" width="320" alt="Rakieta"> | [Rakieta](polski/rakieta/) | Retro, 11 cm (25 g, 1 h 44 min) |
-| <img src="polski/pudelka-skadis/podglad.jpg" width="320" alt="Haki na pudełka SKÅDIS"> | [Haki na pudełka SKÅDIS](polski/pudelka-skadis/) | Na tablicę IKEA 36x56: pudełka po MacBooku, iPhone'ach, zegarku i AirPodsach, bez kleju (53 g, 1 h 58 min) |
+| <img src="polski/pudelka-skadis/podglad.jpg" width="320" alt="Haki na pudełka SKÅDIS"> | [Haki na pudełka SKÅDIS](polski/pudelka-skadis/) | Na tablicę IKEA 36x56: pudełka po MacBooku, iPhone'ach, zegarku i AirPodsach, bez kleju (53 g, 1 h 50 min) |
 
 ## Info
 
@@ -114,3 +114,18 @@ Projekty do druku 3D na Bambu Lab P2S. Każdy plik `.3mf` ma w środku gotowe us
 **Wrzucanie na MakerWorld:** [MAKERWORLD.md](polski/MAKERWORLD.md).
 
 Ustawienia w plikach zapisuje [`ustaw_druk.py`](polski/narzedzia/ustaw_druk.py) na podstawie oficjalnych profili Bambu Studio, a angielskie pliki robi [`english.py`](polski/narzedzia/english.py).
+
+<br><br>
+
+---
+---
+
+<br><br>
+
+# Dwa języki
+
+Rzeczy z napisem, które mają wersję angielską i polską. W folderze są oba pliki, zdjęcia na MakerWorld i lista, co gdzie wrzucić.
+
+| Wersja angielska | Wersja polska | Projekt |
+|---|---|---|
+| <img src="dwa-jezyki/kot/model-images/3_bottom_EN.jpg" width="300" alt="CALL ME PURRMAGEDDON"><br>[`loaf_cat_EN.3mf`](dwa-jezyki/kot/loaf_cat_EN.3mf) | <img src="dwa-jezyki/kot/model-images/4_bottom_PL.jpg" width="300" alt="MÓW NA MNIE PURRMAGEDDON"><br>[`loaf_cat_PL.3mf`](dwa-jezyki/kot/loaf_cat_PL.3mf) | [Kot PURRMAGEDDON: co gdzie wrzucić na MakerWorld](dwa-jezyki/kot/) |

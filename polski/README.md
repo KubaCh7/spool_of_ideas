@@ -40,7 +40,7 @@
 | <img src="menger/podglad.jpg" width="320" alt="Kostka Mengera"> | [Kostka Mengera](menger/) | Fraktal (44 g, 1 h 48 min) |
 | <img src="wazon/podglad.jpg" width="320" alt="Wazon"> | [Wazon](wazon/) | Skręcony, na suche kwiaty (65 g, 2 h 25 min) |
 | <img src="rakieta/podglad.jpg" width="320" alt="Rakieta"> | [Rakieta](rakieta/) | Retro, 11 cm (25 g, 1 h 44 min) |
-| <img src="pudelka-skadis/podglad.jpg" width="320" alt="Haki na pudełka SKÅDIS"> | [Haki na pudełka SKÅDIS](pudelka-skadis/) | Na tablicę IKEA 36x56: pudełka po MacBooku, iPhone'ach, zegarku i AirPodsach, bez kleju (53 g, 1 h 58 min) |
+| <img src="pudelka-skadis/podglad.jpg" width="320" alt="Haki na pudełka SKÅDIS"> | [Haki na pudełka SKÅDIS](pudelka-skadis/) | Na tablicę IKEA 36x56: pudełka po MacBooku, iPhone'ach, zegarku i AirPodsach, bez kleju (53 g, 1 h 50 min) |
 
 ## Info
 

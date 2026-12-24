@@ -4,7 +4,7 @@
 
 Copy and paste. The steps are in [MAKERWORLD.md](../MAKERWORLD.md).
 
-**File to upload:** `1_macbook_brackets.3mf`, `2_other_hooks.3mf`
+**File to upload:** `skadis_box_hooks.3mf`
 
 **Model images (renders):** `render_4x3.jpg`, `render_3x4.jpg`
 
@@ -32,12 +32,12 @@ PRINT INFO
 - Layer height: 0.20 mm
 - Supports: none
 - Filament: about 53 g
-- Time: about 1 h 58 min for both plates on a Bambu Lab P2S
+- Time: about 1 h 50 min on a Bambu Lab P2S
 
 TIPS
 - Maximum box thickness: phones 36 mm, watch 45 mm, AirPods 56 mm, small box 60 mm, laptop 90 mm.
 - Laptop brackets are for an EMPTY box only.
-- Print the brackets first and check that they fit your board.
+- Everything fits on one plate. Print the small card hook first and check that it fits your board.
 
 For personal use only. Please do not sell the files or the prints.
 ```

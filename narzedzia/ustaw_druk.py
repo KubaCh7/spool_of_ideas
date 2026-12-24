@@ -35,6 +35,8 @@ PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojed
     "brelok-kwiat/breloki.3mf": ("0.12mm High Quality @BBL P2S", {}, {}),
     "podkladki-kwiaty/podkladki.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
     "auto-terenowe/auto.3mf": ("0.16mm Standard @BBL P2S", {}, {"kolo_z_oska_1": BRIM, "kolo_z_oska_2": BRIM}),
+    "pudelka-skadis/1_macbook.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
+    "pudelka-skadis/2_reszta.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
     "lampion-kwiaty/lampion.3mf": ("0.20mm Standard @BBL P2S", TYL, {}),
 }
 PROJEKTY["kot/kot_3x.3mf"] = ("0.20mm Standard @BBL P2S", {**TYL, "wall_loops": "2", "sparse_infill_density": "8%"}, {})   # dodatkowy, lekki

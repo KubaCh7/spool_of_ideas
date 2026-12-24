@@ -116,7 +116,13 @@ def kot(napis_na_spodzie=(("MÓW NA MNIE", 34.0, 3.8, 1.4), ("PURRMAGEDDON", 42.
     m.sciana(1.2)
     k = m.bryla(.008)
     k = k.translate((0, 0, -k.bounding_box()[2]))
-    return [("kot", podpisz(k, napis_na_spodzie).rotate((0, 0, -90)), (0, 0))]    # mina do przodu stolu: szew z ustawienia "back" idzie po plecach
+    return [("KOT_WERSJA_POLSKA", podpisz(k, napis_na_spodzie).rotate((0, 0, -90)), (0, 0))]    # mina do przodu stolu: szew z ustawienia "back" idzie po plecach
+
+
+def kot_en():
+    """Ten sam kot, napis na spodzie po angielsku."""
+    k = kot((("CALL ME", 34.0, 3.8, 1.4), ("PURRMAGEDDON", 42.0, 6.8, -7.2), ("meowwwwwww", 28.0, 3.4, -12.4)))
+    return [("LOAF_CAT_ENGLISH_VERSION", k[0][1], (0, 0))]
 
 
 def kot_3x():
@@ -191,4 +197,4 @@ def rakieta():
     return [("rakieta", m, (0, 0))]
 
 
-PROJEKTY = {f.__name__: f for f in (kaczka, kot, kot_3x, gyroid, menger, wazon, rakieta)}
+PROJEKTY = {f.__name__: f for f in (kaczka, kot, kot_en, kot_3x, gyroid, menger, wazon, rakieta)}

@@ -1,7 +1,7 @@
 """Haki na pudelka (iPhone, Watch, AirPods, MacBook) na tablice IKEA SKADIS: otwory 5 x 15 mm, co 40 mm, rzedy co 20 mm z przesunieciem 20.
 
 Kazde pudelko stoi na dwoch hakach drukowanych na plask (warstwy ida wzdluz sily, bez podpor).
-Przekroj: y od tablicy do przodu (tablica to -5..0), z w gore. python pudelka_skadis.py -> ../pudelka-skadis/*.3mf"""
+Przekroj: y od tablicy do przodu (tablica to -5..0), z w gore. python pudelka_skadis.py -> ../projekty/pudelka-skadis/*.3mf"""
 from pathlib import Path
 import numpy as np
 from bryly import Polygon, prism, zapisz
@@ -57,9 +57,9 @@ def pliki():
         for i in range(2):
             c.append((f"{n}_hak_{i + 1}", hak(MIEJSCE[n]), ((0, 70, 150)[j], 92 + 46 * i)))
     c.append(("haczyk_na_karte", wieszak(), (195, 10)))
-    return {"1_macbook": [("ramie_lewe", ramie_macbook(), (0, 0)), ("ramie_prawe", ramie_macbook(), (0, 85))], "2_reszta": c}
+    return {"1_macbook_brackets_ramiona": [("ramie_lewe", ramie_macbook(), (0, 0)), ("ramie_prawe", ramie_macbook(), (0, 85))], "2_other_hooks_reszta": c}
 
 
 if __name__ == "__main__":
     for n, c in pliki().items():
-        zapisz(Path(__file__).resolve().parent.parent / "pudelka-skadis" / f"{n}.3mf", c)
+        zapisz(Path(__file__).resolve().parent.parent / "projekty" / "pudelka-skadis" / f"{n}.3mf", c)

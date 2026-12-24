@@ -14,7 +14,9 @@ from xml.sax.saxutils import quoteattr
 
 import trimesh
 
-REPO = Path(__file__).resolve().parent.parent
+from nazwy import PLIK
+
+REPO = Path(__file__).resolve().parent.parent / "projekty"
 DRUKARKA = "Bambu Lab P2S 0.4 nozzle"
 FILAMENT = "Generic PLA @BBL P2S"
 WERSJA = "02.03.01.51"                 # celowo starsza: nowsze Studio nie marudzi, ze plik jest z przyszlosci
@@ -23,23 +25,23 @@ WSPOLNE = {"wall_loops": "3", "sparse_infill_density": "15%", "enable_support": 
 TYL = {"seam_position": "back"}         # szew (kropki w podgladzie) z tylu, a nie na wierzchu i z przodu
 BRIM = {"brim_type": "outer_only", "brim_width": "4"}
 PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojedynczych czesci)
-    "balbo-keychain/balbo.3mf": ("0.08mm High Quality @BBL P2S", {}, {"kolek_1": BRIM, "kolek_2": BRIM}),
-    "balbo-keychain/balbo_x4.3mf": ("0.08mm High Quality @BBL P2S", {}, dict.fromkeys(
+    "balbo-keychain/balbo_keychain_balbo_brelok.3mf": ("0.08mm High Quality @BBL P2S", {}, {"kolek_1": BRIM, "kolek_2": BRIM}),
+    "balbo-keychain/balbo_keychain_x4_balbo_brelok_x4.3mf": ("0.08mm High Quality @BBL P2S", {}, dict.fromkeys(
         [f"kolek_{k}_nr{i}" for i in range(1, 5) for k in (1, 2)], BRIM)),
-    "czolg-maciek/czolg_maciek.3mf": ("0.12mm High Quality @BBL P2S", {}, {"lufa": BRIM, "zatrzask": BRIM}),
-    "czolg-maciek/podkladki.3mf": ("0.12mm High Quality @BBL P2S", {"layer_height": "0.1", "initial_layer_print_height": "0.2"}, {}),   # grubosci co 0,1
-    "podstawka-zegarek/podstawka.3mf": ("0.20mm Standard @BBL P2S", {}, {"podstawka": {"bottom_shell_layers": "60"}}),   # pelna w srodku: ma wazyc
-    "stojak-watch/stojak.3mf": ("0.20mm Standard @BBL P2S", {}, {"stojak": {"bottom_shell_layers": "40", "wall_loops": "4"}}),   # podstawa pelna
-    "obrazek-kwiaty/obrazek.3mf": ("0.20mm Standard @BBL P2S", {}, {"stojak": {"bottom_shell_layers": "70"}}),   # stojak pelny: ma wazyc
-    "miseczka-kwiat/miseczka.3mf": ("0.16mm Standard @BBL P2S", TYL, {}),
-    "brelok-kwiat/breloki.3mf": ("0.12mm High Quality @BBL P2S", {}, {}),
-    "podkladki-kwiaty/podkladki.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
-    "auto-terenowe/auto.3mf": ("0.16mm Standard @BBL P2S", {}, {"kolo_z_oska_1": BRIM, "kolo_z_oska_2": BRIM}),
-    "pudelka-skadis/1_macbook.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
-    "pudelka-skadis/2_reszta.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
-    "lampion-kwiaty/lampion.3mf": ("0.20mm Standard @BBL P2S", TYL, {}),
+    "czolg-maciek/tank_maciek_czolg_maciek.3mf": ("0.12mm High Quality @BBL P2S", {}, {"lufa": BRIM, "zatrzask": BRIM}),
+    "czolg-maciek/shims_podkladki.3mf": ("0.12mm High Quality @BBL P2S", {"layer_height": "0.1", "initial_layer_print_height": "0.2"}, {}),   # grubosci co 0,1
+    "podstawka-zegarek/stand_base_podstawka.3mf": ("0.20mm Standard @BBL P2S", {}, {"podstawka": {"bottom_shell_layers": "60"}}),   # pelna w srodku: ma wazyc
+    "stojak-watch/watch_stand_stojak.3mf": ("0.20mm Standard @BBL P2S", {}, {"stojak": {"bottom_shell_layers": "40", "wall_loops": "4"}}),   # podstawa pelna
+    "obrazek-kwiaty/flower_picture_obrazek.3mf": ("0.20mm Standard @BBL P2S", {}, {"stojak": {"bottom_shell_layers": "70"}}),   # stojak pelny: ma wazyc
+    "miseczka-kwiat/flower_bowl_miseczka.3mf": ("0.16mm Standard @BBL P2S", TYL, {}),
+    "brelok-kwiat/flower_keychains_breloki.3mf": ("0.12mm High Quality @BBL P2S", {}, {}),
+    "podkladki-kwiaty/coasters_podkladki.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
+    "auto-terenowe/car_auto.3mf": ("0.16mm Standard @BBL P2S", {}, {"kolo_z_oska_1": BRIM, "kolo_z_oska_2": BRIM}),
+    "pudelka-skadis/1_macbook_brackets_ramiona.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
+    "pudelka-skadis/2_other_hooks_reszta.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
+    "lampion-kwiaty/lantern_lampion.3mf": ("0.20mm Standard @BBL P2S", TYL, {}),
 }
-PROJEKTY["kot/kot_3x.3mf"] = ("0.20mm Standard @BBL P2S", {**TYL, "wall_loops": "2", "sparse_infill_density": "8%"}, {})   # dodatkowy, lekki
+PROJEKTY["kot/loaf_cat_3x_kot_chlebek_3x.3mf"] = ("0.20mm Standard @BBL P2S", {**TYL, "wall_loops": "2", "sparse_infill_density": "8%"}, {})   # dodatkowy, lekki
 # rzeczy z narzedzia/kolekcja: nazwa -> (warstwa, zmiany)
 _W = {8: "0.08mm High Quality @BBL P2S", 12: "0.12mm High Quality @BBL P2S", 16: "0.16mm Standard @BBL P2S", 20: "0.20mm Standard @BBL P2S"}
 for _n, (_w, _z) in {
@@ -51,7 +53,8 @@ for _n, (_w, _z) in {
     "kable": (20, {"bottom_shell_layers": "90"}), 
     "kaczka": (16, TYL), "kot": (8, TYL), "maine_coon": (16, {**BRIM, **TYL}), "gyroid": (20, TYL), "menger": (20, {}), "wazon": (20, TYL), "rakieta": (16, {**BRIM, **TYL}),
 }.items():
-    PROJEKTY[f"{_n.replace('_', '-')}/{_n}.3mf"] = (_W[_w], _z, {})
+    PROJEKTY[f"{_n.replace('_', '-')}/{PLIK[_n]}.3mf"] = (_W[_w], _z, {})
+PROJEKTY[f"kot/{PLIK['kot_en']}.3mf"] = PROJEKTY[f"kot/{PLIK['kot']}.3mf"]
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",
         "compatible_printers", "compatible_prints", "compatible_printers_condition", "compatible_prints_condition"}
 

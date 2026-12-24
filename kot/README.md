@@ -1,4 +1,4 @@
-# Kot chlebek
+# Loaf Cat / Kot chlebek
 
 ![Kot chlebek](podglad.jpg)
 

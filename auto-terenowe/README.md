@@ -1,4 +1,4 @@
-# Terenówka
+# Off-Road Car / Terenówka
 
 ![Terenówka z bagażnikiem dachowym](podglad.jpg)
 

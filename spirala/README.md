@@ -1,4 +1,4 @@
-# Spirala
+# Spiral / Spirala
 
 ![Spirala](podglad.jpg)
 

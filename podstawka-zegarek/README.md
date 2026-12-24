@@ -1,4 +1,4 @@
-# Podstawka pod stojak na Apple Watch
+# Apple Watch Stand Base / Podstawka pod stojak na Apple Watch
 
 ![Podstawka i poprzeczka na stole drukarki](podglad.jpg)
 

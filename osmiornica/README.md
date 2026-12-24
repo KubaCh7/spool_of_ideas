@@ -1,4 +1,4 @@
-# Ośmiornica
+# Octopus / Ośmiornica
 
 ![Ośmiornica](podglad.jpg)
 

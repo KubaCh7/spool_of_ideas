@@ -1,4 +1,4 @@
-# Rekin
+# Shark / Rekin
 
 ![Rekin](podglad.jpg)
 

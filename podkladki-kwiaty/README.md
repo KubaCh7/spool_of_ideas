@@ -1,4 +1,4 @@
-# Podkładki pod kubek z kwiatami
+# Flower Coasters / Podkładki pod kubek z kwiatami
 
 ![Cztery podkładki z kwiatami](podglad.jpg)
 

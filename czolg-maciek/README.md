@@ -1,4 +1,4 @@
-# Czołg MACIEK: brelok
+# MACIEK Tank Keychain / Brelok czołg MACIEK
 
 ![Czołg z boku, z przodu, z tyłu i od spodu](podglad.jpg)
 

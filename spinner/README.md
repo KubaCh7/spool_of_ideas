@@ -1,4 +1,4 @@
-# Spinner
+# Fidget Spinner / Spinner
 
 ![Spinner](podglad.jpg)
 

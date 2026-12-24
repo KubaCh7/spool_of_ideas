@@ -1,4 +1,4 @@
-# Wąż
+# Snake / Wąż
 
 ![Wąż](podglad.jpg)
 

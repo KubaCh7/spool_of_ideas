@@ -1,4 +1,4 @@
-# Kółko i krzyżyk
+# Tic-Tac-Toe / Kółko i krzyżyk
 
 ![Kółko i krzyżyk](podglad.jpg)
 

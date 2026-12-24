@@ -1,4 +1,4 @@
-# Kostka Soma
+# Soma Cube / Kostka Soma
 
 ![Kostka Soma](podglad.jpg)
 

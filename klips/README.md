@@ -1,4 +1,4 @@
-# Klips do worków
+# Bag Clip / Klips do worków
 
 ![Klips do worków](podglad.jpg)
 

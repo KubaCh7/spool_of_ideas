@@ -1,4 +1,4 @@
-# Kubek na długopisy
+# Pen Cup / Kubek na długopisy
 
 ![Kubek na długopisy](podglad.jpg)
 

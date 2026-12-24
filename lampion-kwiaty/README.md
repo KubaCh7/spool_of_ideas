@@ -1,4 +1,4 @@
-# Lampion „łąka nocą"
+# Night Meadow Lantern / Lampion „łąka nocą"
 
 ![Lampion w ciemnym pokoju, z bliska i części na stole](podglad.jpg)
 

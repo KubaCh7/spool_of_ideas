@@ -1,4 +1,4 @@
-# Pudełko z gwintem
+# Screw-Top Box / Pudełko z gwintem
 
 ![Pudełko z gwintem](podglad.jpg)
 

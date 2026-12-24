@@ -1,4 +1,4 @@
-# Śruba z nakrętką
+# Bolt and Nut / Śruba z nakrętką
 
 ![Śruba z nakrętką](podglad.jpg)
 

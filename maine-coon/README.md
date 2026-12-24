@@ -1,4 +1,4 @@
-# Maine coon
+# Maine Coon Cat / Kot maine coon
 
 ![Maine coon](podglad.jpg)
 

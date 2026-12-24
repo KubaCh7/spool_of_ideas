@@ -1,4 +1,4 @@
-# Rakieta
+# Rocket / Rakieta
 
 ![Rakieta](podglad.jpg)
 

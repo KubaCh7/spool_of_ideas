@@ -1,4 +1,4 @@
-# Kaczka
+# Duck / Kaczka
 
 ![Kaczka](podglad.jpg)
 

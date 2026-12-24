@@ -1,4 +1,4 @@
-# Tangram
+# Tangram Puzzle / Tangram
 
 ![Tangram](podglad.jpg)
 

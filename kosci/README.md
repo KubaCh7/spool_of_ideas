@@ -1,4 +1,4 @@
-# Kości do gry
+# Dice / Kości do gry
 
 ![Kości do gry](podglad.jpg)
 

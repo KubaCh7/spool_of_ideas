@@ -1,4 +1,4 @@
-# Organizer kabli
+# Cable Organizer / Organizer kabli
 
 ![Organizer kabli](podglad.jpg)
 

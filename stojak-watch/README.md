@@ -1,4 +1,4 @@
-# Stojak na Apple Watch
+# Apple Watch Stand / Stojak na Apple Watch
 
 ![Stojak na Apple Watch z logo i napisem WATCH](podglad.jpg)
 

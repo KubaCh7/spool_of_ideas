@@ -1,4 +1,4 @@
-# Balbo: brelok z kotem
+# Balbo Cat Keychain / Brelok z kotem Balbo
 
 ![Brelok dwustronny, widok z ukosa i oba boki](podglad.jpg)
 

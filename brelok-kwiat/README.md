@@ -1,4 +1,4 @@
-# Breloki kwiaty
+# Flower Keychains / Breloki kwiaty
 
 ![Trzy breloki: stokrotka, kwiat wiśni, słonecznik](podglad.jpg)
 

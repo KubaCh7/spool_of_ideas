@@ -1,4 +1,4 @@
-# Obrazek z polnymi kwiatami
+# Wildflower Picture / Obrazek z polnymi kwiatami
 
 ![Okrągły obrazek z kwiatami na stojaku](podglad.jpg)
 

@@ -1,4 +1,4 @@
-# Bączki
+# Spinning Tops / Bączki
 
 ![Bączki](podglad.jpg)
 

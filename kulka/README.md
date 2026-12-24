@@ -1,4 +1,4 @@
-# Kulka w kuli
+# Ball in a Ball / Kulka w kuli
 
 ![Kulka w kuli](podglad.jpg)
 

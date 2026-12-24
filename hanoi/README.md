@@ -1,4 +1,4 @@
-# Wieże Hanoi
+# Tower of Hanoi / Wieże Hanoi
 
 ![Wieże Hanoi](podglad.jpg)
 

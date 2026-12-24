@@ -1,4 +1,4 @@
-# Gyroid
+# Gyroid Cube / Kostka gyroid
 
 ![Gyroid](podglad.jpg)
 

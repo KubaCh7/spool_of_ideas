@@ -1,4 +1,4 @@
-# Miseczka kwiat
+# Flower Bowl / Miseczka kwiat
 
 ![Miseczka w kształcie kwiatu](podglad.jpg)
 

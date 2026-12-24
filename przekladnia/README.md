@@ -1,4 +1,4 @@
-# Przekładnia planetarna
+# Planetary Gear / Przekładnia planetarna
 
 ![Przekładnia planetarna](podglad.jpg)
 

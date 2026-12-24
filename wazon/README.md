@@ -1,4 +1,4 @@
-# Wazon
+# Vase / Wazon
 
 ![Wazon](podglad.jpg)
 

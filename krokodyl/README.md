@@ -1,4 +1,4 @@
-# Krokodyl
+# Crocodile / Krokodyl
 
 ![Krokodyl](podglad.jpg)
 

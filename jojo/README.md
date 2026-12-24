@@ -1,4 +1,4 @@
-# Jojo
+# Yo-Yo / Jojo
 
 ![Jojo](podglad.jpg)
 

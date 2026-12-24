@@ -1,4 +1,4 @@
-# Pentomino
+# Pentomino Puzzle / Pentomino
 
 ![Pentomino](podglad.jpg)
 

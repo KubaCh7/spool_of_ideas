@@ -1,4 +1,4 @@
-# Kostka Mengera
+# Menger Sponge / Kostka Mengera
 
 ![Kostka Mengera](podglad.jpg)
 

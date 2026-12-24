@@ -1,57 +1,116 @@
-# spool_of_ideas
+# Spool of Ideas
 
-| Preview / Podgląd | Project / Projekt | What it is / Co to |
+[Wersja polska jest na dole](#szpula-pomysłów)
+
+| Preview | Project | What it is |
 |---|---|---|
-| <img src="projekty/balbo-keychain/podglad.jpg" width="320" alt="Brelok Balbo"> | [Balbo Cat Keychain / Brelok z kotem Balbo](projekty/balbo-keychain/) | Double-sided keychain with a maine coon face, BALBO on the sides, assembles without glue<br><br>Dwustronny brelok z twarzą maine coona, BALBO na bokach, składany bez kleju |
-| <img src="projekty/czolg-maciek/podglad.jpg" width="320" alt="Czołg MACIEK"> | [MACIEK Tank Keychain / Brelok czołg MACIEK](projekty/czolg-maciek/) | Keychain: a tank with a 360° turret and a moving barrel, MACIEK under the hull, assembles without glue<br><br>Brelok: czołg z wieżyczką 360° i ruchomą lufą, MACIEK pod podwoziem, składany bez kleju |
-| <img src="projekty/lampion-kwiaty/podglad.jpg" width="320" alt="Lampion łąka nocą"> | [Night Meadow Lantern / Lampion „łąka nocą"](projekty/lampion-kwiaty/) | Lantern for an LED tea light, casts flowers of light on the walls, no glue or paper<br><br>Lampion na świeczkę LED, rzuca kwiaty światła na ściany, bez kleju i papieru |
-| <img src="projekty/stojak-watch/podglad.jpg" width="320" alt="Stojak na Apple Watch"> | [Apple Watch Stand / Stojak na Apple Watch](projekty/stojak-watch/) | Stable charging stand with a logo and WATCH lettering, made for the Ultra 2<br><br>Stabilny stojak do ładowania z logo i napisem WATCH, pod Ultra 2 |
-| <img src="projekty/podstawka-zegarek/podglad.jpg" width="320" alt="Podstawka pod stojak na zegarek"> | [Apple Watch Stand Base / Podstawka pod stojak na Apple Watch](projekty/podstawka-zegarek/) | Add-on that keeps the stand from tipping over with an Ultra 2, no glue<br><br>Dokładka, żeby stojak nie przewracał się z Ultra 2, bez kleju |
-| <img src="projekty/obrazek-kwiaty/podglad.jpg" width="320" alt="Obrazek z polnymi kwiatami"> | [Wildflower Picture / Obrazek z polnymi kwiatami](projekty/obrazek-kwiaty/) | Cut-out picture on a stand, a shelf decoration<br><br>Wycinanka na stojaku, ozdoba na półkę |
-| <img src="projekty/miseczka-kwiat/podglad.jpg" width="320" alt="Miseczka kwiat"> | [Flower Bowl / Miseczka kwiat](projekty/miseczka-kwiat/) | For jewellery, keys or sweets<br><br>Na biżuterię, klucze albo cukierki |
-| <img src="projekty/brelok-kwiat/podglad.jpg" width="320" alt="Breloki kwiaty"> | [Flower Keychains / Breloki kwiaty](projekty/brelok-kwiat/) | Three flowers, you can add your own text<br><br>Trzy kwiaty, można dodać napis |
-| <img src="projekty/podkladki-kwiaty/podglad.jpg" width="320" alt="Podkładki pod kubek"> | [Flower Coasters / Podkładki pod kubek z kwiatami](projekty/podkladki-kwiaty/) | Four different flowers<br><br>Cztery różne kwiaty |
-| <img src="projekty/auto-terenowe/podglad.jpg" width="320" alt="Terenówka"> | [Off-Road Car / Terenówka](projekty/auto-terenowe/) | Car with spinning wheels, no glue<br><br>Auto z kręcącymi się kołami, bez kleju |
-| <img src="projekty/spinner/podglad.jpg" width="320" alt="Spinner"> | [Fidget Spinner / Spinner](projekty/spinner/) | Spins right off the plate, no bearing (12 g, 32 min)<br><br>Kręci się od razu po wydruku, bez łożyska (12 g, 32 min) |
-| <img src="projekty/przekladnia/podglad.jpg" width="320" alt="Przekładnia planetarna"> | [Planetary Gear / Przekładnia planetarna](projekty/przekladnia/) | Four gears turning inside a ring (23 g, 1 h 57 min)<br><br>Cztery zębatki kręcą się w pierścieniu (23 g, 1 h 57 min) |
-| <img src="projekty/sruba/podglad.jpg" width="320" alt="Śruba z nakrętką"> | [Bolt and Nut / Śruba z nakrętką](projekty/sruba/) | Big thread to play with (20 g, 1 h 09 min)<br><br>Wielki gwint do kręcenia (20 g, 1 h 09 min) |
-| <img src="projekty/spirala/podglad.jpg" width="320" alt="Spirala"> | [Spiral / Spirala](projekty/spirala/) | The ring slides down a twisted column (43 g, 1 h 50 min)<br><br>Pierścień zjeżdża po skręconej kolumnie (43 g, 1 h 50 min) |
-| <img src="projekty/waz/podglad.jpg" width="320" alt="Wąż"> | [Snake / Wąż](projekty/waz/) | Articulated, 22 cm long (20 g, 1 h 12 min)<br><br>Ruchomy, 22 cm długości (20 g, 1 h 12 min) |
-| <img src="projekty/rekin/podglad.jpg" width="320" alt="Rekin"> | [Shark / Rekin](projekty/rekin/) | Articulated, wags its tail (21 g, 58 min)<br><br>Ruchomy, macha ogonem (21 g, 58 min) |
-| <img src="projekty/krokodyl/podglad.jpg" width="320" alt="Krokodyl"> | [Crocodile / Krokodyl](projekty/krokodyl/) | Articulated, with teeth and spikes on its back (20 g, 1 h 05 min)<br><br>Ruchomy, z zębami i kolcami na grzbiecie (20 g, 1 h 05 min) |
-| <img src="projekty/osmiornica/podglad.jpg" width="320" alt="Ośmiornica"> | [Octopus / Ośmiornica](projekty/osmiornica/) | Eight moving tentacles (35 g, 2 h 14 min)<br><br>Osiem ruchomych macek (35 g, 2 h 14 min) |
-| <img src="projekty/kulka/podglad.jpg" width="320" alt="Kulka w kuli"> | [Ball in a Ball / Kulka w kuli](projekty/kulka/) | A ball trapped inside (17 g, 54 min)<br><br>Kulka uwięziona w środku (17 g, 54 min) |
-| <img src="projekty/baczki/podglad.jpg" width="320" alt="Bączki"> | [Spinning Tops / Bączki](projekty/baczki/) | Two different tops (15 g, 59 min)<br><br>Dwa różne bączki (15 g, 59 min) |
-| <img src="projekty/jojo/podglad.jpg" width="320" alt="Jojo"> | [Yo-Yo / Jojo](projekty/jojo/) | Two press-fit halves (21 g, 57 min)<br><br>Dwie połówki na wcisk (21 g, 57 min) |
-| <img src="projekty/kosci/podglad.jpg" width="320" alt="Kości do gry"> | [Dice / Kości do gry](projekty/kosci/) | d6, d8, d12 and d20 (14 g, 1 h 27 min)<br><br>k6, k8, k12 i k20 (14 g, 1 h 27 min) |
-| <img src="projekty/tangram/podglad.jpg" width="320" alt="Tangram"> | [Tangram Puzzle / Tangram](projekty/tangram/) | Seven pieces with a tray (43 g, 1 h 13 min)<br><br>Siedem klocków z tacką (43 g, 1 h 13 min) |
-| <img src="projekty/hanoi/podglad.jpg" width="320" alt="Wieże Hanoi"> | [Tower of Hanoi / Wieże Hanoi](projekty/hanoi/) | Six discs on three pegs (36 g, 1 h 26 min)<br><br>Sześć krążków na trzech słupkach (36 g, 1 h 26 min) |
-| <img src="projekty/kolko-krzyzyk/podglad.jpg" width="320" alt="Kółko i krzyżyk"> | [Tic-Tac-Toe / Kółko i krzyżyk](projekty/kolko-krzyzyk/) | A board and ten pieces (37 g, 1 h 14 min)<br><br>Plansza i dziesięć pionków (37 g, 1 h 14 min) |
-| <img src="projekty/soma/podglad.jpg" width="320" alt="Kostka Soma"> | [Soma Cube / Kostka Soma](projekty/soma/) | Seven pieces that build a cube (52 g, 1 h 36 min)<br><br>Siedem klocków, z których składa się sześcian (52 g, 1 h 36 min) |
-| <img src="projekty/pentomino/podglad.jpg" width="320" alt="Pentomino"> | [Pentomino Puzzle / Pentomino](projekty/pentomino/) | Twelve pieces with a tray (40 g, 1 h 16 min)<br><br>Dwanaście klocków z tacką (40 g, 1 h 16 min) |
-| <img src="projekty/klips/podglad.jpg" width="320" alt="Klips do worków"> | [Bag Clip / Klips do worków](projekty/klips/) | Closes bags up to 11 cm wide (10 g, 27 min)<br><br>Zamyka torebki do 11 cm (10 g, 27 min) |
-| <img src="projekty/pudelko/podglad.jpg" width="320" alt="Pudełko z gwintem"> | [Screw-Top Box / Pudełko z gwintem](projekty/pudelko/) | Screw-on lid, for small things (44 g, 1 h 43 min)<br><br>Zakręcane, na drobiazgi (44 g, 1 h 43 min) |
-| <img src="projekty/kubek/podglad.jpg" width="320" alt="Kubek na długopisy"> | [Pen Cup / Kubek na długopisy](projekty/kubek/) | Twisted octagon (74 g, 2 h 00 min)<br><br>Łamany ośmiokąt (74 g, 2 h 00 min) |
-| <img src="projekty/kable/podglad.jpg" width="320" alt="Organizer kabli"> | [Cable Organizer / Organizer kabli](projekty/kable/) | Holds five cables on your desk (48 g, 1 h 18 min)<br><br>Trzyma pięć kabli na biurku (48 g, 1 h 18 min) |
-| <img src="projekty/kaczka/podglad.jpg" width="320" alt="Kaczka"> | [Duck / Kaczka](projekty/kaczka/) | A classic, for your desk (20 g, 1 h 00 min)<br><br>Klasyczna, na biurko (20 g, 1 h 00 min) |
-| <img src="projekty/kot/podglad.jpg" width="320" alt="Kot chlebek"> | [Loaf Cat / Kot chlebek](projekty/kot/) | Asleep, with PURRMAGEDDON on the bottom in English or Polish (23 g, 2 h 47 min). Extra 3x bigger version (262 g, 6 h 51 min)<br><br>Śpiący, z napisem PURRMAGEDDON na spodzie po angielsku albo po polsku (23 g, 2 h 47 min). Dodatkowo wersja 3x większa (262 g, 6 h 51 min) |
-| <img src="projekty/maine-coon/podglad.jpg" width="320" alt="Maine coon"> | [Maine Coon Cat / Kot maine coon](projekty/maine-coon/) | Sitting, with fur and ear tufts (32 g, 2 h 42 min)<br><br>Siedzący, z futrem i pędzelkami na uszach (32 g, 2 h 42 min) |
-| <img src="projekty/gyroid/podglad.jpg" width="320" alt="Gyroid"> | [Gyroid Cube / Kostka gyroid](projekty/gyroid/) | Mathematical cube (50 g, 2 h 47 min)<br><br>Matematyczna kostka (50 g, 2 h 47 min) |
-| <img src="projekty/menger/podglad.jpg" width="320" alt="Kostka Mengera"> | [Menger Sponge / Kostka Mengera](projekty/menger/) | Fractal (44 g, 1 h 48 min)<br><br>Fraktal (44 g, 1 h 48 min) |
-| <img src="projekty/wazon/podglad.jpg" width="320" alt="Wazon"> | [Vase / Wazon](projekty/wazon/) | Twisted, for dried flowers (65 g, 2 h 25 min)<br><br>Skręcony, na suche kwiaty (65 g, 2 h 25 min) |
-| <img src="projekty/rakieta/podglad.jpg" width="320" alt="Rakieta"> | [Rocket / Rakieta](projekty/rakieta/) | Retro, 11 cm (25 g, 1 h 44 min)<br><br>Retro, 11 cm (25 g, 1 h 44 min) |
-| <img src="projekty/pudelka-skadis/podglad.jpg" width="320" alt="Haki na pudełka SKÅDIS"> | [SKÅDIS Box Hooks / Haki na pudełka SKÅDIS](projekty/pudelka-skadis/) | For the IKEA 36x56 pegboard: MacBook, iPhone, watch and AirPods boxes, no glue (53 g, 1 h 58 min)<br><br>Na tablicę IKEA 36x56: pudełka po MacBooku, iPhone'ach, zegarku i AirPodsach, bez kleju (53 g, 1 h 58 min) |
+| <img src="english/balbo-cat-keychain/preview.jpg" width="320" alt="Balbo Cat Keychain"> | [Balbo Cat Keychain](english/balbo-cat-keychain/) | Double-sided keychain with a maine coon face, BALBO on the sides, assembles without glue |
+| <img src="english/tank-keychain/preview.jpg" width="320" alt="MACIEK Tank Keychain"> | [MACIEK Tank Keychain](english/tank-keychain/) | Keychain: a tank with a 360° turret and a moving barrel, MACIEK under the hull, assembles without glue |
+| <img src="english/night-meadow-lantern/preview.jpg" width="320" alt="Night Meadow Lantern"> | [Night Meadow Lantern](english/night-meadow-lantern/) | Lantern for an LED tea light, casts flowers of light on the walls, no glue or paper |
+| <img src="english/watch-stand/preview.jpg" width="320" alt="Apple Watch Stand"> | [Apple Watch Stand](english/watch-stand/) | Stable charging stand with a logo and WATCH lettering, made for the Ultra 2 |
+| <img src="english/watch-stand-base/preview.jpg" width="320" alt="Apple Watch Stand Base"> | [Apple Watch Stand Base](english/watch-stand-base/) | Add-on that keeps the stand from tipping over with an Ultra 2, no glue |
+| <img src="english/wildflower-picture/preview.jpg" width="320" alt="Wildflower Picture"> | [Wildflower Picture](english/wildflower-picture/) | Cut-out picture on a stand, a shelf decoration |
+| <img src="english/flower-bowl/preview.jpg" width="320" alt="Flower Bowl"> | [Flower Bowl](english/flower-bowl/) | For jewellery, keys or sweets |
+| <img src="english/flower-keychains/preview.jpg" width="320" alt="Flower Keychains"> | [Flower Keychains](english/flower-keychains/) | Three flowers, you can add your own text |
+| <img src="english/flower-coasters/preview.jpg" width="320" alt="Flower Coasters"> | [Flower Coasters](english/flower-coasters/) | Four different flowers |
+| <img src="english/off-road-car/preview.jpg" width="320" alt="Off-Road Car"> | [Off-Road Car](english/off-road-car/) | Car with spinning wheels, no glue |
+| <img src="english/fidget-spinner/preview.jpg" width="320" alt="Fidget Spinner"> | [Fidget Spinner](english/fidget-spinner/) | Spins right off the plate, no bearing (12 g, 32 min) |
+| <img src="english/planetary-gear/preview.jpg" width="320" alt="Planetary Gear"> | [Planetary Gear](english/planetary-gear/) | Four gears turning inside a ring (23 g, 1 h 57 min) |
+| <img src="english/bolt-and-nut/preview.jpg" width="320" alt="Bolt and Nut"> | [Bolt and Nut](english/bolt-and-nut/) | Big thread to play with (20 g, 1 h 09 min) |
+| <img src="english/spiral/preview.jpg" width="320" alt="Spiral"> | [Spiral](english/spiral/) | The ring slides down a twisted column (43 g, 1 h 50 min) |
+| <img src="english/snake/preview.jpg" width="320" alt="Snake"> | [Snake](english/snake/) | Articulated, 22 cm long (20 g, 1 h 12 min) |
+| <img src="english/shark/preview.jpg" width="320" alt="Shark"> | [Shark](english/shark/) | Articulated, wags its tail (21 g, 58 min) |
+| <img src="english/crocodile/preview.jpg" width="320" alt="Crocodile"> | [Crocodile](english/crocodile/) | Articulated, with teeth and spikes on its back (20 g, 1 h 05 min) |
+| <img src="english/octopus/preview.jpg" width="320" alt="Octopus"> | [Octopus](english/octopus/) | Eight moving tentacles (35 g, 2 h 14 min) |
+| <img src="english/ball-in-a-ball/preview.jpg" width="320" alt="Ball in a Ball"> | [Ball in a Ball](english/ball-in-a-ball/) | A ball trapped inside (17 g, 54 min) |
+| <img src="english/spinning-tops/preview.jpg" width="320" alt="Spinning Tops"> | [Spinning Tops](english/spinning-tops/) | Two different tops (15 g, 59 min) |
+| <img src="english/yo-yo/preview.jpg" width="320" alt="Yo-Yo"> | [Yo-Yo](english/yo-yo/) | Two press-fit halves (21 g, 57 min) |
+| <img src="english/dice/preview.jpg" width="320" alt="Dice"> | [Dice](english/dice/) | d6, d8, d12 and d20 (14 g, 1 h 27 min) |
+| <img src="english/tangram-puzzle/preview.jpg" width="320" alt="Tangram Puzzle"> | [Tangram Puzzle](english/tangram-puzzle/) | Seven pieces with a tray (43 g, 1 h 13 min) |
+| <img src="english/tower-of-hanoi/preview.jpg" width="320" alt="Tower of Hanoi"> | [Tower of Hanoi](english/tower-of-hanoi/) | Six discs on three pegs (36 g, 1 h 26 min) |
+| <img src="english/tic-tac-toe/preview.jpg" width="320" alt="Tic-Tac-Toe"> | [Tic-Tac-Toe](english/tic-tac-toe/) | A board and ten pieces (37 g, 1 h 14 min) |
+| <img src="english/soma-cube/preview.jpg" width="320" alt="Soma Cube"> | [Soma Cube](english/soma-cube/) | Seven pieces that build a cube (52 g, 1 h 36 min) |
+| <img src="english/pentomino-puzzle/preview.jpg" width="320" alt="Pentomino Puzzle"> | [Pentomino Puzzle](english/pentomino-puzzle/) | Twelve pieces with a tray (40 g, 1 h 16 min) |
+| <img src="english/bag-clip/preview.jpg" width="320" alt="Bag Clip"> | [Bag Clip](english/bag-clip/) | Closes bags up to 11 cm wide (10 g, 27 min) |
+| <img src="english/screw-top-box/preview.jpg" width="320" alt="Screw-Top Box"> | [Screw-Top Box](english/screw-top-box/) | Screw-on lid, for small things (44 g, 1 h 43 min) |
+| <img src="english/pen-cup/preview.jpg" width="320" alt="Pen Cup"> | [Pen Cup](english/pen-cup/) | Twisted octagon (74 g, 2 h 00 min) |
+| <img src="english/cable-organizer/preview.jpg" width="320" alt="Cable Organizer"> | [Cable Organizer](english/cable-organizer/) | Holds five cables on your desk (48 g, 1 h 18 min) |
+| <img src="english/duck/preview.jpg" width="320" alt="Duck"> | [Duck](english/duck/) | A classic, for your desk (20 g, 1 h 00 min) |
+| <img src="english/loaf-cat/preview.jpg" width="320" alt="Loaf Cat"> | [Loaf Cat](english/loaf-cat/) | Asleep, with PURRMAGEDDON on the bottom (23 g, 2 h 47 min). Extra 3x bigger version (262 g, 6 h 51 min) |
+| <img src="english/maine-coon-cat/preview.jpg" width="320" alt="Maine Coon Cat"> | [Maine Coon Cat](english/maine-coon-cat/) | Sitting, with fur and ear tufts (32 g, 2 h 42 min) |
+| <img src="english/gyroid-cube/preview.jpg" width="320" alt="Gyroid Cube"> | [Gyroid Cube](english/gyroid-cube/) | Mathematical cube (50 g, 2 h 47 min) |
+| <img src="english/menger-sponge/preview.jpg" width="320" alt="Menger Sponge"> | [Menger Sponge](english/menger-sponge/) | Fractal (44 g, 1 h 48 min) |
+| <img src="english/vase/preview.jpg" width="320" alt="Vase"> | [Vase](english/vase/) | Twisted, for dried flowers (65 g, 2 h 25 min) |
+| <img src="english/rocket/preview.jpg" width="320" alt="Rocket"> | [Rocket](english/rocket/) | Retro, 11 cm (25 g, 1 h 44 min) |
+| <img src="english/skadis-box-hooks/preview.jpg" width="320" alt="SKÅDIS Box Hooks"> | [SKÅDIS Box Hooks](english/skadis-box-hooks/) | For the IKEA 36x56 pegboard: MacBook, iPhone, watch and AirPods boxes, no glue (53 g, 1 h 58 min) |
 
 ## Info
 
-**English:** 3D printing projects for the Bambu Lab P2S. Every `.3mf` file has the settings inside (P2S, 0.4 mm nozzle, black PLA, Textured PEI plate): open it in Bambu Studio, click **Slice plate** and print. The number in brackets is the filament and time.
+3D printing projects for the Bambu Lab P2S. Every `.3mf` file has the settings inside (P2S, 0.4 mm nozzle, black PLA, Textured PEI plate): open it in Bambu Studio, click **Slice plate** and print. The filament and time are in brackets.
 
-**Polski:** Projekty do druku 3D na Bambu Lab P2S. Każdy plik `.3mf` ma w środku gotowe ustawienia (P2S, dysza 0,4 mm, czarny PLA, płyta Textured PEI): otwórz w Bambu Studio, kliknij **Slice plate** i drukuj. W nawiasie jest zużycie i czas.
+**License:** for personal use only, not for sale. See [LICENSE.md](english/LICENSE.md).
 
-**File names / Nazwy plików:** `english_polski.3mf`. If a model has text in two versions, `EN` is the English version and `PL` the Polish one. / Jeśli model ma napis w dwóch wersjach, `EN` to wersja angielska, a `PL` polska.
+**Publishing on MakerWorld:** see [MAKERWORLD.md](english/MAKERWORLD.md).
 
-**License / Licencja:** for personal use only, not for sale. / Tylko do użytku własnego, nie na sprzedaż. [LICENSE.md](LICENSE.md)
+<br><br>
 
-**Publishing on MakerWorld / Wrzucanie na MakerWorld:** [MAKERWORLD.md](MAKERWORLD.md)
+---
+---
 
-The settings in the files are written by [`narzedzia/ustaw_druk.py`](narzedzia/ustaw_druk.py), based on the official Bambu Studio profiles. / Ustawienia w plikach zapisuje ten sam skrypt, na podstawie oficjalnych profili Bambu Studio.
+<br><br>
+
+# Szpula pomysłów
+
+[English version at the top](#spool-of-ideas)
+
+| Podgląd | Projekt | Co to |
+|---|---|---|
+| <img src="polski/brelok-balbo/podglad.jpg" width="320" alt="Brelok z kotem Balbo"> | [Brelok z kotem Balbo](polski/brelok-balbo/) | Dwustronny brelok z twarzą maine coona, BALBO na bokach, składany bez kleju |
+| <img src="polski/czolg-maciek/podglad.jpg" width="320" alt="Brelok czołg MACIEK"> | [Brelok czołg MACIEK](polski/czolg-maciek/) | Brelok: czołg z wieżyczką 360° i ruchomą lufą, MACIEK pod podwoziem, składany bez kleju |
+| <img src="polski/lampion-kwiaty/podglad.jpg" width="320" alt="Lampion 'łąka nocą'"> | [Lampion „łąka nocą"](polski/lampion-kwiaty/) | Lampion na świeczkę LED, rzuca kwiaty światła na ściany, bez kleju i papieru |
+| <img src="polski/stojak-watch/podglad.jpg" width="320" alt="Stojak na Apple Watch"> | [Stojak na Apple Watch](polski/stojak-watch/) | Stabilny stojak do ładowania z logo i napisem WATCH, pod Ultra 2 |
+| <img src="polski/podstawka-zegarek/podglad.jpg" width="320" alt="Podstawka pod stojak na Apple Watch"> | [Podstawka pod stojak na Apple Watch](polski/podstawka-zegarek/) | Dokładka, żeby stojak nie przewracał się z Ultra 2, bez kleju |
+| <img src="polski/obrazek-kwiaty/podglad.jpg" width="320" alt="Obrazek z polnymi kwiatami"> | [Obrazek z polnymi kwiatami](polski/obrazek-kwiaty/) | Wycinanka na stojaku, ozdoba na półkę |
+| <img src="polski/miseczka-kwiat/podglad.jpg" width="320" alt="Miseczka kwiat"> | [Miseczka kwiat](polski/miseczka-kwiat/) | Na biżuterię, klucze albo cukierki |
+| <img src="polski/brelok-kwiat/podglad.jpg" width="320" alt="Breloki kwiaty"> | [Breloki kwiaty](polski/brelok-kwiat/) | Trzy kwiaty, można dodać napis |
+| <img src="polski/podkladki-kwiaty/podglad.jpg" width="320" alt="Podkładki pod kubek z kwiatami"> | [Podkładki pod kubek z kwiatami](polski/podkladki-kwiaty/) | Cztery różne kwiaty |
+| <img src="polski/auto-terenowe/podglad.jpg" width="320" alt="Terenówka"> | [Terenówka](polski/auto-terenowe/) | Auto z kręcącymi się kołami, bez kleju |
+| <img src="polski/spinner/podglad.jpg" width="320" alt="Spinner"> | [Spinner](polski/spinner/) | Kręci się od razu po wydruku, bez łożyska (12 g, 32 min) |
+| <img src="polski/przekladnia/podglad.jpg" width="320" alt="Przekładnia planetarna"> | [Przekładnia planetarna](polski/przekladnia/) | Cztery zębatki kręcą się w pierścieniu (23 g, 1 h 57 min) |
+| <img src="polski/sruba/podglad.jpg" width="320" alt="Śruba z nakrętką"> | [Śruba z nakrętką](polski/sruba/) | Wielki gwint do kręcenia (20 g, 1 h 09 min) |
+| <img src="polski/spirala/podglad.jpg" width="320" alt="Spirala"> | [Spirala](polski/spirala/) | Pierścień zjeżdża po skręconej kolumnie (43 g, 1 h 50 min) |
+| <img src="polski/waz/podglad.jpg" width="320" alt="Wąż"> | [Wąż](polski/waz/) | Ruchomy, 22 cm długości (20 g, 1 h 12 min) |
+| <img src="polski/rekin/podglad.jpg" width="320" alt="Rekin"> | [Rekin](polski/rekin/) | Ruchomy, macha ogonem (21 g, 58 min) |
+| <img src="polski/krokodyl/podglad.jpg" width="320" alt="Krokodyl"> | [Krokodyl](polski/krokodyl/) | Ruchomy, z zębami i kolcami na grzbiecie (20 g, 1 h 05 min) |
+| <img src="polski/osmiornica/podglad.jpg" width="320" alt="Ośmiornica"> | [Ośmiornica](polski/osmiornica/) | Osiem ruchomych macek (35 g, 2 h 14 min) |
+| <img src="polski/kulka/podglad.jpg" width="320" alt="Kulka w kuli"> | [Kulka w kuli](polski/kulka/) | Kulka uwięziona w środku (17 g, 54 min) |
+| <img src="polski/baczki/podglad.jpg" width="320" alt="Bączki"> | [Bączki](polski/baczki/) | Dwa różne bączki (15 g, 59 min) |
+| <img src="polski/jojo/podglad.jpg" width="320" alt="Jojo"> | [Jojo](polski/jojo/) | Dwie połówki na wcisk (21 g, 57 min) |
+| <img src="polski/kosci/podglad.jpg" width="320" alt="Kości do gry"> | [Kości do gry](polski/kosci/) | k6, k8, k12 i k20 (14 g, 1 h 27 min) |
+| <img src="polski/tangram/podglad.jpg" width="320" alt="Tangram"> | [Tangram](polski/tangram/) | Siedem klocków z tacką (43 g, 1 h 13 min) |
+| <img src="polski/hanoi/podglad.jpg" width="320" alt="Wieże Hanoi"> | [Wieże Hanoi](polski/hanoi/) | Sześć krążków na trzech słupkach (36 g, 1 h 26 min) |
+| <img src="polski/kolko-krzyzyk/podglad.jpg" width="320" alt="Kółko i krzyżyk"> | [Kółko i krzyżyk](polski/kolko-krzyzyk/) | Plansza i dziesięć pionków (37 g, 1 h 14 min) |
+| <img src="polski/soma/podglad.jpg" width="320" alt="Kostka Soma"> | [Kostka Soma](polski/soma/) | Siedem klocków, z których składa się sześcian (52 g, 1 h 36 min) |
+| <img src="polski/pentomino/podglad.jpg" width="320" alt="Pentomino"> | [Pentomino](polski/pentomino/) | Dwanaście klocków z tacką (40 g, 1 h 16 min) |
+| <img src="polski/klips/podglad.jpg" width="320" alt="Klips do worków"> | [Klips do worków](polski/klips/) | Zamyka torebki do 11 cm (10 g, 27 min) |
+| <img src="polski/pudelko/podglad.jpg" width="320" alt="Pudełko z gwintem"> | [Pudełko z gwintem](polski/pudelko/) | Zakręcane, na drobiazgi (44 g, 1 h 43 min) |
+| <img src="polski/kubek/podglad.jpg" width="320" alt="Kubek na długopisy"> | [Kubek na długopisy](polski/kubek/) | Łamany ośmiokąt (74 g, 2 h 00 min) |
+| <img src="polski/kable/podglad.jpg" width="320" alt="Organizer kabli"> | [Organizer kabli](polski/kable/) | Trzyma pięć kabli na biurku (48 g, 1 h 18 min) |
+| <img src="polski/kaczka/podglad.jpg" width="320" alt="Kaczka"> | [Kaczka](polski/kaczka/) | Klasyczna, na biurko (20 g, 1 h 00 min) |
+| <img src="polski/kot/podglad.jpg" width="320" alt="Kot chlebek"> | [Kot chlebek](polski/kot/) | Śpiący, z napisem PURRMAGEDDON na spodzie (23 g, 2 h 47 min). Dodatkowo wersja 3x większa (262 g, 6 h 51 min) |
+| <img src="polski/maine-coon/podglad.jpg" width="320" alt="Kot maine coon"> | [Kot maine coon](polski/maine-coon/) | Siedzący, z futrem i pędzelkami na uszach (32 g, 2 h 42 min) |
+| <img src="polski/gyroid/podglad.jpg" width="320" alt="Kostka gyroid"> | [Kostka gyroid](polski/gyroid/) | Matematyczna kostka (50 g, 2 h 47 min) |
+| <img src="polski/menger/podglad.jpg" width="320" alt="Kostka Mengera"> | [Kostka Mengera](polski/menger/) | Fraktal (44 g, 1 h 48 min) |
+| <img src="polski/wazon/podglad.jpg" width="320" alt="Wazon"> | [Wazon](polski/wazon/) | Skręcony, na suche kwiaty (65 g, 2 h 25 min) |
+| <img src="polski/rakieta/podglad.jpg" width="320" alt="Rakieta"> | [Rakieta](polski/rakieta/) | Retro, 11 cm (25 g, 1 h 44 min) |
+| <img src="polski/pudelka-skadis/podglad.jpg" width="320" alt="Haki na pudełka SKÅDIS"> | [Haki na pudełka SKÅDIS](polski/pudelka-skadis/) | Na tablicę IKEA 36x56: pudełka po MacBooku, iPhone'ach, zegarku i AirPodsach, bez kleju (53 g, 1 h 58 min) |
+
+## Info
+
+Projekty do druku 3D na Bambu Lab P2S. Każdy plik `.3mf` ma w środku gotowe ustawienia (P2S, dysza 0,4 mm, czarny PLA, płyta Textured PEI): otwórz w Bambu Studio, kliknij **Slice plate** i drukuj. W nawiasie jest zużycie i czas.
+
+**Licencja:** tylko do użytku własnego, nie na sprzedaż. Szczegóły: [LICENCJA.md](polski/LICENCJA.md).
+
+**Wrzucanie na MakerWorld:** [MAKERWORLD.md](polski/MAKERWORLD.md).
+
+Ustawienia w plikach zapisuje [`ustaw_druk.py`](polski/narzedzia/ustaw_druk.py) na podstawie oficjalnych profili Bambu Studio, a angielskie pliki robi [`english.py`](polski/narzedzia/english.py).

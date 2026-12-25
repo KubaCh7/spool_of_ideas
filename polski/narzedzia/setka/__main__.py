@@ -1,0 +1,60 @@
+"""python -m setka [numer ...] [katalog z profilami BBL]
+Zapisuje ../pomysly/<nr>-<nazwa>/<nazwa>.3mf i ../../english/ideas/<nr>-<nazwa>/<nazwa>.3mf.
+Z katalogiem profili (patrz ustaw_druk.py) dopisuje od razu ustawienia druku."""
+import inspect
+import os
+import sys
+from pathlib import Path
+from . import REJESTR
+from .wspolne import rozloz, to_trimesh
+from bryly import zapisz
+
+PL = Path(__file__).resolve().parent.parent.parent / "pomysly"
+EN = PL.parent.parent / "english" / "ideas"
+
+
+def szczelna(m):
+    """Zlewa wierzcholki tak, zeby siatka w pliku byla szczelna."""
+    for t in (0, .008, .015, .025, .04):
+        q = m.simplify(t) if t else m
+        if to_trimesh(q).is_watertight:
+            return q
+    raise AssertionError("nieszczelna")
+
+
+def zbuduj(nr):
+    p = REJESTR[nr]
+    czesci = {}
+    for j, kat in ((0, PL), (1, EN)):
+        n = p["en" if j else "pl"]
+        plik = kat / f"{nr:03d}-{n}" / f"{n.replace('-', '_')}.3mf"
+        plik.parent.mkdir(parents=True, exist_ok=True)
+        dwa = "en" in inspect.signature(p["fun"]).parameters                 # model z napisem w dwoch jezykach
+        w = p["fun"](en=bool(j)) if dwa else czesci.get(0) or p["fun"]()
+        czesci[0 if not dwa else j] = w
+        c = w[0] if isinstance(w, tuple) else w
+        zapisz(plik, [(q[0].split("|")[j], szczelna(q[1]), *q[2:]) for q in rozloz(c)])
+    return czesci
+
+
+def ustawienia(nr):
+    """Wpisy do ustaw_druk.PROJEKTY dla obu jezykow."""
+    import ustaw_druk as u
+    p, w = REJESTR[nr], {}
+    for j, kat in ((0, PL), (1, EN)):
+        n = p["en" if j else "pl"]
+        plik = os.path.relpath(kat / f"{nr:03d}-{n}" / f"{n.replace('-', '_')}.3mf", u.REPO)
+        w[plik] = (u._W[p["warstwa"]], p["zmiany"], {k.split("|")[j]: v for k, v in p["osobne"].items()})
+    return w
+
+
+if __name__ == "__main__":
+    numery = [int(a) for a in sys.argv[1:] if a.isdigit()] or sorted(REJESTR)
+    profile = [a for a in sys.argv[1:] if not a.isdigit()]
+    for n in numery:
+        print(n, REJESTR[n]["pl"])
+        zbuduj(n)
+    if profile:
+        import ustaw_druk as u
+        u.PROJEKTY = {k: v for n in numery for k, v in ustawienia(n).items()}
+        u.main(Path(profile[0]))

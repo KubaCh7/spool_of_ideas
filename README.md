@@ -1,6 +1,6 @@
 # Spool of Ideas
 
-[Wersja polska jest niżej](#szpula-pomysłów) | [100 print ideas](english/IDEAS.md) | [Two languages / Dwa języki](#dwa-języki)
+[Wersja polska jest niżej](#szpula-pomysłów) | [100 more models](english/IDEAS.md) | [Two languages / Dwa języki](#dwa-języki)
 
 | Preview | Project | What it is |
 |---|---|---|
@@ -45,13 +45,34 @@
 | <img src="english/skadis-box-hooks/preview.jpg" width="320" alt="SKÅDIS Box Hooks"> | [SKÅDIS Box Hooks](english/skadis-box-hooks/) | For the IKEA 36x56 pegboard: MacBook, iPhone, watch and AirPods boxes, no glue (53 g, 1 h 50 min) |
 | <img src="english/windowsill-organizer/preview.jpg" width="320" alt="Windowsill Organizer"> | [Windowsill Organizer](english/windowsill-organizer/) | Nine compartments for scissors, tape measure, headlamp, wipes and small things (51 g, 3 h 15 min) |
 
+<!-- setka -->
+## 100 more models
+
+All 100 ideas are designed. Every one has a file, pictures and a description: **[see all 100](english/IDEAS.md)**. Not test printed yet.
+
+<table>
+<tr>
+<td align="center" width="20%"><a href="english/IDEAS.md#for-the-printer"><img src="english/ideas/002-spool-clip/preview.jpg" width="170" alt="For the printer"><br>For the printer</a></td>
+<td align="center" width="20%"><a href="english/IDEAS.md#for-the-desk"><img src="english/ideas/019-controller-stand/preview.jpg" width="170" alt="For the desk"><br>For the desk</a></td>
+<td align="center" width="20%"><a href="english/IDEAS.md#for-the-skådis-pegboard"><img src="english/ideas/027-pegboard-model-car-shelf/preview.jpg" width="170" alt="For the SKÅDIS pegboard"><br>For the SKÅDIS pegboard</a></td>
+<td align="center" width="20%"><a href="english/IDEAS.md#for-phones-watches-and-earbuds"><img src="english/ideas/032-3-in-1-station/preview.jpg" width="170" alt="For phones, watches and earbuds"><br>For phones, watches and earbuds</a></td>
+<td align="center" width="20%"><a href="english/IDEAS.md#cats"><img src="english/ideas/044-articulated-cat/preview.jpg" width="170" alt="Cats"><br>Cats</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="english/IDEAS.md#tanks-cars-and-machines"><img src="english/ideas/054-70s-sports-car/preview.jpg" width="170" alt="Tanks, cars and machines"><br>Tanks, cars and machines</a></td>
+<td align="center" width="20%"><a href="english/IDEAS.md#fidgets"><img src="english/ideas/068-mini-combination-lock/preview.jpg" width="170" alt="Fidgets"><br>Fidgets</a></td>
+<td align="center" width="20%"><a href="english/IDEAS.md#games-and-puzzles"><img src="english/ideas/077-dice-tower/preview.jpg" width="170" alt="Games and puzzles"><br>Games and puzzles</a></td>
+<td align="center" width="20%"><a href="english/IDEAS.md#for-the-home"><img src="english/ideas/088-battery-box/preview.jpg" width="170" alt="For the home"><br>For the home</a></td>
+<td align="center" width="20%"><a href="english/IDEAS.md#decorations-and-gifts"><img src="english/ideas/093-flower-in-a-pot/preview.jpg" width="170" alt="Decorations and gifts"><br>Decorations and gifts</a></td>
+</tr>
+</table>
+<!-- /setka -->
+
 ## Info
 
 3D printing projects for the Bambu Lab P2S. Every `.3mf` file has the settings inside (P2S, 0.4 mm nozzle, black PLA, Textured PEI plate): open it in Bambu Studio, click **Slice plate** and print. The filament and time are in brackets.
 
 **License:** for personal use only, not for sale. See [LICENSE.md](english/LICENSE.md).
-
-**What to print next:** [100 ideas](english/IDEAS.md).
 
 **Publishing on MakerWorld:** see [MAKERWORLD.md](english/MAKERWORLD.md).
 
@@ -64,7 +85,7 @@
 
 # Szpula pomysłów
 
-[English version at the top](#spool-of-ideas) | [100 pomysłów na wydruki](polski/POMYSLY.md)
+[English version at the top](#spool-of-ideas) | [100 kolejnych modeli](polski/POMYSLY.md)
 
 | Podgląd | Projekt | Co to |
 |---|---|---|
@@ -109,13 +130,34 @@
 | <img src="polski/pudelka-skadis/podglad.jpg" width="320" alt="Haki na pudełka SKÅDIS"> | [Haki na pudełka SKÅDIS](polski/pudelka-skadis/) | Na tablicę IKEA 36x56: pudełka po MacBooku, iPhone'ach, zegarku i AirPodsach, bez kleju (53 g, 1 h 50 min) |
 | <img src="polski/organizer-parapet/podglad.jpg" width="320" alt="Organizer na parapet"> | [Organizer na parapet](polski/organizer-parapet/) | Dziewięć przegródek na nożyczki, miarkę, czołówkę, ściereczki i drobiazgi (51 g, 3 h 15 min) |
 
+<!-- setka -->
+## 100 kolejnych modeli
+
+Wszystkie 100 pomysłów jest zaprojektowanych. Każdy ma plik, obrazki i opis: **[zobacz wszystkie 100](polski/POMYSLY.md)**. Jeszcze nie drukowane na próbę.
+
+<table>
+<tr>
+<td align="center" width="20%"><a href="polski/POMYSLY.md#do-drukarki"><img src="polski/pomysly/002-klips-na-szpule/podglad.jpg" width="170" alt="Do drukarki"><br>Do drukarki</a></td>
+<td align="center" width="20%"><a href="polski/POMYSLY.md#na-biurko"><img src="polski/pomysly/019-stojak-na-pada/podglad.jpg" width="170" alt="Na biurko"><br>Na biurko</a></td>
+<td align="center" width="20%"><a href="polski/POMYSLY.md#na-tablicę-skådis"><img src="polski/pomysly/027-polka-na-model-auta/podglad.jpg" width="170" alt="Na tablicę SKÅDIS"><br>Na tablicę SKÅDIS</a></td>
+<td align="center" width="20%"><a href="polski/POMYSLY.md#do-telefonu-zegarka-i-słuchawek"><img src="polski/pomysly/032-stacja-3-w-1/podglad.jpg" width="170" alt="Do telefonu, zegarka i słuchawek"><br>Do telefonu, zegarka i słuchawek</a></td>
+<td align="center" width="20%"><a href="polski/POMYSLY.md#koty"><img src="polski/pomysly/044-ruchomy-kot/podglad.jpg" width="170" alt="Koty"><br>Koty</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="polski/POMYSLY.md#czołgi-auta-i-maszyny"><img src="polski/pomysly/054-sportowe-auto-z-lat-70/podglad.jpg" width="170" alt="Czołgi, auta i maszyny"><br>Czołgi, auta i maszyny</a></td>
+<td align="center" width="20%"><a href="polski/POMYSLY.md#fidgety"><img src="polski/pomysly/068-maly-zamek-szyfrowy/podglad.jpg" width="170" alt="Fidgety"><br>Fidgety</a></td>
+<td align="center" width="20%"><a href="polski/POMYSLY.md#gry-i-łamigłówki"><img src="polski/pomysly/077-wieza-do-kosci/podglad.jpg" width="170" alt="Gry i łamigłówki"><br>Gry i łamigłówki</a></td>
+<td align="center" width="20%"><a href="polski/POMYSLY.md#do-domu"><img src="polski/pomysly/088-pudelko-na-baterie/podglad.jpg" width="170" alt="Do domu"><br>Do domu</a></td>
+<td align="center" width="20%"><a href="polski/POMYSLY.md#ozdoby-i-prezenty"><img src="polski/pomysly/093-kwiat-w-doniczce/podglad.jpg" width="170" alt="Ozdoby i prezenty"><br>Ozdoby i prezenty</a></td>
+</tr>
+</table>
+<!-- /setka -->
+
 ## Info
 
 Projekty do druku 3D na Bambu Lab P2S. Każdy plik `.3mf` ma w środku gotowe ustawienia (P2S, dysza 0,4 mm, czarny PLA, płyta Textured PEI): otwórz w Bambu Studio, kliknij **Slice plate** i drukuj. W nawiasie jest zużycie i czas.
 
 **Licencja:** tylko do użytku własnego, nie na sprzedaż. Szczegóły: [LICENCJA.md](polski/LICENCJA.md).
-
-**Co wydrukować dalej:** [100 pomysłów](polski/POMYSLY.md).
 
 **Wrzucanie na MakerWorld:** [MAKERWORLD.md](polski/MAKERWORLD.md).
 

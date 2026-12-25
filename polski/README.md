@@ -1,6 +1,6 @@
 # Szpula pomysłów
 
-[100 pomysłów na wydruki](POMYSLY.md)
+[100 kolejnych modeli](POMYSLY.md)
 
 | Podgląd | Projekt | Co to |
 |---|---|---|
@@ -44,6 +44,29 @@
 | <img src="rakieta/podglad.jpg" width="320" alt="Rakieta"> | [Rakieta](rakieta/) | Retro, 11 cm (25 g, 1 h 44 min) |
 | <img src="pudelka-skadis/podglad.jpg" width="320" alt="Haki na pudełka SKÅDIS"> | [Haki na pudełka SKÅDIS](pudelka-skadis/) | Na tablicę IKEA 36x56: pudełka po MacBooku, iPhone'ach, zegarku i AirPodsach, bez kleju (53 g, 1 h 50 min) |
 | <img src="organizer-parapet/podglad.jpg" width="320" alt="Organizer na parapet"> | [Organizer na parapet](organizer-parapet/) | Dziewięć przegródek na nożyczki, miarkę, czołówkę, ściereczki i drobiazgi (51 g, 3 h 15 min) |
+
+<!-- setka -->
+## 100 kolejnych modeli
+
+Wszystkie 100 pomysłów jest zaprojektowanych. Każdy ma plik, obrazki i opis: **[zobacz wszystkie 100](POMYSLY.md)**. Jeszcze nie drukowane na próbę.
+
+<table>
+<tr>
+<td align="center" width="20%"><a href="POMYSLY.md#do-drukarki"><img src="pomysly/002-klips-na-szpule/podglad.jpg" width="170" alt="Do drukarki"><br>Do drukarki</a></td>
+<td align="center" width="20%"><a href="POMYSLY.md#na-biurko"><img src="pomysly/019-stojak-na-pada/podglad.jpg" width="170" alt="Na biurko"><br>Na biurko</a></td>
+<td align="center" width="20%"><a href="POMYSLY.md#na-tablicę-skådis"><img src="pomysly/027-polka-na-model-auta/podglad.jpg" width="170" alt="Na tablicę SKÅDIS"><br>Na tablicę SKÅDIS</a></td>
+<td align="center" width="20%"><a href="POMYSLY.md#do-telefonu-zegarka-i-słuchawek"><img src="pomysly/032-stacja-3-w-1/podglad.jpg" width="170" alt="Do telefonu, zegarka i słuchawek"><br>Do telefonu, zegarka i słuchawek</a></td>
+<td align="center" width="20%"><a href="POMYSLY.md#koty"><img src="pomysly/044-ruchomy-kot/podglad.jpg" width="170" alt="Koty"><br>Koty</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="POMYSLY.md#czołgi-auta-i-maszyny"><img src="pomysly/054-sportowe-auto-z-lat-70/podglad.jpg" width="170" alt="Czołgi, auta i maszyny"><br>Czołgi, auta i maszyny</a></td>
+<td align="center" width="20%"><a href="POMYSLY.md#fidgety"><img src="pomysly/068-maly-zamek-szyfrowy/podglad.jpg" width="170" alt="Fidgety"><br>Fidgety</a></td>
+<td align="center" width="20%"><a href="POMYSLY.md#gry-i-łamigłówki"><img src="pomysly/077-wieza-do-kosci/podglad.jpg" width="170" alt="Gry i łamigłówki"><br>Gry i łamigłówki</a></td>
+<td align="center" width="20%"><a href="POMYSLY.md#do-domu"><img src="pomysly/088-pudelko-na-baterie/podglad.jpg" width="170" alt="Do domu"><br>Do domu</a></td>
+<td align="center" width="20%"><a href="POMYSLY.md#ozdoby-i-prezenty"><img src="pomysly/093-kwiat-w-doniczce/podglad.jpg" width="170" alt="Ozdoby i prezenty"><br>Ozdoby i prezenty</a></td>
+</tr>
+</table>
+<!-- /setka -->
 
 ## Info
 

@@ -40,6 +40,7 @@ PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojed
     "lampion-kwiaty/lampion.3mf": ("0.20mm Standard @BBL P2S", TYL, {}),
 }
 PROJEKTY["kot/kot_3x.3mf"] = ("0.20mm Standard @BBL P2S", {**TYL, "wall_loops": "2", "sparse_infill_density": "8%"}, {})   # dodatkowy, lekki
+# setka pomyslow (../pomysly) ma ustawienia przy modelach: python -m setka [nr] <katalog z profilami>
 # rzeczy z narzedzia/kolekcja: nazwa -> (warstwa, zmiany)
 _W = {8: "0.08mm High Quality @BBL P2S", 12: "0.12mm High Quality @BBL P2S", 16: "0.16mm Standard @BBL P2S", 20: "0.20mm Standard @BBL P2S"}
 for _n, (_w, _z) in {

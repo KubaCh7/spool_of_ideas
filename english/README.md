@@ -1,6 +1,6 @@
 # Spool of Ideas
 
-[100 print ideas](IDEAS.md)
+[100 more models](IDEAS.md)
 
 | Preview | Project | What it is |
 |---|---|---|
@@ -44,6 +44,29 @@
 | <img src="rocket/preview.jpg" width="320" alt="Rocket"> | [Rocket](rocket/) | Retro, 11 cm (25 g, 1 h 44 min) |
 | <img src="skadis-box-hooks/preview.jpg" width="320" alt="SKÅDIS Box Hooks"> | [SKÅDIS Box Hooks](skadis-box-hooks/) | For the IKEA 36x56 pegboard: MacBook, iPhone, watch and AirPods boxes, no glue (53 g, 1 h 50 min) |
 | <img src="windowsill-organizer/preview.jpg" width="320" alt="Windowsill Organizer"> | [Windowsill Organizer](windowsill-organizer/) | Nine compartments for scissors, tape measure, headlamp, wipes and small things (51 g, 3 h 15 min) |
+
+<!-- setka -->
+## 100 more models
+
+All 100 ideas are designed. Every one has a file, pictures and a description: **[see all 100](IDEAS.md)**. Not test printed yet.
+
+<table>
+<tr>
+<td align="center" width="20%"><a href="IDEAS.md#for-the-printer"><img src="ideas/002-spool-clip/preview.jpg" width="170" alt="For the printer"><br>For the printer</a></td>
+<td align="center" width="20%"><a href="IDEAS.md#for-the-desk"><img src="ideas/019-controller-stand/preview.jpg" width="170" alt="For the desk"><br>For the desk</a></td>
+<td align="center" width="20%"><a href="IDEAS.md#for-the-skådis-pegboard"><img src="ideas/027-pegboard-model-car-shelf/preview.jpg" width="170" alt="For the SKÅDIS pegboard"><br>For the SKÅDIS pegboard</a></td>
+<td align="center" width="20%"><a href="IDEAS.md#for-phones-watches-and-earbuds"><img src="ideas/032-3-in-1-station/preview.jpg" width="170" alt="For phones, watches and earbuds"><br>For phones, watches and earbuds</a></td>
+<td align="center" width="20%"><a href="IDEAS.md#cats"><img src="ideas/044-articulated-cat/preview.jpg" width="170" alt="Cats"><br>Cats</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="IDEAS.md#tanks-cars-and-machines"><img src="ideas/054-70s-sports-car/preview.jpg" width="170" alt="Tanks, cars and machines"><br>Tanks, cars and machines</a></td>
+<td align="center" width="20%"><a href="IDEAS.md#fidgets"><img src="ideas/068-mini-combination-lock/preview.jpg" width="170" alt="Fidgets"><br>Fidgets</a></td>
+<td align="center" width="20%"><a href="IDEAS.md#games-and-puzzles"><img src="ideas/077-dice-tower/preview.jpg" width="170" alt="Games and puzzles"><br>Games and puzzles</a></td>
+<td align="center" width="20%"><a href="IDEAS.md#for-the-home"><img src="ideas/088-battery-box/preview.jpg" width="170" alt="For the home"><br>For the home</a></td>
+<td align="center" width="20%"><a href="IDEAS.md#decorations-and-gifts"><img src="ideas/093-flower-in-a-pot/preview.jpg" width="170" alt="Decorations and gifts"><br>Decorations and gifts</a></td>
+</tr>
+</table>
+<!-- /setka -->
 
 ## Info
 

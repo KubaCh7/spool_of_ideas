@@ -48,7 +48,7 @@
 <!-- setka -->
 ## 100 more models
 
-All 100 ideas are designed. Every one has a file, pictures and a description: **[see all 100](english/IDEAS.md)**. Not test printed yet.
+All 100 ideas are designed. Every one has a file, pictures and a description: **[see all 100](english/IDEAS.md)**. Not test printed yet. Need more? There is a list of **[1000 further ideas](english/IDEAS_1000.md)**.
 
 <table>
 <tr>
@@ -133,7 +133,7 @@ All 100 ideas are designed. Every one has a file, pictures and a description: **
 <!-- setka -->
 ## 100 kolejnych modeli
 
-Wszystkie 100 pomysłów jest zaprojektowanych. Każdy ma plik, obrazki i opis: **[zobacz wszystkie 100](polski/POMYSLY.md)**. Jeszcze nie drukowane na próbę.
+Wszystkie 100 pomysłów jest zaprojektowanych. Każdy ma plik, obrazki i opis: **[zobacz wszystkie 100](polski/POMYSLY.md)**. Jeszcze nie drukowane na próbę. Mało? Jest też lista **[1000 kolejnych pomysłów](polski/POMYSLY_1000.md)**.
 
 <table>
 <tr>

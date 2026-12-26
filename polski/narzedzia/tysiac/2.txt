@@ -1,0 +1,260 @@
+# Kable i prąd w domu|Cables and power at home
+Zaczepy na kable do listwy przypodłogowej|kabel idzie prosto wzdłuż ściany|Skirting board cable clips|cables run straight along the wall|m
+Przepust kablowy do blatu|zaślepka z wycięciem na kable|Desk grommet|a cap with a cable slot|m
+Rozdzielacz kabli grzebień|kable idą równo obok siebie|Cable comb|cables run side by side|
+Metki na kable|napis na każdej wtyczce|Cable name tags|a label for every plug|
+Uchwyt na ładowarkę do gniazdka|telefon leży na półeczce przy kontakcie|Socket phone shelf|the phone rests by the socket|m
+Nawijak na przedłużacz|pięć metrów bez plątania|Extension cord winder|five metres without tangles|
+Stojak na powerbanki|trzy ładują się na stojąco|Power bank rack|three charge standing up|m
+Organizer na przejściówki|USB, HDMI i cała reszta z podpisami|Adapter organizer|USB, HDMI and the rest, labelled|
+Pudełko na karty SD i pendrive'y|każda karta w swojej szczelinie|SD card and USB stick box|a slot for each|
+Rączka do wtyczki|wyciągasz bez szarpania za kabel|Plug pull handle|pull the plug, not the cable|m
+Uchwyt na router na ścianę|antenami do góry|Router wall mount|antennas up|mk
+Uchwyt na przełącznik sieciowy|pod biurkiem albo w szafce|Network switch bracket|under a desk or in a cabinet|mk
+Zaślepki na porty|kurz nie wchodzi do gniazd|Port dust plugs|keep dust out of unused ports|m
+Prowadnica kabla przy drzwiach|kabel nie przycina się|Door cable guide|the cable never gets pinched|m
+Zwijacz na słuchawki przewodowe|ósemka, kabel się nie skręca|Earphone figure-eight wrap|the cable doesn't twist|
+Uchwyt na ładowarkę laptopa|cegła wisi pod blatem|Laptop charger bracket|the brick hangs under the desk|mk
+Koszyk na elektronikę ze stolika|piloty, ładowarki i pad razem|Gadget basket|remotes, chargers and a controller|
+Stacja ładowania rodzinna|cztery telefony obok siebie|Family charging dock|four phones side by side|m
+Klips na kabel do nogi stołu|kabel schodzi po nodze|Table leg cable clip|the cable follows the leg|m
+Tester baterii: podstawka|zrzucasz baterię, pełna nie podskakuje|Battery drop tester|a dead battery bounces|
+Organizer na żarówki|zapasowe w kratce, nie tłuką się|Bulb organizer|spare bulbs that don't break|m
+Pudełko na zużyte baterie|wrzucasz przez otwór, oddajesz w sklepie|Used battery bin|drop them in and return them to the shop|
+Uchwyt na czujnik temperatury|przezroczyście mały, na taśmę|Sensor holder|tiny, for a temperature sensor|m
+Osłona na wyłącznik|nikt przypadkiem nie zgasi|Switch guard|stops accidental switching off|m
+Etykiety do bezpieczników|podpisane obwody w skrzynce|Fuse box labels|name every circuit|m
+# Okna, rolety i zasłony|Windows, blinds and curtains
+Zwijacz na sznurek od rolety|sznurek wysoko, poza zasięgiem dziecka|Blind cord cleat|keeps the cord high and away from kids|k
+Uchwyt do rolety dzień i noc|zatrzask trzyma belkę|Blind bottom clip|holds the bar in place|m
+Koralik końcowy do łańcuszka|zastępuje zgubiony|Blind chain joiner|replaces a lost connector|m
+Haczyki do karnisza|zapasowe żabki|Curtain rail gliders|spare gliders|m
+Upięcie do zasłon liść|bez wiercenia, na wcisk|Leaf curtain tie-back|clips on without drilling|
+Zaślepki do karnisza|kula albo gwiazda na końcu|Curtain rod finials|a ball or a star at the end|m
+Pierścienie do zasłon|otwierane, bez zdejmowania drążka|Snap curtain rings|open without taking the rod down|m
+Obciążniki do firanek|firanka nie wchodzi w okno|Curtain weights|stop the curtain blowing around|k
+Klips do moskitiery|siatka trzyma się ramy|Insect screen clips|hold the mesh to the frame|m
+Rączka do moskitiery|w miejsce urwanej|Insect screen handle|replaces a torn-off one|m
+Blokada do okna przesuwnego|kawałek profilu w szynę|Sliding window stop|a profile that sits in the track|m
+Wskaźnik okno otwarte|przywieszka na drzwi, zanim wyjdziesz|Window open reminder|hang it on the front door|
+Podkładki pod doniczki na wąski parapet|poszerzają go o kilka centymetrów|Windowsill extender|a few extra centimetres|m
+Kratka wentylacyjna|zamiast żółtej i pękniętej|Vent grille|replaces a yellowed one|m
+Kratka z kotem|widać kota w szczelinach|Cat vent grille|the slots draw a cat|m
+Zasłonka do wizjera|nikt nie zajrzy do środka|Peephole cover|nobody looks in|m
+Zaczepy na lampki na okno|na uszczelkę, bez taśmy|Window light clips|sit on the seal, no tape|m
+Narożnik ochronny na parapet|rogi bez siniaków|Windowsill corner guard|no more bruises|m
+Odprowadzacz wody z balkonu|dziubek pod parapetem|Sill drip edge|guides water away|mp
+Zaczep do firanki magnetyczny|metalowe drzwi balkonowe|Magnetic curtain hook|for a steel door|k
+Osłona na klamkę okienną|klamka nie obija ściany|Window handle bumper|protects the wall|m
+Prowadnica do rolety materiałowej|roleta nie odstaje od okna|Blind side guide|keeps the fabric close to the glass|m
+Uchwyt na ściągaczkę do okien|przy samym oknie|Window vacuum hook|right by the window|m
+Termometr za oknem: uchwyt|widać z kuchni|Outdoor thermometer bracket|readable from inside|mp
+Cień kot na szybę|sylwetka na parapecie, wieczorem robi cień|Window cat silhouette|casts a shadow in the evening|
+# Meble: poprawki i dodatki|Furniture add-ons
+Nóżki pod szafkę|dziesięć centymetrów luzu na odkurzacz|Cabinet legs|room for a vacuum underneath|kp
+Podkładki poziomujące|po pół milimetra, stół się nie buja|Levelling shims|half a millimetre each|
+Nakładki na nogi krzeseł|krzesło nie rysuje podłogi|Chair leg caps|protect the floor|mk
+Narożniki na stół|rogi miękkie w obyciu, okrągłe|Table corner guards|round off sharp corners|m
+Gałki do szafek|geometryczne, na jedną śrubę|Cabinet knobs|geometric, one screw|k
+Uchwyty do szuflad liść|podłużne, na dwie śruby|Leaf drawer pulls|long, two screws|mk
+Zaślepki na wkręty|zakrywają otwory w meblach|Furniture screw caps|cover the holes|m
+Kołki do półek|zastępują zgubione metalowe|Shelf pins|replace lost ones|m
+Złączka do dwóch szafek|dwie komody stoją równo|Cabinet joiner clip|keeps two units in line|m
+Haczyk pod blat na plecak|plecak nie leży na ziemi|Under-desk bag hook|the bag stays off the floor|k
+Szuflada pod blat|płaska, na szynach|Under-desk drawer|flat, on rails|k
+Wieszak na słuchawki pod blat|znika pod biurkiem|Under-desk headphone hanger|out of sight|k
+Półka narożna na wcisk|dwie płaskie części w krzyż|Slot-together corner shelf|two flat parts|k
+Mini komoda na drobiazgi|dokładasz kolejne szufladki|Stackable mini drawers|add as many as you like|
+Wkład do kostki z regału|dzieli kostkę na cztery|Cube shelf divider|splits a cube into four|m
+Boczna kieszeń do regału|zaczepiona o krawędź|Shelf side pocket|hooks over the edge|m
+Tabliczka na regał|podpisujesz kosze i pudła|Shelf bin label|names for baskets and boxes|m
+Zawias z druku do pudełka|prosty zamiennik|Small box hinge|a simple replacement|k
+Zatrzask magnetyczny do drzwiczek|obudowa na dwa magnesy|Magnetic door catch|housing for two magnets|k
+Odbojnik do drzwi|na podłogę albo na ścianę|Door bumper|for the wall or floor|k
+Odbojniki do szuflad|domyka się po cichu|Drawer bumpers|a quieter close|m
+Kółko do krzesła: stoper|krzesło biurowe stoi w miejscu|Office chair wheel cup|stops the chair rolling|m
+Podnóżek pod biurko|pochylony, składany z trzech części|Footrest|tilted, in three parts|
+Podstawka pod monitor z szufladą|dwa boki i zwykła deska|Monitor riser sides|add any plain board|mk
+Stolik przy kanapie: łączniki|łączą trzy kije i deskę|Side table joints|join three sticks and a board|mk
+# Naprawy i części zamienne|Repairs and spare parts
+Pokrętło do piekarnika|z dobrym wycięciem na trzpień|Oven knob|with the right shaft cut-out|mp
+Pokrętło do grzejnika|w miejsce pękniętego|Radiator knob|replaces a cracked one|mp
+Pokrętło do pralki|wskaźnik dobrze widać|Washing machine knob|with a clear pointer|m
+Kółko do kosza zmywarki|górny kosz znów jeździ|Dishwasher basket wheel|the top rack rolls again|mp
+Zaczep do lodówkowej półki|ułamany róg półki na drzwiach|Fridge shelf bracket|for a broken door shelf corner|m
+Zębatka do roletki albo zabawki|liczysz zęby, mierzysz średnicę|Replacement gear|count the teeth and measure|m
+Zaślepka na rurkę|do krzeseł ogrodowych i suszarek|Tube end cap|for chairs and racks|m
+Klips do listwy przypodłogowej|listwa wraca do ściany|Skirting board clip|the board sits flat again|m
+Klamka do okienka w szafce|prosty wzór na wcisk|Push-fit handle|for a small cabinet door|m
+Nóżka do laptopa|gumki można przykleić później|Laptop foot|replaces a missing rubber foot|m
+Nóżka do kuchenki albo tostera|znowu stoi równo|Appliance foot|it stands level again|mp
+Klapka do gniazdka w sprzęcie|zakrywa port ładowania|Charging port cover|keeps the dust out|m
+Klamra do plecaka|szelka trzyma się znowu|Backpack buckle|the strap holds again|mp
+Regulator szelki|trzy szczeliny na taśmę|Strap adjuster|three slots for webbing|m
+Kółko do walizki|na oryginalnej osi|Suitcase wheel|fits the old axle|mp
+Rączka do walizki|zamiast urwanej|Suitcase grip|replaces a torn one|mp
+Stopka do walizki|walizka się nie przewraca|Suitcase foot|the case stops falling over|m
+Zaślepka do rurki prysznica|osłona dziury w płytce|Pipe cover ring|hides the hole in the tile|m
+Uchwyt do słuchawki prysznicowej|na oryginalny drążek|Shower head bracket|fits the old rail|mp
+Zawleczka do deski sedesowej|deska nie jeździ na boki|Toilet seat bumper|the seat stops sliding|m
+Sprężynujący klips do lampy|lampka biurkowa znów trzyma|Lamp clip|the desk lamp holds again|mp
+Pierścień do oprawki|zakręca klosz lampy|Lampshade ring|screws the shade on|mp
+Ząbek do żaluzji|listewka wraca na miejsce|Blind slat clip|puts a slat back|m
+Zatrzask do pojemnika|boczne zamknięcie pudełka|Storage box latch|for a broken side clip|m
+Łatka na pęknięty kosz|płytka z dwoma nitami z druku|Basket repair plate|with printed rivets|
+# Warsztat i narzędzia|Workshop and tools
+Stojak na wiertła|otwory z numerami średnic|Drill bit stand|holes marked with sizes|
+Stojak na bity|obracany, trzydzieści miejsc|Bit carousel|spins, thirty slots|
+Uchwyt na śrubokręty|wiszą trzonkiem do góry|Screwdriver rail|handles up|k
+Uchwyt na szczypce|szczypce jedne obok drugich|Pliers rack|a row of pliers|
+Tacka magnetyczna na śrubki|śrubki nie uciekają|Magnetic screw tray|screws stop rolling away|k
+Sorter na śrubki|wysuwane kubeczki|Screw sorter|pull-out cups|
+Miarka do śrub i nakrętek|wkładasz i czytasz rozmiar|Bolt and nut gauge|insert and read the size|
+Kątomierz stolarski|ze skokiem co pięć stopni|Angle gauge|clicks every five degrees|
+Kątownik z rączką|kreska prosto za pierwszym razem|Marking square|straight lines first time|
+Znacznik środka|przykładasz i rysujesz przekątną|Centre finder|draw a diagonal and you have it|
+Uchwyt na poziomicę|wisi na dwóch hakach|Spirit level hook|two hooks on the wall|k
+Skrzynka na klucze imbusowe|podpisane otwory|Hex key block|labelled holes|
+Uchwyt na taśmę izolacyjną z nożykiem|odrywasz równo|Electrical tape cutter|a clean cut every time|m
+Stojak na klej i pistolet do kleju|gorąca końcówka nad tacką|Glue gun stand|the hot tip sits above a tray|mp
+Zaciski stolarskie|na śrubę z druku, do małych rzeczy|Small clamps|with a printed screw|
+Ściski do ramek|cztery rogi i sznurek|Picture frame corner clamps|four corners and a string|
+Klocek do papieru ściernego|papier trzyma się na klin|Sanding block|a wedge holds the paper|
+Profile do szlifowania|okrągłe i skośne|Sanding profiles|round and angled|
+Pudełko na wiertarkę: wkład|wszystko na swoim miejscu|Drill case insert|everything in its place|m
+Podstawka pod lutownicę: organizer|cyna, plecionka i pęseta|Soldering organizer|solder, braid and tweezers|
+Trzecia ręka|ramiona na kulkach z krokodylkami|Helping hands|ball-joint arms with clips|k
+Stojak na farbki i pędzle|do modeli i drobnych napraw|Paint and brush rack|for models and touch-ups|
+Miska na śruby przy naprawie|sześć pól po kolei, składasz bez pomyłek|Disassembly tray|six steps, so nothing is left over|
+Nakładki na imadło|nie zostawiają śladów na przedmiocie|Soft vice jaws|leave no marks|m
+Uchwyt na okulary ochronne|wiszą przy samym stole|Safety glasses hook|right by the bench|k
+# Wiercenie, wieszanie i montaż|Drilling, hanging and fixing
+Szablon do uchwytów meblowych|wszystkie gałki w tym samym miejscu|Cabinet handle template|every knob in the same place|
+Prowadnica do wiercenia prosto|wiertło pod kątem 90 stopni|Straight drilling guide|keeps the bit at 90 degrees|k
+Prowadnica do kołków|deski łączą się równo|Dowel jig|boards line up|k
+Ogranicznik głębokości na wiertło|nie przewiercisz na wylot|Drill depth stop|stops before you go through|m
+Trzymak do gwoździa|młotek nie trafia w palce|Nail holder|saves your fingers|
+Szablon do wieszania obrazków|zaznaczasz dwa haki w poziomie|Picture hanging template|marks two hooks level|
+Haczyk na cienki gwóźdź|obrazek do trzech kilo|Picture hook|for one thin nail|
+Wieszak piłokształtny do ramki|przesuwasz ramkę po ząbkach|Sawtooth hanger|shift the frame until it is level|k
+Dystans od ściany|ramka odstaje i robi cień|Wall standoff|the frame floats off the wall|k
+Krzyżyki do płytek|równe fugi przy małej naprawie|Tile spacers|even joints for a small repair|
+Kliny do płytek|podnoszą po ułamku milimetra|Tile wedges|lift by a fraction of a millimetre|
+Szablon do gniazdek|dwa kontakty obok siebie prosto|Socket box template|two sockets in a straight line|m
+Rączka do przenoszenia płyt|trzymasz dół deski wygodnie|Board carrying handle|carry big boards low down|
+Trójnóg do malowania|drzwiczki schną z dwóch stron|Painting pyramids|paint both sides of a door|
+Uchwyt na puszkę farby|pędzel leży nad puszką|Paint can brush rest|the brush sits above the can|m
+Dziubek do puszki z farbą|leje i nie chlapie|Paint can spout|pours without drips|m
+Szablon do równych otworów co 32 mm|półki regulowane jak w sklepie|Shelf pin jig|adjustable shelves like in shops|k
+Kątowniki do półki|na deskę do dwóch kilo|Light shelf brackets|for a board with up to two kilos|kp
+Kątowniki do skręcania skrzynki|trzymają deski pod kątem prostym|Assembly squares|hold boards at right angles|
+Ukryty wieszak pod półkę|półka na klucze bez widocznych śrub|Keyhole hanger|no visible screws|k
+Podkładki dystansowe pod meble przy montażu|szafka wisi równo, zanim dokręcisz|Mounting wedges|level a cabinet before you screw it in|
+Uchwyt na wąż ogrodowy ścienny|duży promień, wąż się nie łamie|Garden hose hanger|a wide curve, no kinks|kp
+Haczyk na listwę obrazową|wieszasz bez dziur w ścianie|Picture rail hook|no holes in the wall|m
+Nakładka na wkrętarkę do okrągłych otworów|prowadzi otwornicę po płytce|Hole saw guide|starts a hole on slippery tile|m
+Szablon łuku do rogów|cztery promienie do zaokrągleń|Corner radius templates|four radii|
+# Rośliny, balkon i ogród|Plants, balcony and garden
+Doniczka z podwójnym dnem|roślina pije sama przez tydzień|Self-watering pot|drinks by itself for a week|
+Doniczka geometryczna|ściany jak oszlifowany kamień|Faceted pot|walls like a cut gem|
+Doniczka kot|liście rosną zamiast grzywki|Cat planter|leaves instead of a fringe|
+Wisząca doniczka ścienna|płaskie plecy, na jeden wkręt|Wall planter|a flat back and one screw|k
+Stojak na trzy doniczki|schodki na parapet|Three-pot steps|for a windowsill|
+Kolec do butelki|butelka podlewa pod korzeń|Bottle watering spike|waters right at the root|
+Nakrętka konewka|zwykła butelka zmienia się w konewkę|Bottle watering cap|turns a bottle into a can|
+Podpórka do pędów|łodyga nie kładzie się na bok|Stem support ring|keeps stems upright|
+Drabinka do pnączy|w doniczkę, składana na wcisk|Mini trellis|slots together, for one pot|
+Klipsy do pędów|pomidor trzyma się sznurka|Plant clips|tomatoes stay on the string|
+Szalka do kiełkowania pestek|awokado nad szklanką wody|Avocado seed float|sprouts above a glass of water|m
+Tacka do rozsad|sześć komórek z otwieranym dnem|Seed tray|six cells with a push-out bottom|
+Zraszacz: uchwyt na butelkę|wisi na krawędzi skrzynki|Spray bottle hook|hangs on the planter edge|m
+Uchwyt na skrzynkę balkonową|na barierkę, z zapasem|Balcony box bracket|for a railing|mp
+Osłona na donicę na balkonie|wiatr nie przewraca|Pot wind clip|the wind stops tipping it over|mp
+Domek dla owadów|rurki i szyszki w ramkach|Insect hotel|tubes and cones in frames|k
+Karmnik dla ptaków|daszek i tacka z rynienką|Bird feeder|a roof and a drained tray|kp
+Poidełko dla pszczół|kamyki, żeby nie tonęły|Bee water station|pebbles so they don't drown|p
+Łopatka do przesypywania ziemi|wąska, do małych doniczek|Potting scoop|narrow, for small pots|
+Znacznik do siania|dołki co pięć centymetrów|Seed spacing stamp|holes every five centimetres|
+Organizer na nasiona|torebki w kolejności miesięcy|Seed packet box|sorted by sowing month|
+Miernik deszczu|podziałka w milimetrach|Rain gauge|marked in millimetres|p
+Klips na obrus na balkon|obrus nie odlatuje|Tablecloth clips|for windy days|mp
+Uchwyt na kubek na barierkę|kawa bez stolika|Railing cup holder|coffee without a table|mp
+Nóżki pod donicę|woda ma gdzie uciec|Pot feet|water can drain away|
+# Piwnica, strych i garaż|Basement, attic and garage
+Klipsy do rur na ścianę|kije, wędki i narty w pionie|Wall tube clips|poles, rods and skis upright|k
+Uchwyt na drabinę|drabina nie zsuwa się ze ściany|Ladder rest hook|the ladder doesn't slip|kp
+Uchwyt na łopatę i grabie|zatrzask na trzonek|Garden tool clip|grips the handle|mk
+Uchwyt na narty|para wisi czubami do góry|Ski hanger|a pair hangs tips up|mk
+Uchwyt na sanki|dwa haki na płozy|Sledge hooks|two hooks for the runners|kp
+Uchwyt na rolki i łyżwy|para na jednym haku|Skate hanger|one pair per hook|k
+Etykiety na pudła|wsuwana kartka i numer|Box number tags|a card slot and a number|
+Klips na folię malarską|folia zostaje na pudle|Dust sheet clips|the sheet stays on|
+Pojemnik na śrubki pod półkę|słoik wkręcany w zakrętkę|Under-shelf screw jars|jars twist into a mounted lid|mk
+Prowadnica do pasów ściągających|pasy zwinięte w rulon|Ratchet strap roller|straps in a neat roll|
+Uchwyt na przedłużacz bębnowy|bęben wisi, nie stoi na drodze|Cable reel hook|off the floor|kp
+Stojak na opony: tabliczki|przód lewy, tył prawy|Tyre position tags|front left, rear right|
+Uchwyt na piłki|ażurowy kosz na trzy piłki|Ball rack|holds three balls|k
+Stoper do samochodu w garażu|kulka na sznurku, wiesz, kiedy stanąć|Garage parking ball|a ball on a string tells you when to stop|
+Osłona na róg słupka|zderzak nie rysuje się o słupek|Pillar corner guard|saves the bumper|mk
+Wieszak na kable rozruchowe|widać i nie plącze się|Jumper cable hook|visible and untangled|k
+Zaczepy do siatki na ścianę|piłki i kaski za siatką|Cargo net hooks|balls and helmets behind a net|k
+Wieszak na węże i pompki|razem z końcówkami|Pump and nozzle rack|with a place for every nozzle|k
+Listwa na klucze płaskie|od najmniejszego do największego|Spanner rail|smallest to largest|
+Uchwyt na latarkę na półkę|latarka świeci w dół|Torch shelf clip|points the light down|m
+Skrzyneczka na klucz zapasowy|z zakładką, do piwnicy|Spare key box|for the basement|
+Łapka na suszone zioła i czosnek|warkocz wisi w przewiewie|Garlic braid hook|hangs in the draught|k
+Stojak na wina i soki|modułowy, dokładasz kolejne|Modular bottle rack|add more as you need|
+Uchwyt na zwinięty dywan|dwie obejmy na rulon|Rolled carpet straps|two rings for a roll|m
+Wieszak na choinkę w kawałkach|gałęzie posegregowane na rok|Christmas tree branch tags|sorted for next year|
+# Domowe biuro i papiery|Home office and paper
+Tacki na dokumenty jedna na drugiej|bez śrub, na zatrzask|Stacking paper trays|click together|
+Stojak na teczki|sześć przegród|File sorter|six slots|
+Pudełko na paragony|wrzucasz przez szczelinę, po miesiącach|Receipt box|a slot and monthly dividers|
+Uchwyt na pieczątki|obracany stojak|Stamp carousel|spins|m
+Podajnik karteczek samoprzylepnych|z miejscem na długopis|Sticky note dispenser|with a spot for a pen|
+Podajnik na taśmę klejącą kot|kot z ogonem z taśmy|Cat tape dispenser|the tape is its tail|k
+Stojak na wizytówki|trzy rodzaje obok siebie|Business card stand|three kinds side by side|
+Pudełko na spinacze z magnesem|spinacze wchodzą na brzeg|Magnetic paper clip cup|clips climb the rim|k
+Przycisk do papieru góra lodowa|większość pod wodą|Iceberg paperweight|most of it under water|
+Nożyk do listów|tępy dla palców, ostry dla koperty|Letter opener|blunt for fingers|
+Zakładki do segregatora|wystające, z numerami|Folder tabs|numbered and visible|
+Rączka do segregatora|segregator wysuwa się jednym palcem|Binder pull ring|slides out with one finger|m
+Kalendarz wieczny z kostek|dwie kostki na dzień, trzy na miesiąc|Perpetual cube calendar|two cubes for the day, three for the month|
+Tablica magnetyczna: uchwyt na markery|i na gąbkę|Whiteboard caddy|markers and eraser|k
+Magnesy na lodówkę litery|na małe okrągłe magnesy|Letter fridge magnets|for small round magnets|k
+Uchwyt na nożyczki, klej i linijkę|jeden klocek, trzy otwory|Craft tool block|one block for the basics|
+Stojak na tusze i toner|z wycięciem na etykietę|Ink cartridge stand|labels face you|m
+Prowadnica do cięcia papieru|nożyk idzie prosto|Paper cutting guide|keeps the knife straight|
+Dziurkacz: szablon do wyśrodkowania|dziury zawsze w tym samym miejscu|Hole punch guide|the same spot every time|m
+Kalkulator VAT z tarczy|obracasz i czytasz|Percent dial|turn it and read|
+Podstawka pod nadgarstek|do myszki, łagodny łuk|Wrist rest|a gentle curve for the mouse|
+Uchwyt na kamerkę|na cienki ekran laptopa|Webcam clip|for a thin laptop lid|m
+Zasłonka na kamerkę|przesuwana, cieńsza niż milimetr|Webcam slider|under a millimetre thick|
+Tabliczka mam spotkanie|dwustronna na drzwi pokoju|In a meeting sign|two-sided, for the door|
+Zegar na zadania|obracasz na 25 minut pracy i 5 przerwy|Focus dial|25 minutes of work, 5 of rest|
+# Zwierzaki w domu|Pets at home
+Podwyższona miska: stojak|kot je bez schylania głowy|Raised bowl stand|easier on the neck|m
+Podkładka pod miski z rynienką|woda nie idzie na podłogę|Bowl tray|water stays off the floor|
+Łopatka do karmy|jedna porcja to jedno zanurzenie|Pet food scoop|one dip is one portion|m
+Klips na worek z karmą|szeroki na dwadzieścia centymetrów|Pet food bag clip|twenty centimetres wide|
+Przykrywka na puszkę karmy|pasuje na jeden rozmiar puszki|Pet food can lid|for one can size|m
+Zawieszka nakarmiony|przesuwasz, nikt nie karmi drugi raz|Have you fed the cat|slide it, no second dinner|
+Łopatka do żwirku|otwory pod twój żwirek|Litter scoop|holes sized for your litter|m
+Uchwyt na łopatkę do żwirku|z kieszenią na okruchy|Litter scoop holder|with a pocket for crumbs|
+Piłka z dzwonkiem|dzwonek wkładasz w przerwie druku|Bell ball|add a bell during a print pause|k
+Kula smakula|przysmaki wypadają, gdy ją toczy|Treat ball|treats fall out as it rolls|
+Miska spowalniająca|labirynt, pies nie połyka w minutę|Slow feeder|a maze that slows the dog down|p
+Tor na piłeczkę|kot goni, piłeczka nie ucieka|Cat ball track|the ball never escapes|
+Wędka dla kota: rączka|wymieniasz piórka na końcu|Cat wand handle|swap the feather at the end|k
+Drapaczka do czesania na róg|kot sam się czesze o framugę|Corner cat groomer|the cat brushes itself|k
+Zbieracz sierści|ząbki ściągają kłaki z kanapy|Pet hair scraper|pulls hair off the sofa|
+Adresówka dla psa|imię i miejsce na numer|Dog name tag|a name and a spot for a number|
+Uchwyt na woreczki na smycz|rolka zawsze przy tobie|Poo bag holder|always on the lead|
+Światełko na obrożę: uchwyt|na małą lampkę LED|Collar light holder|for a small LED|mk
+Schodki dla małego psa: łączniki|na deskę przy kanapie|Pet ramp brackets|for a board by the sofa|mk
+Ramka na zdjęcie kota z łapką|do wsuwanego zdjęcia|Paw photo frame|slide in a photo|
+Domek dla chomika|z odkręcanym dachem|Hamster house|the roof lifts off|
+Tunele dla chomika|rurki na zatrzask|Hamster tunnels|tubes that click together|
+Jaskinia do akwarium|po sprawdzeniu, że filament jest bezpieczny|Aquarium cave|check first that your filament is safe|p
+Klips do liści w terrarium|zielenina nie leży w piasku|Terrarium food clip|greens stay off the sand|k
+Drabinka dla papugi|szczebelki na wcisk|Bird ladder|push-in rungs|

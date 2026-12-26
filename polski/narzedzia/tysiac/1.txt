@@ -1,0 +1,260 @@
+# Kuchnia: szafki i szuflady|Kitchen: cupboards and drawers
+Przegródki do szuflady na wcisk|dzielą szufladę na dowolne pola|Snap-in drawer dividers|split a drawer into any layout|m
+Stojak na pokrywki|pokrywki stoją pionowo jak płyty|Pot lid rack|lids stand upright like records|
+Uchwyt na pokrywkę w drzwiczkach|pokrywka wisi od środka szafki|Lid holder for a cupboard door|the lid hangs inside the door|m
+Schodki na przyprawy|trzy rzędy słoiczków, każdy widać|Spice steps|three rows of jars, all visible|m
+Szyna na słoiczki pod półkę|słoiczki wiszą na zakrętkach|Under-shelf jar rail|jars hang by their lids|m
+Wkład na sztućce do wąskiej szuflady|widelce i noże jedne nad drugimi|Slim cutlery insert|forks and knives stacked in layers|m
+Półka pośrednia do szafki|dwa poziomy zamiast jednego|Cupboard riser|two levels instead of one|
+Przegroda na deski do krojenia|deski i blachy stoją pionowo|Cutting board divider|boards and trays stand upright|
+Uchwyt na folię i papier do pieczenia|rolki w drzwiczkach szafki|Foil and baking paper holder|rolls on the inside of the door|m
+Koszyk na torebki z herbatą|każdy smak w swojej kieszeni|Tea bag sorter|every flavour has its own pocket|
+Podajnik na kapsułki do kawy|bierzesz od dołu, dokładasz od góry|Coffee capsule dispenser|take from the bottom, refill at the top|m
+Stojak na filtry do kawy|filtry się nie gną|Coffee filter stand|keeps the filters from bending|
+Wieszak na miarki kuchenne|łyżki miarowe w jednym rzędzie|Measuring spoon rack|all the spoons in one row|
+Zatrzask do szafki|drzwiczki przestają się same otwierać|Cupboard latch|stops a door from drifting open|m
+Etykiety na półki|wsuwasz karteczkę z nazwą|Shelf label holders|slide in a paper label|
+Rozdzielacz talerzy|talerze stoją i nie rysują się|Plate divider|plates stand up and don't scratch|
+Haczyki na kubki pod półkę|kubki wiszą, półka wolna|Under-shelf mug hooks|mugs hang and the shelf stays free|m
+Uchwyt na wałek do ciasta|wałek wisi na ściance szafki|Rolling pin holder|hangs on the side of a cupboard|m
+Obrotowa tacka do szafki|kręcisz i masz to, co stoi z tyłu|Lazy Susan|spin it to reach the back|
+Pudełko na torebki strunowe|wyciągasz po jednej|Zip bag dispenser|pulls out one at a time|m
+Uchwyt na nożyczki kuchenne|nożyczki w drzwiczkach|Kitchen scissors holder|on the inside of a door|
+Stojak na miseczki i pojemniki|pokrywki pudełek osobno|Food box lid organizer|keeps box lids apart from boxes|
+Blokada do szuflady|szuflada nie wypada całkiem|Drawer stop|the drawer no longer falls out|m
+Wieszak na ściereczkę na drzwiczki|zakładany na krawędź|Tea towel bar|hooks over the cupboard door|m
+Koszyk w rogu szafki|wykorzystuje martwy kąt|Corner cupboard basket|uses the dead corner|m
+# Kuchnia: blat i zlew|Kitchen: worktop and sink
+Uchwyt na szczotkę do naczyń|szczotka schnie nad zlewem|Dish brush holder|the brush dries above the sink|
+Ociekacz na butelki i bidony|stoją do góry dnem|Bottle drying rack|bottles stand upside down|
+Ociekacz na szklanki|cztery szklanki na kołkach|Glass drying pegs|four glasses on pegs|
+Sitko do zlewu|łapie resztki, zanim zatkają odpływ|Sink strainer|catches scraps before they block the drain|m
+Podstawka pod płyn do naczyń|butelka nie stoi w kałuży|Dish soap tray|the bottle doesn't sit in a puddle|
+Stojak na tablet z przepisem|ekran nie leży w mące|Recipe tablet stand|keeps the screen out of the flour|
+Klips na przepis|karteczka na wysokości oczu|Recipe clip|holds a card at eye level|
+Podpórka na łyżkę|łyżka nie brudzi blatu|Spoon rest|keeps the worktop clean|p
+Stojak na ręcznik papierowy|odrywasz jedną ręką|Paper towel stand|tear off with one hand|
+Uchwyt na worek na śmieci|worek na krawędzi szuflady do obierek|Scrap bag frame|holds a bag open while you peel|
+Podkładka pod mokry telefon|pochylona, z rynienką|Kitchen phone rest|tilted, with a drip groove|
+Osłona gniazdka przed zachlapaniem|daszek nad kontaktem przy zlewie|Socket splash roof|a small roof over the socket by the sink|m
+Zaczep na fartuch|zdejmujesz i zakładasz jedną ręką|Apron hook|on and off with one hand|
+Pierścień na garnek z łyżką|łyżka opiera się o rant|Pot rim spoon clip|the spoon rests on the rim|p
+Otwieracz do słoików|cztery średnice w jednym kawałku|Jar opener|four sizes in one piece|
+Otwieracz do butelek plastikowych|daje dźwignię na zakrętce|Bottle cap gripper|gives you leverage on the cap|
+Otwieracz do puszek z zawleczką|podważa kółko, paznokcie całe|Ring pull lifter|lifts the ring and saves your nails|
+Stojak na taśmę i markery do mrożonek|podpisujesz od ręki|Freezer label station|tape and marker in one place|
+Klipsy do opisywania mrożonek|data i zawartość na worku|Freezer tag clips|date and contents on every bag|
+Waga na ścianie: uchwyt|waga kuchenna wisi, nie leży|Kitchen scale wall holder|the scale hangs instead of lying around|m
+Nóżki pod deskę do krojenia|deska schnie od spodu|Cutting board feet|the board dries from below|k
+Pojemnik na resztki z klapką|klapka zamyka się sama|Flip-lid scrap bin|the lid falls shut by itself|
+Wieszak na rękawice kuchenne|łapki pod ręką|Oven glove hook|gloves always at hand|
+Podstawka pod żelazko do gofrów i opiekacz|kabel zwinięty z tyłu|Appliance foot with cable wrap|the cable winds up at the back|m
+Listwa zaślepiająca szparę przy kuchence|okruchy nie wpadają|Worktop gap cover|crumbs stop falling in|p
+# Kuchnia: jedzenie i zakupy|Kitchen: food and shopping
+Uchwyt na torby z zakupami|siatki nie wrzynają się w palce|Shopping bag handle|bags stop cutting into your fingers|
+Klipsy do paczek chipsów w kształcie rekina|rekin trzyma torebkę zębami|Shark bag clips|a shark holds the bag in its teeth|
+Zakrętka z dziubkiem na worek|sypiesz ryż prosto z worka|Pour spout for bags|pour rice straight from the bag|
+Lejek składany|do sypania do słoików|Folding funnel|for filling jars|
+Miarka na makaron|otwory na jedną, dwie i trzy porcje|Spaghetti measure|holes for one, two and three portions|
+Podajnik na puszki|puszka zjeżdża na miejsce poprzedniej|Can dispenser|the next can rolls into place|m
+Stojak na jajka|jajka w kolejności kupienia|Egg rack|keeps eggs in order of purchase|
+Oznacznik otwarcia|obracasz na dzień, w którym otworzyłeś karton|Opened-on dial|shows the day you opened the carton|
+Przegródka do lodówki na sosy|butelki stoją do góry dnem|Upside-down sauce rack|sauce always at the cap|
+Klips na tubkę z koncentratem|tubka zwinięta i zamknięta|Paste tube clip|keeps the tube rolled and closed|
+Pojemnik na cebulę i czosnek|ażurowy, powietrze przechodzi|Onion and garlic bin|open lattice lets air through|
+Wieszak na banany|nie obijają się o blat|Banana hanger|no more bruises|
+Stoper na torby z zakupami|torby stoją i nic się nie wysypuje|Bag stopper|shopping bags stay upright|
+Lista zakupów z suwakami|przesuwasz to, co się skończyło|Slider shopping list|slide what has run out|
+Uchwyt na bidony w lodówce|leżą i nie turlają się|Fridge bottle cradle|bottles lie still|m
+Dozownik saszetek|saszetki z przyprawami w kolejce|Sachet organizer|spice sachets in a queue|
+Pudełko na resztki torebek i gumek|gumki, klipsy i spinacze razem|Rubber band and clip box|all the small closers together|
+Uchwyt na karton mleka|karton z rączką|Milk carton handle|gives a carton a grip|m
+Zamknięcie do puszki|przykrywka na otwartą puszkę|Can cover|a lid for an opened can|m
+Kolorowe kółka na kubki|każdy gość wie, który jego|Mug markers|every guest knows their mug|
+Skrobaczka do ciasta przy blacie|zgarnia mąkę i okruchy|Bench scraper|gathers flour and crumbs|
+Stemple do ciastek|wzór przez folię spożywczą|Cookie stamps|press the pattern through cling film|
+Foremki do ciastek z kotem|proste kształty, jedna w drugiej|Cat cookie cutters|simple shapes that nest|
+Podstawka na filiżankę i ciastko|talerzyk na kolana|Cup and cookie coaster|a small plate for your lap|
+Kalendarz obiadów|siedem tabliczek do przekładania|Meal planner|seven tiles to swap around|
+# Łazienka|Bathroom
+Stojak na szczoteczki elektryczne|wymienne nakładki bez kałuży|Electric toothbrush head stand|spare heads without the puddle|m
+Uchwyt na maszynkę do golenia|ostrze schnie|Razor holder|the blade dries out|
+Kubek na szczoteczki z odpływem|woda ucieka na zewnątrz|Draining toothbrush cup|water runs out|
+Uchwyt na suszarkę do włosów|suszarka i kabel na haku|Hair dryer holder|dryer and cable on one hook|m
+Koszyk pod prysznic na rurkę|wisi na drążku|Shower caddy|hangs on the riser rail|m
+Haczyk na myjkę|wisi i schnie|Washcloth hook|hangs and dries|
+Półka na papier toaletowy z telefonem|telefon nie leży na podłodze|Toilet roll shelf|a spot for your phone|m
+Zapas papieru toaletowego|cztery rolki w kolumnie|Toilet roll tower|four spare rolls in a column|
+Pudełko na patyczki i płatki|dwie komory z pokrywką|Cotton pad and swab box|two compartments with a lid|
+Dozownik płatków kosmetycznych|wyciągasz od dołu|Cotton pad dispenser|take one from the bottom|
+Organizer na kosmetyki do szuflady|przegródki pod szminki i tusze|Makeup drawer insert|slots for lipsticks and mascaras|
+Stojak na pędzle do makijażu|schną włosiem w dół|Makeup brush dryer|brushes dry bristles down|
+Stojak na grzebień i szczotkę|jedno miejsce zamiast całej półki|Comb and brush stand|one spot instead of the whole shelf|
+Pudełko na gumki i wsuwki|wsuwki na magnesie|Hair tie and pin box|pins stick to a magnet|k
+Zatyczka do umywalki|dopasowana do twojego odpływu|Basin plug|made for your drain|m
+Łapacz włosów do odpływu|wyciągasz i wyrzucasz|Drain hair catcher|lift it out and bin it|m
+Ściągaczka do kabiny: uchwyt|ściągaczka wisi w kabinie|Squeegee holder|keeps the squeegee in the shower|m
+Rączka do drzwi kabiny|zastępuje pękniętą|Shower door handle|replaces a cracked one|m
+Podstawka pod szampony|butelki stoją do góry dnem|Upside-down shampoo stand|gets the last drop out|m
+Półeczka na słuchawkę do golenia|na wąski brzeg wanny|Bath edge shelf|sits on the narrow rim|m
+Stoliczek na wannę: końcówki|trzymają zwykłą deskę|Bath tray ends|turn a plain board into a bath tray|m
+Wieszak na mokry ręcznik na grzejnik|ręcznik nie leży na kaloryferze|Radiator towel hook|holds the towel off the radiator|p
+Pojemnik na tabletki do pralki i zmywarki|pokrywka, której maluch łatwo nie zdejmie|Dishwasher tab box|with a tricky lid|
+Osłonka na podróżną szczoteczkę|z otworami, żeby schła|Vented toothbrush cap|lets it dry on the road|
+Licznik mycia zębów|przekręcasz rano i wieczorem|Brushing dial|turn it morning and evening|
+# Pranie i suszenie|Laundry and drying
+Klamerki w formie kota|sprężyna z druku|Cat clothes pegs|with a printed spring|
+Koszyk na klamerki|wisi na sznurku|Peg basket|hangs on the line|
+Klips na pary skarpet|pierze się i suszy razem|Sock pair clip|keeps pairs together in the wash|p
+Karuzela na skarpetki|dwanaście klamerek na jednym haku|Sock carousel|twelve pegs on one hook|
+Tabliczka brudne i czyste|przesuwka na zmywarkę albo pralkę|Clean or dirty sign|a slider for the dishwasher or washer|
+Miarka do proszku|dwie kreski: małe i duże pranie|Detergent scoop|two marks, small and large load|
+Uchwyt na butelkę płynu|kapie do nakrętki, nie na półkę|Detergent drip stand|drips into the cap, not the shelf|m
+Składacz do koszulek|zawiasy z druku, koszulki równe|Shirt folding board|print-in-place hinges, neat shirts|
+Szablon do składania skarpet|zwijasz zawsze tak samo|Sock folding template|same roll every time|
+Klips do ręcznika na leżak|ręcznik nie odlatuje|Beach towel clip|the towel stays on the lounger|p
+Haki do suszarki na wieszaki|wieszaki nie zjeżdżają|Hanger stops for a drying rack|hangers stay spaced|m
+Napinacz do sznurka na pranie|kręcisz i sznurek sztywny|Clothesline tightener|twist to tension|p
+Zwijacz na sznurek do prania|sznurek w plecaku i w ogrodzie|Clothesline reel|for travel and the garden|
+Skrobak do filtra suszarki|zbiera kłaczki z siatki|Lint filter scraper|lifts the fluff off the mesh|
+Pojemnik na kłaczki|wisi na boku pralki|Lint bin|hangs on the side of the washer|
+Nóżki pod kosz na pranie|kosz nie stoi na mokrym|Laundry basket feet|keeps it off a wet floor|m
+Podpórka pod żelazko: osłona kabla|kabel nie wlecze się po praniu|Iron cable guide|keeps the cable off the ironing|m
+Wieszak na deskę do prasowania|deska wisi za drzwiami|Ironing board hook|behind the door|m
+Golarka do swetrów: uchwyt|z miejscem na końcówki|Fabric shaver holder|with room for the heads|m
+Klamerki z hakiem|wieszasz staniki i paski|Hook pegs|for straps and belts|
+Rozpórki do butów po praniu|but schnie i trzyma kształt|Shoe drying stretchers|shoes dry in shape|m
+Suszarka na czapkę|czapka schnie na kuli|Hat drying dome|keeps the shape|
+Suszarka do rękawiczek|kołek z otworami na palce|Glove dryer|a vented hand shape|
+Woreczek na pranie: zamek na sznurek|supełek niepotrzebny|Cord lock for laundry bags|no more knots|
+Znaczniki kolorów prania|trzy przywieszki na kosze|Laundry sorting tags|three tags for the baskets|
+# Sprzątanie|Cleaning
+Uchwyt na miotłę|kij wskakuje na zatrzask|Broom holder|the handle snaps in|m
+Uchwyt na odkurzacz ręczny|wisi z końcówkami|Handheld vacuum mount|hangs with its nozzles|m
+Szczelinówka do odkurzacza|cienka, pod kaloryfer|Slim crevice nozzle|reaches behind radiators|m
+Końcówka do odkurzacza do klawiatury|dużo małych rurek|Keyboard vacuum nozzle|many small tubes|m
+Przejściówka do odkurzacza|stara końcówka na nowy wąż|Vacuum adapter|old nozzle on a new hose|m
+Łapacz pyłu przy wierceniu|przystawiasz do ściany i odkurzacza|Drill dust collector|sits between the wall and the vacuum|m
+Szufelka na biurko|z ukrytą szczoteczką|Desk dustpan|with a hidden brush|k
+Skrobak do szyb na żyletkę: osłona|ostrze schowane|Scraper blade cover|the blade stays covered|m
+Skrobak plastikowy do naklejek|nie rysuje szkła|Sticker scraper|doesn't scratch glass|
+Klocek do wycierania listew|szmatka nałożona na profil|Skirting board duster|a cloth on a shaped block|
+Wycierak do żaluzji|trzy listewki naraz|Blind cleaner|three slats at a time|
+Rączka do gąbki|szorujesz bez moczenia palców|Sponge handle|scrub without wet fingers|
+Uchwyt na worki na śmieci|rolka w szafce pod zlewem|Bin bag roll holder|the roll lives under the sink|m
+Obręcz do kosza|worek nie zsuwa się do środka|Bin bag ring|stops the bag slipping|m
+Kosz na biurko z klapką|na papierki i strugawki|Desk bin with a lid|for wrappers and shavings|
+Etykiety do segregacji|pięć tabliczek na kosze|Recycling labels|five signs for the bins|
+Zgniatacz do puszek|dźwignia na ścianie|Can crusher|a wall lever|k
+Zgniatacz do butelek PET|zwijasz butelkę jak tubkę|Plastic bottle roller|roll a bottle up like a tube|
+Koszyk na środki czystości|z rączką, idzie z tobą przez dom|Cleaning caddy|carry it around the house|
+Stojak na butelki z atomizerem|wiszą za spust na drążku|Spray bottle rail|bottles hang by the trigger|
+Szczotka do fug: uchwyt na szczoteczkę|stara szczoteczka z porządną rączką|Grout brush handle|a proper handle for an old toothbrush|m
+Wyciągacz włosów ze szczotki|haczyk do czyszczenia|Hairbrush cleaner|a small rake for hair|
+Czyścik do butelek: uchwyt na gąbkę|dosięga dna bidonu|Bottle cleaning wand|reaches the bottom|
+Wieszak na mopa płaskiego|nakładki schną obok|Flat mop hanger|the pads dry next to it|m
+Grafik sprzątania z suwakami|widać, czyja kolej|Chore slider board|shows whose turn it is|
+# Szafa i ubrania|Wardrobe and clothes
+Schodkowe haczyki na wieszak|pięć wieszaków w jednym pionie|Cascading hanger links|five hangers in one column|
+Nakładki antypoślizgowe na wieszak|bluzki nie spadają|Hanger shoulder grips|tops stop sliding off|m
+Wieszak na paski|osiem pasków na jednym drążku|Belt hanger|eight belts on one rail|
+Wieszak na krawaty i szaliki|kółka zamiast zagnieceń|Tie and scarf hanger|rings instead of creases|
+Wieszak na czapki z daszkiem|czapki jedna pod drugą|Cap rack|caps in a column|
+Separatory rozmiarów na drążek|zima, lato, do szkoły|Rail dividers|winter, summer, school|m
+Przegródki na skarpetki|plaster miodu do szuflady|Sock honeycomb|a honeycomb for the drawer|m
+Pudełko na koszulki w pionie|widać wszystkie nadruki|Vertical T-shirt file|see every print at once|
+Podpórka na swetry|stosy się nie przewracają|Sweater shelf divider|stacks stop falling over|m
+Haczyk na torebkę na drążek|torba wisi, nie leży|Bag hook for a rail|bags hang up|m
+Uchwyt na okulary przeciwsłoneczne|pięć par na ścianie|Sunglasses rack|five pairs on the wall|
+Stojak na zegarki|wałek na trzy zegarki|Watch roll stand|holds three watches|
+Wciągacz do sznurka w bluzie|sznurek wraca do kaptura|Drawstring threader|gets the cord back into the hood|
+Końcówki na sznurek|zakładane na wcisk zamiast węzła|Cord ends|press-fit instead of a knot|m
+Guziki zastępcze|pod rozmiar brakującego|Replacement buttons|in the size you lost|m
+Klips do zwężania koszulki|z tyłu, na sesję albo mecz|Shirt cinch clip|takes it in at the back|
+Uchwyt do zamka|dorabiasz urwany języczek|Zip pull|replaces a broken tab|
+Róg do butów|długi, wisi na haczyku|Shoe horn|long, with a hanging hole|
+Prawidła do butów|but nie łamie się na nosie|Shoe trees|keep the toe from creasing|m
+Pudełko na szpilki i igły|na magnesie, nic się nie wysypie|Pin and needle box|with a magnet so nothing spills|k
+Stojak na szpulki nici|dwanaście szpulek na kołkach|Thread spool rack|twelve spools on pegs|
+Miarka do podwijania spodni|zaznaczasz równo mydełkiem|Hem gauge|mark an even hem|
+Wieszak do plecaka przy szafie|szeroki, nie niszczy szelek|Wide backpack hook|kind to the straps|k
+Woreczek zapachowy: ażurowe pudełko|na lawendę albo mydełko|Scent box|a lattice box for lavender|
+Tabliczki z dniami tygodnia|ciuchy na cały tydzień|Outfit day tags|clothes ready for the week|
+# Przedpokój i buty|Hallway and shoes
+Tacka na klucze z kotem|kot pilnuje kluczy|Cat key tray|a cat guards your keys|
+Wieszak na klucze z miejscami na breloki|każdy klucz ma swój kształt|Puzzle key rack|each keychain fits one slot|k
+Półka na buty jeden nad drugim|dwa razy więcej par na półce|Shoe stacker|twice as many pairs per shelf|m
+Ociekacz na mokre buty|kratka nad tacką|Wet shoe tray|a grid above a tray|
+Hak na kask|kask nie turla się po podłodze|Helmet hook|the helmet stops rolling around|k
+Uchwyt na parasole|z miską na wodę|Umbrella stand|with a drip bowl|
+Wieszak na smycz i woreczki|wszystko do wyjścia z psem|Dog walk station|lead and bags together|k
+Skrzynka na listy: przegródki|rachunki osobno, reklamy osobno|Mail sorter|bills apart from ads|
+Uchwyt na maseczki i rękawiczki|przy samych drzwiach|Glove pocket|right by the door|k
+Tabliczka zapamiętaj|klucze, telefon, portfel, plecak|Before-you-leave sign|keys, phone, wallet, bag|
+Numer domu|duże cyfry na wkręty|House number|large digits for screws|kp
+Tabliczka na dzwonek|z wymiennym nazwiskiem|Doorbell name plate|with a swappable name|m
+Zawieszka nie dzwonić|śpi dziecko albo pies szczeka|Do not ring hanger|for the front door|
+Klips na sznurówki|zawiązujesz raz na zawsze|Lace lock|tie them once|
+Stoper na dywanik|wycieraczka nie jeździ|Mat corner holder|the mat stays put|m
+Haczyk na siatkę na klamkę|ręce wolne, gdy szukasz kluczy|Door handle bag hook|hands free while you find the key|m
+Osłonka na klucz|rozpoznajesz go po dotyku|Key cover|find the right key by touch|m
+Etui na klucze|jak scyzoryk, bez brzęczenia|Key organizer|folds like a pocket knife|k
+Uchwyt na kartę do bramy|wciskasz przycisk bez wyjmowania|Gate remote cradle|press without taking it out|m
+Szczotka do butów: podstawka|przecierasz podeszwę o krawędź|Shoe cleaning edge|scrape the soles clean|
+Wieszak dla gości na drzwi|pięć haków bez wiercenia|Over-door guest rack|five hooks, no drilling|m
+Pudełko na drobne|monety same wpadają do rurek|Coin sorter|coins drop into their own tubes|
+Uchwyt na latarkę przy bezpiecznikach|po ciemku trafiasz od razu|Fuse box torch holder|find it in the dark|m
+Tablica kto jest w domu|przesuwasz swój suwak|Who is home board|slide your own marker|
+Licznik dni bez zgubionych kluczy|przekręcane cyfry, dla śmiechu|Days since keys were lost|flip digits, just for fun|
+# Salon i telewizor|Living room and TV
+Uchwyt na piloty|trzy piloty stoją, nie giną|Remote control stand|three remotes, none lost|m
+Pilot na ścianę|wciskasz i wyjmujesz|Wall remote holder|push in, pull out|m
+Klapka baterii do pilota|zamiast tej zgubionej|Remote battery cover|replaces the lost one|m
+Kieszeń na podłokietnik|pilot i telefon pod ręką|Armrest pocket|remote and phone at hand|m
+Podstawka na kubek na podłokietnik|kubek stoi równo na kanapie|Armrest cup holder|a flat spot on the sofa|m
+Podkładki pod szklanki w stojaku|sześć sztuk i podstawka|Coasters with a caddy|six and a stand|
+Półka za telewizor|na router albo przystawkę|Behind-the-TV shelf|for a router or TV box|m
+Uchwyt na przystawkę TV|wisi na tyle telewizora|TV stick bracket|sits behind the screen|m
+Uchwyt pod soundbar|na nóżkach telewizora|Soundbar brackets|clip to the TV feet|m
+Podpórki do książek koty|kot z jednej strony, ogon z drugiej|Cat bookends|cat on one side, tail on the other|
+Podpórki do książek na półkę|zaczepiają się o krawędź deski|Clip-on bookend|grips the edge of the shelf|m
+Ramka na zdjęcia na półkę|trzy zdjęcia w schodkach|Stepped photo stand|three photos in a row|
+Stojak na płyty winylowe|teraz gra ta okładka|Now playing stand|shows the record cover|
+Stojak na gry konsolowe|grzbietem do przodu|Game case rack|spines facing out|m
+Stojak na książkę do czytania|kartki się nie zamykają|Reading stand|keeps the pages open|
+Pierścień do trzymania książki|jedna ręka wystarczy|Thumb book holder|read with one hand|
+Lampka na książkę: klips|przypina latarkę do okładki|Book light clip|holds a small torch|m
+Abażur na żarówkę LED|składany z płaskich części|LED lampshade|assembles from flat parts|kp
+Osłona na kable przy ścianie|korytko w odcinkach|Cable raceway|clips together in sections|k
+Skrzynka na listwę zasilającą|kable schowane, powietrze przechodzi|Power strip box|hidden, but ventilated|mp
+Nóżki pod telewizor|zamiast oryginalnych|TV feet|replace the originals|m
+Pudełko na zapałki i świeczki LED|dwie komory|Candle night box|two compartments|
+Zegar z kartkami|przekładasz cyfry ręcznie|Manual flip clock|you change the digits|
+Pudełko na chusteczki|dolna część trzyma zapas|Tissue box cover|with room for a spare|m
+Stoper na kanapę|kanapa nie odjeżdża od ściany|Sofa stopper|the sofa stops drifting|m
+# Sypialnia|Bedroom
+Półka na ramę łóżka|telefon i woda bez stolika|Bed frame shelf|phone and water, no table needed|m
+Kieszeń na książkę przy łóżku|zaczepiona o materac|Bedside book pocket|tucks under the mattress|
+Uchwyt na okulary na noc|okulary nie leżą szkłem w dół|Glasses nose stand|for the night|
+Stojak na telefon z budzikiem|telefon stoi poziomo|Alarm phone stand|the phone sits sideways|
+Uchwyt na kabel przy łóżku|ładowarka nie spada na podłogę|Bedside cable catcher|the charger stays up|
+Haczyki do lampek nad łóżkiem|na krawędź półki|Fairy light hooks|for a shelf edge|m
+Nakładka na diodę|zasłania świecący punkcik|LED blackout dot|covers an annoying light|m
+Tłumik do budzika|ciszej, ale nadal słychać|Alarm muffler|quieter but still heard|m
+Klipsy do kołdry|poszwa nie zjeżdża|Duvet clips|the cover stays in place|
+Napinacze do prześcieradła|cztery rogi trzymają|Sheet corner grips|all four corners hold|k
+Podwyższenie łóżka|cztery stopki, miejsce na pudła|Bed risers|room for boxes underneath|m
+Łącznik do materacy|dwa materace nie rozjeżdżają się|Mattress joiner|two beds stay together|m
+Listwa pod stelaż: zaślepki|końcówki desek w łóżku|Slat end caps|replace broken bed slat ends|mp
+Pudełko na zatyczki do uszu|z oczkiem na klucze|Earplug case|with a key loop|
+Etui na opaskę na oczy|płaskie, do szuflady|Sleep mask box|flat, for a drawer|
+Lampka nocna z księżycem|świeczka LED za sierpem|Moon night light|an LED tea light behind a crescent|k
+Rzutnik gwiazd na latarkę|nakładka robi niebo na suficie|Torch star projector|puts stars on the ceiling|m
+Haczyk na szlafrok na ramę|bez wiercenia w drzwiach|Bed frame robe hook|no drilling|m
+Stojak na książki na parapet|trzy aktualnie czytane|Current reads stand|the three you are reading|
+Tacka na biżuterię na noc|zegarek, pierścionek, kolczyki|Night jewellery tray|watch, ring, earrings|
+Stojak na perfumy|schodki na cztery flakony|Perfume steps|room for four bottles|
+Uchwyt na mały wentylator|na zagłówek|Headboard fan clip|for a small USB fan|m
+Pudełko pod łóżko: kółka|zwykłe pudło zaczyna jeździć|Under-bed box wheels|make a plain box roll|k
+Zawieszka cisza nocna|obracana, wolne albo śpię|Sleep sign|turns from free to asleep|
+Kalendarz snu|przesuwasz koralik za każdą dobrą noc|Sleep tracker|a bead for every good night|

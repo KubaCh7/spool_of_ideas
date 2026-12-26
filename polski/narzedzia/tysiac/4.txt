@@ -1,0 +1,260 @@
+# Gry planszowe i karciane|Board and card games
+Warcaby|pionki z koroną na odwrocie|Draughts|the king's crown is on the back|
+Młynek|plansza i osiemnaście pionków|Nine men's morris|a board and eighteen pieces|
+Kółko i krzyżyk 3D|cztery poziomy na słupkach|3D tic-tac-toe|four levels on posts|
+Gra typu Quarto|szesnaście figur, cztery cechy|Quarto-style game|sixteen pieces, four traits|
+Gra Hex|plansza z sześciokątów na zatrzaski|Hex|a board of snap-together hexagons|
+Halma|gwiazda i sześć drużyn w kształtach|Chinese checkers|a star board and six shapes|
+Reversi|pionki gładkie i w paski|Reversi|discs with a smooth and a striped side|
+Backgammon podróżny|składana plansza|Travel backgammon|a folding board|
+Tryktrak dla dwojga: kubki|z progiem na uczciwe rzuty|Dice cups|with a lip for fair rolls|
+Taca do kości|kości nie spadają ze stołu|Dice tray|the dice stay on the table|
+Tacka na karty talia i odrzucone|dwa miejsca obok siebie|Draw and discard tray|two piles side by side|
+Pudełko na talię kart|z wycięciem na palec|Card deck box|with a thumb notch|
+Tasownica do kart|dwie kupki w jedną, korbką|Card shuffler|two piles into one with a crank|k
+Znacznik pierwszego gracza|korona, którą podajecie dalej|First player crown|passed around the table|
+Licznik punktów życia|dwa koła, od zera do dziewięćdziesięciu dziewięciu|Life counter|two wheels, zero to ninety-nine|
+Żetony do gier zestaw|monety, drewno, kamień i zboże|Game resource tokens|coins, wood, stone and wheat|
+Organizer do pudełka z grą|przegródki pod twoje elementy|Board game insert|trays for your pieces|m
+Pionki dla rodziny|kot, czołg, kwiat, rakieta, duch i kaktus|Family pawns|cat, tank, flower, rocket, ghost and cactus|
+Klepsydra obrotowa|ramka na mały piasek|Sand timer cradle|flips on its axle|k
+Mikado|bierki do zebrania bez ruszenia reszty|Pick-up sticks|don't move the others|
+Wieża z klocków mini|pięćdziesiąt cztery klocki|Mini block tower|fifty-four blocks|
+Makao dla niewidzących: znaczniki|wypukłe symbole na rogi kart|Tactile card markers|raised symbols for card corners|
+Ringo na szyje butelek|pięć kółek i stojak|Ring toss|five rings and a stand|
+Łowienie rybek|wędka z magnesem|Magnetic fishing game|a rod with a magnet|k
+Zgadnij kto własnej roboty|ramki na zdjęcia znajomych|Guess who frames|for photos of your friends|
+# Łamigłówki|Puzzles
+Kostka z sześciu belek|klasyczny węzeł|Six-piece burr|the classic knot|
+Pudełko, które otwierasz dmuchnięciem|kulka odsuwa się od powietrza|Blow-to-open box|air moves the ball aside|k
+Labirynt na walcu|zdejmujesz tuleję po ścieżce|Cylinder maze|slide the sleeve off along the path|
+Podwójne serce|dwa serca, które da się rozłączyć|Linked hearts|they do come apart|
+Klucz i pierścień|wyjmij kółko z klucza|Key and ring puzzle|free the ring|
+Sześć kawałków litery T|tylko cztery, a i tak ciężko|T puzzle|only four pieces and still hard|
+Pakowanie dziewięciu klocków|wszystkie do jednego pudełka|Packing puzzle|nine blocks, one box|
+Kwadrat z pięciu części|dokładasz piątą i dalej jest kwadrat|Five-piece square|add the fifth and it's still a square|
+Kula z sześciu części|rozsypuje się przy jednym ruchu|Six-piece ball|one move and it falls apart|
+Sudoku do dotykania|cyfry na kołkach|Sudoku board|numbers on pegs|
+Solitaire samotnik|trzydzieści trzy kołki, zostaw jeden|Peg solitaire|thirty-three pegs, leave one|
+Kostka 2x2 z zębatek|obraca się cała naraz|Gear cube|everything turns at once|
+Ambigram|z jednej strony jedno słowo, z drugiej drugie|Ambigram|two words in one block|
+Cień dwóch liter|klocek rzuca dwie różne litery|Two-letter shadow block|a different letter from each side|
+Niemożliwy trójkąt|działa z jednego miejsca|Impossible triangle|works from one spot|
+Niemożliwy jaskółczy ogon|jakby nie dało się go rozłożyć|Impossible dovetail|looks like it can't come apart|
+Puzzle z mapą Polski|szesnaście województw|Map of Poland puzzle|sixteen regions|
+Puzzle z mapą Europy|kraje na zatrzask w ramce|Map of Europe puzzle|countries in a frame|
+Puzzle bez obrazka|sto takich samych wypustek|Blank jigsaw|no picture, no mercy|
+Puzzle koty Eschera|kafelki jeden w drugi|Tessellating cats|tiles that fit forever|
+Blokada z pięcioma suwakami|dobra kolejność otwiera|Five-slider lock|the right order opens it|
+Skrzynka z labiryntem w wieku|kulka musi dojść do końca|Maze lid box|guide the ball to open it|k
+Kryptex|pięć pierścieni z literami|Cryptex|five letter rings|
+Szyfr Cezara|dwie tarcze z literami|Caesar cipher wheel|two letter dials|
+Moneta w klatce|wyciągnij monetę bez łamania|Coin cage|get the coin out|k
+# Fidgety i mechanizmy|Fidgets and mechanisms
+Łańcuch rowerowy z druku|zgina się i klika|Printed bike chain|bends and clicks|
+Siatka kolczuga|materiał z kółek|Chainmail patch|fabric made of rings|
+Kostka składana w nieskończoność|osiem kostek na zawiasach|Folding infinity cube|eight cubes on hinges|
+Kalejdocykl|pierścień czworościanów, kręcisz w kółko|Kaleidocycle|a ring that turns inside out|
+Zębatki serca|dwa serca kręcą się razem|Heart gears|two hearts turning together|
+Zębatka owalna|przyspiesza i zwalnia|Oval gears|speeds up and slows down|
+Zębatka kwadratowa|naprawdę działa|Square gears|and yes, they work|
+Krzyż maltański|obrót skokowy jak w zegarku|Geneva drive|steps like a watch|
+Przekładnia ślimakowa|dużo kręcenia, mało ruchu|Worm drive|lots of turns, little motion|
+Przegub Cardana|kręci się pod kątem|Universal joint|spins at an angle|
+Przekładnia na dwa miliony|ostatnie koło nie drgnie za twojego życia|Million-to-one gearbox|the last wheel won't move in your lifetime|
+Mechanizm zegara: wychwyt|tyka na ciężarku|Clock escapement|ticks on a weight|k
+Silnik tłokowy na korbkę|tłoki chodzą w górę i w dół|Hand-crank piston engine|the pistons really move|
+Silnik gwiazdowy|pięć cylindrów w kole|Radial engine|five cylinders in a circle|
+Skrzynia biegów z dwoma biegami|wrzucasz drążkiem|Two-speed gearbox|shift with a lever|
+Dyferencjał|widać, po co jest w aucie|Differential|shows why cars need one|
+Blokada zapadkowa|podnosi ciężarek i nie puszcza|Ratchet winch|lifts and holds|
+Iris jak w aparacie|przesłona otwiera się pokrętłem|Camera iris|opens with a dial|
+Kula Hobermana mini|rozciąga się i zwija|Expanding sphere|grows and shrinks|
+Długopis kliknięty bez długopisu|sam mechanizm|Pen click fidget|all click, no pen|
+Przełącznik dźwigniowy|przeskakuje z porządnym kliknięciem|Toggle switch fidget|a proper snap|
+Pokrętło sejfowe|dwanaście kliknięć na obrót|Safe dial|twelve clicks per turn|
+Łamacz bąbelków|bąbelki na sprężynach z druku|Pop panel|printed spring bubbles|
+Kostka z kulkami do turlania|kulki wciskane po druku|Ball roller cube|press the balls in|
+Maszyna bezużyteczna na korbkę|palec wychodzi i ją wyłącza|Hand-crank useless box|a finger pops out and shuts it|
+# Zabawki|Toys
+Tor kulkowy modułowy|zakręty, lejki i zjeżdżalnie|Modular marble run|bends, funnels and slides|k
+Zakręcany samolocik z gumką|śmigło z druku|Rubber band plane|a printed propeller|k
+Helikopter na sznurek|pociągasz i leci pod sufit|Pull-string flyer|flies to the ceiling|
+Bumerang do pokoju|lekki, wraca|Indoor boomerang|light, and it comes back|
+Ringo latające|cienki pierścień lata daleko|Flying ring|thin rings fly far|
+Pacynka krokodyl|kłapie paszczą|Crocodile hand puppet|snaps its jaws|
+Teatrzyk palcowy|pięć postaci|Finger puppets|five characters|
+Robot na przegubach kulowych|ustawiasz każdą pozę|Ball-joint robot|poses any way you like|
+Chodząca zabawka z pochyłej deski|sama schodzi|Ramp walker|walks downhill by itself|
+Ptaszek balansujący|stoi na dziobie|Balancing bird|stands on its beak|
+Kaczka na sznurku|kłania się, gdy jedzie|Pull-along duck|bows as it rolls|
+Kołyszący się koń|mały, na biegunach|Rocking horse|a small one on rockers|
+Bączek z wyrzutnią|zębatka i pasek|Spinning top launcher|a gear and a rip strip|
+Domek dla lalek: mebelki|stół, krzesła, łóżko|Dolls' house furniture|a table, chairs and a bed|
+Kuchnia dla dzieci: garnki|z pokrywkami|Toy pots and pans|with lids|
+Warzywa do krojenia|połówki na zatrzask|Cut-apart vegetables|halves that snap together|
+Kasa sklepowa|szuflada i guziki|Toy cash register|a drawer and buttons|
+Klocki kompatybilne tylko ze sobą|duże, dla maluchów|Chunky blocks|big ones for small hands|
+Łącznik klocków i torów|tory drewniane łączą się z klockami|Track adapters|join wooden track to blocks|m
+Sortery kształtów|każdy klocek ma swój otwór|Shape sorter|every block has one hole|
+Układanka z cyframi|od zera do dziewięciu w ramce|Number puzzle|zero to nine in a tray|
+Szczudła na sznurku niskie: nakładki|na puszki|Tin can stilt caps|caps for cans and string|m
+Wiatraczek|kręci się na ołówku|Pinwheel|spins on a pencil|
+Bańki mydlane: obręcze|pięć kształtów i tacka|Bubble wands|five shapes and a tray|
+Telefon na sznurek|dwa kubki, które naprawdę działają|String telephone|two cups that really work|
+# Pojazdy i modele|Vehicles and models
+Lokomotywa parowa|korbowody ruszają się z kołami|Steam locomotive|the rods move with the wheels|
+Wagoniki do pociągu|węglarka, cysterna, osobowy|Train wagons|coal, tank and passenger|
+Tramwaj|z otwieranymi drzwiami|Tram|the doors slide|
+Autobus piętrowy|schodki i siedzenia w środku|Double-decker bus|with stairs and seats|
+Traktor z przyczepą|przyczepa się przechyla|Tractor and trailer|the trailer tips|
+Śmieciarka|podnosi kubeł|Bin lorry|lifts a bin|
+Wóz strażacki|drabina wysuwa się i obraca|Fire engine|the ladder extends and turns|
+Dźwig na kółkach|haczyk na sznurku i korbka|Mobile crane|a hook, a string and a crank|k
+Walec drogowy|ciężki przód do zabawy w drogę|Road roller|for building toy roads|
+Bolid wyścigowy|cienki, z wielkimi spojlerami|Racing car|slim with big wings|
+Kabriolet z lat 50.|płetwy i opony z białym rantem|50s convertible|fins and whitewall rims|
+Kamper|dach się podnosi, w środku łóżko|Camper van|the roof lifts to show a bed|
+Motocykl|skręca i stoi na nóżce|Motorbike|steers and has a stand|
+Skuter|jak na włoskich wakacjach|Scooter|straight from an Italian holiday|
+Żaglówka|żagle na wcisk|Sailing boat|press-fit sails|
+Statek piracki|maszty składane na zatrzask|Pirate ship|snap-in masts|
+Łódź podwodna|peryskop się obraca|Submarine|the periscope turns|
+Lotniskowiec z samolocikami|sześć na pokładzie|Aircraft carrier|six planes on deck|
+Samolot pasażerski|na stojaku, jak w biurze podróży|Airliner on a stand|like at a travel agent's|
+Dwupłatowiec|śmigło się kręci|Biplane|the propeller spins|
+Balon na ogrzane powietrze|wisi pod sufitem|Hot-air balloon|hangs from the ceiling|
+Sterowiec|na nitkę nad biurko|Airship|flies above the desk|
+Prom kosmiczny|ładownia się otwiera|Space shuttle|the bay doors open|
+Łazik marsjański|sześć kół na wahaczach|Mars rover|six wheels on rockers|
+Stacja kosmiczna|moduły na zatrzaski|Space station|snap-together modules|
+# Zwierzaki i figurki|Animals and figures
+Ruchomy axolotl|skrzela i ogon na stawach|Articulated axolotl|moving gills and tail|
+Ruchomy jamnik|długi i giętki|Articulated dachshund|long and bendy|
+Ruchoma jaszczurka|wygina się w S|Articulated lizard|bends into an S|
+Ruchomy krab|szczypce się zamykają|Articulated crab|the claws close|
+Ruchoma gąsienica|do biurkowego spacerowania|Articulated caterpillar|crawls across the desk|
+Ruchomy pancernik|zwija się w kulę|Articulated armadillo|rolls into a ball|
+Ruchoma stonoga|trzydzieści segmentów|Articulated centipede|thirty segments|
+Ruchomy lisek|puszysty ogon na stawach|Articulated fox|a bushy jointed tail|
+Ruchoma płaszczka|skrzydła falują|Articulated ray|the wings ripple|
+Ruchomy szkielet|macha rękami|Articulated skeleton|waves its arms|
+Żaba na liściu|liść to podstawka na pierścionki|Frog on a leaf|the leaf holds your rings|
+Sowa na książki|siedzi na krawędzi półki|Shelf owl|perches on the edge|
+Wieloryb na długopisy|długopisy zamiast fontanny|Whale pen holder|pens instead of a spout|
+Słoń na telefon|trąba trzyma ekran|Elephant phone stand|the trunk holds the screen|
+Lew z grzywą z kartek|wsuwasz karteczki jako grzywę|Sticky note lion|the notes are its mane|
+Jeż na wykałaczki|kolce wkładasz sam|Toothpick hedgehog|you add the spikes|
+Leniwiec na monitor|wisi na krawędzi|Monitor sloth|hangs from the edge|m
+Pingwin kołysanka|okrągły spód, zawsze wstaje|Wobble penguin|always stands back up|k
+Rodzina kaczek|jedna duża i cztery małe|Duck family|one big and four small|
+Kot w pudełku|wystają uszy i ogon|Cat in a box|only ears and a tail stick out|
+Kot sushi|leży na ryżu|Sushi cat|asleep on rice|
+Kot donut|zwinięty dookoła dziurki|Doughnut cat|curled around the hole|
+Kot rycerz|mała zbroja, wielkie ego|Knight cat|small armour, big ego|
+Kot astronauta|hełm zdejmuje się|Astronaut cat|the helmet comes off|
+Kot król na tronie|tron jest osobno, też dla innych kotów|King cat on a throne|other cats can sit there too|
+# Dekoracje|Decorations
+Lampion las|jelenie między drzewami|Forest lantern|deer among the trees|k
+Lampion ocean|ryby i wodorosty|Ocean lantern|fish and seaweed|k
+Lampion koty na dachach|koty i księżyc|Rooftop cats lantern|cats and a moon|k
+Obraz z linii|twarz albo kot z jednej kreski|One-line wall art|a face or a cat in one stroke|
+Panele geometryczne na ścianę|sześciokąty, układasz wzór|Hexagon wall tiles|arrange your own pattern|
+Litera na półkę|duża, z kwiatami w środku|Shelf letter|big, filled with flowers|
+Napis do pokoju|imię na jednej listwie|Name sign|a name on one base|
+Wazon na jedną łodygę|próbówka albo sucha trawa|Single-stem vase|for dried grass or a tube|m
+Wazon z fal|ściana jak zamrożona woda|Wave vase|walls like frozen water|
+Misa z listków|nakładające się liście|Leaf bowl|overlapping leaves|
+Świecznik na świeczki LED schodki|pięć poziomów|Stepped LED candle holder|five levels|k
+Girlanda z trójkątów|na sznurek|Triangle bunting|threaded on a string|
+Łapacz snów|ażurowe koło i piórka|Dreamcatcher|a lace ring and feathers|
+Dzwonek wietrzny|rurki stukają cicho|Wind chime|a soft clatter|
+Mobil nad biurko|planety na nitkach|Planet mobile|planets on threads|
+Księżyc na ścianę|sierp z kraterami|Wall moon|a crescent with craters|k
+Fazy księżyca|siedem na jednej listwie|Moon phases|seven in a row|
+Góry warstwowe|trzy plany, każdy ciemniejszy od cienia|Layered mountains|three layers of depth|
+Las warstwowy w ramce|drzewa jedno za drugim|Forest shadow box|trees behind trees|
+Szkielet liścia|ozdoba do ramki|Leaf skeleton|for a frame|
+Rzeźba z jednej wstęgi|pętla bez początku|Möbius sculpture|a loop with one side|
+Czaszka z trójkątów|na książki albo na świeczkę LED|Low poly skull|for books or an LED candle|
+Popiersie kota jak z muzeum|na postumencie|Museum cat bust|on a plinth|
+Zegar bez tarczy|dwanaście znaczników na ścianę|Frameless clock markers|twelve marks for the wall|k
+Kaktus, którego nie da się ususzyć|w doniczce, kolce wydrukowane|Immortal cactus|with printed spines|
+# Święta i okazje|Holidays and occasions
+Bombki ażurowe|sześć wzorów z dwóch połówek|Lattice baubles|six patterns, two halves each|
+Gwiazda na czubek|na wcisk, ósemka z ramion|Tree topper star|eight points, push-on|m
+Foremki na pierniki domek|ściany i dach|Gingerbread house cutters|walls and a roof|
+Haczyki do bombek|bombka nie spada|Bauble hooks|the baubles stay up|
+Zawieszki na prezenty|z imieniem, zostają jako bombka|Gift tags|they become ornaments|
+Kalendarz adwentowy|dwadzieścia cztery szufladki|Advent calendar|twenty-four small drawers|
+Mikołaj w kominie|wciskasz i chowa się|Santa in a chimney|press and he hides|
+Renifer z klamerek|składany z płaskich części|Slot-together reindeer|made from flat parts|
+Szopka składana|postacie z obrysów|Nativity set|simple silhouettes|
+Choinka z krzyżaków|dwie płaskie części|Flat-pack Christmas tree|two flat parts|
+Uchwyt na karty świąteczne|na sznurku|Christmas card line|clips on a string|
+Pisanki w koszulkach|ażurowa skorupka na jajko|Easter egg sleeves|lace shells for eggs|m
+Podstawki na pisanki|kurczak, królik i korona|Egg cups|a chick, a bunny and a crown|
+Zajączek na czekoladki|kosz między uszami|Bunny treat basket|a basket between the ears|
+Dynia z twarzami do podmiany|cztery miny|Pumpkin with swappable faces|four moods|k
+Duchy na sznurku|dziesięć małych|Ghost garland|ten little ones|
+Nietoperze na ścianę|trzy rozmiary|Wall bats|three sizes|
+Serce, które się otwiera|na liścik|Opening heart|for a note|
+Róża, która nie więdnie|płatek po płatku na wcisk|Everlasting rose|petal by petal|
+Topper na tort|liczba albo imię, na folii|Cake topper|a number or a name on a pick|
+Świeczka LED z liczbą|cyfra na torcie bez wosku|Number candle holder|a digit without the wax|k
+Pudełko na pieniądze|prezent trzeba najpierw otworzyć zagadką|Puzzle gift box|solve it to get the money|
+Korona urodzinowa|składana z pasków|Birthday crown|made of linked strips|
+Tabliczka na sto dni i rok|wymieniane liczby do zdjęć|Milestone sign|swappable numbers for photos|
+Medal najlepszej osoby|z miejscem na powód|Best person medal|with space for the reason|
+# Breloki i prezenty|Keychains and gifts
+Brelok z odcinkiem melodii|fala dźwięku ulubionej piosenki|Sound wave keychain|a few seconds of a favourite song|
+Brelok ze współrzędnymi|miejsce, które coś znaczy|Coordinates keychain|a place that matters|
+Brelok z mapą osiedla|ulice w kółku|Street map keychain|your streets in a circle|
+Brelok puzzle na dwie osoby|dwie części pasują tylko do siebie|Matching puzzle keychains|two halves of one|
+Brelok żeton szczęścia|tak albo nie|Decision coin|yes on one side, no on the other|
+Brelok otwieracz do paczek|przecina taśmę, nie palce|Parcel opener keychain|cuts tape, not fingers|
+Brelok wkrętak|na monetę i małą śrubkę|Coin-slot driver keychain|for battery covers|
+Brelok miarka dziesięć centymetrów|zawsze przy kluczach|Ten-centimetre ruler keychain|always with your keys|
+Brelok lampka: oprawka|na małą diodę|Light keychain shell|for a small LED|mk
+Brelok klawisz|klika jak klawiatura|Clicky key keychain|with a real switch|k
+Brelok kawałek pizzy|jeden dla każdego z paczki|Pizza slice keychains|one for each friend|
+Brelok rakieta z gwizdkiem|naprawdę gwiżdże|Rocket whistle keychain|and it does whistle|
+Brelok pad do gier|z klikającym krzyżakiem|Gamepad keychain|the D-pad clicks|
+Brelok kaseta|rolki się kręcą|Cassette keychain|the reels turn|
+Brelok aparat|obiektyw się kręci|Camera keychain|the lens turns|
+Naszyjnik z falą|warstwa na warstwie|Wave pendant|layer on layer|
+Kolczyki geometryczne|lekkie, na zwykłe bigle|Geometric earrings|light, on standard hooks|k
+Bransoletka z ogniw|drukuje się w całości|Link bracelet|prints in one go|m
+Spinka do włosów liść|z patyczkiem|Leaf hair pin|with a stick|
+Zakładka z cytatem|cienka jak kartka|Quote bookmark|thin as paper|
+Pudełko na pierścionek|otwiera się jak kwiat|Flower ring box|opens like a flower|
+Kupony dla kogoś|dziesięć żetonów: śniadanie, spacer, zmywanie|Favour tokens|breakfast, a walk, the dishes|
+Mini statuetka za coś małego|na przykład za odkurzanie|Tiny award|for vacuuming, for example|
+Zestaw do kawy: dozownik i klips|jedna miarka i zamknięcie paczki|Coffee scoop clip|a scoop that seals the bag|
+Portret psa albo kota z obrysu|ze zdjęcia, na stojaku|Pet silhouette|from a photo, on a stand|
+# Nauka i eksperymenty|Science and experiments
+Układ Słoneczny w skali|średnice planet zgodne ze sobą|Solar system to scale|planet sizes in proportion|
+Model Ziemi w przekroju|warstwy jak cebula|Earth cross-section|layers like an onion|
+Zestaw cząsteczek|atomy i wiązania na zatrzask|Molecule kit|snap-on atoms and bonds|
+Układ okresowy na ścianę|sto osiemnaście kafelków|Periodic table wall|a hundred and eighteen tiles|
+Podwójna helisa|DNA z rozłączanymi parami|DNA model|the pairs come apart|
+Serce w przekroju|cztery komory i kierunek krwi|Heart cross-section|four chambers and the flow|
+Model komórki|części wyjmujesz i podpisujesz|Cell model|take the parts out and name them|
+Czaszka dinozaura|z ruszającą się szczęką|Dinosaur skull|with a moving jaw|
+Skamieniałość do wykopania|kości do zalania gipsem|Fossil dig kit|bones to bury in plaster|k
+Maszyna do fal|kołki pokazują falę po jednym ruchu|Wave machine|one push and the wave travels|k
+Wahadło Newtona: rama|na pięć stalowych kulek|Newton's cradle frame|for five steel balls|k
+Śruba Archimedesa|przenosi wodę do góry|Archimedes screw|moves water uphill|
+Koło wodne|kręci się pod kranem|Water wheel|spins under the tap|
+Turbina wiatrowa: łopaty|do małego silniczka|Wind turbine blades|for a small motor|mk
+Auto na balonik|balon pcha, koła jadą|Balloon car|the balloon pushes it|k
+Most do testów wytrzymałości|trzy konstrukcje, dokładasz książki|Bridge strength test|three designs, add books|
+Łuk rzymski|stoi bez niczego, dopóki jest klucz|Roman arch|stands until you pull the keystone|
+Kopuła geodezyjna: łączniki|na patyczki|Geodesic dome joints|for wooden sticks|mk
+Peryskop|na dwa małe lusterka|Periscope|for two small mirrors|k
+Kamera otworkowa|obraz do góry nogami|Pinhole camera|the picture is upside down|k
+Mikroskop z telefonu: uchwyt|na małą soczewkę|Phone microscope clip|for a small lens|mk
+Binarny licznik|przekładasz bity i czytasz liczbę|Binary counter|flip bits and read the number|
+Suwak logarytmiczny|mnożenie bez kalkulatora|Slide rule|multiply without a calculator|
+Liczydło|dziesięć rzędów|Abacus|ten rows|
+Bramki logiczne na kulki|AND, OR i NOT, które widać|Marble logic gates|AND, OR and NOT you can see|k

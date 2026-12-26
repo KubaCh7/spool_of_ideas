@@ -48,7 +48,7 @@
 <!-- setka -->
 ## 100 more models
 
-All 100 ideas are designed. Every one has a file, pictures and a description: **[see all 100](IDEAS.md)**. Not test printed yet. Need more? There is a list of **[1000 further ideas](IDEAS_1000.md)**.
+All 100 ideas are designed. Every one has a file, pictures and a description: **[see all 100](IDEAS.md)**. Not test printed yet. Need more? There is a list of **[1000 further ideas](IDEAS_1000.md)**. See **[60 of them in use at home](HOME.md)**.
 
 <table>
 <tr>

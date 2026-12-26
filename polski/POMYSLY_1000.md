@@ -1,6 +1,6 @@
 # 1000 kolejnych pomysłów na wydruki
 
-Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Połowa to rzeczy do domu, reszta to hobby, gry, zabawki i ozdoby. To jeszcze nie są modele: wybierz numery i projektujemy.
+Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Połowa to rzeczy do domu, reszta to hobby, gry, zabawki i ozdoby. [60 rzeczy do domu ma obrazki](DO_DOMU.md), jak wyglądają w użyciu. To jeszcze nie są modele: wybierz numery i projektujemy.
 
 **Uwagi w tabeli**
 
@@ -76,10 +76,10 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
-| 101 | **Przegródki do szuflady na wcisk** | dzielą szufladę na dowolne pola | zmierz |
+| 101 | **[Przegródki do szuflady na wcisk](pomysly-1000/101.jpg)** | dzielą szufladę na dowolne pola | zmierz |
 | 102 | **Stojak na pokrywki** | pokrywki stoją pionowo jak płyty |  |
 | 103 | **Uchwyt na pokrywkę w drzwiczkach** | pokrywka wisi od środka szafki | zmierz |
-| 104 | **Schodki na przyprawy** | trzy rzędy słoiczków, każdy widać | zmierz |
+| 104 | **[Schodki na przyprawy](pomysly-1000/104.jpg)** | trzy rzędy słoiczków, każdy widać | zmierz |
 | 105 | **Szyna na słoiczki pod półkę** | słoiczki wiszą na zakrętkach | zmierz |
 | 106 | **Wkład na sztućce do wąskiej szuflady** | widelce i noże jedne nad drugimi | zmierz |
 | 107 | **Półka pośrednia do szafki** | dwa poziomy zamiast jednego |  |
@@ -92,7 +92,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 114 | **Zatrzask do szafki** | drzwiczki przestają się same otwierać | zmierz |
 | 115 | **Etykiety na półki** | wsuwasz karteczkę z nazwą |  |
 | 116 | **Rozdzielacz talerzy** | talerze stoją i nie rysują się |  |
-| 117 | **Haczyki na kubki pod półkę** | kubki wiszą, półka wolna | zmierz |
+| 117 | **[Haczyki na kubki pod półkę](pomysly-1000/117.jpg)** | kubki wiszą, półka wolna | zmierz |
 | 118 | **Uchwyt na wałek do ciasta** | wałek wisi na ściance szafki | zmierz |
 | 119 | **Obrotowa tacka do szafki** | kręcisz i masz to, co stoi z tyłu |  |
 | 120 | **Pudełko na torebki strunowe** | wyciągasz po jednej | zmierz |
@@ -108,18 +108,18 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 |---|---|---|---|
 | 126 | **Uchwyt na szczotkę do naczyń** | szczotka schnie nad zlewem |  |
 | 127 | **Ociekacz na butelki i bidony** | stoją do góry dnem |  |
-| 128 | **Ociekacz na szklanki** | cztery szklanki na kołkach |  |
+| 128 | **[Ociekacz na szklanki](pomysly-1000/128.jpg)** | cztery szklanki na kołkach |  |
 | 129 | **Sitko do zlewu** | łapie resztki, zanim zatkają odpływ | zmierz |
 | 130 | **Podstawka pod płyn do naczyń** | butelka nie stoi w kałuży |  |
 | 131 | **Stojak na tablet z przepisem** | ekran nie leży w mące |  |
 | 132 | **Klips na przepis** | karteczka na wysokości oczu |  |
 | 133 | **Podpórka na łyżkę** | łyżka nie brudzi blatu | PETG |
-| 134 | **Stojak na ręcznik papierowy** | odrywasz jedną ręką |  |
+| 134 | **[Stojak na ręcznik papierowy](pomysly-1000/134.jpg)** | odrywasz jedną ręką |  |
 | 135 | **Uchwyt na worek na śmieci** | worek na krawędzi szuflady do obierek |  |
 | 136 | **Podkładka pod mokry telefon** | pochylona, z rynienką |  |
 | 137 | **Osłona gniazdka przed zachlapaniem** | daszek nad kontaktem przy zlewie | zmierz |
 | 138 | **Zaczep na fartuch** | zdejmujesz i zakładasz jedną ręką |  |
-| 139 | **Pierścień na garnek z łyżką** | łyżka opiera się o rant | PETG |
+| 139 | **[Pierścień na garnek z łyżką](pomysly-1000/139.jpg)** | łyżka opiera się o rant | PETG |
 | 140 | **Otwieracz do słoików** | cztery średnice w jednym kawałku |  |
 | 141 | **Otwieracz do butelek plastikowych** | daje dźwignię na zakrętce |  |
 | 142 | **Otwieracz do puszek z zawleczką** | podważa kółko, paznokcie całe |  |
@@ -136,18 +136,18 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
-| 151 | **Uchwyt na torby z zakupami** | siatki nie wrzynają się w palce |  |
+| 151 | **[Uchwyt na torby z zakupami](pomysly-1000/151.jpg)** | siatki nie wrzynają się w palce |  |
 | 152 | **Klipsy do paczek chipsów w kształcie rekina** | rekin trzyma torebkę zębami |  |
 | 153 | **Zakrętka z dziubkiem na worek** | sypiesz ryż prosto z worka |  |
 | 154 | **Lejek składany** | do sypania do słoików |  |
 | 155 | **Miarka na makaron** | otwory na jedną, dwie i trzy porcje |  |
-| 156 | **Podajnik na puszki** | puszka zjeżdża na miejsce poprzedniej | zmierz |
+| 156 | **[Podajnik na puszki](pomysly-1000/156.jpg)** | puszka zjeżdża na miejsce poprzedniej | zmierz |
 | 157 | **Stojak na jajka** | jajka w kolejności kupienia |  |
 | 158 | **Oznacznik otwarcia** | obracasz na dzień, w którym otworzyłeś karton |  |
 | 159 | **Przegródka do lodówki na sosy** | butelki stoją do góry dnem |  |
 | 160 | **Klips na tubkę z koncentratem** | tubka zwinięta i zamknięta |  |
 | 161 | **Pojemnik na cebulę i czosnek** | ażurowy, powietrze przechodzi |  |
-| 162 | **Wieszak na banany** | nie obijają się o blat |  |
+| 162 | **[Wieszak na banany](pomysly-1000/162.jpg)** | nie obijają się o blat |  |
 | 163 | **Stoper na torby z zakupami** | torby stoją i nic się nie wysypuje |  |
 | 164 | **Lista zakupów z suwakami** | przesuwasz to, co się skończyło |  |
 | 165 | **Uchwyt na bidony w lodówce** | leżą i nie turlają się | zmierz |
@@ -167,12 +167,12 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
 | 176 | **Stojak na szczoteczki elektryczne** | wymienne nakładki bez kałuży | zmierz |
-| 177 | **Uchwyt na maszynkę do golenia** | ostrze schnie |  |
+| 177 | **[Uchwyt na maszynkę do golenia](pomysly-1000/177.jpg)** | ostrze schnie |  |
 | 178 | **Kubek na szczoteczki z odpływem** | woda ucieka na zewnątrz |  |
 | 179 | **Uchwyt na suszarkę do włosów** | suszarka i kabel na haku | zmierz |
 | 180 | **Koszyk pod prysznic na rurkę** | wisi na drążku | zmierz |
 | 181 | **Haczyk na myjkę** | wisi i schnie |  |
-| 182 | **Półka na papier toaletowy z telefonem** | telefon nie leży na podłodze | zmierz |
+| 182 | **[Półka na papier toaletowy z telefonem](pomysly-1000/182.jpg)** | telefon nie leży na podłodze | zmierz |
 | 183 | **Zapas papieru toaletowego** | cztery rolki w kolumnie |  |
 | 184 | **Pudełko na patyczki i płatki** | dwie komory z pokrywką |  |
 | 185 | **Dozownik płatków kosmetycznych** | wyciągasz od dołu |  |
@@ -184,7 +184,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 191 | **Łapacz włosów do odpływu** | wyciągasz i wyrzucasz | zmierz |
 | 192 | **Ściągaczka do kabiny: uchwyt** | ściągaczka wisi w kabinie | zmierz |
 | 193 | **Rączka do drzwi kabiny** | zastępuje pękniętą | zmierz |
-| 194 | **Podstawka pod szampony** | butelki stoją do góry dnem | zmierz |
+| 194 | **[Podstawka pod szampony](pomysly-1000/194.jpg)** | butelki stoją do góry dnem | zmierz |
 | 195 | **Półeczka na słuchawkę do golenia** | na wąski brzeg wanny | zmierz |
 | 196 | **Stoliczek na wannę: końcówki** | trzymają zwykłą deskę | zmierz |
 | 197 | **Wieszak na mokry ręcznik na grzejnik** | ręcznik nie leży na kaloryferze | PETG |
@@ -198,11 +198,11 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 |---|---|---|---|
 | 201 | **Klamerki w formie kota** | sprężyna z druku |  |
 | 202 | **Koszyk na klamerki** | wisi na sznurku |  |
-| 203 | **Klips na pary skarpet** | pierze się i suszy razem | PETG |
-| 204 | **Karuzela na skarpetki** | dwanaście klamerek na jednym haku |  |
+| 203 | **[Klips na pary skarpet](pomysly-1000/203.jpg)** | pierze się i suszy razem | PETG |
+| 204 | **[Karuzela na skarpetki](pomysly-1000/204.jpg)** | dwanaście klamerek na jednym haku |  |
 | 205 | **Tabliczka brudne i czyste** | przesuwka na zmywarkę albo pralkę |  |
 | 206 | **Miarka do proszku** | dwie kreski: małe i duże pranie |  |
-| 207 | **Uchwyt na butelkę płynu** | kapie do nakrętki, nie na półkę | zmierz |
+| 207 | **[Uchwyt na butelkę płynu](pomysly-1000/207.jpg)** | kapie do nakrętki, nie na półkę | zmierz |
 | 208 | **Składacz do koszulek** | zawiasy z druku, koszulki równe |  |
 | 209 | **Szablon do składania skarpet** | zwijasz zawsze tak samo |  |
 | 210 | **Klips do ręcznika na leżak** | ręcznik nie odlatuje | PETG |
@@ -226,7 +226,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
-| 226 | **Uchwyt na miotłę** | kij wskakuje na zatrzask | zmierz |
+| 226 | **[Uchwyt na miotłę](pomysly-1000/226.jpg)** | kij wskakuje na zatrzask | zmierz |
 | 227 | **Uchwyt na odkurzacz ręczny** | wisi z końcówkami | zmierz |
 | 228 | **Szczelinówka do odkurzacza** | cienka, pod kaloryfer | zmierz |
 | 229 | **Końcówka do odkurzacza do klawiatury** | dużo małych rurek | zmierz |
@@ -238,14 +238,14 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 235 | **Klocek do wycierania listew** | szmatka nałożona na profil |  |
 | 236 | **Wycierak do żaluzji** | trzy listewki naraz |  |
 | 237 | **Rączka do gąbki** | szorujesz bez moczenia palców |  |
-| 238 | **Uchwyt na worki na śmieci** | rolka w szafce pod zlewem | zmierz |
+| 238 | **[Uchwyt na worki na śmieci](pomysly-1000/238.jpg)** | rolka w szafce pod zlewem | zmierz |
 | 239 | **Obręcz do kosza** | worek nie zsuwa się do środka | zmierz |
 | 240 | **Kosz na biurko z klapką** | na papierki i strugawki |  |
 | 241 | **Etykiety do segregacji** | pięć tabliczek na kosze |  |
 | 242 | **Zgniatacz do puszek** | dźwignia na ścianie | dokup część |
 | 243 | **Zgniatacz do butelek PET** | zwijasz butelkę jak tubkę |  |
 | 244 | **Koszyk na środki czystości** | z rączką, idzie z tobą przez dom |  |
-| 245 | **Stojak na butelki z atomizerem** | wiszą za spust na drążku |  |
+| 245 | **[Stojak na butelki z atomizerem](pomysly-1000/245.jpg)** | wiszą za spust na drążku |  |
 | 246 | **Szczotka do fug: uchwyt na szczoteczkę** | stara szczoteczka z porządną rączką | zmierz |
 | 247 | **Wyciągacz włosów ze szczotki** | haczyk do czyszczenia |  |
 | 248 | **Czyścik do butelek: uchwyt na gąbkę** | dosięga dna bidonu |  |
@@ -256,13 +256,13 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
-| 251 | **Schodkowe haczyki na wieszak** | pięć wieszaków w jednym pionie |  |
+| 251 | **[Schodkowe haczyki na wieszak](pomysly-1000/251.jpg)** | pięć wieszaków w jednym pionie |  |
 | 252 | **Nakładki antypoślizgowe na wieszak** | bluzki nie spadają | zmierz |
-| 253 | **Wieszak na paski** | osiem pasków na jednym drążku |  |
+| 253 | **[Wieszak na paski](pomysly-1000/253.jpg)** | osiem pasków na jednym drążku |  |
 | 254 | **Wieszak na krawaty i szaliki** | kółka zamiast zagnieceń |  |
 | 255 | **Wieszak na czapki z daszkiem** | czapki jedna pod drugą |  |
 | 256 | **Separatory rozmiarów na drążek** | zima, lato, do szkoły | zmierz |
-| 257 | **Przegródki na skarpetki** | plaster miodu do szuflady | zmierz |
+| 257 | **[Przegródki na skarpetki](pomysly-1000/257.jpg)** | plaster miodu do szuflady | zmierz |
 | 258 | **Pudełko na koszulki w pionie** | widać wszystkie nadruki |  |
 | 259 | **Podpórka na swetry** | stosy się nie przewracają | zmierz |
 | 260 | **Haczyk na torebkę na drążek** | torba wisi, nie leży | zmierz |
@@ -288,10 +288,10 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 |---|---|---|---|
 | 276 | **Tacka na klucze z kotem** | kot pilnuje kluczy |  |
 | 277 | **Wieszak na klucze z miejscami na breloki** | każdy klucz ma swój kształt | dokup część |
-| 278 | **Półka na buty jeden nad drugim** | dwa razy więcej par na półce | zmierz |
+| 278 | **[Półka na buty jeden nad drugim](pomysly-1000/278.jpg)** | dwa razy więcej par na półce | zmierz |
 | 279 | **Ociekacz na mokre buty** | kratka nad tacką |  |
 | 280 | **Hak na kask** | kask nie turla się po podłodze | dokup część |
-| 281 | **Uchwyt na parasole** | z miską na wodę |  |
+| 281 | **[Uchwyt na parasole](pomysly-1000/281.jpg)** | z miską na wodę |  |
 | 282 | **Wieszak na smycz i woreczki** | wszystko do wyjścia z psem | dokup część |
 | 283 | **Skrzynka na listy: przegródki** | rachunki osobno, reklamy osobno |  |
 | 284 | **Uchwyt na maseczki i rękawiczki** | przy samych drzwiach | dokup część |
@@ -301,7 +301,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 288 | **Zawieszka nie dzwonić** | śpi dziecko albo pies szczeka |  |
 | 289 | **Klips na sznurówki** | zawiązujesz raz na zawsze |  |
 | 290 | **Stoper na dywanik** | wycieraczka nie jeździ | zmierz |
-| 291 | **Haczyk na siatkę na klamkę** | ręce wolne, gdy szukasz kluczy | zmierz |
+| 291 | **[Haczyk na siatkę na klamkę](pomysly-1000/291.jpg)** | ręce wolne, gdy szukasz kluczy | zmierz |
 | 292 | **Osłonka na klucz** | rozpoznajesz go po dotyku | zmierz |
 | 293 | **Etui na klucze** | jak scyzoryk, bez brzęczenia | dokup część |
 | 294 | **Uchwyt na kartę do bramy** | wciskasz przycisk bez wyjmowania | zmierz |
@@ -316,16 +316,16 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
-| 301 | **Uchwyt na piloty** | trzy piloty stoją, nie giną | zmierz |
+| 301 | **[Uchwyt na piloty](pomysly-1000/301.jpg)** | trzy piloty stoją, nie giną | zmierz |
 | 302 | **Pilot na ścianę** | wciskasz i wyjmujesz | zmierz |
 | 303 | **Klapka baterii do pilota** | zamiast tej zgubionej | zmierz |
 | 304 | **Kieszeń na podłokietnik** | pilot i telefon pod ręką | zmierz |
-| 305 | **Podstawka na kubek na podłokietnik** | kubek stoi równo na kanapie | zmierz |
+| 305 | **[Podstawka na kubek na podłokietnik](pomysly-1000/305.jpg)** | kubek stoi równo na kanapie | zmierz |
 | 306 | **Podkładki pod szklanki w stojaku** | sześć sztuk i podstawka |  |
 | 307 | **Półka za telewizor** | na router albo przystawkę | zmierz |
 | 308 | **Uchwyt na przystawkę TV** | wisi na tyle telewizora | zmierz |
 | 309 | **Uchwyt pod soundbar** | na nóżkach telewizora | zmierz |
-| 310 | **Podpórki do książek koty** | kot z jednej strony, ogon z drugiej |  |
+| 310 | **[Podpórki do książek koty](pomysly-1000/310.jpg)** | kot z jednej strony, ogon z drugiej |  |
 | 311 | **Podpórki do książek na półkę** | zaczepiają się o krawędź deski | zmierz |
 | 312 | **Ramka na zdjęcia na półkę** | trzy zdjęcia w schodkach |  |
 | 313 | **Stojak na płyty winylowe** | teraz gra ta okładka |  |
@@ -346,11 +346,11 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
-| 326 | **Półka na ramę łóżka** | telefon i woda bez stolika | zmierz |
-| 327 | **Kieszeń na książkę przy łóżku** | zaczepiona o materac |  |
+| 326 | **[Półka na ramę łóżka](pomysly-1000/326.jpg)** | telefon i woda bez stolika | zmierz |
+| 327 | **[Kieszeń na książkę przy łóżku](pomysly-1000/327.jpg)** | zaczepiona o materac |  |
 | 328 | **Uchwyt na okulary na noc** | okulary nie leżą szkłem w dół |  |
 | 329 | **Stojak na telefon z budzikiem** | telefon stoi poziomo |  |
-| 330 | **Uchwyt na kabel przy łóżku** | ładowarka nie spada na podłogę |  |
+| 330 | **[Uchwyt na kabel przy łóżku](pomysly-1000/330.jpg)** | ładowarka nie spada na podłogę |  |
 | 331 | **Haczyki do lampek nad łóżkiem** | na krawędź półki | zmierz |
 | 332 | **Nakładka na diodę** | zasłania świecący punkcik | zmierz |
 | 333 | **Tłumik do budzika** | ciszej, ale nadal słychać | zmierz |
@@ -376,11 +376,11 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
-| 351 | **Zaczepy na kable do listwy przypodłogowej** | kabel idzie prosto wzdłuż ściany | zmierz |
+| 351 | **[Zaczepy na kable do listwy przypodłogowej](pomysly-1000/351.jpg)** | kabel idzie prosto wzdłuż ściany | zmierz |
 | 352 | **Przepust kablowy do blatu** | zaślepka z wycięciem na kable | zmierz |
 | 353 | **Rozdzielacz kabli grzebień** | kable idą równo obok siebie |  |
-| 354 | **Metki na kable** | napis na każdej wtyczce |  |
-| 355 | **Uchwyt na ładowarkę do gniazdka** | telefon leży na półeczce przy kontakcie | zmierz |
+| 354 | **[Metki na kable](pomysly-1000/354.jpg)** | napis na każdej wtyczce |  |
+| 355 | **[Uchwyt na ładowarkę do gniazdka](pomysly-1000/355.jpg)** | telefon leży na półeczce przy kontakcie | zmierz |
 | 356 | **Nawijak na przedłużacz** | pięć metrów bez plątania |  |
 | 357 | **Stojak na powerbanki** | trzy ładują się na stojąco | zmierz |
 | 358 | **Organizer na przejściówki** | USB, HDMI i cała reszta z podpisami |  |
@@ -410,7 +410,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 377 | **Uchwyt do rolety dzień i noc** | zatrzask trzyma belkę | zmierz |
 | 378 | **Koralik końcowy do łańcuszka** | zastępuje zgubiony | zmierz |
 | 379 | **Haczyki do karnisza** | zapasowe żabki | zmierz |
-| 380 | **Upięcie do zasłon liść** | bez wiercenia, na wcisk |  |
+| 380 | **[Upięcie do zasłon liść](pomysly-1000/380.jpg)** | bez wiercenia, na wcisk |  |
 | 381 | **Zaślepki do karnisza** | kula albo gwiazda na końcu | zmierz |
 | 382 | **Pierścienie do zasłon** | otwierane, bez zdejmowania drążka | zmierz |
 | 383 | **Obciążniki do firanek** | firanka nie wchodzi w okno | dokup część |
@@ -418,7 +418,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 385 | **Rączka do moskitiery** | w miejsce urwanej | zmierz |
 | 386 | **Blokada do okna przesuwnego** | kawałek profilu w szynę | zmierz |
 | 387 | **Wskaźnik okno otwarte** | przywieszka na drzwi, zanim wyjdziesz |  |
-| 388 | **Podkładki pod doniczki na wąski parapet** | poszerzają go o kilka centymetrów | zmierz |
+| 388 | **[Podkładki pod doniczki na wąski parapet](pomysly-1000/388.jpg)** | poszerzają go o kilka centymetrów | zmierz |
 | 389 | **Kratka wentylacyjna** | zamiast żółtej i pękniętej | zmierz |
 | 390 | **Kratka z kotem** | widać kota w szczelinach | zmierz |
 | 391 | **Zasłonka do wizjera** | nikt nie zajrzy do środka | zmierz |
@@ -430,7 +430,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 397 | **Prowadnica do rolety materiałowej** | roleta nie odstaje od okna | zmierz |
 | 398 | **Uchwyt na ściągaczkę do okien** | przy samym oknie | zmierz |
 | 399 | **Termometr za oknem: uchwyt** | widać z kuchni | zmierz, PETG |
-| 400 | **Cień kot na szybę** | sylwetka na parapecie, wieczorem robi cień |  |
+| 400 | **[Cień kot na szybę](pomysly-1000/400.jpg)** | sylwetka na parapecie, wieczorem robi cień |  |
 
 ## Meble: poprawki i dodatki
 
@@ -445,13 +445,13 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 407 | **Zaślepki na wkręty** | zakrywają otwory w meblach | zmierz |
 | 408 | **Kołki do półek** | zastępują zgubione metalowe | zmierz |
 | 409 | **Złączka do dwóch szafek** | dwie komody stoją równo | zmierz |
-| 410 | **Haczyk pod blat na plecak** | plecak nie leży na ziemi | dokup część |
+| 410 | **[Haczyk pod blat na plecak](pomysly-1000/410.jpg)** | plecak nie leży na ziemi | dokup część |
 | 411 | **Szuflada pod blat** | płaska, na szynach | dokup część |
 | 412 | **Wieszak na słuchawki pod blat** | znika pod biurkiem | dokup część |
 | 413 | **Półka narożna na wcisk** | dwie płaskie części w krzyż | dokup część |
 | 414 | **Mini komoda na drobiazgi** | dokładasz kolejne szufladki |  |
-| 415 | **Wkład do kostki z regału** | dzieli kostkę na cztery | zmierz |
-| 416 | **Boczna kieszeń do regału** | zaczepiona o krawędź | zmierz |
+| 415 | **[Wkład do kostki z regału](pomysly-1000/415.jpg)** | dzieli kostkę na cztery | zmierz |
+| 416 | **[Boczna kieszeń do regału](pomysly-1000/416.jpg)** | zaczepiona o krawędź | zmierz |
 | 417 | **Tabliczka na regał** | podpisujesz kosze i pudła | zmierz |
 | 418 | **Zawias z druku do pudełka** | prosty zamiennik | dokup część |
 | 419 | **Zatrzask magnetyczny do drzwiczek** | obudowa na dwa magnesy | dokup część |
@@ -468,17 +468,17 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 |---|---|---|---|
 | 426 | **Pokrętło do piekarnika** | z dobrym wycięciem na trzpień | zmierz, PETG |
 | 427 | **Pokrętło do grzejnika** | w miejsce pękniętego | zmierz, PETG |
-| 428 | **Pokrętło do pralki** | wskaźnik dobrze widać | zmierz |
+| 428 | **[Pokrętło do pralki](pomysly-1000/428.jpg)** | wskaźnik dobrze widać | zmierz |
 | 429 | **Kółko do kosza zmywarki** | górny kosz znów jeździ | zmierz, PETG |
 | 430 | **Zaczep do lodówkowej półki** | ułamany róg półki na drzwiach | zmierz |
 | 431 | **Zębatka do roletki albo zabawki** | liczysz zęby, mierzysz średnicę | zmierz |
-| 432 | **Zaślepka na rurkę** | do krzeseł ogrodowych i suszarek | zmierz |
+| 432 | **[Zaślepka na rurkę](pomysly-1000/432.jpg)** | do krzeseł ogrodowych i suszarek | zmierz |
 | 433 | **Klips do listwy przypodłogowej** | listwa wraca do ściany | zmierz |
 | 434 | **Klamka do okienka w szafce** | prosty wzór na wcisk | zmierz |
 | 435 | **Nóżka do laptopa** | gumki można przykleić później | zmierz |
 | 436 | **Nóżka do kuchenki albo tostera** | znowu stoi równo | zmierz, PETG |
 | 437 | **Klapka do gniazdka w sprzęcie** | zakrywa port ładowania | zmierz |
-| 438 | **Klamra do plecaka** | szelka trzyma się znowu | zmierz, PETG |
+| 438 | **[Klamra do plecaka](pomysly-1000/438.jpg)** | szelka trzyma się znowu | zmierz, PETG |
 | 439 | **Regulator szelki** | trzy szczeliny na taśmę | zmierz |
 | 440 | **Kółko do walizki** | na oryginalnej osi | zmierz, PETG |
 | 441 | **Rączka do walizki** | zamiast urwanej | zmierz, PETG |
@@ -496,11 +496,11 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
-| 451 | **Stojak na wiertła** | otwory z numerami średnic |  |
+| 451 | **[Stojak na wiertła](pomysly-1000/451.jpg)** | otwory z numerami średnic |  |
 | 452 | **Stojak na bity** | obracany, trzydzieści miejsc |  |
-| 453 | **Uchwyt na śrubokręty** | wiszą trzonkiem do góry | dokup część |
+| 453 | **[Uchwyt na śrubokręty](pomysly-1000/453.jpg)** | wiszą trzonkiem do góry | dokup część |
 | 454 | **Uchwyt na szczypce** | szczypce jedne obok drugich |  |
-| 455 | **Tacka magnetyczna na śrubki** | śrubki nie uciekają | dokup część |
+| 455 | **[Tacka magnetyczna na śrubki](pomysly-1000/455.jpg)** | śrubki nie uciekają | dokup część |
 | 456 | **Sorter na śrubki** | wysuwane kubeczki |  |
 | 457 | **Miarka do śrub i nakrętek** | wkładasz i czytasz rozmiar |  |
 | 458 | **Kątomierz stolarski** | ze skokiem co pięć stopni |  |
@@ -530,8 +530,8 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 477 | **Prowadnica do wiercenia prosto** | wiertło pod kątem 90 stopni | dokup część |
 | 478 | **Prowadnica do kołków** | deski łączą się równo | dokup część |
 | 479 | **Ogranicznik głębokości na wiertło** | nie przewiercisz na wylot | zmierz |
-| 480 | **Trzymak do gwoździa** | młotek nie trafia w palce |  |
-| 481 | **Szablon do wieszania obrazków** | zaznaczasz dwa haki w poziomie |  |
+| 480 | **[Trzymak do gwoździa](pomysly-1000/480.jpg)** | młotek nie trafia w palce |  |
+| 481 | **[Szablon do wieszania obrazków](pomysly-1000/481.jpg)** | zaznaczasz dwa haki w poziomie |  |
 | 482 | **Haczyk na cienki gwóźdź** | obrazek do trzech kilo |  |
 | 483 | **Wieszak piłokształtny do ramki** | przesuwasz ramkę po ząbkach | dokup część |
 | 484 | **Dystans od ściany** | ramka odstaje i robi cień | dokup część |
@@ -539,7 +539,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 486 | **Kliny do płytek** | podnoszą po ułamku milimetra |  |
 | 487 | **Szablon do gniazdek** | dwa kontakty obok siebie prosto | zmierz |
 | 488 | **Rączka do przenoszenia płyt** | trzymasz dół deski wygodnie |  |
-| 489 | **Trójnóg do malowania** | drzwiczki schną z dwóch stron |  |
+| 489 | **[Trójnóg do malowania](pomysly-1000/489.jpg)** | drzwiczki schną z dwóch stron |  |
 | 490 | **Uchwyt na puszkę farby** | pędzel leży nad puszką | zmierz |
 | 491 | **Dziubek do puszki z farbą** | leje i nie chlapie | zmierz |
 | 492 | **Szablon do równych otworów co 32 mm** | półki regulowane jak w sklepie | dokup część |
@@ -556,15 +556,15 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
-| 501 | **Doniczka z podwójnym dnem** | roślina pije sama przez tydzień |  |
+| 501 | **[Doniczka z podwójnym dnem](pomysly-1000/501.jpg)** | roślina pije sama przez tydzień |  |
 | 502 | **Doniczka geometryczna** | ściany jak oszlifowany kamień |  |
 | 503 | **Doniczka kot** | liście rosną zamiast grzywki |  |
 | 504 | **Wisząca doniczka ścienna** | płaskie plecy, na jeden wkręt | dokup część |
 | 505 | **Stojak na trzy doniczki** | schodki na parapet |  |
-| 506 | **Kolec do butelki** | butelka podlewa pod korzeń |  |
+| 506 | **[Kolec do butelki](pomysly-1000/506.jpg)** | butelka podlewa pod korzeń |  |
 | 507 | **Nakrętka konewka** | zwykła butelka zmienia się w konewkę |  |
 | 508 | **Podpórka do pędów** | łodyga nie kładzie się na bok |  |
-| 509 | **Drabinka do pnączy** | w doniczkę, składana na wcisk |  |
+| 509 | **[Drabinka do pnączy](pomysly-1000/509.jpg)** | w doniczkę, składana na wcisk |  |
 | 510 | **Klipsy do pędów** | pomidor trzyma się sznurka |  |
 | 511 | **Szalka do kiełkowania pestek** | awokado nad szklanką wody | zmierz |
 | 512 | **Tacka do rozsad** | sześć komórek z otwieranym dnem |  |
@@ -586,7 +586,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
-| 526 | **Klipsy do rur na ścianę** | kije, wędki i narty w pionie | dokup część |
+| 526 | **[Klipsy do rur na ścianę](pomysly-1000/526.jpg)** | kije, wędki i narty w pionie | dokup część |
 | 527 | **Uchwyt na drabinę** | drabina nie zsuwa się ze ściany | dokup część, PETG |
 | 528 | **Uchwyt na łopatę i grabie** | zatrzask na trzonek | zmierz, dokup część |
 | 529 | **Uchwyt na narty** | para wisi czubami do góry | zmierz, dokup część |
@@ -594,11 +594,11 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 531 | **Uchwyt na rolki i łyżwy** | para na jednym haku | dokup część |
 | 532 | **Etykiety na pudła** | wsuwana kartka i numer |  |
 | 533 | **Klips na folię malarską** | folia zostaje na pudle |  |
-| 534 | **Pojemnik na śrubki pod półkę** | słoik wkręcany w zakrętkę | zmierz, dokup część |
+| 534 | **[Pojemnik na śrubki pod półkę](pomysly-1000/534.jpg)** | słoik wkręcany w zakrętkę | zmierz, dokup część |
 | 535 | **Prowadnica do pasów ściągających** | pasy zwinięte w rulon |  |
 | 536 | **Uchwyt na przedłużacz bębnowy** | bęben wisi, nie stoi na drodze | dokup część, PETG |
 | 537 | **Stojak na opony: tabliczki** | przód lewy, tył prawy |  |
-| 538 | **Uchwyt na piłki** | ażurowy kosz na trzy piłki | dokup część |
+| 538 | **[Uchwyt na piłki](pomysly-1000/538.jpg)** | ażurowy kosz na trzy piłki | dokup część |
 | 539 | **Stoper do samochodu w garażu** | kulka na sznurku, wiesz, kiedy stanąć |  |
 | 540 | **Osłona na róg słupka** | zderzak nie rysuje się o słupek | zmierz, dokup część |
 | 541 | **Wieszak na kable rozruchowe** | widać i nie plącze się | dokup część |
@@ -616,19 +616,19 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
-| 551 | **Tacki na dokumenty jedna na drugiej** | bez śrub, na zatrzask |  |
+| 551 | **[Tacki na dokumenty jedna na drugiej](pomysly-1000/551.jpg)** | bez śrub, na zatrzask |  |
 | 552 | **Stojak na teczki** | sześć przegród |  |
 | 553 | **Pudełko na paragony** | wrzucasz przez szczelinę, po miesiącach |  |
 | 554 | **Uchwyt na pieczątki** | obracany stojak | zmierz |
 | 555 | **Podajnik karteczek samoprzylepnych** | z miejscem na długopis |  |
-| 556 | **Podajnik na taśmę klejącą kot** | kot z ogonem z taśmy | dokup część |
+| 556 | **[Podajnik na taśmę klejącą kot](pomysly-1000/556.jpg)** | kot z ogonem z taśmy | dokup część |
 | 557 | **Stojak na wizytówki** | trzy rodzaje obok siebie |  |
 | 558 | **Pudełko na spinacze z magnesem** | spinacze wchodzą na brzeg | dokup część |
 | 559 | **Przycisk do papieru góra lodowa** | większość pod wodą |  |
 | 560 | **Nożyk do listów** | tępy dla palców, ostry dla koperty |  |
 | 561 | **Zakładki do segregatora** | wystające, z numerami |  |
 | 562 | **Rączka do segregatora** | segregator wysuwa się jednym palcem | zmierz |
-| 563 | **Kalendarz wieczny z kostek** | dwie kostki na dzień, trzy na miesiąc |  |
+| 563 | **[Kalendarz wieczny z kostek](pomysly-1000/563.jpg)** | dwie kostki na dzień, trzy na miesiąc |  |
 | 564 | **Tablica magnetyczna: uchwyt na markery** | i na gąbkę | dokup część |
 | 565 | **Magnesy na lodówkę litery** | na małe okrągłe magnesy | dokup część |
 | 566 | **Uchwyt na nożyczki, klej i linijkę** | jeden klocek, trzy otwory |  |
@@ -646,7 +646,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 | Nr | Pomysł | Co robi | Uwagi |
 |---|---|---|---|
-| 576 | **Podwyższona miska: stojak** | kot je bez schylania głowy | zmierz |
+| 576 | **[Podwyższona miska: stojak](pomysly-1000/576.jpg)** | kot je bez schylania głowy | zmierz |
 | 577 | **Podkładka pod miski z rynienką** | woda nie idzie na podłogę |  |
 | 578 | **Łopatka do karmy** | jedna porcja to jedno zanurzenie | zmierz |
 | 579 | **Klips na worek z karmą** | szeroki na dwadzieścia centymetrów |  |
@@ -657,9 +657,9 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 584 | **Piłka z dzwonkiem** | dzwonek wkładasz w przerwie druku | dokup część |
 | 585 | **Kula smakula** | przysmaki wypadają, gdy ją toczy |  |
 | 586 | **Miska spowalniająca** | labirynt, pies nie połyka w minutę | PETG |
-| 587 | **Tor na piłeczkę** | kot goni, piłeczka nie ucieka |  |
+| 587 | **[Tor na piłeczkę](pomysly-1000/587.jpg)** | kot goni, piłeczka nie ucieka |  |
 | 588 | **Wędka dla kota: rączka** | wymieniasz piórka na końcu | dokup część |
-| 589 | **Drapaczka do czesania na róg** | kot sam się czesze o framugę | dokup część |
+| 589 | **[Drapaczka do czesania na róg](pomysly-1000/589.jpg)** | kot sam się czesze o framugę | dokup część |
 | 590 | **Zbieracz sierści** | ząbki ściągają kłaki z kanapy |  |
 | 591 | **Adresówka dla psa** | imię i miejsce na numer |  |
 | 592 | **Uchwyt na woreczki na smycz** | rolka zawsze przy tobie |  |

@@ -1,6 +1,6 @@
 # 1000 more print ideas
 
-Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half of them are for the home, the rest are hobbies, games, toys and decorations. These are not models yet: pick a few numbers and they can be designed.
+Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half of them are for the home, the rest are hobbies, games, toys and decorations. [60 home ideas have pictures](HOME.md) that show them in use. These are not models yet: pick a few numbers and they can be designed.
 
 **Notes in the tables**
 
@@ -76,10 +76,10 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
-| 101 | **Snap-in drawer dividers** | split a drawer into any layout | measure |
+| 101 | **[Snap-in drawer dividers](ideas-1000/101.jpg)** | split a drawer into any layout | measure |
 | 102 | **Pot lid rack** | lids stand upright like records |  |
 | 103 | **Lid holder for a cupboard door** | the lid hangs inside the door | measure |
-| 104 | **Spice steps** | three rows of jars, all visible | measure |
+| 104 | **[Spice steps](ideas-1000/104.jpg)** | three rows of jars, all visible | measure |
 | 105 | **Under-shelf jar rail** | jars hang by their lids | measure |
 | 106 | **Slim cutlery insert** | forks and knives stacked in layers | measure |
 | 107 | **Cupboard riser** | two levels instead of one |  |
@@ -92,7 +92,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 114 | **Cupboard latch** | stops a door from drifting open | measure |
 | 115 | **Shelf label holders** | slide in a paper label |  |
 | 116 | **Plate divider** | plates stand up and don't scratch |  |
-| 117 | **Under-shelf mug hooks** | mugs hang and the shelf stays free | measure |
+| 117 | **[Under-shelf mug hooks](ideas-1000/117.jpg)** | mugs hang and the shelf stays free | measure |
 | 118 | **Rolling pin holder** | hangs on the side of a cupboard | measure |
 | 119 | **Lazy Susan** | spin it to reach the back |  |
 | 120 | **Zip bag dispenser** | pulls out one at a time | measure |
@@ -108,18 +108,18 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 |---|---|---|---|
 | 126 | **Dish brush holder** | the brush dries above the sink |  |
 | 127 | **Bottle drying rack** | bottles stand upside down |  |
-| 128 | **Glass drying pegs** | four glasses on pegs |  |
+| 128 | **[Glass drying pegs](ideas-1000/128.jpg)** | four glasses on pegs |  |
 | 129 | **Sink strainer** | catches scraps before they block the drain | measure |
 | 130 | **Dish soap tray** | the bottle doesn't sit in a puddle |  |
 | 131 | **Recipe tablet stand** | keeps the screen out of the flour |  |
 | 132 | **Recipe clip** | holds a card at eye level |  |
 | 133 | **Spoon rest** | keeps the worktop clean | PETG |
-| 134 | **Paper towel stand** | tear off with one hand |  |
+| 134 | **[Paper towel stand](ideas-1000/134.jpg)** | tear off with one hand |  |
 | 135 | **Scrap bag frame** | holds a bag open while you peel |  |
 | 136 | **Kitchen phone rest** | tilted, with a drip groove |  |
 | 137 | **Socket splash roof** | a small roof over the socket by the sink | measure |
 | 138 | **Apron hook** | on and off with one hand |  |
-| 139 | **Pot rim spoon clip** | the spoon rests on the rim | PETG |
+| 139 | **[Pot rim spoon clip](ideas-1000/139.jpg)** | the spoon rests on the rim | PETG |
 | 140 | **Jar opener** | four sizes in one piece |  |
 | 141 | **Bottle cap gripper** | gives you leverage on the cap |  |
 | 142 | **Ring pull lifter** | lifts the ring and saves your nails |  |
@@ -136,18 +136,18 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
-| 151 | **Shopping bag handle** | bags stop cutting into your fingers |  |
+| 151 | **[Shopping bag handle](ideas-1000/151.jpg)** | bags stop cutting into your fingers |  |
 | 152 | **Shark bag clips** | a shark holds the bag in its teeth |  |
 | 153 | **Pour spout for bags** | pour rice straight from the bag |  |
 | 154 | **Folding funnel** | for filling jars |  |
 | 155 | **Spaghetti measure** | holes for one, two and three portions |  |
-| 156 | **Can dispenser** | the next can rolls into place | measure |
+| 156 | **[Can dispenser](ideas-1000/156.jpg)** | the next can rolls into place | measure |
 | 157 | **Egg rack** | keeps eggs in order of purchase |  |
 | 158 | **Opened-on dial** | shows the day you opened the carton |  |
 | 159 | **Upside-down sauce rack** | sauce always at the cap |  |
 | 160 | **Paste tube clip** | keeps the tube rolled and closed |  |
 | 161 | **Onion and garlic bin** | open lattice lets air through |  |
-| 162 | **Banana hanger** | no more bruises |  |
+| 162 | **[Banana hanger](ideas-1000/162.jpg)** | no more bruises |  |
 | 163 | **Bag stopper** | shopping bags stay upright |  |
 | 164 | **Slider shopping list** | slide what has run out |  |
 | 165 | **Fridge bottle cradle** | bottles lie still | measure |
@@ -167,12 +167,12 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
 | 176 | **Electric toothbrush head stand** | spare heads without the puddle | measure |
-| 177 | **Razor holder** | the blade dries out |  |
+| 177 | **[Razor holder](ideas-1000/177.jpg)** | the blade dries out |  |
 | 178 | **Draining toothbrush cup** | water runs out |  |
 | 179 | **Hair dryer holder** | dryer and cable on one hook | measure |
 | 180 | **Shower caddy** | hangs on the riser rail | measure |
 | 181 | **Washcloth hook** | hangs and dries |  |
-| 182 | **Toilet roll shelf** | a spot for your phone | measure |
+| 182 | **[Toilet roll shelf](ideas-1000/182.jpg)** | a spot for your phone | measure |
 | 183 | **Toilet roll tower** | four spare rolls in a column |  |
 | 184 | **Cotton pad and swab box** | two compartments with a lid |  |
 | 185 | **Cotton pad dispenser** | take one from the bottom |  |
@@ -184,7 +184,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 191 | **Drain hair catcher** | lift it out and bin it | measure |
 | 192 | **Squeegee holder** | keeps the squeegee in the shower | measure |
 | 193 | **Shower door handle** | replaces a cracked one | measure |
-| 194 | **Upside-down shampoo stand** | gets the last drop out | measure |
+| 194 | **[Upside-down shampoo stand](ideas-1000/194.jpg)** | gets the last drop out | measure |
 | 195 | **Bath edge shelf** | sits on the narrow rim | measure |
 | 196 | **Bath tray ends** | turn a plain board into a bath tray | measure |
 | 197 | **Radiator towel hook** | holds the towel off the radiator | PETG |
@@ -198,11 +198,11 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 |---|---|---|---|
 | 201 | **Cat clothes pegs** | with a printed spring |  |
 | 202 | **Peg basket** | hangs on the line |  |
-| 203 | **Sock pair clip** | keeps pairs together in the wash | PETG |
-| 204 | **Sock carousel** | twelve pegs on one hook |  |
+| 203 | **[Sock pair clip](ideas-1000/203.jpg)** | keeps pairs together in the wash | PETG |
+| 204 | **[Sock carousel](ideas-1000/204.jpg)** | twelve pegs on one hook |  |
 | 205 | **Clean or dirty sign** | a slider for the dishwasher or washer |  |
 | 206 | **Detergent scoop** | two marks, small and large load |  |
-| 207 | **Detergent drip stand** | drips into the cap, not the shelf | measure |
+| 207 | **[Detergent drip stand](ideas-1000/207.jpg)** | drips into the cap, not the shelf | measure |
 | 208 | **Shirt folding board** | print-in-place hinges, neat shirts |  |
 | 209 | **Sock folding template** | same roll every time |  |
 | 210 | **Beach towel clip** | the towel stays on the lounger | PETG |
@@ -226,7 +226,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
-| 226 | **Broom holder** | the handle snaps in | measure |
+| 226 | **[Broom holder](ideas-1000/226.jpg)** | the handle snaps in | measure |
 | 227 | **Handheld vacuum mount** | hangs with its nozzles | measure |
 | 228 | **Slim crevice nozzle** | reaches behind radiators | measure |
 | 229 | **Keyboard vacuum nozzle** | many small tubes | measure |
@@ -238,14 +238,14 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 235 | **Skirting board duster** | a cloth on a shaped block |  |
 | 236 | **Blind cleaner** | three slats at a time |  |
 | 237 | **Sponge handle** | scrub without wet fingers |  |
-| 238 | **Bin bag roll holder** | the roll lives under the sink | measure |
+| 238 | **[Bin bag roll holder](ideas-1000/238.jpg)** | the roll lives under the sink | measure |
 | 239 | **Bin bag ring** | stops the bag slipping | measure |
 | 240 | **Desk bin with a lid** | for wrappers and shavings |  |
 | 241 | **Recycling labels** | five signs for the bins |  |
 | 242 | **Can crusher** | a wall lever | extra part |
 | 243 | **Plastic bottle roller** | roll a bottle up like a tube |  |
 | 244 | **Cleaning caddy** | carry it around the house |  |
-| 245 | **Spray bottle rail** | bottles hang by the trigger |  |
+| 245 | **[Spray bottle rail](ideas-1000/245.jpg)** | bottles hang by the trigger |  |
 | 246 | **Grout brush handle** | a proper handle for an old toothbrush | measure |
 | 247 | **Hairbrush cleaner** | a small rake for hair |  |
 | 248 | **Bottle cleaning wand** | reaches the bottom |  |
@@ -256,13 +256,13 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
-| 251 | **Cascading hanger links** | five hangers in one column |  |
+| 251 | **[Cascading hanger links](ideas-1000/251.jpg)** | five hangers in one column |  |
 | 252 | **Hanger shoulder grips** | tops stop sliding off | measure |
-| 253 | **Belt hanger** | eight belts on one rail |  |
+| 253 | **[Belt hanger](ideas-1000/253.jpg)** | eight belts on one rail |  |
 | 254 | **Tie and scarf hanger** | rings instead of creases |  |
 | 255 | **Cap rack** | caps in a column |  |
 | 256 | **Rail dividers** | winter, summer, school | measure |
-| 257 | **Sock honeycomb** | a honeycomb for the drawer | measure |
+| 257 | **[Sock honeycomb](ideas-1000/257.jpg)** | a honeycomb for the drawer | measure |
 | 258 | **Vertical T-shirt file** | see every print at once |  |
 | 259 | **Sweater shelf divider** | stacks stop falling over | measure |
 | 260 | **Bag hook for a rail** | bags hang up | measure |
@@ -288,10 +288,10 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 |---|---|---|---|
 | 276 | **Cat key tray** | a cat guards your keys |  |
 | 277 | **Puzzle key rack** | each keychain fits one slot | extra part |
-| 278 | **Shoe stacker** | twice as many pairs per shelf | measure |
+| 278 | **[Shoe stacker](ideas-1000/278.jpg)** | twice as many pairs per shelf | measure |
 | 279 | **Wet shoe tray** | a grid above a tray |  |
 | 280 | **Helmet hook** | the helmet stops rolling around | extra part |
-| 281 | **Umbrella stand** | with a drip bowl |  |
+| 281 | **[Umbrella stand](ideas-1000/281.jpg)** | with a drip bowl |  |
 | 282 | **Dog walk station** | lead and bags together | extra part |
 | 283 | **Mail sorter** | bills apart from ads |  |
 | 284 | **Glove pocket** | right by the door | extra part |
@@ -301,7 +301,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 288 | **Do not ring hanger** | for the front door |  |
 | 289 | **Lace lock** | tie them once |  |
 | 290 | **Mat corner holder** | the mat stays put | measure |
-| 291 | **Door handle bag hook** | hands free while you find the key | measure |
+| 291 | **[Door handle bag hook](ideas-1000/291.jpg)** | hands free while you find the key | measure |
 | 292 | **Key cover** | find the right key by touch | measure |
 | 293 | **Key organizer** | folds like a pocket knife | extra part |
 | 294 | **Gate remote cradle** | press without taking it out | measure |
@@ -316,16 +316,16 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
-| 301 | **Remote control stand** | three remotes, none lost | measure |
+| 301 | **[Remote control stand](ideas-1000/301.jpg)** | three remotes, none lost | measure |
 | 302 | **Wall remote holder** | push in, pull out | measure |
 | 303 | **Remote battery cover** | replaces the lost one | measure |
 | 304 | **Armrest pocket** | remote and phone at hand | measure |
-| 305 | **Armrest cup holder** | a flat spot on the sofa | measure |
+| 305 | **[Armrest cup holder](ideas-1000/305.jpg)** | a flat spot on the sofa | measure |
 | 306 | **Coasters with a caddy** | six and a stand |  |
 | 307 | **Behind-the-TV shelf** | for a router or TV box | measure |
 | 308 | **TV stick bracket** | sits behind the screen | measure |
 | 309 | **Soundbar brackets** | clip to the TV feet | measure |
-| 310 | **Cat bookends** | cat on one side, tail on the other |  |
+| 310 | **[Cat bookends](ideas-1000/310.jpg)** | cat on one side, tail on the other |  |
 | 311 | **Clip-on bookend** | grips the edge of the shelf | measure |
 | 312 | **Stepped photo stand** | three photos in a row |  |
 | 313 | **Now playing stand** | shows the record cover |  |
@@ -346,11 +346,11 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
-| 326 | **Bed frame shelf** | phone and water, no table needed | measure |
-| 327 | **Bedside book pocket** | tucks under the mattress |  |
+| 326 | **[Bed frame shelf](ideas-1000/326.jpg)** | phone and water, no table needed | measure |
+| 327 | **[Bedside book pocket](ideas-1000/327.jpg)** | tucks under the mattress |  |
 | 328 | **Glasses nose stand** | for the night |  |
 | 329 | **Alarm phone stand** | the phone sits sideways |  |
-| 330 | **Bedside cable catcher** | the charger stays up |  |
+| 330 | **[Bedside cable catcher](ideas-1000/330.jpg)** | the charger stays up |  |
 | 331 | **Fairy light hooks** | for a shelf edge | measure |
 | 332 | **LED blackout dot** | covers an annoying light | measure |
 | 333 | **Alarm muffler** | quieter but still heard | measure |
@@ -376,11 +376,11 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
-| 351 | **Skirting board cable clips** | cables run straight along the wall | measure |
+| 351 | **[Skirting board cable clips](ideas-1000/351.jpg)** | cables run straight along the wall | measure |
 | 352 | **Desk grommet** | a cap with a cable slot | measure |
 | 353 | **Cable comb** | cables run side by side |  |
-| 354 | **Cable name tags** | a label for every plug |  |
-| 355 | **Socket phone shelf** | the phone rests by the socket | measure |
+| 354 | **[Cable name tags](ideas-1000/354.jpg)** | a label for every plug |  |
+| 355 | **[Socket phone shelf](ideas-1000/355.jpg)** | the phone rests by the socket | measure |
 | 356 | **Extension cord winder** | five metres without tangles |  |
 | 357 | **Power bank rack** | three charge standing up | measure |
 | 358 | **Adapter organizer** | USB, HDMI and the rest, labelled |  |
@@ -410,7 +410,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 377 | **Blind bottom clip** | holds the bar in place | measure |
 | 378 | **Blind chain joiner** | replaces a lost connector | measure |
 | 379 | **Curtain rail gliders** | spare gliders | measure |
-| 380 | **Leaf curtain tie-back** | clips on without drilling |  |
+| 380 | **[Leaf curtain tie-back](ideas-1000/380.jpg)** | clips on without drilling |  |
 | 381 | **Curtain rod finials** | a ball or a star at the end | measure |
 | 382 | **Snap curtain rings** | open without taking the rod down | measure |
 | 383 | **Curtain weights** | stop the curtain blowing around | extra part |
@@ -418,7 +418,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 385 | **Insect screen handle** | replaces a torn-off one | measure |
 | 386 | **Sliding window stop** | a profile that sits in the track | measure |
 | 387 | **Window open reminder** | hang it on the front door |  |
-| 388 | **Windowsill extender** | a few extra centimetres | measure |
+| 388 | **[Windowsill extender](ideas-1000/388.jpg)** | a few extra centimetres | measure |
 | 389 | **Vent grille** | replaces a yellowed one | measure |
 | 390 | **Cat vent grille** | the slots draw a cat | measure |
 | 391 | **Peephole cover** | nobody looks in | measure |
@@ -430,7 +430,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 397 | **Blind side guide** | keeps the fabric close to the glass | measure |
 | 398 | **Window vacuum hook** | right by the window | measure |
 | 399 | **Outdoor thermometer bracket** | readable from inside | measure, PETG |
-| 400 | **Window cat silhouette** | casts a shadow in the evening |  |
+| 400 | **[Window cat silhouette](ideas-1000/400.jpg)** | casts a shadow in the evening |  |
 
 ## Furniture add-ons
 
@@ -445,13 +445,13 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 407 | **Furniture screw caps** | cover the holes | measure |
 | 408 | **Shelf pins** | replace lost ones | measure |
 | 409 | **Cabinet joiner clip** | keeps two units in line | measure |
-| 410 | **Under-desk bag hook** | the bag stays off the floor | extra part |
+| 410 | **[Under-desk bag hook](ideas-1000/410.jpg)** | the bag stays off the floor | extra part |
 | 411 | **Under-desk drawer** | flat, on rails | extra part |
 | 412 | **Under-desk headphone hanger** | out of sight | extra part |
 | 413 | **Slot-together corner shelf** | two flat parts | extra part |
 | 414 | **Stackable mini drawers** | add as many as you like |  |
-| 415 | **Cube shelf divider** | splits a cube into four | measure |
-| 416 | **Shelf side pocket** | hooks over the edge | measure |
+| 415 | **[Cube shelf divider](ideas-1000/415.jpg)** | splits a cube into four | measure |
+| 416 | **[Shelf side pocket](ideas-1000/416.jpg)** | hooks over the edge | measure |
 | 417 | **Shelf bin label** | names for baskets and boxes | measure |
 | 418 | **Small box hinge** | a simple replacement | extra part |
 | 419 | **Magnetic door catch** | housing for two magnets | extra part |
@@ -468,17 +468,17 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 |---|---|---|---|
 | 426 | **Oven knob** | with the right shaft cut-out | measure, PETG |
 | 427 | **Radiator knob** | replaces a cracked one | measure, PETG |
-| 428 | **Washing machine knob** | with a clear pointer | measure |
+| 428 | **[Washing machine knob](ideas-1000/428.jpg)** | with a clear pointer | measure |
 | 429 | **Dishwasher basket wheel** | the top rack rolls again | measure, PETG |
 | 430 | **Fridge shelf bracket** | for a broken door shelf corner | measure |
 | 431 | **Replacement gear** | count the teeth and measure | measure |
-| 432 | **Tube end cap** | for chairs and racks | measure |
+| 432 | **[Tube end cap](ideas-1000/432.jpg)** | for chairs and racks | measure |
 | 433 | **Skirting board clip** | the board sits flat again | measure |
 | 434 | **Push-fit handle** | for a small cabinet door | measure |
 | 435 | **Laptop foot** | replaces a missing rubber foot | measure |
 | 436 | **Appliance foot** | it stands level again | measure, PETG |
 | 437 | **Charging port cover** | keeps the dust out | measure |
-| 438 | **Backpack buckle** | the strap holds again | measure, PETG |
+| 438 | **[Backpack buckle](ideas-1000/438.jpg)** | the strap holds again | measure, PETG |
 | 439 | **Strap adjuster** | three slots for webbing | measure |
 | 440 | **Suitcase wheel** | fits the old axle | measure, PETG |
 | 441 | **Suitcase grip** | replaces a torn one | measure, PETG |
@@ -496,11 +496,11 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
-| 451 | **Drill bit stand** | holes marked with sizes |  |
+| 451 | **[Drill bit stand](ideas-1000/451.jpg)** | holes marked with sizes |  |
 | 452 | **Bit carousel** | spins, thirty slots |  |
-| 453 | **Screwdriver rail** | handles up | extra part |
+| 453 | **[Screwdriver rail](ideas-1000/453.jpg)** | handles up | extra part |
 | 454 | **Pliers rack** | a row of pliers |  |
-| 455 | **Magnetic screw tray** | screws stop rolling away | extra part |
+| 455 | **[Magnetic screw tray](ideas-1000/455.jpg)** | screws stop rolling away | extra part |
 | 456 | **Screw sorter** | pull-out cups |  |
 | 457 | **Bolt and nut gauge** | insert and read the size |  |
 | 458 | **Angle gauge** | clicks every five degrees |  |
@@ -530,8 +530,8 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 477 | **Straight drilling guide** | keeps the bit at 90 degrees | extra part |
 | 478 | **Dowel jig** | boards line up | extra part |
 | 479 | **Drill depth stop** | stops before you go through | measure |
-| 480 | **Nail holder** | saves your fingers |  |
-| 481 | **Picture hanging template** | marks two hooks level |  |
+| 480 | **[Nail holder](ideas-1000/480.jpg)** | saves your fingers |  |
+| 481 | **[Picture hanging template](ideas-1000/481.jpg)** | marks two hooks level |  |
 | 482 | **Picture hook** | for one thin nail |  |
 | 483 | **Sawtooth hanger** | shift the frame until it is level | extra part |
 | 484 | **Wall standoff** | the frame floats off the wall | extra part |
@@ -539,7 +539,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 486 | **Tile wedges** | lift by a fraction of a millimetre |  |
 | 487 | **Socket box template** | two sockets in a straight line | measure |
 | 488 | **Board carrying handle** | carry big boards low down |  |
-| 489 | **Painting pyramids** | paint both sides of a door |  |
+| 489 | **[Painting pyramids](ideas-1000/489.jpg)** | paint both sides of a door |  |
 | 490 | **Paint can brush rest** | the brush sits above the can | measure |
 | 491 | **Paint can spout** | pours without drips | measure |
 | 492 | **Shelf pin jig** | adjustable shelves like in shops | extra part |
@@ -556,15 +556,15 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
-| 501 | **Self-watering pot** | drinks by itself for a week |  |
+| 501 | **[Self-watering pot](ideas-1000/501.jpg)** | drinks by itself for a week |  |
 | 502 | **Faceted pot** | walls like a cut gem |  |
 | 503 | **Cat planter** | leaves instead of a fringe |  |
 | 504 | **Wall planter** | a flat back and one screw | extra part |
 | 505 | **Three-pot steps** | for a windowsill |  |
-| 506 | **Bottle watering spike** | waters right at the root |  |
+| 506 | **[Bottle watering spike](ideas-1000/506.jpg)** | waters right at the root |  |
 | 507 | **Bottle watering cap** | turns a bottle into a can |  |
 | 508 | **Stem support ring** | keeps stems upright |  |
-| 509 | **Mini trellis** | slots together, for one pot |  |
+| 509 | **[Mini trellis](ideas-1000/509.jpg)** | slots together, for one pot |  |
 | 510 | **Plant clips** | tomatoes stay on the string |  |
 | 511 | **Avocado seed float** | sprouts above a glass of water | measure |
 | 512 | **Seed tray** | six cells with a push-out bottom |  |
@@ -586,7 +586,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
-| 526 | **Wall tube clips** | poles, rods and skis upright | extra part |
+| 526 | **[Wall tube clips](ideas-1000/526.jpg)** | poles, rods and skis upright | extra part |
 | 527 | **Ladder rest hook** | the ladder doesn't slip | extra part, PETG |
 | 528 | **Garden tool clip** | grips the handle | measure, extra part |
 | 529 | **Ski hanger** | a pair hangs tips up | measure, extra part |
@@ -594,11 +594,11 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 531 | **Skate hanger** | one pair per hook | extra part |
 | 532 | **Box number tags** | a card slot and a number |  |
 | 533 | **Dust sheet clips** | the sheet stays on |  |
-| 534 | **Under-shelf screw jars** | jars twist into a mounted lid | measure, extra part |
+| 534 | **[Under-shelf screw jars](ideas-1000/534.jpg)** | jars twist into a mounted lid | measure, extra part |
 | 535 | **Ratchet strap roller** | straps in a neat roll |  |
 | 536 | **Cable reel hook** | off the floor | extra part, PETG |
 | 537 | **Tyre position tags** | front left, rear right |  |
-| 538 | **Ball rack** | holds three balls | extra part |
+| 538 | **[Ball rack](ideas-1000/538.jpg)** | holds three balls | extra part |
 | 539 | **Garage parking ball** | a ball on a string tells you when to stop |  |
 | 540 | **Pillar corner guard** | saves the bumper | measure, extra part |
 | 541 | **Jumper cable hook** | visible and untangled | extra part |
@@ -616,19 +616,19 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
-| 551 | **Stacking paper trays** | click together |  |
+| 551 | **[Stacking paper trays](ideas-1000/551.jpg)** | click together |  |
 | 552 | **File sorter** | six slots |  |
 | 553 | **Receipt box** | a slot and monthly dividers |  |
 | 554 | **Stamp carousel** | spins | measure |
 | 555 | **Sticky note dispenser** | with a spot for a pen |  |
-| 556 | **Cat tape dispenser** | the tape is its tail | extra part |
+| 556 | **[Cat tape dispenser](ideas-1000/556.jpg)** | the tape is its tail | extra part |
 | 557 | **Business card stand** | three kinds side by side |  |
 | 558 | **Magnetic paper clip cup** | clips climb the rim | extra part |
 | 559 | **Iceberg paperweight** | most of it under water |  |
 | 560 | **Letter opener** | blunt for fingers |  |
 | 561 | **Folder tabs** | numbered and visible |  |
 | 562 | **Binder pull ring** | slides out with one finger | measure |
-| 563 | **Perpetual cube calendar** | two cubes for the day, three for the month |  |
+| 563 | **[Perpetual cube calendar](ideas-1000/563.jpg)** | two cubes for the day, three for the month |  |
 | 564 | **Whiteboard caddy** | markers and eraser | extra part |
 | 565 | **Letter fridge magnets** | for small round magnets | extra part |
 | 566 | **Craft tool block** | one block for the basics |  |
@@ -646,7 +646,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 | No. | Idea | What it does | Notes |
 |---|---|---|---|
-| 576 | **Raised bowl stand** | easier on the neck | measure |
+| 576 | **[Raised bowl stand](ideas-1000/576.jpg)** | easier on the neck | measure |
 | 577 | **Bowl tray** | water stays off the floor |  |
 | 578 | **Pet food scoop** | one dip is one portion | measure |
 | 579 | **Pet food bag clip** | twenty centimetres wide |  |
@@ -657,9 +657,9 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 584 | **Bell ball** | add a bell during a print pause | extra part |
 | 585 | **Treat ball** | treats fall out as it rolls |  |
 | 586 | **Slow feeder** | a maze that slows the dog down | PETG |
-| 587 | **Cat ball track** | the ball never escapes |  |
+| 587 | **[Cat ball track](ideas-1000/587.jpg)** | the ball never escapes |  |
 | 588 | **Cat wand handle** | swap the feather at the end | extra part |
-| 589 | **Corner cat groomer** | the cat brushes itself | extra part |
+| 589 | **[Corner cat groomer](ideas-1000/589.jpg)** | the cat brushes itself | extra part |
 | 590 | **Pet hair scraper** | pulls hair off the sofa |  |
 | 591 | **Dog name tag** | a name and a spot for a number |  |
 | 592 | **Poo bag holder** | always on the lead |  |

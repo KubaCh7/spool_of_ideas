@@ -92,7 +92,7 @@ def model_xml(czesci):
          ' <metadata name="BambuStudio:3mfVersion">1</metadata>\n <resources>\n']
     for i, (n, t, _) in enumerate(czesci, 1):
         x.append(f'  <object id="{i}" name={quoteattr(n)} type="model">\n   <mesh>\n    <vertices>\n')
-        x += [f'     <vertex x="{a:.5f}" y="{b:.5f}" z="{c:.5f}"/>\n' for a, b, c in t.vertices]
+        x += [f'     <vertex x="{a:.4f}" y="{b:.4f}" z="{c:.4f}"/>\n' for a, b, c in t.vertices]
         x.append("    </vertices>\n    <triangles>\n")
         x += [f'     <triangle v1="{a}" v2="{b}" v3="{c}"/>\n' for a, b, c in t.faces]
         x.append("    </triangles>\n   </mesh>\n  </object>\n")
@@ -139,7 +139,7 @@ def main(bbl):
             czesci.append((nazwa, t, (c[0] + srodek[0], c[1] + srodek[1], t.extents[2] / 2)))
         brak = set(osobne) - {n for n, _, _ in czesci}
         assert not brak, f"{plik}: nie ma czesci {brak}"
-        with zipfile.ZipFile(REPO / plik, "w", zipfile.ZIP_DEFLATED) as z:
+        with zipfile.ZipFile(REPO / plik, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
             z.writestr("[Content_Types].xml", TYPY)
             z.writestr("_rels/.rels", RELACJE)
             z.writestr("3D/3dmodel.model", model_xml(czesci))

@@ -35,7 +35,7 @@ Klips na przepis|karteczka na wysokości oczu|Recipe clip|holds a card at eye le
 Podpórka na łyżkę|łyżka nie brudzi blatu|Spoon rest|keeps the worktop clean|p
 Stojak na ręcznik papierowy|odrywasz jedną ręką|Paper towel stand|tear off with one hand|
 Uchwyt na worek na śmieci|worek na krawędzi szuflady do obierek|Scrap bag frame|holds a bag open while you peel|
-Podkładka pod mokry telefon|pochylona, z rynienką|Kitchen phone rest|tilted, with a drip groove|
+Podkładka pod mokry telefon|telefon stoi ponad mokrym blatem|Kitchen phone rest|keeps the phone above the wet worktop|
 Osłona gniazdka przed zachlapaniem|daszek nad kontaktem przy zlewie|Socket splash roof|a small roof over the socket by the sink|m
 Zaczep na fartuch|zdejmujesz i zakładasz jedną ręką|Apron hook|on and off with one hand|
 Pierścień na garnek z łyżką|łyżka opiera się o rant|Pot rim spoon clip|the spoon rests on the rim|p
@@ -145,7 +145,7 @@ Uchwyt na worki na śmieci|rolka w szafce pod zlewem|Bin bag roll holder|the rol
 Obręcz do kosza|worek nie zsuwa się do środka|Bin bag ring|stops the bag slipping|m
 Kosz na biurko z klapką|na papierki i strugawki|Desk bin with a lid|for wrappers and shavings|
 Etykiety do segregacji|pięć tabliczek na kosze|Recycling labels|five signs for the bins|
-Zgniatacz do puszek|dźwignia na ścianie|Can crusher|a wall lever|k
+Zgniatacz do puszek|prowadzi puszkę, a ty dociskasz stopą|Can crusher|guides the can while you press with your foot|
 Zgniatacz do butelek PET|zwijasz butelkę jak tubkę|Plastic bottle roller|roll a bottle up like a tube|
 Koszyk na środki czystości|z rączką, idzie z tobą przez dom|Cleaning caddy|carry it around the house|
 Stojak na butelki z atomizerem|wiszą za spust na drążku|Spray bottle rail|bottles hang by the trigger|
@@ -230,7 +230,7 @@ Skrzynka na listwę zasilającą|kable schowane, powietrze przechodzi|Power stri
 Nóżki pod telewizor|zamiast oryginalnych|TV feet|replace the originals|m
 Pudełko na zapałki i świeczki LED|dwie komory|Candle night box|two compartments|
 Zegar z kartkami|przekładasz cyfry ręcznie|Manual flip clock|you change the digits|
-Pudełko na chusteczki|dolna część trzyma zapas|Tissue box cover|with room for a spare|m
+Pudełko na chusteczki|ażurowa osłona na kostkę|Tissue box cover|a lattice cover for a cube box|m
 Stoper na kanapę|kanapa nie odjeżdża od ściany|Sofa stopper|the sofa stops drifting|m
 # Sypialnia|Bedroom
 Półka na ramę łóżka|telefon i woda bez stolika|Bed frame shelf|phone and water, no table needed|m

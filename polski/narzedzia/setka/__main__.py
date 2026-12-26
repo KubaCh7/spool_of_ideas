@@ -13,9 +13,9 @@ PL = Path(__file__).resolve().parent.parent.parent / "pomysly"
 EN = PL.parent.parent / "english" / "ideas"
 
 
-def szczelna(m):
-    """Zlewa wierzcholki tak, zeby siatka w pliku byla szczelna."""
-    for t in (0, .008, .015, .025, .04):
+def szczelna(m, lekka=False):
+    """Zlewa wierzcholki tak, zeby siatka w pliku byla szczelna. lekka = mniejszy plik, blad do 0,012 mm."""
+    for t in ((.012, .016, .008, .02, .025, .03, .04, .05, .004, 0) if lekka else (0, .008, .015, .025, .04)):
         q = m.simplify(t) if t else m
         if to_trimesh(q).is_watertight:
             return q
@@ -33,7 +33,7 @@ def zbuduj(nr):
         w = p["fun"](en=bool(j)) if dwa else czesci.get(0) or p["fun"]()
         czesci[0 if not dwa else j] = w
         c = w[0] if isinstance(w, tuple) else w
-        zapisz(plik, [(q[0].split("|")[j], szczelna(q[1]), *q[2:]) for q in rozloz(c)])
+        zapisz(plik, [(q[0].split("|")[j], szczelna(q[1], nr > 100), *q[2:]) for q in rozloz(c)])
     return czesci
 
 

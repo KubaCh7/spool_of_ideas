@@ -23,8 +23,8 @@ def piornik():
 def olowek():
     D = 8.0
     f = P(.6, 0, 7.6, 48)
-    a = walec(9.6, 0, 70, n=8) + skret(f, 18, 360 * 18 / 3.2, .86, .25).translate((0, 0, 69.9)) + walec(6.4, 69.9, 87.9, r2=5.8, n=48)
-    a -= walec(D / 2 + .15, 40, 99, n=32) + suma(klocek(-.7, .7, -20, 20, 71, 99).rotate((0, 0, 60 * k)) for k in range(3))
+    a = walec(9.6, 0, 70, n=8) + skret(f, 18, 360 * 18 / 3.2, .86, .3).translate((0, 0, 69.87)) + walec(6.4, 69.9, 87.9, r2=5.8, n=48)
+    a -= walec(D / 2 + .15, 40, 99, n=32) + suma(klocek(-.7, .7, -20, 20, 71.03, 99).rotate((0, 0, 60 * k + 4)) for k in range(3))
     b = fazowany(fala(12, .5, 16), 0, 20, 1.2) - skret(f.buffer(.32), 21, 360 * 21 / 3.2, .85, .25).translate((0, 0, -.5))
     return [("raczka|handle", a), ("pierscien|ring", b)], a + b.translate((0, 0, 70.4))
 

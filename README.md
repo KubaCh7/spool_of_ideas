@@ -48,7 +48,7 @@
 <!-- setka -->
 ## 100 more models
 
-All 100 ideas are designed. Every one has a file, pictures and a description: **[see all 100](english/IDEAS.md)**. Not test printed yet. Need more? There is a list of **[1000 further ideas](english/IDEAS_1000.md)**, and they are being designed in batches: click a name on the list for the 3mf file. See **[60 of them in use at home](english/HOME.md)**.
+All 100 ideas are designed. Every one has a file, pictures and a description: **[see all 100](english/IDEAS.md)**. Not test printed yet. Need more? There is a list of **[1000 further ideas](english/IDEAS_1000.md)**, all designed as well: click a name on the list for the 3mf file, or open a section gallery. See **[60 of them in use at home](english/HOME.md)**.
 
 <table>
 <tr>
@@ -133,7 +133,7 @@ All 100 ideas are designed. Every one has a file, pictures and a description: **
 <!-- setka -->
 ## 100 kolejnych modeli
 
-Wszystkie 100 pomysłów jest zaprojektowanych. Każdy ma plik, obrazki i opis: **[zobacz wszystkie 100](polski/POMYSLY.md)**. Jeszcze nie drukowane na próbę. Mało? Jest też lista **[1000 kolejnych pomysłów](polski/POMYSLY_1000.md)**, projektowana partiami: kliknij nazwę na liście, a dostaniesz plik 3mf. Zobacz **[60 z nich w użyciu w domu](polski/DO_DOMU.md)**.
+Wszystkie 100 pomysłów jest zaprojektowanych. Każdy ma plik, obrazki i opis: **[zobacz wszystkie 100](polski/POMYSLY.md)**. Jeszcze nie drukowane na próbę. Mało? Jest też lista **[1000 kolejnych pomysłów](polski/POMYSLY_1000.md)**, też w całości zaprojektowanych: kliknij nazwę na liście, a dostaniesz plik 3mf, albo otwórz galerię działu. Zobacz **[60 z nich w użyciu w domu](polski/DO_DOMU.md)**.
 
 <table>
 <tr>

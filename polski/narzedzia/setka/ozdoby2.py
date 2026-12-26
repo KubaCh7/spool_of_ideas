@@ -1,4 +1,5 @@
 """Dekoracje, swieta i prezenty: 1001-1050."""
+from .podpieranie import podparte
 from .domowe import *  # noqa: F403
 from .salon import _kot
 from .zwierzeta import kap, kula
@@ -48,7 +49,7 @@ def lampion_las():
         L.append((40 * 3 * i + 20, ok.difference(affinity.translate(affinity.scale(nad(jelen(25)), 1 if i % 2 else -1, 1, origin=(0, 0)), 0, 7))))
     q = np.random.default_rng(2)
     L += [(q.uniform(0, 360), affinity.translate(affinity.rotate(R(2.4, 2.4, .1), 45), 0, z)) for z in np.linspace(80, 93, 26)]
-    return [("lampion|lantern", glowna(_lampion(L)))]
+    return [("lampion|lantern", podparte(glowna(_lampion(L))))]
 
 
 @dom(1002, "Lampion 10 cm: ryby płyną do góry między bąbelkami i wodorostami." + LED[0], "A 10 cm lantern: fish swim up between bubbles and seaweed." + LED[1], kam=(-80, 16), tyl=False)
@@ -440,18 +441,18 @@ def wstega():
 @dom(1022, "Czaszka 11 cm z dużych trójkątów. W środku jest miejsce na świeczkę LED 38 mm." + LED[0], "An 11 cm skull made of large triangles, with room for a 38 mm LED tea light inside." + LED[1], kam=(-72, 16), zmiany=LEKKI)
 def czaszka():
     # x w bok, przod w -y
-    c = kula(0, 14, 66, 40, 50, 41, n=12) + Manifold.hull_points(np.array([(s * a, b, z) for s in (-1, 1) for a, b, z in ((33, -22, 62), (38, -8, 48), (30, -30, 40), (17, -38, 22), (15, -34, 0), (20, 0, 0), (24, 4, 26), (12, -42, 44), (26, -28, 72))], float))
+    c = Manifold.batch_hull([kula(0, 14, 66, 40, 50, 41, n=12), walec(20, 0, .1, 0, 10, n=12)]) + Manifold.hull_points(np.array([(s * a, b, z) for s in (-1, 1) for a, b, z in ((33, -22, 62), (38, -8, 48), (30, -30, 40), (17, -38, 22), (15, -34, 0), (20, 0, 0), (24, 4, 26), (12, -42, 44), (26, -28, 72))], float))
     m = c.trim_by_plane((0, 0, 1), 0)
     ok = lambda s: Manifold.hull_points(np.array([(s * a, b, z) for b, k in ((-70, 1.25), (-14, .55)) for a, z in ((17 + 11 * k, 50), (17 + 6 * k, 50 + 11 * k), (17 - 6 * k, 50 + 9 * k), (17 - 10 * k, 50 - 2 * k), (17 - 3 * k, 50 - 10 * k), (17 + 8 * k, 50 - 8 * k))], float))
     m -= ok(1) + ok(-1) + Manifold.hull_points(np.array([(0, -70, 42), (-6, -70, 27), (6, -70, 27), (0, -24, 38), (-3, -24, 30), (3, -24, 30)], float))
     m -= suma(klocek(x - .7, x + .7, -60, -32, 3, 16) for x in (-10, -5, 0, 5, 10)) + klocek(-13, 13, -60, -35, 9, 10.4)
-    wn = Manifold.batch_hull([walec(21, -1, 0, 0, 6, n=48), walec(21, 20, 21, 0, 8, n=48), kula(0, 14, 66, 34, 43, 35, n=12) ^ klocek(-99, 99, -99, 99, 50, 200)])
-    return [("czaszka|skull", glowna(m - wn))]
+    wn = Manifold.batch_hull([walec(21, -1, 0, 0, 6, n=48), walec(21, 20, 21, 0, 8, n=48), kula(0, 14, 66, 34, 43, 35, n=12) ^ klocek(-99, 99, -99, 99, 50, 82), walec(3, 102, 102.1, 0, 14, n=12)])
+    return [("czaszka|skull", podparte(glowna(m - wn)))]
 
 
 @dom(1023, "Popiersie 14 cm: głowa kota na postumencie, z tabliczką MIAU.", "A 14 cm bust: a cat's head on a plinth with a MEOW plaque.", kam=(-66, 14), zmiany=LEKKI)
 def popiersie(en=False):
-    p = fazowany(R(56, 56, 1), 0, 7, 1) + fazowany(R(46, 46, 1), 6.9, 12, .8) + klocek(-20, 20, -20, 20, 11.9, 40) + suma(klocek(-20 - .6 * i, 20 + .6 * i, -20 - .6 * i, 20 + .6 * i, 36 + i, 37.1 + i) for i in range(6)) + klocek(-24, 24, -24, 24, 41.9, 46)
+    p = fazowany(R(56, 56, 1), 0, 7, 1) + fazowany(R(46, 46, 1), 6.9, 12, .8) + klocek(-20, 20, -20, 20, 11.9, 40) + Manifold.batch_hull([klocek(-20, 20, -20, 20, 37, 37.1), klocek(-24, 24, -24, 24, 41.9, 42)]) + klocek(-24, 24, -24, 24, 41.9, 46)
     p -= przod(N("MEOW" if en else "MIAU", 9, 32, 0, 24), -30, -19.2)
     sz = Manifold.batch_hull([walec(17, 45.9, 46, n=64), kula(0, 1, 72, 13, 12, 6)]) + Manifold.batch_hull([kula(-15, 1, 54, 7, 9, 7), kula(15, 1, 54, 7, 9, 7), klocek(-20, 20, -10, 12, 45.9, 46)])
     g = kula(0, 0, 90, 25, 21, 20, n=64)
@@ -460,7 +461,7 @@ def popiersie(en=False):
     m += suma(kula(s * 10, -17, 94, 5.4, 3.4, 4.4, n=32) for s in (-1, 1)) - suma(kula(s * 10.4, -21.6, 94, 2.2, 3, 3.4, n=20) for s in (-1, 1))
     # wstazka z dzwoneczkiem na szyi
     m += obrot([(12.4, 0), (15.4, 1.6), (15.4, 4), (12.4, 5.6)], 48).scale((1.06, 1, 1)).translate((0, 1, 66)) + Manifold.batch_hull([kula(0, -14.6, 66.6, 4, n=24), klocek(-1, 1, -12, -11, 57, 58)])
-    return [("popiersie|bust", glowna(m))]
+    return [("popiersie|bust", podparte(glowna(m)))]
 
 
 @dom(1024, "Dwanaście znaczników na taśmę dwustronną: cztery duże i osiem małych. Pasują do mechanizmu z długimi wskazówkami, środek zegara wyznaczysz szablonem 16 cm.", "Twelve markers for double-sided tape: four large and eight small. They suit a movement with long hands; a 16 cm template helps you find the centre.", kam=(-80, 40), tyl=False)
@@ -472,7 +473,7 @@ def zegar_zn():
     return wiele("duzy|large", d, 4) + wiele("maly|small", m, 8) + [("szablon|template", s_)], w
 
 
-@dom(1025, "Kaktus 11 cm w doniczce. Kolce są tępe i wydrukowane, podlewania nie wymaga.", "An 11 cm cactus in a pot. The spines are blunt and printed, and it needs no watering.", kam=(-60, 18), tyl=False, zmiany=LEKKI)
+@dom(1025, "Kaktus 11 cm w doniczce. Kaktus wchodzi w doniczkę na sześciokątnym czopie. Kolce są tępe, a podlewania nie wymaga.", "An 11 cm cactus in a pot. The cactus sits in the pot on a hexagonal peg. The spines are blunt and it needs no watering.", kam=(-60, 18), tyl=False, zmiany=LEKKI)
 def kaktus():
     def slup(r, h, n=10):
         L = [prism(affinity.scale(fala(1.0, .09, n, 120), r * f, r * f, origin=(0, 0)), z, z2) for z, z2, f in [(0, h, .98)]]
@@ -486,21 +487,20 @@ def kaktus():
     g = slup(17, 58).translate((0, 0, 0))
     ra = suma((slup(8, 20, 8).translate((s * 27, 0, z)) + Manifold.batch_hull([kula(s * 27, 0, z + 3, 9, n=24), kula(s * 9, 0, z - 20, 7, n=24)])) for s, z in ((-1, 34), (1, 26)))
     kw = suma(Manifold.batch_hull([kula(0, 0, 72, 2, n=10), kula(8 * np.cos(q), 8 * np.sin(q), 79, 3, 3, 1.2, n=12)]) for q in np.linspace(0, 2 * np.pi, 7)[:-1])
-    c = (g + ra + kw).trim_by_plane((0, 0, 1), 0) + walec(12, -8, .1, n=6)
-    d = obrot([(0, 0), (22, 0), (28, 34), (31, 34), (31, 42), (28, 42), (27, 35), (0, 35)], 64) - prism(Polygon([(12.15 * np.cos(q), 12.15 * np.sin(q)) for q in np.radians(range(0, 360, 60))]), 26.5, 60)
+    c = (g + ra + kw).trim_by_plane((0, 0, 1), 0) - walec(12.15, -1, 8, n=6) - Manifold.batch_hull([walec(12.15, 7.9, 8, n=6), walec(1, 18, 18.1, n=6)])
+    d = obrot([(0, 0), (22, 0), (28, 30.6), (31, 34), (31, 42), (28, 42), (27, 35), (0, 35)], 64) - prism(Polygon([(12.15 * np.cos(q), 12.15 * np.sin(q)) for q in np.radians(range(0, 360, 60))]), 26.5, 60)
     q = np.random.default_rng(1)
     d += suma(kula(r * np.cos(a), r * np.sin(a), 35, s_, s_, 1.8, n=8) for r, a, s_ in zip(q.uniform(15, 25, 40), q.uniform(0, 6.28, 40), q.uniform(1.4, 2.8, 40))) - prism(Polygon([(12.15 * np.cos(q), 12.15 * np.sin(q)) for q in np.radians(range(0, 360, 60))]), 26.5, 60)
-    return [("kaktus|cactus", c.translate((0, 0, 8))), ("doniczka|pot", d)], c.translate((0, 0, 35)) + d
+    return [("kaktus|cactus", c), ("doniczka|pot", d), ("czop|peg", fazowany(Polygon([(12 * np.cos(q), 12 * np.sin(q)) for q in np.radians(range(0, 360, 60))]), 0, 15.4, .6))], c.translate((0, 0, 35)) + d
 
 
 # ---------- swieta ----------
 @dom(1026, "Sześć połówek bombki 6,5 cm, każda z innym wzorem. Składasz dowolne dwie i masz trzy bombki.", "Six halves of a 6.5 cm bauble, each with its own pattern. Join any two to get three baubles.", kam=(-60, 24), tyl=False)
 def bombki():
     r = 32.0
-    sf = (Manifold.sphere(r, 96) - Manifold.sphere(r - 2.0, 96)).trim_by_plane((0, 0, 1), 0)
+    sf = (Manifold.sphere(r, 96) - Manifold.sphere(r - 2.0, 96)).trim_by_plane((0, 0, 1), 0) - walec(13.3, 20, 60, n=96)
     ra = obrot([(r - 3.2, 0), (r, 0), (r, 3), (r - 2, 4.4), (r - 3.2, 3)], 96)
-    top = walec(6.4, 29.5, 33, n=32) - walec(2.0, 0, 60, n=16)
-    top = top.trim_by_plane((0, 0, -1), -33)
+    top = obrot([(13.2, 26.9), (14.6, 28.4), (4.4, 38), (4.4, 41), (1.6, 41), (1.6, 38)], 96)   # szpic jak cebula: sufit kuli drukuje sie bez podpor
     dz = []
     kr = lambda e, a, k: None
     ot = lambda r_, n: walec(r_, 20, 60, n=n)
@@ -526,8 +526,8 @@ def bombki():
         zab = suma((obrot([(r - 3.1, -3), (r - 1.65, -3), (r - 1.65, 3), (r - 3.1, 3)], 96) ^ prism(Polygon([(0, 0), (80 * np.cos(.40), 80 * np.sin(.40)), (80, 0)]), -9, 9)).rotate((0, 0, 60 * k)) for k in range(6))
         gn = suma((obrot([(r - 3.4, -1), (r - 1.45, -1), (r - 1.45, 3.2), (r - 3.4, 4.6)], 96) ^ prism(Polygon([(0, 0), (80, 0), (80 * np.cos(.46), 80 * np.sin(.46))]), -9, 9)).rotate((0, 0, 60 * k + 30 - 1.7 - 26.4 * 0)) for k in range(6))
         m = m - gn
-        out.append((f"polowka_{i + 1}|half_{i + 1}", glowna(m)))
-    w = suma((out[2 * i][1] + out[2 * i + 1][1].rotate((180, 0, 0)).translate((0, 0, -.1))).translate((74 * i, 0, 34)) for i in range(3))
+        out.append((f"polowka_{i + 1}|half_{i + 1}", podparte(glowna(m))))
+    w = suma((out[2 * i][1] + out[2 * i + 1][1].rotate((180, 0, 0)).translate((0, 0, -.1))).translate((74 * i, 0, 41)) for i in range(3))
     return out, w
 
 
@@ -692,7 +692,7 @@ def pisanki():
     out = []
     for i, w in enumerate(W):
         for j, s in enumerate((1, -1)):
-            p = (sk - w - walec(4, 0, 99, n=24)).trim_by_plane((0, 0, 1), 0) + obrot([(a + .0, 0), (a + 2.4, 0), (a + 2.4, 3), (a + 1.2, 5), (a + .0, 5)], 96) - Manifold.sphere(1, 96).scale((a, a, b))
+            p = (sk - w - walec(6.8, 0, 99, n=48)).trim_by_plane((0, 0, 1), 0) + obrot([(a + .0, 0), (a + 2.4, 0), (a + 2.4, 3), (a + 1.2, 5), (a + .0, 5)], 96) - Manifold.sphere(1, 96).scale((a, a, b))
             if s > 0:
                 p += Manifold()
             # laczenie na trzy kolki
@@ -701,7 +701,7 @@ def pisanki():
                 uch = Manifold.batch_hull([walec(2.8, 0, 3, a + 3.4, 0, n=24), klocek(a + .4, a + 1.4, -4, 4, 0, 6)]) - Manifold.sphere(1, 96).scale((a, a, b))
                 p += uch.rotate((0, 0, q))
                 p -= walec(1.32, -1, 9, a + 3.7, 0, n=16).rotate((0, 0, q))
-            out.append((f"pisanka_{i + 1}_{j + 1}|egg_{i + 1}_{j + 1}", glowna(p)))
+            out.append((f"pisanka_{i + 1}_{j + 1}|egg_{i + 1}_{j + 1}", podparte(glowna(p))))
     ko = walec(1.25, 0, 5.8, n=16)
     w = suma((out[2 * i][1] + out[2 * i + 1][1].mirror((0, 0, 1)).translate((0, 0, -.1))).translate((62 * i, 0, 31)) for i in range(3))
     return out + wiele("kolek|pin", ko, 9), w
@@ -715,23 +715,23 @@ def podst_jaj():
     r = cz() + suma(przod(gladko(affinity.rotate(affinity.scale(P(0, 40, 1, 32), 5.6, 19), -s * 9, origin=(0, 22)), .5).intersection(box(-60, 22, 60, 80)), 14, 19).translate((s * 9, 0, 0)) for s in (-1, 1)) + suma(kap((s * 9, -14, 3), (s * 9, -24, 3), 4.6, 4, 16) for s in (-1, 1)) + kula(0, 21, 5.6, 6.4, n=24) + suma(kula(s * 7, -20.4, 20.6, 1.9, n=14) for s in (-1, 1)) + kula(0, -22, 17.4, 2.2, n=14) - ja
     c = walec(20, 0, 14, r2=23, n=70) + suma(Manifold.batch_hull([klocek(20.6, 23.4, -8.6, 8.6, 12, 13), klocek(24.4, 25.8, -.6, .6, 30, 31)]).rotate((0, 0, 360 / 7 * i)) + kula(25.4, 0, 31.4, 2, n=12).rotate((0, 0, 360 / 7 * i)) + kula(21.6, 0, 7, 1.8, n=12).rotate((0, 0, 360 / 7 * i)) for i in range(7)) - ja
     L = [("kurczak|chick", k), ("krolik|rabbit", r), ("korona|crown", c)]
-    L = [(n, glowna(m.trim_by_plane((0, 0, 1), 0))) for n, m in L]
+    L = [(n, podparte(glowna(m.trim_by_plane((0, 0, 1), 0)))) for n, m in L]
     return L, rowno([m for _, m in L], 72, 3)
 
 
 @dom(1039, "Zajączek 14 cm z koszykiem 7 cm na brzuchu, mieści garść czekoladek.", "A 14 cm bunny holding a 7 cm basket for a handful of chocolates.", kam=(-60, 22), zmiany=LEKKI)
 def zajac():
-    m = kula(0, 14, 34, 34, 28, 36) + kula(0, 4, 78, 25, 22, 21) + suma(Manifold.batch_hull([kula(s * 9, 8, 92, 7, 4, 5, n=24), kula(s * 15, 11, 122, 7.6, 4, 12, n=24)]) for s in (-1, 1)) + suma(kula(s * 24, -4, 9, 13, 22, 10) for s in (-1, 1)) + kula(0, 42, 8.4, 10, n=32)
+    m = kula(0, 14, 34, 34, 28, 36) + kula(0, 4, 78, 25, 22, 21) + suma(Manifold.batch_hull([kula(s * 9, 8, 92, 7, 4, 5, n=24), kula(s * 15, 11, 122, 7.6, 4, 12, n=24)]) for s in (-1, 1)) + suma(kula(s * 24, -4, 7.4, 13, 22, 10) for s in (-1, 1)) + kula(0, 42, 8.4, 10, n=32)
     m += suma(kula(s * 5.4, -14, 71, 7.4, 6.4, 5.6, n=32) for s in (-1, 1)) + kula(0, -19.4, 76, 3, 2.4, 2.2, n=16) + suma(kula(s * 10.4, -13.6, 83, 2.8, n=20) for s in (-1, 1))
     k = Manifold.batch_hull([walec(27, 0, 1, 0, -34, n=64), walec(35, 47, 48, 0, -34, n=64)])
     pl = suma(walec(1.2, 0, 60, n=8).rotate((8.6, 0, 0)).translate((0, 0, 0)) for _ in ())
-    kw = Manifold.batch_hull([walec(24.6, 2.4, 3, 0, -34, n=64), walec(32.6, 48, 48.1, 0, -34, n=64)])
+    kw = Manifold.batch_hull([walec(24.6, 2.4, 3, 0, -34, n=64), walec(32.6, 48, 48.1, 0, -34, n=64)]) + Manifold.batch_hull([walec(32.6, 48, 48.1, 0, -34, n=64), walec(12, 68, 68.1, 0, -34, n=64)])
     rz = suma(obrot([(20, z - 1.6), (28.6 + z * .17, z - 1.6), (29.8 + z * .17, z), (28.6 + z * .17, z + 1.6), (20, z + 1.6)], 64).translate((0, -34, 0)) for z in (8, 16, 24, 32, 40, 46.4))
     m += k + rz
     m += suma(kap((s * 27, 0, 50), (s * 32, -24, 52), 7.4, 6.4, 24) for s in (-1, 1))
     m -= kw
     m -= suma(Manifold.batch_hull([kula(s * 9.6, 2.6, 96, 3.4, 2, 3, n=16), kula(s * 15, 5.6, 121, 4, 2, 8, n=16)]) for s in (-1, 1))
-    return [("zajaczek|bunny", glowna(m.trim_by_plane((0, 0, 1), 0)))]
+    return [("zajaczek|bunny", podparte(glowna(m.trim_by_plane((0, 0, 1), 0))))]
 
 
 @dom(1040, "Dynia 11 cm z wycięciem z przodu i cztery miny na wymianę, wsuwane od góry." + LED[0], "An 11 cm pumpkin with an opening at the front and four faces that slide in from above." + LED[1], kam=(-66, 20), zmiany=LEKKI)

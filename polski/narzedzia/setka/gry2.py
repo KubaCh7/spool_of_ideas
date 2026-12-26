@@ -1,4 +1,5 @@
 """Gry i lamiglowki: 851-903 (bez map)."""
+from .podpieranie import podparte
 from .domowe import *  # noqa: F403
 from .salon import _kot
 
@@ -203,8 +204,8 @@ def tasownica():
     s_ = prism(k.difference(unary_union([P(s * 56, 34, 4.3) for s in (-1, 1)])), 0, 4)
     m = s_.transform(XZ).translate((0, W / 2 + 4, 0)) + s_.transform(XZ).translate((0, -W / 2, 0)) + klocek(-96, 96, -W / 2 - 1, W / 2 + 1, 0, 2.4)
     for s in (-1, 1):
-        po = przod(Polygon([(s * 40, 45.6), (s * 88, 59.6), (s * 88, 57), (s * 40, 43)]), -W / 2 - 1, W / 2 + 1) - klocek(min(s * 48, s * 64), max(s * 48, s * 64), -9, 9, 30, 70)
-        m += po + klocek(min(s * 36.4, s * 39), max(s * 36.4, s * 39), -W / 2 - 1, W / 2 + 1, 2, 44.8)
+        po = przod(Polygon([(s * 40, 45.6), (s * 88, 59.6), (s * 88, 57), (s * 40, 43)]), -W / 2 - 1, W / 2 + 1) - prism(Polygon([(s * 44, 0), (s * 50, 9), (s * 62, 9), (s * 71, 0), (s * 62, -9), (s * 50, -9)]), 30, 70)
+        m += po + klocek(min(s * 36.4, s * 41.4), max(s * 36.4, s * 41.4), -W / 2 - 1, W / 2 + 1, 2, 43.6)
     o = drazek(W + 22, 4.0)
     ko = obrot([(0, 0), (16, 0), (16, 1.4), (14, 3), (14, 8), (16, 9.6), (16, 11), (0, 11)], 96) - walec(4.12, -1, 20, n=8).rotate((0, 0, 22.5))
     kr = fazowany(gladko(box(-8, -8, 40, 8), 7), 0, 6, .8) - walec(4.12, -1, 20, n=8).rotate((0, 0, 22.5)) + walec(5, 5.9, 24, 32, 0, r2=4.4, n=32)
@@ -224,7 +225,7 @@ def pierwszy(en=False):
     m -= walec(24, 2, 23, r2=26, n=112)
     m -= prism(N("1", 24, 24), 1.2, 9)
     m += suma(Manifold.sphere(2.4, 20).translate((27.6, 0, 11)).rotate((0, 0, 360 / 14 * i)) for i in range(14))
-    return [("korona|crown", glowna(m))]
+    return [("korona|crown", podparte(glowna(m)))]
 
 
 @dom(865, "Dwie tarcze: dziesiątki i jedności, od 0 do 99. Dwa liczniki, po jednym na gracza.", "Two dials, tens and units, from 0 to 99. Two counters, one per player.", kam=(-75, 46), tyl=False)
@@ -259,17 +260,17 @@ def wklad_gra():
 @dom(868, "Sześć pionków 4 cm: kot, czołg, kwiat, rakieta, duch i kaktus.", "Six 4 cm pawns: a cat, a tank, a flower, a rocket, a ghost and a cactus.", kam=(-65, 26), tyl=False)
 def pionki():
     ko = affinity.scale(_kot(100), .32, .32, origin=(0, 0))
-    cz = unary_union([gladko(box(-13, 0, 13, 9), 4), box(-8, 8, 7, 16), box(5, 11, 18, 14)])
+    cz = unary_union([gladko(box(-13, 0, 13, 9), 4), box(-8, 8, 7, 16), Polygon([(5, 8), (13, 8), (18.6, 12.8), (18.6, 15), (5, 15)])])
     kw = unary_union([box(-1.6, 0, 1.6, 20)] + [P(6.4 * np.cos(q), 25 + 6.4 * np.sin(q), 4.4) for q in np.radians(range(0, 360, 60))] + [P(0, 25, 4), affinity.translate(affinity.rotate(affinity.scale(P(0, 0, 1), 6, 2.6), 35, origin=(0, 0)), 5, 9)])
-    ra = unary_union([Polygon([(-5.4, 5), (5.4, 5), (5.4, 21), (0, 34), (-5.4, 21)]), Polygon([(-5, 14), (-11, 3), (-5, 6)]), Polygon([(5, 14), (11, 3), (5, 6)]), box(-3.4, 0, 3.4, 6)]).difference(P(0, 20, 2.6))
+    ra = unary_union([Polygon([(-5.4, 5), (5.4, 5), (5.4, 21), (0, 34), (-5.4, 21)]), Polygon([(-5, 14), (-11, 3), (-11, 0), (-5, 0)]), Polygon([(5, 14), (11, 3), (11, 0), (5, 0)]), box(-3.4, 0, 3.4, 6)]).difference(P(0, 20, 2.6))
     du = unary_union([P(0, 19, 10), box(-10, 2, 10, 19), P(-7, 2.6, 3), P(0, 2.6, 3), P(7, 2.6, 3)]).difference(unary_union([P(-3.6, 20, 1.6), P(3.6, 20, 1.6)]))
-    ka = unary_union([gladko(box(-4, 0, 4, 32), 3.9), LineString([(0, 13), (10, 13), (10, 23)]).buffer(2.6), LineString([(0, 9), (-10, 9), (-10, 18)]).buffer(2.6)])
+    ka = unary_union([gladko(box(-4, 0, 4, 32), 3.9), LineString([(0, 7), (9.6, 16.6), (9.6, 25)]).buffer(2.6), LineString([(0, 2.4), (-9.6, 12), (-9.6, 19)]).buffer(2.6)])
     out = []
     for n, g in (("kot|cat", ko), ("czolg|tank", cz), ("kwiat|flower", kw), ("rakieta|rocket", ra), ("duch|ghost", du), ("kaktus|cactus", ka)):
         x0, y0, x1, _ = g.bounds
         f = profil(gladko(affinity.translate(g, -(x0 + x1) / 2, -y0), .4), 7, .8)
         f = f.transform(XZ).translate((0, 3.5, 3.4))
-        out.append((n, f + fazowany(P(0, 0, 12.6, 64), 0, 4, .8)))
+        out.append((n, podparte(f + fazowany(P(0, 0, 12.6, 64), 0, 4, .8))))
     return out, rowno([m for _, m in out], 38, 3)
 
 
@@ -283,10 +284,10 @@ def klepsydra():
     st_ = fazowany(R(90, 60, 10), 0, 5, 1) + suma(klocek(s * 34 - 4, s * 34 + 4, -9, 9, 4.9, 66) for s in (-1, 1))
     ob = P(0, 0, 25.2, 96).difference(unary_union([P(x, y, 3.0) for x, y in S3])).buffer(0)
     b = unary_union([P(0, 0, 25, 96)]).difference(P(0, 0, D / 2 + 1.0)).difference(unary_union([P(x, y, 2.7, 2) for x, y in S3]))
-    sr = fazowany(b, 0, 8, .5) + suma(walec(3.4, 0, 13.4, n=8).rotate((0, 90, 0)).rotate((0, 0, 180 * (s < 0))).translate((s * 23.4, 0, 4)) for s in (-1, 1))
+    sr = fazowany(b, 0, 8, .5) + suma(walec(3.4, 0, 13.4, n=8).rotate((0, 0, 22.5)).rotate((0, 90, 0)).rotate((0, 0, 180 * (s < 0))).translate((s * 23.4, 0, 3.14)) for s in (-1, 1))
     sr = sr.trim_by_plane((0, 0, 1), 0)
     st_ -= suma(przod(P(0, 62, 0.1), 0, .1) for _ in ()) + suma(bok(P(0, 58, 3.9).union(box(-3.0, 58, 3.0, 90)), min(s * 28, s * 40), max(s * 28, s * 40)) for s in (-1, 1))
-    wid = st_ + (k + k.rotate((180, 0, 0)).translate((0, 0, H + 7)) + suma(s_.rotate((0, 90, 0)).translate((x - 2.3, y, H / 2 + 3.5)) for x, y in S3) + sr.translate((0, 0, H / 2 - .5))).translate((0, 0, 58 - H / 2 - 3.5)) + obrot([(0, 0), (12, 0), (12, 42), (2, 44), (12, 46), (12, 88), (0, 88)], 48).translate((0, 0, 58 - H / 2 - 1))
+    wid = st_ + (k + k.rotate((180, 0, 0)).translate((0, 0, H + 7)) + suma(s_.rotate((0, 90, 0)).translate((x - 2.3, y, H / 2 + 3.5)) for x, y in S3) + sr.translate((0, 0, H / 2 + .36))).translate((0, 0, 58 - H / 2 - 3.5)) + obrot([(0, 0), (12, 0), (12, 42), (2, 44), (12, 46), (12, 88), (0, 88)], 48).translate((0, 0, 58 - H / 2 - 1))
     return wiele("krazek|disc", k, 2) + wiele("slupek|post", s_, 3) + [("obejma|collar", sr), ("stojak|stand", st_)], wid
 
 
@@ -342,7 +343,7 @@ def rybki():
         m -= prism(unary_union([LineString([(-10 + 5 * j, -7), (-7 + 5 * j, 0), (-10 + 5 * j, 7)]).buffer(.5) for j in range(2)]), 5.2, 9)
         out.append((f"rybka_{i + 1}|fish_{i + 1}", m))
     h = obrot([(0, 0), (7, 0), (7, 6), (3, 14), (0, 14)], 48) - walec(4.08, -1, 3.1, n=48) + przod(P(0, 16, 5).difference(P(0, 16.6, 2.6)), -2, 2)
-    w = fazowany(gladko(unary_union([affinity.translate(R(110, 14, 6), -55, 0), Polygon([(-4, -4.6), (-4, 4.6), (116, 2.6), (116, -2.6)]), P(116, 0, 5)]).difference(P(116, 0, 2)), 1), 0, 8, 1.6)
+    w = fazowany(gladko(unary_union([affinity.translate(R(110, 14, 6), -55, 0), Polygon([(-4, -4.6), (-4, 4.6), (116, 2.6), (116, -2.6)]), P(116, 0, 5)]).difference(P(116, 0, 2)), 1), 0, 8, .8)
     return out + [("haczyk|hook", h), ("wedka|rod", w)], rowno([m for _, m in out], 66, 4, 42) + h.translate((-60, 20, 0)) + w.translate((60, -36, 0))
 
 
@@ -645,6 +646,7 @@ def ambigram(en=False):
                 continue
             q = affinity.scale(affinity.translate(q, -x0 - a / 2, 0), d / a * .96, 1, origin=(0, 0))
             m -= prism(q, -.8, 2).rotate((0, s * 45, 0)).translate((x0 + a / 2 + s * a / 4, 0, 1.9 + a / 4))
+    m = podparte(m)
     return [("tabliczka|sign", m)], m.translate((0, -H / 2, 0)).rotate((60, 0, 0)).translate((0, 0, H / 2))
 
 

@@ -1,6 +1,6 @@
 # 1000 more print ideas
 
-Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half of them are for the home, the rest are hobbies, games, toys and decorations. [60 home ideas have pictures](HOME.md) that show them in use. **The ones with a weight and a time are already designed** (498 of 1000): click the name for the 3mf file. The rest follow section by section.
+Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half of them are for the home, the rest are hobbies, games, toys and decorations. [60 home ideas have pictures](HOME.md) that show them in use. **All of them are designed:** click a name for the 3mf file with settings, pictures and a description. Nothing on this list has been test printed yet.
 
 **Notes in the tables**
 
@@ -258,7 +258,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 243 | **[Plastic bottle roller](ideas/243-plastic-bottle-roller/)** | roll a bottle up like a tube |  | 45 g, 1 h 11 min |
 | 244 | **[Cleaning caddy](ideas/244-cleaning-caddy/)** | carry it around the house |  | 142 g, 5 h 37 min |
 | 245 | **[Spray bottle rail](ideas/245-spray-bottle-rail/)** | bottles hang by the trigger |  | 53 g, 1 h 49 min |
-| 246 | **Grout brush handle** | a proper handle for an old toothbrush | measure |  |
+| 246 | **[Grout brush handle](ideas/246-grout-brush-handle/)** | a proper handle for an old toothbrush | measure | 53 g, 1 h 33 min |
 | 247 | **[Hairbrush cleaner](ideas/247-hairbrush-cleaner/)** | a small rake for hair |  | 12 g, 28 min |
 | 248 | **[Bottle cleaning wand](ideas/248-bottle-cleaning-wand/)** | reaches the bottom |  | 20 g, 42 min |
 | 249 | **[Flat mop hanger](ideas/249-flat-mop-hanger/)** | the pads dry next to it | measure | 37 g, 1 h 19 min |
@@ -318,7 +318,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 289 | **[Lace lock](ideas/289-lace-lock/)** | tie them once |  | 6 g, 22 min |
 | 290 | **[Mat corner holder](ideas/290-mat-corner-holder/)** | the mat stays put | measure | 33 g, 58 min |
 | 291 | **[Door handle bag hook](ideas/291-door-handle-bag-hook/)** | hands free while you find the key | measure | 20 g, 37 min |
-| 292 | **Key cover** | find the right key by touch | measure |  |
+| 292 | **[Key cover](ideas/292-key-cover/)** | find the right key by touch | measure | 30 g, 1 h 4 min |
 | 293 | **[Key organizer](ideas/293-key-organizer/)** | folds like a pocket knife | extra part | 13 g, 31 min |
 | 294 | **[Gate remote cradle](ideas/294-gate-remote-cradle/)** | press without taking it out | measure | 14 g, 32 min |
 | 295 | **[Shoe cleaning edge](ideas/295-shoe-cleaning-edge/)** | scrape the soles clean |  | 113 g, 3 h 0 min |
@@ -691,7 +691,7 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 578 | **[Pet food scoop](ideas/578-pet-food-scoop/)** | one dip is one portion | measure | 31 g, 1 h 3 min |
 | 579 | **[Pet food bag clip](ideas/579-pet-food-bag-clip/)** | twenty centimetres wide |  | 61 g, 1 h 43 min |
 | 580 | **[Pet food can lid](ideas/580-pet-food-can-lid/)** | for one can size | measure | 30 g, 55 min |
-| 581 | **[Have you fed the cat](ideas/581-have-you-fed-the-cat/)** | slide it, no second dinner |  | 24 g, 49 min |
+| 581 | **[Have you fed the cat](ideas/581-have-you-fed-the-cat/)** | slide it, no second dinner |  | 24 g, 48 min |
 | 582 | **[Litter scoop](ideas/582-litter-scoop/)** | holes sized for your litter | measure | 64 g, 1 h 49 min |
 | 583 | **[Litter scoop holder](ideas/583-litter-scoop-holder/)** | with a pocket for crumbs |  | 102 g, 2 h 30 min |
 | 584 | **[Bell ball](ideas/584-bell-ball/)** | add a bell during a print pause | extra part | 33 g, 1 h 29 min |
@@ -714,363 +714,387 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 ## Bike and scooter
 
+**[Pictures of this section](gallery/21-bike-and-scooter.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 601 | **Tyre levers** | a set of three that clips together | PETG |  |
-| 602 | **Bike computer mount** | for the handlebar | measure, PETG |  |
-| 603 | **Bike light bracket** | when the rubber strap snaps | measure, PETG |  |
-| 604 | **Bar end plugs** | with your own emblem | measure |  |
-| 605 | **Valve caps** | crowns, dice or cats |  |  |
-| 606 | **Pump clip** | next to the bottle cage | measure, PETG |  |
-| 607 | **Bottle cage** | springy and secure | extra part, PETG |  |
-| 608 | **Trouser clip** | instead of tucking into a sock |  |  |
-| 609 | **Bike hook sleeves** | protect the rim | measure |  |
-| 610 | **Wheel stand** | the bike stands upright indoors | measure, PETG |  |
-| 611 | **Bike name plate** | a number or a nickname |  |  |
-| 612 | **Lock holder** | on the seat post | measure, PETG |  |
-| 613 | **Patch kit box** | patches, glue and sandpaper |  |  |
-| 614 | **Chain wear checker** | a rough go or no-go gauge |  |  |
-| 615 | **Cable clips for the frame** | no more rattling | measure |  |
-| 616 | **Mini mudguard** | folds under the saddle | PETG |  |
-| 617 | **Reflector bracket** | for the rear stay | measure, PETG |  |
-| 618 | **Scooter bag hook** | on the steering column | measure, extra part, PETG |  |
-| 619 | **Bell adapter** | for a thick handlebar | measure, PETG |  |
-| 620 | **Scooter charging port cap** | keeps mud out of the socket | measure, PETG |  |
-| 621 | **Scooter stand** | the wheel drops into a slot | measure |  |
-| 622 | **Phone mount cover** | for when the phone is off | measure |  |
-| 623 | **Helmet strap clips** | keep the straps flat | measure |  |
-| 624 | **Brake lever band block** | holds the bike on a slope | measure |  |
-| 625 | **Spoke beads** | decorations for the spokes | measure |  |
+| 601 | **[Tyre levers](ideas/601-tyre-levers/)** | a set of three that clips together | PETG | 40 g, 1 h 8 min |
+| 602 | **[Bike computer mount](ideas/602-bike-computer-mount/)** | for the handlebar | measure, PETG | 24 g, 45 min |
+| 603 | **[Bike light bracket](ideas/603-bike-light-bracket/)** | when the rubber strap snaps | measure, PETG | 22 g, 45 min |
+| 604 | **[Bar end plugs](ideas/604-bar-end-plugs/)** | with your own emblem | measure | 27 g, 1 h 16 min |
+| 605 | **[Valve caps](ideas/605-valve-caps/)** | crowns, dice or cats |  | 12 g, 1 h |
+| 606 | **[Pump clip](ideas/606-pump-clip/)** | next to the bottle cage | measure, PETG | 13 g, 41 min |
+| 607 | **[Bottle cage](ideas/607-bottle-cage/)** | springy and secure | extra part, PETG | 107 g, 2 h 58 min |
+| 608 | **[Trouser clip](ideas/608-trouser-clip/)** | instead of tucking into a sock |  | 38 g, 1 h 2 min |
+| 609 | **[Bike hook sleeves](ideas/609-bike-hook-sleeves/)** | protect the rim | measure | 21 g, 55 min |
+| 610 | **[Wheel stand](ideas/610-wheel-stand/)** | the bike stands upright indoors | measure, PETG | 75 g, 2 h 10 min |
+| 611 | **[Bike name plate](ideas/611-bike-name-plate/)** | a number or a nickname |  | 17 g, 35 min |
+| 612 | **[Lock holder](ideas/612-lock-holder/)** | on the seat post | measure, PETG | 29 g, 55 min |
+| 613 | **[Patch kit box](ideas/613-patch-kit-box/)** | patches, glue and sandpaper |  | 39 g, 1 h 4 min |
+| 614 | **[Chain wear checker](ideas/614-chain-wear-checker/)** | a rough go or no-go gauge |  | 5 g, 16 min |
+| 615 | **[Cable clips for the frame](ideas/615-cable-clips-for-the-frame/)** | no more rattling | measure | 15 g, 1 h 4 min |
+| 616 | **[Mini mudguard](ideas/616-mini-mudguard/)** | folds under the saddle | PETG | 31 g, 51 min |
+| 617 | **[Reflector bracket](ideas/617-reflector-bracket/)** | for the rear stay | measure, PETG | 13 g, 30 min |
+| 618 | **[Scooter bag hook](ideas/618-scooter-bag-hook/)** | on the steering column | measure, extra part, PETG | 52 g, 1 h 26 min |
+| 619 | **[Bell adapter](ideas/619-bell-adapter/)** | for a thick handlebar | measure, PETG | 19 g, 42 min |
+| 620 | **[Scooter charging port cap](ideas/620-scooter-charging-port-cap/)** | keeps mud out of the socket | measure, PETG | 3 g, 16 min |
+| 621 | **[Scooter stand](ideas/621-scooter-stand/)** | the wheel drops into a slot | measure | 85 g, 2 h 49 min |
+| 622 | **[Phone mount cover](ideas/622-phone-mount-cover/)** | for when the phone is off | measure | 6 g, 18 min |
+| 623 | **[Helmet strap clips](ideas/623-helmet-strap-clips/)** | keep the straps flat | measure | 12 g, 31 min |
+| 624 | **[Brake lever band block](ideas/624-brake-lever-band-block/)** | holds the bike on a slope | measure | 21 g, 47 min |
+| 625 | **[Spoke beads](ideas/625-spoke-beads/)** | decorations for the spokes | measure | 43 g, 1 h 57 min |
 
 ## Car
 
+**[Pictures of this section](gallery/22-car.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 626 | **Headrest bag hook** | shopping stays put | measure, PETG |  |
-| 627 | **Door pocket bin** | fits the pocket | measure, PETG |  |
-| 628 | **Parking ticket clip** | visible through the windscreen | PETG |  |
-| 629 | **Parking disc** | a turning dial | PETG |  |
-| 630 | **Coin holder** | next to the handbrake | measure, PETG |  |
-| 631 | **Glovebox divider** | papers, charger, tissues | measure, PETG |  |
-| 632 | **Blank switch cover** | fills an empty slot | measure, PETG |  |
-| 633 | **Car cable clip** | the charger stays off the floor | PETG |  |
-| 634 | **Ice scraper** | with room for a glove | PETG |  |
-| 635 | **Toy trailer chock** | for model cars with trailers |  |  |
-| 636 | **Sun visor glasses clip** | glasses at hand | measure, PETG |  |
-| 637 | **Floor mat clip** | the mat stays put | measure, PETG |  |
-| 638 | **Trim clip** | for a loose door panel | measure, PETG |  |
-| 639 | **Trim removal tool** | leaves no marks | PETG |  |
-| 640 | **Washer fluid funnel** | long enough to reach | PETG |  |
-| 641 | **Tread depth gauge** | see how much is left |  |  |
-| 642 | **Spare bulb box** | safe in the boot | measure, PETG |  |
-| 643 | **Parking level keychain** | dial in the floor and zone |  |  |
-| 644 | **Rear seat tablet mount** | between the headrests | measure, PETG |  |
-| 645 | **Boot net hooks** | the net holds the shopping | measure, PETG |  |
-| 646 | **Boot dividers** | with hook tape | extra part, PETG |  |
-| 647 | **Car umbrella tube** | the water stays in the tube | measure, PETG |  |
-| 648 | **Vent scent holder** | a small basket for the vent | PETG |  |
-| 649 | **Model car plinth** | with the name and year |  |  |
-| 650 | **Car key frame** | a silhouette holds the key | extra part |  |
+| 626 | **[Headrest bag hook](ideas/626-headrest-bag-hook/)** | shopping stays put | measure, PETG | 38 g, 1 h 8 min |
+| 627 | **[Door pocket bin](ideas/627-door-pocket-bin/)** | fits the pocket | measure, PETG | 214 g, 4 h 53 min |
+| 628 | **[Parking ticket clip](ideas/628-parking-ticket-clip/)** | visible through the windscreen | PETG | 6 g, 30 min |
+| 629 | **[Parking disc](ideas/629-parking-disc/)** | a turning dial | PETG | 54 g, 1 h 35 min |
+| 630 | **[Coin holder](ideas/630-coin-holder/)** | next to the handbrake | measure, PETG | 70 g, 2 h 7 min |
+| 631 | **[Glovebox divider](ideas/631-glovebox-divider/)** | papers, charger, tissues | measure, PETG | 115 g, 3 h 36 min |
+| 632 | **[Blank switch cover](ideas/632-blank-switch-cover/)** | fills an empty slot | measure, PETG | 10 g, 27 min |
+| 633 | **[Car cable clip](ideas/633-car-cable-clip/)** | the charger stays off the floor | PETG | 12 g, 43 min |
+| 634 | **[Ice scraper](ideas/634-ice-scraper/)** | with room for a glove | PETG | 42 g, 1 h 14 min |
+| 635 | **[Toy trailer chock](ideas/635-toy-trailer-chock/)** | for model cars with trailers |  | 8 g, 31 min |
+| 636 | **[Sun visor glasses clip](ideas/636-sun-visor-glasses-clip/)** | glasses at hand | measure, PETG | 14 g, 33 min |
+| 637 | **[Floor mat clip](ideas/637-floor-mat-clip/)** | the mat stays put | measure, PETG | 14 g, 40 min |
+| 638 | **[Trim clip](ideas/638-trim-clip/)** | for a loose door panel | measure, PETG | 13 g, 53 min |
+| 639 | **[Trim removal tool](ideas/639-trim-removal-tool/)** | leaves no marks | PETG | 69 g, 2 h 1 min |
+| 640 | **[Washer fluid funnel](ideas/640-washer-fluid-funnel/)** | long enough to reach | PETG | 94 g, 3 h 18 min |
+| 641 | **[Tread depth gauge](ideas/641-tread-depth-gauge/)** | see how much is left |  | 5 g, 17 min |
+| 642 | **[Spare bulb box](ideas/642-spare-bulb-box/)** | safe in the boot | measure, PETG | 102 g, 2 h 33 min |
+| 643 | **[Parking level keychain](ideas/643-parking-level-keychain/)** | dial in the floor and zone |  | 12 g, 32 min |
+| 644 | **[Rear seat tablet mount](ideas/644-rear-seat-tablet-mount/)** | between the headrests | measure, PETG | 54 g, 1 h 34 min |
+| 645 | **[Boot net hooks](ideas/645-boot-net-hooks/)** | the net holds the shopping | measure, PETG | 27 g, 50 min |
+| 646 | **[Boot dividers](ideas/646-boot-dividers/)** | with hook tape | extra part, PETG | 93 g, 2 h 44 min |
+| 647 | **[Car umbrella tube](ideas/647-car-umbrella-tube/)** | the water stays in the tube | measure, PETG | 163 g, 5 h 11 min |
+| 648 | **[Vent scent holder](ideas/648-vent-scent-holder/)** | a small basket for the vent | PETG | 7 g, 33 min |
+| 649 | **[Model car plinth](ideas/649-model-car-plinth/)** | with the name and year |  | 101 g, 2 h 25 min |
+| 650 | **[Car key frame](ideas/650-car-key-frame/)** | a silhouette holds the key | extra part | 16 g, 52 min |
 
 ## Backpack and travel
 
+**[Pictures of this section](gallery/23-backpack-and-travel.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 651 | **Luggage tag** | details hidden under a flap |  |  |
-| 652 | **Travel cable wrap** | four cables, flat |  |  |
-| 653 | **Travel pill case** | flat, three compartments |  |  |
-| 654 | **Travel laundry kit** | a plug and line hooks | extra part |  |
-| 655 | **Passport stand** | by the hotel bed |  |  |
-| 656 | **Folding table hook** | keeps a bag off the café floor |  |  |
-| 657 | **Folding travel hanger** | fits a backpack pocket | PETG |  |
-| 658 | **Plane phone clip** | hooks onto the tray table |  |  |
-| 659 | **Travel soap box** | drains and closes | PETG |  |
-| 660 | **Leak clips** | for travel bottles | measure |  |
-| 661 | **Mini sewing kit** | thread, needle, two buttons |  |  |
-| 662 | **Trip day counter** | turn it every morning |  |  |
-| 663 | **Carabiner** | for keys and bottles, not for climbing | PETG |  |
-| 664 | **Chest strap clip** | stops straps slipping | measure, PETG |  |
-| 665 | **Poster tube** | add sections for length |  |  |
-| 666 | **Hard glasses case** | with a snap closure |  |  |
-| 667 | **Strap earbud holder** | for wired earbuds |  |  |
-| 668 | **Travelling cat charm** | a cat with a suitcase |  |  |
-| 669 | **World map with pins** | continents for the wall | extra part |  |
-| 670 | **Souvenir coin box** | one from every country |  |  |
-| 671 | **Cabin bag checker** | a folding size frame |  |  |
-| 672 | **Code hint tag** | a clue only you get |  |  |
-| 673 | **Bottle strap ring** | hangs from a strap | measure, PETG |  |
-| 674 | **Compression bag slider** | closes travel bags | measure |  |
-| 675 | **Keychain tic-tac-toe** | sliding markers |  |  |
+| 651 | **[Luggage tag](ideas/651-luggage-tag/)** | details hidden under a flap |  | 15 g, 32 min |
+| 652 | **[Travel cable wrap](ideas/652-travel-cable-wrap/)** | four cables, flat |  | 23 g, 45 min |
+| 653 | **[Travel pill case](ideas/653-travel-pill-case/)** | flat, three compartments |  | 21 g, 40 min |
+| 654 | **[Travel laundry kit](ideas/654-travel-laundry-kit/)** | a plug and line hooks | extra part | 29 g, 1 h 7 min |
+| 655 | **[Passport stand](ideas/655-passport-stand/)** | by the hotel bed |  | 88 g, 2 h 40 min |
+| 656 | **[Folding table hook](ideas/656-folding-table-hook/)** | keeps a bag off the café floor |  | 33 g, 58 min |
+| 657 | **[Folding travel hanger](ideas/657-folding-travel-hanger/)** | fits a backpack pocket | PETG | 39 g, 1 h 13 min |
+| 658 | **[Plane phone clip](ideas/658-plane-phone-clip/)** | hooks onto the tray table |  | 39 g, 1 h 8 min |
+| 659 | **[Travel soap box](ideas/659-travel-soap-box/)** | drains and closes | PETG | 72 g, 1 h 49 min |
+| 660 | **[Leak clips](ideas/660-leak-clips/)** | for travel bottles | measure | 5 g, 18 min |
+| 661 | **[Mini sewing kit](ideas/661-mini-sewing-kit/)** | thread, needle, two buttons |  | 32 g, 1 h 24 min |
+| 662 | **[Trip day counter](ideas/662-trip-day-counter/)** | turn it every morning |  | 13 g, 35 min |
+| 663 | **[Carabiner](ideas/663-carabiner/)** | for keys and bottles, not for climbing | PETG | 15 g, 34 min |
+| 664 | **[Chest strap clip](ideas/664-chest-strap-clip/)** | stops straps slipping | measure, PETG | 11 g, 28 min |
+| 665 | **[Poster tube](ideas/665-poster-tube/)** | add sections for length |  | 148 g, 3 h 38 min |
+| 666 | **[Hard glasses case](ideas/666-hard-glasses-case/)** | with a snap closure |  | 85 g, 2 h 24 min |
+| 667 | **[Strap earbud holder](ideas/667-strap-earbud-holder/)** | for wired earbuds |  | 13 g, 33 min |
+| 668 | **[Travelling cat charm](ideas/668-travelling-cat-charm/)** | a cat with a suitcase |  | 7 g, 21 min |
+| 669 | **[World map with pins](ideas/669-world-map-with-pins/)** | continents for the wall | extra part | 83 g, 3 h 57 min |
+| 670 | **[Souvenir coin box](ideas/670-souvenir-coin-box/)** | one from every country |  | 64 g, 1 h 46 min |
+| 671 | **[Cabin bag checker](ideas/671-cabin-bag-checker/)** | a folding size frame |  | 49 g, 1 h 30 min |
+| 672 | **[Code hint tag](ideas/672-code-hint-tag/)** | a clue only you get |  | 5 g, 18 min |
+| 673 | **[Bottle strap ring](ideas/673-bottle-strap-ring/)** | hangs from a strap | measure, PETG | 7 g, 19 min |
+| 674 | **[Compression bag slider](ideas/674-compression-bag-slider/)** | closes travel bags | measure | 18 g, 36 min |
+| 675 | **[Keychain tic-tac-toe](ideas/675-keychain-tic-tac-toe/)** | sliding markers |  | 13 g, 39 min |
 
 ## School
 
+**[Pictures of this section](gallery/24-school.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 676 | **Stand-up pencil case** | opens into a cup |  |  |
-| 677 | **Pencil extender** | use up the short ones |  |  |
-| 678 | **Pencil grip** | a triangular shape |  |  |
-| 679 | **Sharpener box** | catches the shavings | extra part |  |
-| 680 | **Cat ruler** | twenty centimetres and ears |  |  |
-| 681 | **Set square with protractor** | with a window for lines |  |  |
-| 682 | **Circle template** | from three to thirty millimetres |  |  |
-| 683 | **Flowchart template** | blocks and arrows |  |  |
-| 684 | **French curve** | for smooth graphs |  |  |
-| 685 | **Ruler bookmark** | two in one |  |  |
-| 686 | **Flashcard box** | know it, almost, not yet |  |  |
-| 687 | **Flashcard ring** | opens and closes |  |  |
-| 688 | **Timetable tiles** | swap the subjects |  |  |
-| 689 | **Test paper clip** | holds without holes |  |  |
-| 690 | **Sloped notebook stand** | easier on your neck |  |  |
-| 691 | **Book page holder** | both hands free for notes |  |  |
-| 692 | **Times table wheel** | turn it and check |  |  |
-| 693 | **Fraction circles** | halves, thirds, eighths |  |  |
-| 694 | **Geometry solids** | prisms, pyramids and a cone |  |  |
-| 695 | **Folding nets** | a flat net folds into a solid |  |  |
-| 696 | **Pythagoras puzzle** | two squares fill the third |  |  |
-| 697 | **Formula prism** | three sides of formulas |  |  |
-| 698 | **Hourglass frame** | for a small sand timer | measure, extra part |  |
-| 699 | **Stamp handle** | for a rubber face | extra part |  |
-| 700 | **School desk bag hook** | clips over the tabletop | measure, PETG |  |
+| 676 | **[Stand-up pencil case](ideas/676-stand-up-pencil-case/)** | opens into a cup |  | 89 g, 2 h 13 min |
+| 677 | **[Pencil extender](ideas/677-pencil-extender/)** | use up the short ones |  | 20 g, 1 h 26 min |
+| 678 | **[Pencil grip](ideas/678-pencil-grip/)** | a triangular shape |  | 24 g, 1 h 8 min |
+| 679 | **[Sharpener box](ideas/679-sharpener-box/)** | catches the shavings | extra part | 21 g, 45 min |
+| 680 | **[Cat ruler](ideas/680-cat-ruler/)** | twenty centimetres and ears |  | 14 g, 37 min |
+| 681 | **[Set square with protractor](ideas/681-set-square-with-protractor/)** | with a window for lines |  | 17 g, 42 min |
+| 682 | **[Circle template](ideas/682-circle-template/)** | from three to thirty millimetres |  | 31 g, 1 h 6 min |
+| 683 | **[Flowchart template](ideas/683-flowchart-template/)** | blocks and arrows |  | 21 g, 44 min |
+| 684 | **[French curve](ideas/684-french-curve/)** | for smooth graphs |  | 17 g, 38 min |
+| 685 | **[Ruler bookmark](ideas/685-ruler-bookmark/)** | two in one |  | 5 g, 18 min |
+| 686 | **[Flashcard box](ideas/686-flashcard-box/)** | know it, almost, not yet |  | 98 g, 2 h 31 min |
+| 687 | **[Flashcard ring](ideas/687-flashcard-ring/)** | opens and closes |  | 14 g, 32 min |
+| 688 | **[Timetable tiles](ideas/688-timetable-tiles/)** | swap the subjects |  | 121 g, 3 h 56 min |
+| 689 | **[Test paper clip](ideas/689-test-paper-clip/)** | holds without holes |  | 25 g, 55 min |
+| 690 | **[Sloped notebook stand](ideas/690-sloped-notebook-stand/)** | easier on your neck |  | 59 g, 1 h 45 min |
+| 691 | **[Book page holder](ideas/691-book-page-holder/)** | both hands free for notes |  | 162 g, 4 h 7 min |
+| 692 | **[Times table wheel](ideas/692-times-table-wheel/)** | turn it and check |  | 67 g, 2 h 11 min |
+| 693 | **[Fraction circles](ideas/693-fraction-circles/)** | halves, thirds, eighths |  | 66 g, 2 h 10 min |
+| 694 | **[Geometry solids](ideas/694-geometry-solids/)** | prisms, pyramids and a cone |  | 53 g, 1 h 35 min |
+| 695 | **[Folding nets](ideas/695-folding-nets/)** | a flat net folds into a solid |  | 34 g, 1 h 4 min |
+| 696 | **[Pythagoras puzzle](ideas/696-pythagoras-puzzle/)** | two squares fill the third |  | 40 g, 1 h 18 min |
+| 697 | **[Formula prism](ideas/697-formula-prism/)** | three sides of formulas |  | 50 g, 2 h 13 min |
+| 698 | **[Hourglass frame](ideas/698-hourglass-frame/)** | for a small sand timer | measure, extra part | 70 g, 2 h 11 min |
+| 699 | **[Stamp handle](ideas/699-stamp-handle/)** | for a rubber face | extra part | 11 g, 50 min |
+| 700 | **[School desk bag hook](ideas/700-school-desk-bag-hook/)** | clips over the tabletop | measure, PETG | 51 g, 1 h 23 min |
 
 ## Gaming
 
+**[Pictures of this section](gallery/25-gaming.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 701 | **Double controller stand** | one above the other | measure |  |
-| 702 | **Controller wall hook** | flat against the wall | measure, extra part |  |
-| 703 | **Thumbstick extenders** | taller, for finer aim | measure |  |
-| 704 | **Trigger extenders** | wider under the finger | measure |  |
-| 705 | **Phone clip for a controller** | for mobile games | measure |  |
-| 706 | **Handheld console stand** | tilted, cable at the back | measure |  |
-| 707 | **Game card case** | sixteen cards in a grid | measure |  |
-| 708 | **Dragon headphone stand** | a dragon holds the band |  |  |
-| 709 | **Gamer desk caddy** | controller, cables, cases |  |  |
-| 710 | **Mouse bungee** | the cable never drags |  |  |
-| 711 | **Keyboard tilt wedge** | a steeper angle | measure |  |
-| 712 | **Decorative keycaps** | for standard switches | measure |  |
-| 713 | **Keycap puller** | leaves no marks |  |  |
-| 714 | **Switch tester** | nine in a grid | extra part |  |
-| 715 | **Live sign** | lit by an LED strip | extra part |  |
-| 716 | **AFK sign** | hangs on the monitor |  |  |
-| 717 | **Win and loss counter** | two number wheels |  |  |
-| 718 | **Mini pixel sword** | for the wall, ten centimetres |  |  |
-| 719 | **Pixel hearts** | full, half and empty |  |  |
-| 720 | **Figure display steps** | three levels |  |  |
-| 721 | **Winner trophy** | with a swappable plate |  |  |
-| 722 | **Loser trophy** | a turtle on a podium |  |  |
-| 723 | **Bet jar** | for friendly bets |  |  |
-| 724 | **Cat ears for a monitor** | clip on top of the screen | measure |  |
-| 725 | **Racing wheel clamp helper** | spreads the pressure | measure |  |
+| 701 | **[Double controller stand](ideas/701-double-controller-stand/)** | one above the other | measure | 70 g, 1 h 56 min |
+| 702 | **[Controller wall hook](ideas/702-controller-wall-hook/)** | flat against the wall | measure, extra part | 41 g, 1 h 7 min |
+| 703 | **[Thumbstick extenders](ideas/703-thumbstick-extenders/)** | taller, for finer aim | measure | 9 g, 29 min |
+| 704 | **[Trigger extenders](ideas/704-trigger-extenders/)** | wider under the finger | measure | 8 g, 28 min |
+| 705 | **[Phone clip for a controller](ideas/705-phone-clip-for-a-controller/)** | for mobile games | measure | 29 g, 1 h 2 min |
+| 706 | **[Handheld console stand](ideas/706-handheld-console-stand/)** | tilted, cable at the back | measure | 147 g, 4 h 12 min |
+| 707 | **[Game card case](ideas/707-game-card-case/)** | sixteen cards in a grid | measure | 76 g, 2 h 4 min |
+| 708 | **[Dragon headphone stand](ideas/708-dragon-headphone-stand/)** | a dragon holds the band |  | 62 g, 1 h 47 min |
+| 709 | **[Gamer desk caddy](ideas/709-gamer-desk-caddy/)** | controller, cables, cases |  | 119 g, 3 h 15 min |
+| 710 | **[Mouse bungee](ideas/710-mouse-bungee/)** | the cable never drags |  | 69 g, 2 h 9 min |
+| 711 | **[Keyboard tilt wedge](ideas/711-keyboard-tilt-wedge/)** | a steeper angle | measure | 26 g, 59 min |
+| 712 | **[Decorative keycaps](ideas/712-decorative-keycaps/)** | for standard switches | measure | 5 g, 31 min |
+| 713 | **[Keycap puller](ideas/713-keycap-puller/)** | leaves no marks |  | 5 g, 18 min |
+| 714 | **[Switch tester](ideas/714-switch-tester/)** | nine in a grid | extra part | 19 g, 38 min |
+| 715 | **[Live sign](ideas/715-live-sign/)** | lit by an LED strip | extra part | 85 g, 2 h 14 min |
+| 716 | **[AFK sign](ideas/716-afk-sign/)** | hangs on the monitor |  | 28 g, 1 h |
+| 717 | **[Win and loss counter](ideas/717-win-and-loss-counter/)** | two number wheels |  | 36 g, 1 h 12 min |
+| 718 | **[Mini pixel sword](ideas/718-mini-pixel-sword/)** | for the wall, ten centimetres |  | 10 g, 27 min |
+| 719 | **[Pixel hearts](ideas/719-pixel-hearts/)** | full, half and empty |  | 21 g, 46 min |
+| 720 | **[Figure display steps](ideas/720-figure-display-steps/)** | three levels |  | 72 g, 2 h 26 min |
+| 721 | **[Winner trophy](ideas/721-winner-trophy/)** | with a swappable plate |  | 92 g, 2 h 26 min |
+| 722 | **[Loser trophy](ideas/722-loser-trophy/)** | a turtle on a podium |  | 67 g, 1 h 58 min |
+| 723 | **[Bet jar](ideas/723-bet-jar/)** | for friendly bets |  | 114 g, 3 h 24 min |
+| 724 | **[Cat ears for a monitor](ideas/724-cat-ears-for-a-monitor/)** | clip on top of the screen | measure | 7 g, 31 min |
+| 725 | **[Racing wheel clamp helper](ideas/725-racing-wheel-clamp-helper/)** | spreads the pressure | measure | 156 g, 5 h 11 min |
 
 ## Printer and filament
 
+**[Pictures of this section](gallery/26-printer-and-filament.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 726 | **Filament guide** | feeds at a good angle | measure |  |
-| 727 | **Printer tool holder** | snips, nozzles and keys | measure |  |
-| 728 | **Desiccant box** | for a filament container | extra part |  |
-| 729 | **Hygrometer mount** | on the wall of a dry box | measure |  |
-| 730 | **Dry box rollers** | the spool turns inside | extra part |  |
-| 731 | **Cardboard spool ring** | a smooth rim | measure |  |
-| 732 | **Filament swatches** | a name and three thicknesses |  |  |
-| 733 | **Swatch box** | like a deck of cards |  |  |
-| 734 | **Wall spool rack** | a row on one rod | extra part |  |
-| 735 | **Leftover spool** | for the ends |  |  |
-| 736 | **Filament cutting jig** | a clean angled cut |  |  |
-| 737 | **Plate wiping block** | holds a cloth |  |  |
-| 738 | **Glue stick holder** | by the printer |  |  |
-| 739 | **Bridge test** | from five to fifty millimetres |  |  |
-| 740 | **Overhang test** | thirty to eighty degrees |  |  |
-| 741 | **Stringing test** | two towers and hopefully nothing between |  |  |
-| 742 | **Dimension test** | a cube with a cross |  |  |
-| 743 | **Thread test** | M3 to M12 |  |  |
-| 744 | **Snap-fit test** | five spring types |  |  |
-| 745 | **Hinge test** | from tight to loose |  |  |
-| 746 | **Texture sampler** | twelve surface patterns |  |  |
-| 747 | **Vibration feet cups** | for tennis balls | measure, extra part |  |
-| 748 | **Scrap cup** | clips to the table | measure |  |
-| 749 | **Printing, do not touch** | with an end-time dial |  |  |
-| 750 | **Spool gauge** | shows how many grams are left | measure |  |
+| 726 | **[Filament guide](ideas/726-filament-guide/)** | feeds at a good angle | measure | 7 g, 26 min |
+| 727 | **[Printer tool holder](ideas/727-printer-tool-holder/)** | snips, nozzles and keys | measure | 81 g, 2 h 15 min |
+| 728 | **[Desiccant box](ideas/728-desiccant-box/)** | for a filament container | extra part | 43 g, 2 h 45 min |
+| 729 | **[Hygrometer mount](ideas/729-hygrometer-mount/)** | on the wall of a dry box | measure | 11 g, 30 min |
+| 730 | **[Dry box rollers](ideas/730-dry-box-rollers/)** | the spool turns inside | extra part | 63 g, 2 h 12 min |
+| 731 | **[Cardboard spool ring](ideas/731-cardboard-spool-ring/)** | a smooth rim | measure | 20 g, 41 min |
+| 732 | **[Filament swatches](ideas/732-filament-swatches/)** | a name and three thicknesses |  | 29 g, 1 h 2 min |
+| 733 | **[Swatch box](ideas/733-swatch-box/)** | like a deck of cards |  | 27 g, 44 min |
+| 734 | **[Wall spool rack](ideas/734-wall-spool-rack/)** | a row on one rod | extra part | 200 g, 6 h 14 min |
+| 735 | **[Leftover spool](ideas/735-leftover-spool/)** | for the ends |  | 38 g, 1 h 22 min |
+| 736 | **[Filament cutting jig](ideas/736-filament-cutting-jig/)** | a clean angled cut |  | 14 g, 30 min |
+| 737 | **[Plate wiping block](ideas/737-plate-wiping-block/)** | holds a cloth |  | 37 g, 1 h 19 min |
+| 738 | **[Glue stick holder](ideas/738-glue-stick-holder/)** | by the printer |  | 18 g, 58 min |
+| 739 | **[Bridge test](ideas/739-bridge-test/)** | from five to fifty millimetres |  | 16 g, 40 min |
+| 740 | **[Overhang test](ideas/740-overhang-test/)** | thirty to eighty degrees |  | 28 g, 1 h |
+| 741 | **[Stringing test](ideas/741-stringing-test/)** | two towers and hopefully nothing between |  | 7 g, 43 min |
+| 742 | **[Dimension test](ideas/742-dimension-test/)** | a cube with a cross |  | 5 g, 29 min |
+| 743 | **[Thread test](ideas/743-thread-test/)** | M3 to M12 |  | 24 g, 1 h 14 min |
+| 744 | **[Snap-fit test](ideas/744-snap-fit-test/)** | five spring types |  | 16 g, 47 min |
+| 745 | **[Hinge test](ideas/745-hinge-test/)** | from tight to loose |  | 14 g, 41 min |
+| 746 | **[Texture sampler](ideas/746-texture-sampler/)** | twelve surface patterns |  | 35 g, 1 h 14 min |
+| 747 | **[Vibration feet cups](ideas/747-vibration-feet-cups/)** | for tennis balls | measure, extra part | 204 g, 5 h 5 min |
+| 748 | **[Scrap cup](ideas/748-scrap-cup/)** | clips to the table | measure | 85 g, 3 h 23 min |
+| 749 | **[Printing, do not touch](ideas/749-printing-do-not-touch/)** | with an end-time dial |  | 44 g, 1 h 21 min |
+| 750 | **[Spool gauge](ideas/750-spool-gauge/)** | shows how many grams are left | measure | 6 g, 22 min |
 
 ## SKÅDIS pegboard, part two
 
+**[Pictures of this section](gallery/27-sk-dis-pegboard-part-two.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 751 | **Caliper holder** | the jaws are covered |  |  |
-| 752 | **Spool arm** | for one spool | extra part |  |
-| 753 | **Phone shelf** | it stands and charges | measure |  |
-| 754 | **Controller hooks** | a pair of hooks | measure |  |
-| 755 | **Angled pen tubes** | five tilted tubes |  |  |
-| 756 | **Notebook holder** | with a pencil slot | measure |  |
-| 757 | **Pegboard clock** | for a small movement | extra part |  |
-| 758 | **Mug ring** | keeps coffee off the desk | measure |  |
-| 759 | **Power bank pocket** | drops in from the top | measure |  |
-| 760 | **Router shelf** | cables run down | measure |  |
-| 761 | **Lamp clip holder** | grips the arm | measure |  |
-| 762 | **Brush holder** | bristles up |  |  |
-| 763 | **Paint rack** | two rows |  |  |
-| 764 | **Wide shallow tray** | for loose parts |  |  |
-| 765 | **Ribbon rail** | spools on a rod |  |  |
-| 766 | **Postcard rail** | a slim clip |  |  |
-| 767 | **Calculator slot** | slides in from the side | measure |  |
-| 768 | **Glove box holder** | the box lies on its side | measure |  |
-| 769 | **Thermometer mount** | with a small window | measure |  |
-| 770 | **Sticker roll holder** | tear off with one hand |  |  |
-| 771 | **Pegboard corner shelf** | for the edge of the board |  |  |
-| 772 | **Book ledge** | cover facing out |  |  |
-| 773 | **Pegboard photo frame** | plugs in like a hook |  |  |
-| 774 | **Pegboard planter** | for a small succulent |  |  |
-| 775 | **Pegboard marble run** | the marble rolls down the chutes | extra part |  |
+| 751 | **[Caliper holder](ideas/751-caliper-holder/)** | the jaws are covered |  | 52 g, 1 h 38 min |
+| 752 | **[Spool arm](ideas/752-spool-arm/)** | for one spool | extra part | 99 g, 2 h 44 min |
+| 753 | **[Phone shelf](ideas/753-phone-shelf/)** | it stands and charges | measure | 33 g, 1 h 12 min |
+| 754 | **[Controller hooks](ideas/754-controller-hooks/)** | a pair of hooks | measure | 55 g, 1 h 39 min |
+| 755 | **[Angled pen tubes](ideas/755-angled-pen-tubes/)** | five tilted tubes |  | 71 g, 2 h 24 min |
+| 756 | **[Notebook holder](ideas/756-notebook-holder/)** | with a pencil slot | measure | 72 g, 2 h 15 min |
+| 757 | **[Pegboard clock](ideas/757-pegboard-clock/)** | for a small movement | extra part | 58 g, 1 h 46 min |
+| 758 | **[Mug ring](ideas/758-mug-ring/)** | keeps coffee off the desk | measure | 79 g, 2 h 12 min |
+| 759 | **[Power bank pocket](ideas/759-power-bank-pocket/)** | drops in from the top | measure | 41 g, 1 h 16 min |
+| 760 | **[Router shelf](ideas/760-router-shelf/)** | cables run down | measure | 68 g, 2 h 1 min |
+| 761 | **[Lamp clip holder](ideas/761-lamp-clip-holder/)** | grips the arm | measure | 29 g, 1 h 2 min |
+| 762 | **[Brush holder](ideas/762-brush-holder/)** | bristles up |  | 56 g, 1 h 46 min |
+| 763 | **[Paint rack](ideas/763-paint-rack/)** | two rows |  | 109 g, 3 h 6 min |
+| 764 | **[Wide shallow tray](ideas/764-wide-shallow-tray/)** | for loose parts |  | 95 g, 2 h 29 min |
+| 765 | **[Ribbon rail](ideas/765-ribbon-rail/)** | spools on a rod |  | 71 g, 2 h 10 min |
+| 766 | **[Postcard rail](ideas/766-postcard-rail/)** | a slim clip |  | 36 g, 1 h 7 min |
+| 767 | **[Calculator slot](ideas/767-calculator-slot/)** | slides in from the side | measure | 42 g, 1 h 18 min |
+| 768 | **[Glove box holder](ideas/768-glove-box-holder/)** | the box lies on its side | measure | 78 g, 2 h 31 min |
+| 769 | **[Thermometer mount](ideas/769-thermometer-mount/)** | with a small window | measure | 21 g, 54 min |
+| 770 | **[Sticker roll holder](ideas/770-sticker-roll-holder/)** | tear off with one hand |  | 66 g, 2 h 3 min |
+| 771 | **[Pegboard corner shelf](ideas/771-pegboard-corner-shelf/)** | for the edge of the board |  | 55 g, 1 h 34 min |
+| 772 | **[Book ledge](ideas/772-book-ledge/)** | cover facing out |  | 62 g, 1 h 46 min |
+| 773 | **[Pegboard photo frame](ideas/773-pegboard-photo-frame/)** | plugs in like a hook |  | 69 g, 2 h 53 min |
+| 774 | **[Pegboard planter](ideas/774-pegboard-planter/)** | for a small succulent |  | 80 g, 2 h 8 min |
+| 775 | **[Pegboard marble run](ideas/775-pegboard-marble-run/)** | the marble rolls down the chutes | extra part | 116 g, 3 h 17 min |
 
 ## Phone, photos and video
 
+**[Pictures of this section](gallery/28-phone-photos-and-video.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 776 | **SIM and pin case** | for a keyring |  |  |
-| 777 | **Pocket tripod** | folds as flat as a card |  |  |
-| 778 | **Phone tripod mount** | for a standard 1/4 inch screw | measure, extra part |  |
-| 779 | **Filming grip** | a solid hold on the phone | measure |  |
-| 780 | **Camera dolly** | the phone glides across a table | extra part |  |
-| 781 | **Product turntable** | turns smoothly by hand | extra part |  |
-| 782 | **Backdrop clips** | hold card in a curve |  |  |
-| 783 | **Diffuser frame** | paper instead of a softbox | measure |  |
-| 784 | **Gel holder** | frames for coloured film | measure |  |
-| 785 | **Camera height marker** | the same shot every time |  |  |
-| 786 | **Clapperboard** | hinged, and it really claps |  |  |
-| 787 | **Lavalier mic holder** | for a hoodie or a desk | measure |  |
-| 788 | **Mic desk stand** | at the right angle | measure |  |
-| 789 | **Tiny phone for a brick figure** | it takes selfies |  |  |
-| 790 | **Port plug with a loop** | won't get lost | measure |  |
-| 791 | **Drawing tablet stand** | two angles | measure |  |
-| 792 | **Stylus grip** | thicker and comfier | measure |  |
-| 793 | **Stylus stand** | next to the tablet |  |  |
-| 794 | **Passive speaker horn** | drop the phone into the horn | measure |  |
-| 795 | **Monitor headphone hook** | over the top edge | measure |  |
-| 796 | **Folding phone grip** | also a kickstand | extra part |  |
-| 797 | **Phone strap plate** | slides inside the case | PETG |  |
-| 798 | **Phone bed** | the phone sleeps face down |  |  |
-| 799 | **Phone jail** | lock it up while you study |  |  |
-| 800 | **Instant photo rail** | ten in a row |  |  |
+| 776 | **[SIM and pin case](ideas/776-sim-and-pin-case/)** | for a keyring |  | 8 g, 24 min |
+| 777 | **[Pocket tripod](ideas/777-pocket-tripod/)** | folds as flat as a card |  | 22 g, 41 min |
+| 778 | **[Phone tripod mount](ideas/778-phone-tripod-mount/)** | for a standard 1/4 inch screw | measure, extra part | 37 g, 1 h 34 min |
+| 779 | **[Filming grip](ideas/779-filming-grip/)** | a solid hold on the phone | measure | 69 g, 2 h 15 min |
+| 780 | **[Camera dolly](ideas/780-camera-dolly/)** | the phone glides across a table | extra part | 67 g, 2 h 1 min |
+| 781 | **[Product turntable](ideas/781-product-turntable/)** | turns smoothly by hand | extra part | 74 g, 2 h 1 min |
+| 782 | **[Backdrop clips](ideas/782-backdrop-clips/)** | hold card in a curve |  | 41 g, 1 h 15 min |
+| 783 | **[Diffuser frame](ideas/783-diffuser-frame/)** | paper instead of a softbox | measure | 74 g, 1 h 54 min |
+| 784 | **[Gel holder](ideas/784-gel-holder/)** | frames for coloured film | measure | 21 g, 53 min |
+| 785 | **[Camera height marker](ideas/785-camera-height-marker/)** | the same shot every time |  | 31 g, 1 h 2 min |
+| 786 | **[Clapperboard](ideas/786-clapperboard/)** | hinged, and it really claps |  | 75 g, 2 h 4 min |
+| 787 | **[Lavalier mic holder](ideas/787-lavalier-mic-holder/)** | for a hoodie or a desk | measure | 12 g, 29 min |
+| 788 | **[Mic desk stand](ideas/788-mic-desk-stand/)** | at the right angle | measure | 51 g, 1 h 36 min |
+| 789 | **[Tiny phone for a brick figure](ideas/789-tiny-phone-for-a-brick-figure/)** | it takes selfies |  | 5 g, 21 min |
+| 790 | **[Port plug with a loop](ideas/790-port-plug-with-a-loop/)** | won't get lost | measure | 2 g, 18 min |
+| 791 | **[Drawing tablet stand](ideas/791-drawing-tablet-stand/)** | two angles | measure | 91 g, 2 h 37 min |
+| 792 | **[Stylus grip](ideas/792-stylus-grip/)** | thicker and comfier | measure | 29 g, 1 h 21 min |
+| 793 | **[Stylus stand](ideas/793-stylus-stand/)** | next to the tablet |  | 27 g, 50 min |
+| 794 | **[Passive speaker horn](ideas/794-passive-speaker-horn/)** | drop the phone into the horn | measure | 100 g, 2 h 40 min |
+| 795 | **[Monitor headphone hook](ideas/795-monitor-headphone-hook/)** | over the top edge | measure | 38 g, 1 h 7 min |
+| 796 | **[Folding phone grip](ideas/796-folding-phone-grip/)** | also a kickstand | extra part | 9 g, 26 min |
+| 797 | **[Phone strap plate](ideas/797-phone-strap-plate/)** | slides inside the case | PETG | 6 g, 17 min |
+| 798 | **[Phone bed](ideas/798-phone-bed/)** | the phone sleeps face down |  | 89 g, 2 h 28 min |
+| 799 | **[Phone jail](ideas/799-phone-jail/)** | lock it up while you study |  | 108 g, 2 h 43 min |
+| 800 | **[Instant photo rail](ideas/800-instant-photo-rail/)** | ten in a row |  | 70 g, 1 h 51 min |
 
 ## Sport and training
 
+**[Pictures of this section](gallery/29-sport-and-training.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 801 | **Skipping rope hook** | coiled on the wall | extra part |  |
-| 802 | **Skipping rope handles** | with a printed swivel | extra part |  |
-| 803 | **Low push-up grips** | for warm-ups, test them first | PETG |  |
-| 804 | **Resistance band rack** | from light to heavy | extra part |  |
-| 805 | **Small dumbbell stand** | a pair of up to two kilos | measure |  |
-| 806 | **Rep counter** | click with your thumb |  |  |
-| 807 | **Lap counter** | worn on a finger |  |  |
-| 808 | **Scoreboard** | flip-over digits |  |  |
-| 809 | **Home games medals** | three shapes for three places |  |  |
-| 810 | **Training cones** | eight low ones that nest |  |  |
-| 811 | **Mini golf set** | a hole, a bridge and a hill |  |  |
-| 812 | **Mini golf putter head** | for a plain stick | measure, extra part |  |
-| 813 | **Table tennis rack** | two bats and balls |  |  |
-| 814 | **Table tennis net clamps** | for a kitchen table | measure |  |
-| 815 | **Door basketball hoop** | for a small ball | measure |  |
-| 816 | **Target skittles** | numbered targets |  |  |
-| 817 | **Skittles** | ten light, hollow pins |  |  |
-| 818 | **Indoor boules** | filled with rice |  |  |
-| 819 | **Bottle cradle for a mat** | it won't roll away |  |  |
-| 820 | **Yoga mat clip** | keeps it rolled | measure |  |
-| 821 | **Kit hook** | bag, helmet and pads | extra part |  |
-| 822 | **Ball needle case** | the needles never get lost |  |  |
-| 823 | **Shaker insert** | a mixing ball for a bottle | PETG |  |
-| 824 | **Lace keeper** | no flapping laces |  |  |
-| 825 | **Whistle** | loud, no ball inside |  |  |
+| 801 | **[Skipping rope hook](ideas/801-skipping-rope-hook/)** | coiled on the wall | extra part | 35 g, 1 h 18 min |
+| 802 | **[Skipping rope handles](ideas/802-skipping-rope-handles/)** | with a printed swivel | extra part | 128 g, 3 h 56 min |
+| 803 | **[Low push-up grips](ideas/803-low-push-up-grips/)** | for warm-ups, test them first | PETG | 362 g, 8 h 20 min |
+| 804 | **[Resistance band rack](ideas/804-resistance-band-rack/)** | from light to heavy | extra part | 59 g, 1 h 52 min |
+| 805 | **[Small dumbbell stand](ideas/805-small-dumbbell-stand/)** | a pair of up to two kilos | measure | 92 g, 2 h 25 min |
+| 806 | **[Rep counter](ideas/806-rep-counter/)** | click with your thumb |  | 23 g, 50 min |
+| 807 | **[Lap counter](ideas/807-lap-counter/)** | worn on a finger |  | 5 g, 17 min |
+| 808 | **[Scoreboard](ideas/808-scoreboard/)** | flip-over digits |  | 112 g, 3 h 20 min |
+| 809 | **[Home games medals](ideas/809-home-games-medals/)** | three shapes for three places |  | 25 g, 50 min |
+| 810 | **[Training cones](ideas/810-training-cones/)** | eight low ones that nest |  | 112 g, 3 h 27 min |
+| 811 | **[Mini golf set](ideas/811-mini-golf-set/)** | a hole, a bridge and a hill |  | 126 g, 3 h 58 min |
+| 812 | **[Mini golf putter head](ideas/812-mini-golf-putter-head/)** | for a plain stick | measure, extra part | 62 g, 1 h 36 min |
+| 813 | **[Table tennis rack](ideas/813-table-tennis-rack/)** | two bats and balls |  | 123 g, 3 h 41 min |
+| 814 | **[Table tennis net clamps](ideas/814-table-tennis-net-clamps/)** | for a kitchen table | measure | 108 g, 3 h 44 min |
+| 815 | **[Door basketball hoop](ideas/815-door-basketball-hoop/)** | for a small ball | measure | 93 g, 2 h 51 min |
+| 816 | **[Target skittles](ideas/816-target-skittles/)** | numbered targets |  | 95 g, 3 h 31 min |
+| 817 | **[Skittles](ideas/817-skittles/)** | ten light, hollow pins |  | 205 g, 6 h 39 min |
+| 818 | **[Indoor boules](ideas/818-indoor-boules/)** | filled with rice |  | 242 g, 7 h 21 min |
+| 819 | **[Bottle cradle for a mat](ideas/819-bottle-cradle-for-a-mat/)** | it won't roll away |  | 51 g, 1 h 34 min |
+| 820 | **[Yoga mat clip](ideas/820-yoga-mat-clip/)** | keeps it rolled | measure | 27 g, 49 min |
+| 821 | **[Kit hook](ideas/821-kit-hook/)** | bag, helmet and pads | extra part | 122 g, 3 h 24 min |
+| 822 | **[Ball needle case](ideas/822-ball-needle-case/)** | the needles never get lost |  | 18 g, 58 min |
+| 823 | **[Shaker insert](ideas/823-shaker-insert/)** | a mixing ball for a bottle | PETG | 6 g, 48 min |
+| 824 | **[Lace keeper](ideas/824-lace-keeper/)** | no flapping laces |  | 13 g, 33 min |
+| 825 | **[Whistle](ideas/825-whistle/)** | loud, no ball inside |  | 23 g, 54 min |
 
 ## Camping and outdoors
 
+**[Pictures of this section](gallery/30-camping-and-outdoors.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 826 | **Spare tent pegs** | for soft ground | PETG |  |
-| 827 | **Guy line tensioner** | the cord doesn't slip | PETG |  |
-| 828 | **Guy line markers** | nobody trips over | extra part, PETG |  |
-| 829 | **Tent light hanger** | light from above | PETG |  |
-| 830 | **Tarp clip** | bites onto the edge | PETG |  |
-| 831 | **Bottle cap leash** | the cap stays with the bottle | measure, PETG |  |
-| 832 | **Match case** | screws shut against rain |  |  |
-| 833 | **Litter tongs** | pick up without touching |  |  |
-| 834 | **Magnifier frame** | for a loose lens | extra part |  |
-| 835 | **Bug viewer** | with holes and a window | extra part |  |
-| 836 | **Compass housing** | for a ready-made needle | extra part |  |
-| 837 | **Sundial** | set for your latitude | measure |  |
-| 838 | **Trail keychain** | whistle and mirror | extra part |  |
-| 839 | **Cutlery sleeve** | fork and knife together | measure |  |
-| 840 | **Camp chair cup holder** | clips to the tube | measure, PETG |  |
-| 841 | **Sand feet for a chair** | stops it sinking | measure, PETG |  |
-| 842 | **Beach umbrella screw** | twists into the sand | PETG |  |
-| 843 | **Sand castle mould** | a tower with battlements |  |  |
-| 844 | **Little boat** | floats and carries cargo |  |  |
-| 845 | **Kite reel** | with a handle |  |  |
-| 846 | **Kite connectors** | for four sticks and film | extra part |  |
-| 847 | **Fish ruler** | centimetres on one side, jokes on the other |  |  |
-| 848 | **Hook box** | with a foam slot | extra part |  |
-| 849 | **Snow brick mould** | build an igloo wall | PETG |  |
-| 850 | **Snow duck tongs** | a snow duck in a second | PETG |  |
+| 826 | **[Spare tent pegs](ideas/826-spare-tent-pegs/)** | for soft ground | PETG | 68 g, 1 h 54 min |
+| 827 | **[Guy line tensioner](ideas/827-guy-line-tensioner/)** | the cord doesn't slip | PETG | 22 g, 1 h 3 min |
+| 828 | **[Guy line markers](ideas/828-guy-line-markers/)** | nobody trips over | extra part, PETG | 25 g, 53 min |
+| 829 | **[Tent light hanger](ideas/829-tent-light-hanger/)** | light from above | PETG | 14 g, 1 h 22 min |
+| 830 | **[Tarp clip](ideas/830-tarp-clip/)** | bites onto the edge | PETG | 177 g, 5 h 44 min |
+| 831 | **[Bottle cap leash](ideas/831-bottle-cap-leash/)** | the cap stays with the bottle | measure, PETG | 6 g, 18 min |
+| 832 | **[Match case](ideas/832-match-case/)** | screws shut against rain |  | 31 g, 1 h 21 min |
+| 833 | **[Litter tongs](ideas/833-litter-tongs/)** | pick up without touching |  | 43 g, 1 h 7 min |
+| 834 | **[Magnifier frame](ideas/834-magnifier-frame/)** | for a loose lens | extra part | 19 g, 39 min |
+| 835 | **[Bug viewer](ideas/835-bug-viewer/)** | with holes and a window | extra part | 40 g, 1 h 36 min |
+| 836 | **[Compass housing](ideas/836-compass-housing/)** | for a ready-made needle | extra part | 16 g, 38 min |
+| 837 | **[Sundial](ideas/837-sundial/)** | set for your latitude | measure | 53 g, 1 h 35 min |
+| 838 | **[Trail keychain](ideas/838-trail-keychain/)** | whistle and mirror | extra part | 11 g, 31 min |
+| 839 | **[Cutlery sleeve](ideas/839-cutlery-sleeve/)** | fork and knife together | measure | 87 g, 2 h 7 min |
+| 840 | **[Camp chair cup holder](ideas/840-camp-chair-cup-holder/)** | clips to the tube | measure, PETG | 46 g, 1 h 16 min |
+| 841 | **[Sand feet for a chair](ideas/841-sand-feet-for-a-chair/)** | stops it sinking | measure, PETG | 129 g, 4 h 3 min |
+| 842 | **[Beach umbrella screw](ideas/842-beach-umbrella-screw/)** | twists into the sand | PETG | 131 g, 3 h 40 min |
+| 843 | **[Sand castle mould](ideas/843-sand-castle-mould/)** | a tower with battlements |  | 198 g, 4 h 42 min |
+| 844 | **[Little boat](ideas/844-little-boat/)** | floats and carries cargo |  | 70 g, 1 h 52 min |
+| 845 | **[Kite reel](ideas/845-kite-reel/)** | with a handle |  | 64 g, 1 h 47 min |
+| 846 | **[Kite connectors](ideas/846-kite-connectors/)** | for four sticks and film | extra part | 25 g, 1 h 1 min |
+| 847 | **[Fish ruler](ideas/847-fish-ruler/)** | centimetres on one side, jokes on the other |  | 23 g, 58 min |
+| 848 | **[Hook box](ideas/848-hook-box/)** | with a foam slot | extra part | 54 g, 1 h 24 min |
+| 849 | **[Snow brick mould](ideas/849-snow-brick-mould/)** | build an igloo wall | PETG | 203 g, 4 h 52 min |
+| 850 | **[Snow duck tongs](ideas/850-snow-duck-tongs/)** | a snow duck in a second | PETG | 129 g, 3 h 27 min |
 
 ## Board and card games
 
+**[Pictures of this section](gallery/31-board-and-card-games.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 851 | **Draughts** | the king's crown is on the back |  |  |
-| 852 | **Nine men's morris** | a board and eighteen pieces |  |  |
-| 853 | **3D tic-tac-toe** | four levels on posts |  |  |
-| 854 | **Quarto-style game** | sixteen pieces, four traits |  |  |
-| 855 | **Hex** | a board of snap-together hexagons |  |  |
-| 856 | **Chinese checkers** | a star board and six shapes |  |  |
-| 857 | **Reversi** | discs with a smooth and a striped side |  |  |
-| 858 | **Travel backgammon** | a folding board |  |  |
-| 859 | **Dice cups** | with a lip for fair rolls |  |  |
-| 860 | **Dice tray** | the dice stay on the table |  |  |
-| 861 | **Draw and discard tray** | two piles side by side |  |  |
-| 862 | **Card deck box** | with a thumb notch |  |  |
-| 863 | **Card shuffler** | two piles into one with a crank | extra part |  |
-| 864 | **First player crown** | passed around the table |  |  |
-| 865 | **Life counter** | two wheels, zero to ninety-nine |  |  |
-| 866 | **Game resource tokens** | coins, wood, stone and wheat |  |  |
-| 867 | **Board game insert** | trays for your pieces | measure |  |
-| 868 | **Family pawns** | cat, tank, flower, rocket, ghost and cactus |  |  |
-| 869 | **Sand timer cradle** | flips on its axle | extra part |  |
-| 870 | **Pick-up sticks** | don't move the others |  |  |
-| 871 | **Mini block tower** | fifty-four blocks |  |  |
-| 872 | **Tactile card markers** | raised symbols for card corners |  |  |
-| 873 | **Ring toss** | five rings and a stand |  |  |
-| 874 | **Magnetic fishing game** | a rod with a magnet | extra part |  |
-| 875 | **Guess who frames** | for photos of your friends |  |  |
+| 851 | **[Draughts](ideas/851-draughts/)** | the king's crown is on the back |  | 77 g, 2 h 28 min |
+| 852 | **[Nine men's morris](ideas/852-nine-mens-morris/)** | a board and eighteen pieces |  | 78 g, 2 h 19 min |
+| 853 | **[3D tic-tac-toe](ideas/853-3d-tic-tac-toe/)** | four levels on posts |  | 116 g, 4 h 16 min |
+| 854 | **[Quarto-style game](ideas/854-quarto-style-game/)** | sixteen pieces, four traits |  | 124 g, 3 h 44 min |
+| 855 | **[Hex](ideas/855-hex/)** | a board of snap-together hexagons |  | 80 g, 2 h 55 min |
+| 856 | **[Chinese checkers](ideas/856-chinese-checkers/)** | a star board and six shapes |  | 107 g, 4 h 14 min |
+| 857 | **[Reversi](ideas/857-reversi/)** | discs with a smooth and a striped side |  | 96 g, 3 h 19 min |
+| 858 | **[Travel backgammon](ideas/858-travel-backgammon/)** | a folding board |  | 119 g, 3 h 29 min |
+| 859 | **[Dice cups](ideas/859-dice-cups/)** | with a lip for fair rolls |  | 84 g, 2 h 2 min |
+| 860 | **[Dice tray](ideas/860-dice-tray/)** | the dice stay on the table |  | 101 g, 2 h 22 min |
+| 861 | **[Draw and discard tray](ideas/861-draw-and-discard-tray/)** | two piles side by side |  | 58 g, 1 h 31 min |
+| 862 | **[Card deck box](ideas/862-card-deck-box/)** | with a thumb notch |  | 35 g, 1 h 13 min |
+| 863 | **[Card shuffler](ideas/863-card-shuffler/)** | two piles into one with a crank | extra part | 153 g, 4 h 47 min |
+| 864 | **[First player crown](ideas/864-first-player-crown/)** | passed around the table |  | 19 g, 53 min |
+| 865 | **[Life counter](ideas/865-life-counter/)** | two wheels, zero to ninety-nine |  | 45 g, 1 h 30 min |
+| 866 | **[Game resource tokens](ideas/866-game-resource-tokens/)** | coins, wood, stone and wheat |  | 39 g, 1 h 41 min |
+| 867 | **[Board game insert](ideas/867-board-game-insert/)** | trays for your pieces | measure | 126 g, 3 h 13 min |
+| 868 | **[Family pawns](ideas/868-family-pawns/)** | cat, tank, flower, rocket, ghost and cactus |  | 22 g, 1 h 13 min |
+| 869 | **[Sand timer cradle](ideas/869-sand-timer-cradle/)** | flips on its axle | extra part | 58 g, 2 h 10 min |
+| 870 | **[Pick-up sticks](ideas/870-pick-up-sticks/)** | don't move the others |  | 67 g, 2 h 2 min |
+| 871 | **[Mini block tower](ideas/871-mini-block-tower/)** | fifty-four blocks |  | 141 g, 4 h 8 min |
+| 872 | **[Tactile card markers](ideas/872-tactile-card-markers/)** | raised symbols for card corners |  | 8 g, 36 min |
+| 873 | **[Ring toss](ideas/873-ring-toss/)** | five rings and a stand |  | 75 g, 3 h 14 min |
+| 874 | **[Magnetic fishing game](ideas/874-magnetic-fishing-game/)** | a rod with a magnet | extra part | 46 g, 1 h 40 min |
+| 875 | **[Guess who frames](ideas/875-guess-who-frames/)** | for photos of your friends |  | 51 g, 1 h 51 min |
 
 ## Puzzles
 
+**[Pictures of this section](gallery/32-puzzles.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 876 | **Six-piece burr** | the classic knot |  |  |
-| 877 | **Blow-to-open box** | air moves the ball aside | extra part |  |
-| 878 | **Cylinder maze** | slide the sleeve off along the path |  |  |
-| 879 | **Linked hearts** | they do come apart |  |  |
-| 880 | **Key and ring puzzle** | free the ring |  |  |
-| 881 | **T puzzle** | only four pieces and still hard |  |  |
-| 882 | **Packing puzzle** | nine blocks, one box |  |  |
-| 883 | **Five-piece square** | add the fifth and it's still a square |  |  |
-| 884 | **Six-piece ball** | one move and it falls apart |  |  |
-| 885 | **Sudoku board** | numbers on pegs |  |  |
-| 886 | **Peg solitaire** | thirty-three pegs, leave one |  |  |
-| 887 | **Gear cube** | everything turns at once |  |  |
-| 888 | **Ambigram** | two words in one block |  |  |
-| 889 | **Two-letter shadow block** | a different letter from each side |  |  |
-| 890 | **Impossible triangle** | works from one spot |  |  |
-| 891 | **Impossible dovetail** | looks like it can't come apart |  |  |
-| 892 | **Map of Poland puzzle** | sixteen regions |  |  |
-| 893 | **Map of Europe puzzle** | countries in a frame |  |  |
-| 894 | **Blank jigsaw** | no picture, no mercy |  |  |
-| 895 | **Tessellating cats** | tiles that fit forever |  |  |
-| 896 | **Five-slider lock** | the right order opens it |  |  |
-| 897 | **Maze lid box** | guide the ball to open it | extra part |  |
-| 898 | **Cryptex** | five letter rings |  |  |
-| 899 | **Caesar cipher wheel** | two letter dials |  |  |
-| 900 | **Coin cage** | get the coin out | extra part |  |
+| 876 | **[Six-piece burr](ideas/876-six-piece-burr/)** | the classic knot |  | 45 g, 1 h 22 min |
+| 877 | **[Blow-to-open box](ideas/877-blow-to-open-box/)** | air moves the ball aside | extra part | 50 g, 1 h 24 min |
+| 878 | **[Cylinder maze](ideas/878-cylinder-maze/)** | slide the sleeve off along the path |  | 98 g, 3 h 2 min |
+| 879 | **[Linked hearts](ideas/879-linked-hearts/)** | they do come apart |  | 10 g, 24 min |
+| 880 | **[Key and ring puzzle](ideas/880-key-and-ring-puzzle/)** | free the ring |  | 11 g, 27 min |
+| 881 | **[T puzzle](ideas/881-t-puzzle/)** | only four pieces and still hard |  | 27 g, 50 min |
+| 882 | **[Packing puzzle](ideas/882-packing-puzzle/)** | nine blocks, one box |  | 88 g, 2 h 24 min |
+| 883 | **[Five-piece square](ideas/883-five-piece-square/)** | add the fifth and it's still a square |  | 77 g, 1 h 58 min |
+| 884 | **[Six-piece ball](ideas/884-six-piece-ball/)** | one move and it falls apart |  | 68 g, 2 h 28 min |
+| 885 | **[Sudoku board](ideas/885-sudoku-board/)** | numbers on pegs |  | 121 g, 4 h 17 min |
+| 886 | **[Peg solitaire](ideas/886-peg-solitaire/)** | thirty-three pegs, leave one |  | 98 g, 4 h 6 min |
+| 887 | **[Gear cube](ideas/887-gear-cube/)** | everything turns at once |  | 65 g, 3 h 15 min |
+| 888 | **[Ambigram](ideas/888-ambigram/)** | two words in one block |  | 39 g, 1 h 16 min |
+| 889 | **[Two-letter shadow block](ideas/889-two-letter-shadow-block/)** | a different letter from each side |  | 13 g, 40 min |
+| 890 | **[Impossible triangle](ideas/890-impossible-triangle/)** | works from one spot |  | 15 g, 1 h 4 min |
+| 891 | **[Impossible dovetail](ideas/891-impossible-dovetail/)** | looks like it can't come apart |  | 32 g, 59 min |
+| 892 | **[Map of Poland puzzle](ideas/892-map-of-poland-puzzle/)** | sixteen regions |  | 103 g, 3 h 27 min |
+| 893 | **[Map of Europe puzzle](ideas/893-map-of-europe-puzzle/)** | countries in a frame |  | 112 g, 4 h 8 min |
+| 894 | **[Blank jigsaw](ideas/894-blank-jigsaw/)** | no picture, no mercy |  | 116 g, 4 h 39 min |
+| 895 | **[Tessellating cats](ideas/895-tessellating-cats/)** | tiles that fit forever |  | 56 g, 1 h 54 min |
+| 896 | **[Five-slider lock](ideas/896-five-slider-lock/)** | the right order opens it |  | 78 g, 2 h 7 min |
+| 897 | **[Maze lid box](ideas/897-maze-lid-box/)** | guide the ball to open it | extra part | 92 g, 2 h 22 min |
+| 898 | **[Cryptex](ideas/898-cryptex/)** | five letter rings |  | 91 g, 3 h 14 min |
+| 899 | **[Caesar cipher wheel](ideas/899-caesar-cipher-wheel/)** | two letter dials |  | 49 g, 1 h 35 min |
+| 900 | **[Coin cage](ideas/900-coin-cage/)** | get the coin out | extra part | 23 g, 1 h 17 min |
 
 ## Fidgets and mechanisms
 

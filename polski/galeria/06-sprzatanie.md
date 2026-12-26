@@ -38,11 +38,14 @@ To rendery, nie zdjęcia wydruku. Kliknij obrazek, żeby zobaczyć opis i pobra�
 <tr>
 <td width="33%" valign="top"><a href="../pomysly/244-koszyk-na-srodki-czystosci/"><img src="../pomysly/244-koszyk-na-srodki-czystosci/podglad.jpg" width="280" alt="Koszyk na środki czystości"></a><br><b>244. Koszyk na środki czystości</b><br>z rączką, idzie z tobą przez dom<br>142 g, 5 h 37 min</td>
 <td width="33%" valign="top"><a href="../pomysly/245-stojak-na-butelki-z-atomizerem/"><img src="../pomysly/245-stojak-na-butelki-z-atomizerem/podglad.jpg" width="280" alt="Stojak na butelki z atomizerem"></a><br><b>245. Stojak na butelki z atomizerem</b><br>wiszą za spust na drążku<br>53 g, 1 h 49 min</td>
-<td width="33%" valign="top"><a href="../pomysly/247-wyciagacz-wlosow-ze-szczotki/"><img src="../pomysly/247-wyciagacz-wlosow-ze-szczotki/podglad.jpg" width="280" alt="Wyciągacz włosów ze szczotki"></a><br><b>247. Wyciągacz włosów ze szczotki</b><br>haczyk do czyszczenia<br>12 g, 28 min</td>
+<td width="33%" valign="top"><a href="../pomysly/246-szczotka-do-fug-uchwyt-na-szczoteczke/"><img src="../pomysly/246-szczotka-do-fug-uchwyt-na-szczoteczke/podglad.jpg" width="280" alt="Szczotka do fug: uchwyt na szczoteczkę"></a><br><b>246. Szczotka do fug: uchwyt na szczoteczkę</b><br>stara szczoteczka z porządną rączką<br>53 g, 1 h 33 min</td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="../pomysly/247-wyciagacz-wlosow-ze-szczotki/"><img src="../pomysly/247-wyciagacz-wlosow-ze-szczotki/podglad.jpg" width="280" alt="Wyciągacz włosów ze szczotki"></a><br><b>247. Wyciągacz włosów ze szczotki</b><br>haczyk do czyszczenia<br>12 g, 28 min</td>
 <td width="33%" valign="top"><a href="../pomysly/248-czyscik-do-butelek-uchwyt-na-gabke/"><img src="../pomysly/248-czyscik-do-butelek-uchwyt-na-gabke/podglad.jpg" width="280" alt="Czyścik do butelek: uchwyt na gąbkę"></a><br><b>248. Czyścik do butelek: uchwyt na gąbkę</b><br>dosięga dna bidonu<br>20 g, 42 min</td>
 <td width="33%" valign="top"><a href="../pomysly/249-wieszak-na-mopa-plaskiego/"><img src="../pomysly/249-wieszak-na-mopa-plaskiego/podglad.jpg" width="280" alt="Wieszak na mopa płaskiego"></a><br><b>249. Wieszak na mopa płaskiego</b><br>nakładki schną obok<br>37 g, 1 h 19 min</td>
+</tr>
+<tr>
 <td width="33%" valign="top"><a href="../pomysly/250-grafik-sprzatania-z-suwakami/"><img src="../pomysly/250-grafik-sprzatania-z-suwakami/podglad.jpg" width="280" alt="Grafik sprzątania z suwakami"></a><br><b>250. Grafik sprzątania z suwakami</b><br>widać, czyja kolej<br>68 g, 2 h 4 min</td>
 </tr>
 </table>

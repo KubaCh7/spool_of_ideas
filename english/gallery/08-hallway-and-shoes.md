@@ -32,17 +32,20 @@ These are renders, not photos of prints. Click a picture for the description and
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="../ideas/291-door-handle-bag-hook/"><img src="../ideas/291-door-handle-bag-hook/preview.jpg" width="280" alt="Door handle bag hook"></a><br><b>291. Door handle bag hook</b><br>hands free while you find the key<br>20 g, 37 min</td>
+<td width="33%" valign="top"><a href="../ideas/292-key-cover/"><img src="../ideas/292-key-cover/preview.jpg" width="280" alt="Key cover"></a><br><b>292. Key cover</b><br>find the right key by touch<br>30 g, 1 h 4 min</td>
 <td width="33%" valign="top"><a href="../ideas/293-key-organizer/"><img src="../ideas/293-key-organizer/preview.jpg" width="280" alt="Key organizer"></a><br><b>293. Key organizer</b><br>folds like a pocket knife<br>13 g, 31 min</td>
-<td width="33%" valign="top"><a href="../ideas/294-gate-remote-cradle/"><img src="../ideas/294-gate-remote-cradle/preview.jpg" width="280" alt="Gate remote cradle"></a><br><b>294. Gate remote cradle</b><br>press without taking it out<br>14 g, 32 min</td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="../ideas/294-gate-remote-cradle/"><img src="../ideas/294-gate-remote-cradle/preview.jpg" width="280" alt="Gate remote cradle"></a><br><b>294. Gate remote cradle</b><br>press without taking it out<br>14 g, 32 min</td>
 <td width="33%" valign="top"><a href="../ideas/295-shoe-cleaning-edge/"><img src="../ideas/295-shoe-cleaning-edge/preview.jpg" width="280" alt="Shoe cleaning edge"></a><br><b>295. Shoe cleaning edge</b><br>scrape the soles clean<br>113 g, 3 h 0 min</td>
 <td width="33%" valign="top"><a href="../ideas/296-over-door-guest-rack/"><img src="../ideas/296-over-door-guest-rack/preview.jpg" width="280" alt="Over-door guest rack"></a><br><b>296. Over-door guest rack</b><br>five hooks, no drilling<br>77 g, 2 h 18 min</td>
-<td width="33%" valign="top"><a href="../ideas/297-coin-sorter/"><img src="../ideas/297-coin-sorter/preview.jpg" width="280" alt="Coin sorter"></a><br><b>297. Coin sorter</b><br>coins drop into their own tubes<br>94 g, 3 h 38 min</td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="../ideas/297-coin-sorter/"><img src="../ideas/297-coin-sorter/preview.jpg" width="280" alt="Coin sorter"></a><br><b>297. Coin sorter</b><br>coins drop into their own tubes<br>94 g, 3 h 38 min</td>
 <td width="33%" valign="top"><a href="../ideas/298-fuse-box-torch-holder/"><img src="../ideas/298-fuse-box-torch-holder/preview.jpg" width="280" alt="Fuse box torch holder"></a><br><b>298. Fuse box torch holder</b><br>find it in the dark<br>17 g, 35 min</td>
 <td width="33%" valign="top"><a href="../ideas/299-who-is-home-board/"><img src="../ideas/299-who-is-home-board/preview.jpg" width="280" alt="Who is home board"></a><br><b>299. Who is home board</b><br>slide your own marker<br>38 g, 1 h 9 min</td>
+</tr>
+<tr>
 <td width="33%" valign="top"><a href="../ideas/300-days-since-keys-were-lost/"><img src="../ideas/300-days-since-keys-were-lost/preview.jpg" width="280" alt="Days since keys were lost"></a><br><b>300. Days since keys were lost</b><br>flip digits, just for fun<br>86 g, 3 h 7 min</td>
 </tr>
 </table>

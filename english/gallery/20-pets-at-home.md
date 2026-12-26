@@ -2,7 +2,7 @@
 
 These are renders, not photos of prints. Click a picture for the description and the 3mf file.
 
-[Full list](../IDEAS_1000.md#pets-at-home) · [Previous: Home office and paper](19-home-office-and-paper.md)
+[Full list](../IDEAS_1000.md#pets-at-home) · [Previous: Home office and paper](19-home-office-and-paper.md) · [Next: Bike and scooter](21-bike-and-scooter.md)
 
 <table>
 <tr>
@@ -13,7 +13,7 @@ These are renders, not photos of prints. Click a picture for the description and
 <tr>
 <td width="33%" valign="top"><a href="../ideas/579-pet-food-bag-clip/"><img src="../ideas/579-pet-food-bag-clip/preview.jpg" width="280" alt="Pet food bag clip"></a><br><b>579. Pet food bag clip</b><br>twenty centimetres wide<br>61 g, 1 h 43 min</td>
 <td width="33%" valign="top"><a href="../ideas/580-pet-food-can-lid/"><img src="../ideas/580-pet-food-can-lid/preview.jpg" width="280" alt="Pet food can lid"></a><br><b>580. Pet food can lid</b><br>for one can size<br>30 g, 55 min</td>
-<td width="33%" valign="top"><a href="../ideas/581-have-you-fed-the-cat/"><img src="../ideas/581-have-you-fed-the-cat/preview.jpg" width="280" alt="Have you fed the cat"></a><br><b>581. Have you fed the cat</b><br>slide it, no second dinner<br>24 g, 49 min</td>
+<td width="33%" valign="top"><a href="../ideas/581-have-you-fed-the-cat/"><img src="../ideas/581-have-you-fed-the-cat/preview.jpg" width="280" alt="Have you fed the cat"></a><br><b>581. Have you fed the cat</b><br>slide it, no second dinner<br>24 g, 48 min</td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="../ideas/582-litter-scoop/"><img src="../ideas/582-litter-scoop/preview.jpg" width="280" alt="Litter scoop"></a><br><b>582. Litter scoop</b><br>holes sized for your litter<br>64 g, 1 h 49 min</td>
@@ -50,4 +50,4 @@ These are renders, not photos of prints. Click a picture for the description and
 </tr>
 </table>
 
-[Previous: Home office and paper](19-home-office-and-paper.md)
+[Previous: Home office and paper](19-home-office-and-paper.md) · [Next: Bike and scooter](21-bike-and-scooter.md)

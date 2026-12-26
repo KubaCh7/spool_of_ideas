@@ -38,11 +38,14 @@ These are renders, not photos of prints. Click a picture for the description and
 <tr>
 <td width="33%" valign="top"><a href="../ideas/244-cleaning-caddy/"><img src="../ideas/244-cleaning-caddy/preview.jpg" width="280" alt="Cleaning caddy"></a><br><b>244. Cleaning caddy</b><br>carry it around the house<br>142 g, 5 h 37 min</td>
 <td width="33%" valign="top"><a href="../ideas/245-spray-bottle-rail/"><img src="../ideas/245-spray-bottle-rail/preview.jpg" width="280" alt="Spray bottle rail"></a><br><b>245. Spray bottle rail</b><br>bottles hang by the trigger<br>53 g, 1 h 49 min</td>
-<td width="33%" valign="top"><a href="../ideas/247-hairbrush-cleaner/"><img src="../ideas/247-hairbrush-cleaner/preview.jpg" width="280" alt="Hairbrush cleaner"></a><br><b>247. Hairbrush cleaner</b><br>a small rake for hair<br>12 g, 28 min</td>
+<td width="33%" valign="top"><a href="../ideas/246-grout-brush-handle/"><img src="../ideas/246-grout-brush-handle/preview.jpg" width="280" alt="Grout brush handle"></a><br><b>246. Grout brush handle</b><br>a proper handle for an old toothbrush<br>53 g, 1 h 33 min</td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="../ideas/247-hairbrush-cleaner/"><img src="../ideas/247-hairbrush-cleaner/preview.jpg" width="280" alt="Hairbrush cleaner"></a><br><b>247. Hairbrush cleaner</b><br>a small rake for hair<br>12 g, 28 min</td>
 <td width="33%" valign="top"><a href="../ideas/248-bottle-cleaning-wand/"><img src="../ideas/248-bottle-cleaning-wand/preview.jpg" width="280" alt="Bottle cleaning wand"></a><br><b>248. Bottle cleaning wand</b><br>reaches the bottom<br>20 g, 42 min</td>
 <td width="33%" valign="top"><a href="../ideas/249-flat-mop-hanger/"><img src="../ideas/249-flat-mop-hanger/preview.jpg" width="280" alt="Flat mop hanger"></a><br><b>249. Flat mop hanger</b><br>the pads dry next to it<br>37 g, 1 h 19 min</td>
+</tr>
+<tr>
 <td width="33%" valign="top"><a href="../ideas/250-chore-slider-board/"><img src="../ideas/250-chore-slider-board/preview.jpg" width="280" alt="Chore slider board"></a><br><b>250. Chore slider board</b><br>shows whose turn it is<br>68 g, 2 h 4 min</td>
 </tr>
 </table>

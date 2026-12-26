@@ -187,13 +187,11 @@ def kregle():
 def bule():
     r = 35.0
     f = P(.8, 0, 16.4, 72)
-    a = Manifold.sphere(r, 80).translate((0, 0, r)).trim_by_plane((0, 0, 1), 2.4) - obrot([(0, 5), (18, 5), (31.6, 20), (32.4, 35), (28, 48), (17.4, 59), (17.4, 90), (0, 90)], 64)
-    a -= skret(f.buffer(.38), 14, 360 * 14 / 3.6, co=.3).translate((0, 0, 57)) - Manifold()
-    a = Manifold.sphere(r, 80).translate((0, 0, r)).trim_by_plane((0, 0, 1), 2.4) - obrot([(0, 5), (13, 5), (28.4, 20), (32.4, 35), (27, 47), (15.2, 58), (0, 58)], 64) - skret(f.buffer(.38), 16, 360 * 16 / 3.6, co=.3).translate((0, 0, 57)) - walec(20, 66.4, 90, n=96)
+    a = Manifold.sphere(r, 80).translate((0, 0, r)).trim_by_plane((0, 0, 1), 4.6) - obrot([(0, 7), (15, 7), (28.4, 20), (32.4, 35), (27, 47), (15.2, 58), (0, 58)], 64) - skret(f.buffer(.38), 16, 360 * 16 / 3.6, co=.3).translate((0, 0, 57)) - walec(20, 64.4, 90, n=96)
     k = walec(19.7, 0, 2.2, n=96) + skret(f, 6.6, 360 * 6.6 / 3.6, co=.3).translate((0, 0, 2.1)) - klocek(-8, 8, -1.2, 1.2, -1, 1.4)
-    s_ = Manifold.sphere(17.5, 64).translate((0, 0, 16.6)).trim_by_plane((0, 0, 1), 0)
-    a = a.translate((0, 0, -2.4))
-    return wiele("bula|boule", a, 4) + wiele("korek|plug", k, 4) + [("swinka|jack", s_)], rowno([a + k.rotate((180, 0, 0)).translate((0, 0, 66.2))] * 4, 84, 2) + s_.translate((180, 40, 0))
+    s_ = Manifold.sphere(17.5, 64).translate((0, 0, 14.6)).trim_by_plane((0, 0, 1), 0)
+    a = a.translate((0, 0, -4.6))
+    return wiele("bula|boule", a, 4) + wiele("korek|plug", k, 4) + [("swinka|jack", s_)], rowno([a + k.rotate((180, 0, 0)).translate((0, 0, 62.0))] * 4, 84, 2) + s_.translate((180, 40, 0))
 
 
 @dom(819, "Na bidon do 75 mm (`D`). Szeroka podstawa z otwartym bokiem na uchwyt.", "For bottles up to 75 mm wide (`D`). A wide base with an open side for the handle.", kam=(-58, 28), tyl=False)

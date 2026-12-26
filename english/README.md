@@ -48,7 +48,7 @@
 <!-- setka -->
 ## 100 more models
 
-All 100 ideas are designed. Every one has a file, pictures and a description: **[see all 100](IDEAS.md)**. Not test printed yet. Need more? There is a list of **[1000 further ideas](IDEAS_1000.md)**, and they are being designed in batches: click a name on the list for the 3mf file. See **[60 of them in use at home](HOME.md)**.
+All 100 ideas are designed. Every one has a file, pictures and a description: **[see all 100](IDEAS.md)**. Not test printed yet. Need more? There is a list of **[1000 further ideas](IDEAS_1000.md)**, all designed as well: click a name on the list for the 3mf file, or open a section gallery. See **[60 of them in use at home](HOME.md)**.
 
 <table>
 <tr>

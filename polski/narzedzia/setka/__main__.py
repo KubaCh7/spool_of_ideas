@@ -16,7 +16,8 @@ EN = PL.parent.parent / "english" / "ideas"
 def wczytany_szczelny(plik):
     """Czy siatki sa szczelne po zapisie i ponownym wczytaniu, czyli takie, jakie dostaje slicer."""
     import trimesh
-    return all(g.is_watertight for g in trimesh.load(plik).geometry.values())
+    # ustaw_druk zapisuje wspolrzedne z czterema miejscami po przecinku
+    return all(trimesh.Trimesh(g.vertices.round(4), g.faces).is_watertight for g in trimesh.load(plik).geometry.values())
 
 
 def szczelna(m, lekka=False, od=0):

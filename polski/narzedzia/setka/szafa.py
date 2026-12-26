@@ -315,14 +315,14 @@ def dywanik():
     return wiele("naroznik|corner", m, 4), rowno([m] * 4, 84, 2)
 
 
-@dom(292, "Sześć osłonek z innym kształtem i wypukłym znakiem. Na główkę klucza do 26 x 26 x 2,6 mm: zmierz swój.", "Six covers, each with its own shape and raised mark. For key heads up to 26 x 26 x 2.6 mm: measure yours.", kam=(-75, 46), tyl=False)
+@dom(292, "Sześć osłonek z innym kształtem i wypukłym znakiem. Na główkę klucza do 26 x 24 x 2,6 mm: zmierz swój. W otworze na kółko jest jedna cienka warstwa, przebij ją długopisem.", "Six covers, each with its own shape and raised mark. For key heads up to 26 x 24 x 2.6 mm: measure yours. The ring hole is closed by one thin layer, so push a pen through it.", kam=(-75, 46), tyl=False)
 def oslonki():
-    KS = [P(0, 0, 17.4, 48), R(32, 32, 5), szesciokat(17), R(31, 34, 14), Polygon([(20.5 * np.cos(q), 20.5 * np.sin(q)) for q in np.radians(range(90, 450, 72))]).buffer(1.6), R(33, 37, 9)]
+    KS = [P(0, 0, 19, 48), R(32, 32, 5), Polygon([(-17, -14), (17, -14), (17, 10), (0, 22), (-17, 10)]), R(32, 35, 9), Polygon([(20.5 * np.cos(q), 20.5 * np.sin(q)) for q in np.radians(range(90, 450, 72))]).buffer(1.6), R(33, 37, 9)]
     Z = [P(0, 0, 3), box(-5, -1.2, 5, 1.2), unary_union([P(-4, 0, 2), P(4, 0, 2)]), unary_union([P(-6, 0, 1.8), P(0, 0, 1.8), P(6, 0, 1.8)]), box(-1.2, -6, 1.2, 6).union(box(-6, -1.2, 6, 1.2)), P(0, 0, 6).difference(P(0, 0, 4))]
     out = []
     for i, (k, z) in enumerate(zip(KS, Z)):
         g = gladko(k, .8)
-        m = fazowany(g, 0, 7.4, .8) - klocek(-13.2, 13.2, -40, 11.6, 2.2, 5.2) + prism(affinity.translate(z, 0, -4), 7.3, 8.4) - walec(2.6, -1, 9, 0, 9.4, n=24)
+        m = fazowany(g.intersection(box(-40, -13, 40, 40)), 0, 7.4, .8) - klocek(-13.2, 13.2, -40, 11.6, 2.2, 5.2) + prism(affinity.translate(z, 0, -5), 7.3, 8.4) - walec(3.0, -1, 2.3, 0, 6.6, n=32) - walec(3.0, 5.4, 9, 0, 6.6, n=32)
         out.append((f"oslonka_{i + 1}|cover_{i + 1}", m))
     return out, rowno([m for _, m in out], 44, 3)
 

@@ -1,4 +1,5 @@
 """Pojazdy, statki i samoloty: 951-975. x = przod, spod na stole."""
+from .podpieranie import podparte
 from .domowe import *  # noqa: F403
 from .mechanizmy import oska
 from .pojazdy import brim_osie, bryla_boczna, kola, os_z_kolami, tunel
@@ -260,11 +261,11 @@ def walec_drogowy():
 # ---------- auta ----------
 @dom(960, "Bolid 13 cm z wielkimi spojlerami i odkrytymi kołami." + KOL[0], "A 13 cm racing car with big wings and open wheels." + KOL[1], kam=(-50, 26), osobne=brim_osie(2), zmiany=LEKKI)
 def bolid():
-    m = Manifold.batch_hull([klocek(-46, 20, -7, 7, 2, 3), klocek(-44, 10, -6, 6, 15, 16), klocek(60, 62, -4, 4, 3, 7), klocek(20, 22, -7, 7, 2, 13)])
+    m = Manifold.batch_hull([klocek(-46, 20, -7, 7, 2, 3), klocek(-44, 10, -6, 6, 15, 16), klocek(60, 62, -4, 4, 2, 7), klocek(20, 22, -7, 7, 2, 13)])
     m += suma(Manifold.batch_hull([klocek(-34, 14, min(s * 6, s * 14), max(s * 6, s * 14), 2, 3), klocek(-30, 8, min(s * 6, s * 13), max(s * 6, s * 13), 10, 11)]) for s in (-1, 1))
     m += Manifold.batch_hull([klocek(-44, -4, -2.6, 2.6, 15, 16), klocek(-14, -6, -2.2, 2.2, 24, 25)]) + Manifold.batch_hull([klocek(54, 66, -20, 20, 2, 3), klocek(54, 58, -20, 20, 4.4, 5)]) + suma(klocek(52, 68, s * 20 - 1.2, s * 20 + 1.2, 2, 11) for s in (-1, 1))
     m -= Manifold.batch_hull([klocek(-4, 12, -4.6, 4.6, 8, 9), klocek(-5, 16, -5, 5, 18, 19)])
-    m += Manifold.sphere(3.9, 24).translate((1, 0, 12)) + suma(klocek(-52, -40, min(s * 14, s * 16), max(s * 14, s * 16), 2, 30) for s in ()) 
+    m += Manifold.batch_hull([Manifold.sphere(3.9, 24).translate((1, 0, 12)), walec(3, 7.6, 7.7, 1, 0, n=24)]) + suma(klocek(-52, -40, min(s * 14, s * 16), max(s * 14, s * 16), 2, 30) for s in ()) 
     sp = klocek(-62, -46, -17, -15, 2, 34) + klocek(-62, -46, 15, 17, 2, 34)
     m += klocek(-62, -44, -15.1, 15.1, 2, 4) + sp + suma(klocek(-60, -44, min(s * 1, s * 3), max(s * 1, s * 3), 2, 16) for s in (-1, 1))
     m -= tunel(-34, 6.4) + tunel(40, 6.4)
@@ -286,9 +287,10 @@ def kabriolet():
     m += suma(przod(gladko(Polygon([(-34, 18), (-72, 27), (-68, 17), (-62, 14)]), .8), min(s * 17, s * 20.4), max(s * 17, s * 20.4)) for s in (-1, 1))
     m -= Manifold.batch_hull([prism(affinity.translate(R(44, 30, 5), -6, 0), 11, 11.1), prism(affinity.translate(R(48, 34, 6), -6, 0), 22, 22.1)])
     m += suma(Manifold.batch_hull([klocek(x, x + 11, -14, 14, 10.9, 14), klocek(x - 4, x, -14, 14, 10.9, 21)]) for x in (-4,)) + klocek(-26, -20, -14, 14, 10.9, 20) + Manifold.batch_hull([klocek(16, 18, -16, 16, 19, 20), klocek(10, 11.4, -14, 14, 29, 30)])
-    m += walec(.1, 0, .1) + obrot([(2.4, 0), (4.2, 0), (4.2, 1.6), (2.4, 1.6)], 32).rotate((0, -50, 0)).translate((12.0, -7, 18.6))
-    m -= suma(klocek(62.8, 70, -14, 14, 7 + 2.6 * i, 8.2 + 2.6 * i) for i in range(3)) + suma(walec(2.4, 0, 9, n=24).rotate((0, 90, 0)).translate((62.8, s * 17.4, 12.4)) for s in (-1, 1))
-    m += klocek(62, 67, -19, 19, 3, 6) + klocek(-70, -64, -19, 19, 5, 8.4)
+    m += obrot([(2.4, 0), (4.2, 0), (4.2, 1.6), (2.4, 1.6)], 32).rotate((0, -50, 0)).translate((12.0, -7, 18.6))
+    m -= suma(klocek(62.8, 70, -14, 14, 7 + 2.6 * i, 8.2 + 2.6 * i) for i in range(3)) + suma(walec(2.4, 0, 9, n=24).rotate((0, 90, 0)).translate((62.8, s * 17.33, 12.47)) for s in (-1, 1))
+    m += klocek(62, 67, -19, 19, 3, 6) + klocek(-70, -64, -19, 19, 3, 8.4)
+    m = podparte(m)
     m, kz, kw = jedz(m, (-38, 38), 14.4, 9.0, 7.6, 5.2)
     return [("nadwozie|body", m)] + kz, m + kw
 
@@ -318,7 +320,7 @@ def motocykl():
     from .pojazdy import kolo
     r = 17.0
     g = gladko(unary_union([Polygon([(-8, 12), (16, 10), (22, 20), (12, 28), (-12, 26)]), Polygon([(-30, 30), (-22, 27), (14, 30), (30, 42), (26, 50), (8, 48), (0, 40), (-32, 38)]), LineString([(-32, 17), (-4, 18)]).buffer(4), LineString([(20, 20), (31, 45)]).buffer(3.4), P(-32, 17, 5.4), Polygon([(-34, 30), (-46, 40), (-44, 43), (-28, 38)])]), 1)
-    m = prism(g, 0, 12) - klocek(-60, -13.6, -9, 29, 3, 9) - walec(2.75, -1, 20, -32, 17, n=32)
+    m = prism(g, 0, 12) - klocek(-60, -13.6, -9, 29, 3, 13) - walec(2.75, -1, 20, -32, 17, n=32)
     m = m.translate((0, 0, -6)).transform(XZ)
     gl = (30.0, 0, 45.0)
     # glowka ramy: pionowa tulejka 
@@ -332,7 +334,7 @@ def motocykl():
     w2 -= klocek(-9.62, -4.38, 20, 40, 5.88, 11.32)
     tr = klocek(-9.6, -4.4, 25.7, 52, 5.9, 11.3)
     ki = prism(gladko(unary_union([box(-26, -3, 26, 3), P(0, 0, 6.4)]), 1).difference(box(-2.68, -2.78, 2.68, 2.78)), 0, 5)
-    k = obrot([(2.72, 0), (13, 0), (15, 1.2), (17, 3), (17, 5), (15, 6.8), (13, 8), (2.72, 8)], 96) - prism(unary_union([przes(P(8.4, 0, 2.6, 24), 0, 0, 60 * i) for i in range(6)]), -1, 9)
+    k = obrot([(2.72, 0), (13.6, 0), (15, 1.2), (17, 3), (17, 5), (15, 6.8), (13.6, 8), (2.72, 8)], 96) - prism(unary_union([przes(P(8.4, 0, 2.6, 24), 0, 0, 60 * i) for i in range(6)]), -1, 9)
     k = k.scale((1, 1, .7))
     o1, o2 = drazek(12, 2.62), drazek(17.4, 2.62)
     wf = (w2 + tr).translate((0, 0, -8.6)).transform(XZ)
@@ -464,7 +466,8 @@ def pasazerski():
     r = 9.4
     k = _rura(180, r)
     s1 = gladko(Polygon([(-16, 0), (22, 0), (-22, 78), (-32, 78)]), 1)
-    sz = klocek(-16.12, 22.12, -40, 40, -5.0, -2.35)
+    sz = klocek(-16.12, 22.12, -40, 40, -20, -2.35)
+    brz = (k ^ klocek(-15.9, 21.9, -40, 40, -20, -4.8)).translate((0, 0, 2.4)).rotate((180, 0, 0))
     k -= sz + przod(box(-84.1, 3, -61.9, 40), -1.12, 1.12) - klocek(-120, -87.9, -40, 40, 0, 9)
     k -= suma(przod(R(2, 2.6, .8), -20, 20).translate((-52 + 5.4 * i, 0, 3)) for i in range(22)) - bok(P(0, 0, r - .7, 48), -90, 90)
     # kadlub drukuje sie z dwoch polowek przecietych poziomo pod oknami? przeciecie w osi, obie plasko
@@ -474,7 +477,7 @@ def pasazerski():
     G -= suma(walec(1.95, -1, 5.6, x, y, n=16) for x, y in X)
     D -= suma(walec(1.95, -1, 5.6, x, y, n=16) for x, y in X) + walec(3.0, 0, 30, 0, 0, n=8)
     skr = prism(s1.union(affinity.scale(s1, 1, -1, origin=(0, 0))), 0, 2.5)
-    skr = skr - walec(3.1, -1, 9, 0, 0, n=8) + suma(Manifold.batch_hull([bok(P(s * 30, 2.6, 4.0, 32).intersection(box(-99, 0, 99, 99)), -4, 14), klocek(-6, 16, s * 30 - 3, s * 30 + 3, 0, .1)]) for s in (-1, 1))
+    skr = skr + klocek(-15.9, 21.9, -8.6, 8.6, 0, 2.5) + brz - walec(3.1, -1, 20, 0, 0, n=8) + suma(Manifold.batch_hull([bok(P(s * 30, 2.6, 4.0, 32).intersection(box(-99, 0, 99, 99)), -4, 14), klocek(-6, 16, s * 30 - 3, s * 30 + 3, 0, .1)]) for s in (-1, 1))
     st_ = prism(gladko(Polygon([(-84, 3), (-62, 3), (-74, 34), (-86, 34)]), 1).union(box(-84, 33, -76, 36)), 0, 2)
     st_ = st_.translate((84, -3, 0))
     sg = Polygon([(-94, 0), (-72, 0), (-88, 26), (-96, 26)])
@@ -491,15 +494,15 @@ def pasazerski():
 def dwuplat():
     g = gladko(Polygon([(-52, 14), (-50, 20), (-20, 22), (4, 25), (30, 24), (36, 20), (36, 6), (30, 2), (-10, 2), (-48, 12)]), 1.4)
     k = bryla_boczna(g, 7.4, 1.6) - Manifold.batch_hull([klocek(-12, -2, -4.4, 4.4, 15, 16), klocek(-14, 0, -5.4, 5.4, 26, 27)])
-    k -= klocek(-3.1, 21.1, -20, 20, 1, 3.65) + klocek(-60, -39.9, -20, 20, 14.9, 16.95) + klocek(-52, -40, -1.05, 1.05, 16, 40) + walec(2.6, 0, 20, n=32).rotate((0, 90, 0)).translate((26, 0, 13))
+    k -= klocek(-3.1, 21.1, -20, 20, 1, 3.65) + klocek(-60, -39.9, -20, 20, 14.9, 40) + klocek(-49.7, -41.3, -1.05, 1.05, 12.4, 40) + walec(2.6, 0, 20, n=32).rotate((0, 90, 0)).translate((26, 0, 13))
     pl = lambda h: prism(gladko(box(-12, -62, 12, 62), 9), 0, 2.5) - suma(prism(R(6.12, 2.62, .5), -1, 9).translate((0, s * 44, 0)) for s in (-1, 1))
     d = pl(0)
     u = pl(0)
     sl = prism(gladko(box(-3, 0, 3, 32), .4), 0, 2.5)
     sr = prism(gladko(box(-7, 0, 7, 3.4), .1), 0, .1)
-    po = prism(gladko(box(-50, -20, -40, 20), 4), 0, 1.9)
-    fi = prism(gladko(Polygon([(0, 0), (11.6, 0), (6, 17), (-4, 17), (-6, 6)]), 1), 0, 1.9)
-    sm = suma(Manifold.batch_hull([klocek(3, 4, -2.4, 2.4, -.7, .7).rotate((34, 0, 0)), klocek(22, 23, -3, 3, -.6, .6).rotate((20, 0, 0))]).rotate((0, 0, 180 * i)) for i in range(2)).translate((0, 0, 2.2)) + walec(5, 0, 4, n=32) + walec(2.4, 3.9, 13, n=32)
+    po = prism(gladko(box(-50, -20, -40, 20), 4).difference(box(-49.7, -1.02, -41.3, 1.02)), 0, 1.9)
+    fi = prism(gladko(Polygon([(0, 0), (11.6, 0), (6, 17), (-4, 17), (-6, 6)]), 1).union(box(2.5, -4.3, 10.5, 1)), 0, 1.9)
+    sm = suma(Manifold.batch_hull([klocek(3, 4, -2.4, 2.4, -.7, .7).rotate((44, 0, 0)), klocek(22, 23, -3, 3, -.6, .6).rotate((36, 0, 0))]).rotate((0, 0, 180 * i)) for i in range(2)).translate((0, 0, 1.75)) + walec(5, 0, 4, n=32) + walec(2.4, 3.9, 13, n=32)
     sm = sm.trim_by_plane((0, 0, 1), 0)
     from .pojazdy import kolo
     ko = kolo(7, 4, None, 0)
@@ -507,13 +510,13 @@ def dwuplat():
     o = walec(2.8, 0, 28, n=48)
     no = bok(gladko(Polygon([(-6, 0), (6, 0), (9, -9), (-9, -9)]), .5), -4, 4)
     nz = bok(gladko(unary_union([box(-7.3, -1, 7.3, 3), Polygon([(-7.3, 2), (7.3, 2), (12, -9), (-12, -9)])]).difference(Polygon([(-4, -1), (4, -1), (7.6, -9.1), (-7.6, -9.1)])), .4), 0, 8)
-    w = k.translate((0, 0, 16)) + d.translate((9, 0, 17.1)) + u.translate((9, 0, 17.1 + 29.6)) + suma(sl.transform(XZ).translate((9, s * 44 + 1.25, 17.1)) for s in (-1, 1)) + po.translate((0, 0, 31)) + fi.transform(XZ).translate((-52, .95, 32)) + sm.rotate((0, -90, 0)).translate((40.6, 0, 29))
+    w = k.translate((0, 0, 16)) + d.translate((9, 0, 17.1)) + u.translate((9, 0, 17.1 + 29.6)) + suma(sl.transform(XZ).translate((9, s * 44 + 1.25, 17.1)) for s in (-1, 1)) + po.translate((0, 0, 31)) + fi.transform(XZ).translate((-52, .95, 32.95)) + sm.rotate((0, -90, 0)).translate((40.6, 0, 29))
     # podwozie: jedna czesc z osia
-    pw = klocek(3, 15, -6.4, 6.4, 0, 2.4) + suma(Manifold.batch_hull([klocek(6, 12, min(s * 4, s * 6.4), max(s * 4, s * 6.4), 0, 1), klocek(6, 12, min(s * 9, s * 12), max(s * 9, s * 12), 10, 14)]) for s in (-1, 1)) - tunel(9, 11.6, 60, 3.0).rotate((0, 0, 0))
+    pw = klocek(3, 15, -6.4, 6.4, 0, 2.4) + suma(Manifold.batch_hull([klocek(6, 12, min(s * 4, s * 6.4), max(s * 4, s * 6.4), 0, 1), klocek(3.6, 14.4, min(s * 9, s * 12), max(s * 9, s * 12), 9, 16)]) for s in (-1, 1)) - tunel(9.02, 11.63, 60, 3.0).rotate((0, 0, 0))
     kz = [("kolo_z_oska|wheel_with_axle", kolo(7, 4.4, 2 * 12.4 + 4.4 - 1.8, 0)), ("kolo|wheel", kolo(7, 4.4, None, 0))]
     w += pw.rotate((180, 0, 0)).translate((0, 0, 18)) + kz[0][1].rotate((-90, 0, 0)).translate((9, -12.4 - 4.4, 6.4)) + kz[1][1].rotate((90, 0, 0)).translate((9, 12.4 + 4.4, 6.4))
     k2 = k - suma(walec(1.95, 0, 8, x, 0, n=16) for x in ())
-    pw += klocek(4, 14, -1.9, 1.9, -0, .1)
+    pw = glowna(pw + klocek(4, 14, -1.9, 1.9, -0, .1))
     return [("kadlub|fuselage", k), ("plat_dolny|lower_wing", d), ("plat_gorny|upper_wing", u)] + wiele("slupek|strut", sl, 2) + [("ogon|tailplane", po), ("statecznik|fin", fi), ("smiglo|propeller", sm), ("podwozie|gear", pw)] + kz, w
 
 
@@ -563,7 +566,7 @@ def prom():
     ks = gladko(Polygon([(-R_, 0), (R_, 0), (R_, 14), (R_ * .72, 23), (0, 28), (-R_ * .72, 23), (-R_, 14)]), 2)
     k = Manifold.batch_hull([bok(ks, -58, 40), bok(affinity.scale(ks, .55, .5, origin=(0, 0)), 70, 71), Manifold.sphere(5, 24).translate((78, 0, 7))]).trim_by_plane((0, 0, 1), 0)
     k += prism(gladko(Polygon([(44, -R_), (-20, -R_ - 8), (-52, -46), (-66, -46), (-66, 46), (-52, 46), (-20, R_ + 8), (44, R_)]), 2), 0, 4)
-    k += przod(gladko(Polygon([(-66, 22), (-34, 22), (-56, 54), (-70, 54)]), 1), -2.2, 2.2) + suma(Manifold.batch_hull([bok(P(s * 9, 26, 5, 32), -58, -42), klocek(-58, -42, s * 9 - 5, s * 9 + 5, 14, 15)]) for s in (-1, 1))
+    k += przod(gladko(Polygon([(-56, 17), (-34, 22), (-56, 54), (-70, 54), (-69, 31)]), 1), -2.2, 2.2) + suma(Manifold.batch_hull([bok(P(s * 9, 26, 5, 32), -58, -42), klocek(-58, -42, s * 9 - 5, s * 9 + 5, 14, 15)]) for s in (-1, 1))
     k -= suma(bok(P(y, z, 4.4, 32), -70, -55).translate((0, 0, 0)) for y, z in ((-7, 9), (7, 9), (0, 19)))
     k -= klocek(-34, 32, -11, 11, 6, 40) + klocek(-34, 32, -40, 40, 21, 40)
     k -= Manifold.batch_hull([klocek(50, 51, -8, 8, 17, 26), klocek(58, 59, -6, 6, 13, 20)]) - Manifold.batch_hull([klocek(48, 49, -8, 8, 13, 23.4), klocek(58, 59, -6, 6, 9, 16.6)])
@@ -571,10 +574,10 @@ def prom():
     zy, zz = 15.4, 21.0
     u = lambda x0, x1, s: bok(P(s * zy, zz, 2.6, 24).union(Polygon([(s * (zy + 2.4), zz), (s * (zy - 2.6), zz), (s * (zy - 2.6), zz - 6), (s * (zy - .4), zz - 6)])), x0, x1) - bok(P(s * zy, zz, 1.35, 16), x0 - 1, x1 + 1)
     X1 = ((-32, -27), (-3.4, 1.6), (25, 30))
-    X2 = ((-26.7, -21.7), (1.9, 6.9), (19.7, 24.7))
+    X2 = ((-21.6, -16.6), (7, 12), (19.7, 24.7))
     k += suma(u(a, b, s) for a, b in X1 for s in (-1, 1))
     dr = gladko(LineString([(zy - 2.0, 1.2), (10.6, 3.6), (.3, 6.2)]).buffer(1.2, cap_style=2), .1)
-    kl = bok(dr, -33.6, 31.6) + suma(bok(P(zy, 0, 2.6, 24).union(box(zy - 3, 0, zy, 2.4)), a, b) for a, b in X2)
+    kl = bok(dr, -33.6, 31.6) + suma(bok(P(zy, 0, 2.6, 24).union(box(zy - 3, 0, zy, 2.4)), a, b) + Manifold.batch_hull([bok(P(zy, 0, 2.6, 24).union(box(zy - 3, 0, zy, 2.4)), a, a + .1), bok(box(zy - 3.4, .8, zy - 2.6, 2.0), a - 4.9, a - 4.8)]) for a, b in X2)
     kl = kl - suma(bok(P(zy, 0, 3.1, 24).union(box(zy - 1, -4, zy + 9, 9)), a - .3, b + .3) for a, b in X1) - bok(P(zy, 0, 1.35, 16), -60, 60)
     kd = kl
     # klapa drukuje sie na koncu (na sztorc wzdluz x), profil jest staly

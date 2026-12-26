@@ -2,7 +2,7 @@
 
 To rendery, nie zdjęcia wydruku. Kliknij obrazek, żeby zobaczyć opis i pobrać plik 3mf.
 
-[Cała lista](../POMYSLY_1000.md#zwierzaki-w-domu) · [Poprzedni: Domowe biuro i papiery](19-domowe-biuro-i-papiery.md)
+[Cała lista](../POMYSLY_1000.md#zwierzaki-w-domu) · [Poprzedni: Domowe biuro i papiery](19-domowe-biuro-i-papiery.md) · [Następny: Rower i hulajnoga](21-rower-i-hulajnoga.md)
 
 <table>
 <tr>
@@ -13,7 +13,7 @@ To rendery, nie zdjęcia wydruku. Kliknij obrazek, żeby zobaczyć opis i pobra�
 <tr>
 <td width="33%" valign="top"><a href="../pomysly/579-klips-na-worek-z-karma/"><img src="../pomysly/579-klips-na-worek-z-karma/podglad.jpg" width="280" alt="Klips na worek z karmą"></a><br><b>579. Klips na worek z karmą</b><br>szeroki na dwadzieścia centymetrów<br>61 g, 1 h 43 min</td>
 <td width="33%" valign="top"><a href="../pomysly/580-przykrywka-na-puszke-karmy/"><img src="../pomysly/580-przykrywka-na-puszke-karmy/podglad.jpg" width="280" alt="Przykrywka na puszkę karmy"></a><br><b>580. Przykrywka na puszkę karmy</b><br>pasuje na jeden rozmiar puszki<br>30 g, 55 min</td>
-<td width="33%" valign="top"><a href="../pomysly/581-zawieszka-nakarmiony/"><img src="../pomysly/581-zawieszka-nakarmiony/podglad.jpg" width="280" alt="Zawieszka nakarmiony"></a><br><b>581. Zawieszka nakarmiony</b><br>przesuwasz, nikt nie karmi drugi raz<br>24 g, 49 min</td>
+<td width="33%" valign="top"><a href="../pomysly/581-zawieszka-nakarmiony/"><img src="../pomysly/581-zawieszka-nakarmiony/podglad.jpg" width="280" alt="Zawieszka nakarmiony"></a><br><b>581. Zawieszka nakarmiony</b><br>przesuwasz, nikt nie karmi drugi raz<br>24 g, 48 min</td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="../pomysly/582-lopatka-do-zwirku/"><img src="../pomysly/582-lopatka-do-zwirku/podglad.jpg" width="280" alt="Łopatka do żwirku"></a><br><b>582. Łopatka do żwirku</b><br>otwory pod twój żwirek<br>64 g, 1 h 49 min</td>
@@ -50,4 +50,4 @@ To rendery, nie zdjęcia wydruku. Kliknij obrazek, żeby zobaczyć opis i pobra�
 </tr>
 </table>
 
-[Poprzedni: Domowe biuro i papiery](19-domowe-biuro-i-papiery.md)
+[Poprzedni: Domowe biuro i papiery](19-domowe-biuro-i-papiery.md) · [Następny: Rower i hulajnoga](21-rower-i-hulajnoga.md)

@@ -1,5 +1,6 @@
 """Zwierzaki: 976-1000."""
 from functools import lru_cache
+from .podpieranie import podparte
 from .domowe import *  # noqa: F403
 from .fidgety import F
 from .koty import chlebek
@@ -74,7 +75,7 @@ def aksolotl():
     gl = kula(56, 0, t - 2, 17, 16, 7.4).trim_by_plane((0, 0, 1), t - .4)
     gl = gl - (prism(LineString([(67.4 - .05 * y * y, y) for y in np.linspace(-8, 8, 20)]).buffer(.6), 0, 40) - kula(56, 0, t - 2, 16.2, 15.2, 6.6)) + suma(kula(62, s * 9.4, t + 2.6, 1.7, n=20) for s in (-1, 1))
     m, n = F.ruchomy(unary_union([g, *skr, *nogi(L, 3.8, 13), *palce(L, 3.8, 13, 1.4, 4)]), j, t, d + [(56, gl)])
-    return [("aksolotl|axolotl", m, n)]
+    return [("aksolotl|axolotl", podparte(m), n)]
 
 
 @dom(977, "Jamnik 22 cm na ośmiu stawach, wygina się w literę U." + RAZ[0], "A 22 cm dachshund with eight joints that bends into a U." + RAZ[1], kam=(-60, 44), tyl=False)
@@ -102,7 +103,7 @@ def jaszczurka():
     lu = lambda x: Manifold.batch_hull([prism(box(x - 2, -1.1, x + 2, 1.1), t - .3, t), prism(box(x - 2.4, -.3, x - 1.6, .3), t + 3.4 + 2 * np.exp(-((x - 5) / 40) ** 2), t + 3.6 + 2 * np.exp(-((x - 5) / 40) ** 2))])
     gl = Manifold.batch_hull([kula(62, 0, t - 2, 12, 12, 6.6), kula(84, 0, t - 3, 5, 4.6, 4)]).trim_by_plane((0, 0, 1), t - .4) + suma(kula(66, s * 9, t + 2.4, 3.2, n=24) + kula(67.4, s * 9.8, t + 4.0, 1.5, n=16) for s in (-1, 1)) - suma(kula(86.6, s * 1.8, t + .6, .7, n=10) for s in (-1, 1))
     m, n = F.ruchomy(unary_union([g, *nogi(L, 3.4, 16), *palce(L, 3.4, 16, 1.3, 5), *pd]), j, t, grzbiet(j, -112, 52, t, 6.2, lu) + [(66, gl)])
-    return [("jaszczurka|lizard", m, n)]
+    return [("jaszczurka|lizard", podparte(m), n)]
 
 
 def _przegub_na(m, a, x, y, kat, s, t):
@@ -172,12 +173,12 @@ def pancernik():
         m += Manifold.batch_hull([bok(pr(w0 + .9, h0 + .9), xb - 5.6, xb - 5.5), bok(pr(w0 * .5 + w1 * .5 + .9, (h0 + h1) / 2 + .9), xb - 1.6, xb - 1.5)]) ^ klocek(xa, xb, -60, 60, 0, 60)
         # zawias: walek z tylu, gniazdo z przodu, os y na wysokosci rz
         if i < n - 1:
-            m -= przod(P(x1, rz, rz + c + .1, 32).union(box(x1, -1, x1 + 20, rz)), -6.4 - c, 6.4 + c)
+            m -= przod(P(x1, rz, rz + c + .1, 32).union(box(x1, -1, x1 + 20, rz)).union(Polygon([(x1 - 3.2, rz + 3.2), (x1 + 1, rz + 7.4), (x1 + 1, rz)])), -6.4 - c, 6.4 + c)
             m += suma(przod(P(x1, rz, rz, 32).union(box(x1 - 6, 0, x1, 2 * rz)).intersection(box(x1 - 9, .0, x1 + 9, 20)), min(s * (6.4 + c), s * 11), max(s * (6.4 + c), s * 11)) for s in (-1, 1))
             m += suma(walec(2.7, 0, 2.7, r2=.05, n=32).rotate((90 * s, 0, 0)).translate((x1, s * (6.4 + c + .05), rz)) for s in (-1, 1))
         if i:
             m -= przod(P(x0, rz, rz + c + .1, 32).union(box(x0 - 20, -1, x0, rz)), -11 - c, 11 + c)
-            m += przod(P(x0, rz, rz, 32).union(box(x0, 0, x0 + 6, 2 * rz)), -6.4, 6.4) - suma(walec(2.7 + 1.42 * c, 0, 2.7 + 1.42 * c, r2=.05, n=32).rotate((90 * s, 0, 0)).translate((x0, s * (6.4 + c + .05), rz)) for s in (-1, 1))
+            m += przod(P(x0, rz, rz, 32).union(box(x0, 0, x0 + 6, 2 * rz)).union(box(x0 + .35, rz, x0 + 6, 2 * rz + 1)), -6.4, 6.4) - suma(walec(2.7 + 1.42 * c, 0, 2.7 + 1.42 * c, r2=.05, n=32).rotate((90 * s, 0, 0)).translate((x0, s * (6.4 + c + .05), rz)) for s in (-1, 1))
         if i == n - 1:
             m += Manifold.batch_hull([bok(pr(11, 9), x1 - 2, x1 - 1), bok(pr(3, 5), x1 + 19, x1 + 20)]) + suma(kula(x1 + 6, s * 5.0, 6.6, 1.7, n=16) + Manifold.batch_hull([kula(x1 - 11, s * 8, 12.4, 2.4, n=16), kula(x1 - 13, s * 11.4, 19, 2.0, n=16)]) for s in (-1, 1))
         if i == 0:
@@ -293,7 +294,7 @@ def sowa():
             if q > .12:
                 y = -20 * np.sqrt(q)
                 m += Manifold.batch_hull([kula(xx, y + .6, 44 - 6.6 * r, 2.4, 1.2, 1.4, n=12), kula(xx, y + 1.2, 40.6 - 6.6 * r, .8, .8, .8, n=8)])
-    m = m.trim_by_plane((0, 0, 1), 0)
+    m = podparte(m.trim_by_plane((0, 0, 1), 0))
     # hak: plytka schodzi z przodu polki; druk na wcisk, osobno
     m -= klocek(-10.65, 10.65, -12, 10, -1, 4.2)
     h = bok(unary_union([box(-14 - 3.4, 0, 11.9, 4.0), box(-17.4, -T * .8, -14 - .2 + 0, 4.0), box(-17.4, -T * .8, -14.2, 0)]), -15, 15)
@@ -307,16 +308,16 @@ def sowa():
 @dom(988, "Wieloryb 16 cm z otworem 30 mm na grzbiecie: wstawiasz tam sześć długopisów.", "A 16 cm whale with a 30 mm opening on its back that holds six pens.", kam=(-60, 24), zmiany=LEKKI)
 def wieloryb():
     m = Manifold.batch_hull([kula(18, 0, 34, 46, 36, 34), kula(-34, 0, 30, 20, 16, 16)]) + kap((-40, 0, 32), (-66, 0, 52), 13, 6.4)
-    m += suma(Manifold.batch_hull([kula(-66, 0, 54, 6, 6, 4), kula(-78, s * 24, 62, 6, 8, 2.6), kula(-66, s * 16, 58, 6, 6, 3)]) for s in (-1, 1)) + suma(Manifold.batch_hull([kula(20, s * 32, 22, 9, 4, 5), kula(4, s * 50, 8.4, 8, 6, 3)]) for s in (-1, 1))
+    m += suma(Manifold.batch_hull([kula(-66, 0, 54, 6, 6, 4), kula(-78, s * 24, 62, 6, 8, 2.6), kula(-66, s * 16, 58, 6, 6, 3)]) for s in (-1, 1)) + suma(Manifold.batch_hull([kula(20, s * 32, 22, 9, 4, 5), kula(4, s * 50, 7.2, 8, 6, 3)]) for s in (-1, 1))
     m = m.trim_by_plane((0, 0, 1), 6)
-    m -= walec(15.4, 12, 90, 14, 0, n=64) + suma(kula(47, s * 24.6, 36, 3.0, n=24) for s in (-1, 1))
-    m += suma(kula(46.4, s * 24.2, 36, 2.0, n=20) for s in (-1, 1)) + obrot([(15.3, 65.4), (19, 63), (20, 66), (17.4, 69.4), (15.3, 69)], 64).translate((14, 0, 0))
+    m -= walec(15.4, 12, 90, 14, 0, n=64) + suma(Manifold.batch_hull([kula(47, s * 24.6, 36, 3.0, n=24), kula(47, s * 24.6, 40, .4, n=8)]) for s in (-1, 1))
+    m += obrot([(15.3, 59.6), (19, 64), (20, 66), (17.4, 69.4), (15.3, 69)], 64).translate((14, 0, 0))
     # bruzdy na brzuchu i usmiech
     sk = Manifold.batch_hull([kula(18, 0, 34, 44.9, 34.9, 32.9), kula(-34, 0, 30, 18.9, 14.9, 14.9)])
     ro = suma(klocek(-10, 90, y - .7, y + .7, 0, 21) for y in np.arange(-28, 29, 7)) + (Manifold.batch_hull([klocek(24, 90, -60, 60, 24, 25.4), klocek(10, 11, -60, 60, 27, 28.4)]))
     m -= ro - sk
     m -= walec(15.4, 12, 90, 14, 0, n=64)
-    return [("wieloryb|whale", glowna(m).translate((0, 0, -6)))]
+    return [("wieloryb|whale", podparte(glowna(m)).translate((0, 0, -6)))]
 
 
 @dom(989, "Słoń 10 cm: telefon do 12 mm z etui opiera się o czoło, a trąba podtrzymuje go od dołu.", "A 10 cm elephant: a phone up to 12 mm thick leans on its forehead while the trunk holds the bottom.", kam=(-50, 24), zmiany=LEKKI)
@@ -336,29 +337,26 @@ def slon():
     m -= suma(obrot([(19.6 - 0 * i, 0), (30, 0), (30, .9), (19.6, .9)], 48).translate((0, 0, 0)) for i in ())
     m = m.trim_by_plane((0, 0, 1), 0)
     m += klocek(30, 60, -9, 9, 0, 3)
-    return [("slon|elephant", glowna(m))]
+    return [("slon|elephant", podparte(glowna(m)))]
 
 
-@dom(990, "Lew 8 cm z grzywą ze szczelin: wsuwasz karteczki 76 x 76 mm albo złożone listki dookoła głowy.", "An 8 cm lion whose mane is a ring of slots: tuck in sticky notes or folded slips around its head.", kam=(-66, 20), zmiany=LEKKI)
+@dom(990, "Lew 8 cm z grzywą ze szczelin: wsuwasz karteczki 76 x 76 mm albo złożone listki nad głową.", "An 8 cm lion whose mane is a ring of slots: tuck in sticky notes or folded slips above its head.", kam=(-66, 20), zmiany=LEKKI)
 def lew():
     m = kula(0, 14, 24, 20, 26, 24) + kula(0, 34, 18, 18, 14, 18)
     m += suma(Manifold.batch_hull([walec(7.4, 0, 1, s * 11, -8, n=32), kula(s * 10, -2, 26, 7, n=24)]) + kula(s * 11, -14, 4, 8, 9, 5.6) + kula(s * 18, 34, 9, 8, 13, 10) for s in (-1, 1)) + kap((14, 44, 6), (34, 34, 5), 3.2, 3, 16) + kula(36, 32, 5.2, 5.6, 6.4, 5.6)
     gr = fazowany(gladko(fala(34, 2.2, 14), .8), 0, 22, 2).transform(XZ).translate((0, 6, 52))
-    m += gr + przod(Polygon([(-15, 0), (15, 0), (31, 34), (-31, 34)]), -3, 6)
+    m += gr + przod(Polygon([(-15, 0), (15, 0), (31, 34), (-31, 34)]), -14, 6)
     # szczeliny promieniowe
-    for i in range(24):
-        a = 15 * i
-        if 200 < a < 340:
-            continue
+    for a in range(40, 141, 10):
         m -= klocek(23, 60, -13, 3, -.75, .75).rotate((0, -a, 0)).translate((0, 0, 52))
     m += kula(0, -14, 50, 21, 12, 20) + suma(kula(s * 5.6, -25, 43.6, 6.4, 4.4, 5) for s in (-1, 1)) + Manifold.batch_hull([kula(-3.4, -27.6, 49, 1.6, n=12), kula(3.4, -27.6, 49, 1.6, n=12), kula(0, -28, 45.6, 1.2, n=12)]) + suma(kula(s * 8.6, -23.4, 54.6, 2.4, n=20) for s in (-1, 1)) + suma(kula(s * 21, -12, 71, 6.4, 4, 6.4) for s in (-1, 1))
     m -= suma(kula(s * 5 + d, -29.2, 43 + e, .7, n=8) for s in (-1, 1) for d, e in ((-2, 0), (0, 1.6), (2, 0)))
-    return [("lew|lion", glowna(m.trim_by_plane((0, 0, 1), 0)))]
+    return [("lew|lion", podparte(glowna(m.trim_by_plane((0, 0, 1), 2.4))))]
 
 
 @dom(991, "Jeż 9 cm z czterdziestoma otworami 2,4 mm na wykałaczki. Kolce możesz potem zjeść razem z oliwkami.", "A 9 cm hedgehog with forty 2.4 mm holes for toothpicks.", kam=(-52, 26), tyl=False, zmiany=LEKKI)
 def jez():
-    m = kula(-8, 0, 16, 34, 26, 28) + Manifold.batch_hull([kula(16, 0, 15, 17, 17, 16), kula(42, 0, 13, 4.4, n=24)]) + kula(45, 0, 12.0, 3.8, n=24)
+    m = kula(-8, 0, 16, 34, 26, 28) + Manifold.batch_hull([kula(16, 0, 15, 17, 17, 16), kula(42, 0, 13, 4.4, n=24)]) + kula(43.6, 0, 13.6, 3.5, n=24)
     m += suma(kula(31, s * 7.6, 20.6, 2.2, n=20) + kula(17, s * 13, 28, 5, 3, 5) + kula(18, s * 12, 3, 8, 5, 4.4) + kula(-22, s * 14, 3, 8, 5, 4.4) for s in (-1, 1))
     m = m.trim_by_plane((0, 0, 1), 0)
     L = [(e, a + (15 if i % 2 else 0)) for i, (e, k) in enumerate(((28, 9), (46, 9), (64, 8), (82, 5))) for a in np.linspace(62 if e < 80 else 0, 298 if e < 80 else 288, k)]
@@ -368,8 +366,7 @@ def jez():
         q = 1 / np.sqrt((v[0] / 34) ** 2 + (v[1] / 26) ** 2 + (v[2] / 28) ** 2)
         dz.append(walec(1.2, q - 9, q + 5, n=10).rotate((0, 90 - e, 0)).rotate((0, 0, a)).translate((-8, 0, 16)))
     m -= suma(dz) + (prism(LineString([(34, -9), (40, -4), (41, 0), (40, 4), (34, 9)]).buffer(3), 9.0, 9.9) - Manifold.batch_hull([kula(16, 0, 15, 16.2, 16.2, 15.2), kula(42, 0, 13, 3.6, n=24)]))
-    wy = suma(walec(1.1, q - 8, q + 24, r2=.4, n=8) for q in ())
-    w = m + suma(d.scale((1, 1, 1)) for d in ())
+    m = podparte(m)
     ko = []
     for (e, a) in L:
         v = np.array([np.cos(np.radians(e)) * np.cos(np.radians(a)), np.cos(np.radians(e)) * np.sin(np.radians(a)), np.sin(np.radians(e))])
@@ -497,7 +494,7 @@ def kot_donut():
         v = q.uniform(0, np.pi)
         d = np.array([np.cos(v), np.sin(v), 0]) * 2.0
         m += kap(tuple(p - d), tuple(p + d), 1.15, 1.15, 10)
-    return [("kot|cat", m.trim_by_plane((0, 0, 1), 1.4))]
+    return [("kot|cat", podparte(m.trim_by_plane((0, 0, 1), 1.4)))]
 
 
 @dom(998, "Kot chlebek 6 cm w hełmie z przyłbicą, z tarczą i mieczem. Zbroja zdejmuje się z kota.", "A 6 cm loaf cat in a visored helmet with a shield and sword. The armour comes off.", kam=(-40, 24), zmiany=LEKKI)

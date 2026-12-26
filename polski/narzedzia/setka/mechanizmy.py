@@ -1,6 +1,7 @@
 """Mapy i mechanizmy: 892, 893, 904-925."""
 import json
 from pathlib import Path
+from .podpieranie import podparte
 from .domowe import *  # noqa: F403
 
 ZM = {**TYL, "wall_loops": "4"}
@@ -233,7 +234,7 @@ def slimak():
 
 @dom(910, "Dwa widełki i krzyżak: obracasz jeden koniec, a drugi kręci się pod kątem do 40 stopni. Takie same siedzą w wałach ciężarówek.", "Two forks and a cross: turn one end and the other spins at up to 40 degrees. Trucks have the same in their drive shafts.", kam=(-60, 28), tyl=False, zmiany=MOC)
 def cardan():
-    f = walec(9, 0, 34, n=8) + walec(16, 30, 38, n=64)
+    f = walec(9, 0, 34, n=8) + obrot([(0, 22), (8.4, 22), (16, 30), (16, 38), (0, 38)], 64)
     f += suma(klocek(min(s * 11.4, s * 16), max(s * 11.4, s * 16), -7, 7, 32, 50) + bok(P(0, 50, 7, 48), min(s * 11.4, s * 16), max(s * 11.4, s * 16)) for s in (-1, 1)) ^ walec(16, 0, 90, n=64)
     f -= walec(3.2, -40, 40, n=8).rotate((0, 90, 0)).translate((0, 0, 50)) - Manifold()
     f -= suma(prism(box(min(s * 11.3, s * 12.6), -3.2, max(s * 11.3, s * 12.6), 3.2), 50, 90) for s in (-1, 1))
@@ -508,7 +509,7 @@ def klik():
     # sprezyna plaska: zygzak na dole kieszeni
     z = [(-9.6, -L / 2 + 5)] + [((9.0 if i % 2 else -9.0), -L / 2 + 8.4 + 3.3 * i) for i in range(5)]
     s_ = LineString([(0, -L / 2 + 4), (0, -L / 2 + 7)] + [((9.2 if i % 2 else -9.2), -L / 2 + 7 + 2.9 * i) for i in range(1, 6)] + [(0, -L / 2 + 24.2), (0, -L / 2 + 26)]).buffer(.55, join_style=1)
-    m += prism(s_, 2.4, 8)
+    s_ = prism(affinity.translate(s_.intersection(box(-20, -L / 2 + 5.4, 20, 90)).union(box(-9, -L / 2 + 5.3, 9, -L / 2 + 6.5)).union(box(-6, -L / 2 + 25.2, 6, -L / 2 + 26.4)), 0, 0), 0, 5.6)
     # ramie z kolkiem: idzie od gory z boku obudowy
     su = prism(gladko(box(-10.8, -9, 10.8, 40), 1), 0, 7.6)
     cx, cy = 0.0, 8.0
@@ -520,8 +521,8 @@ def klik():
     k = fazowany(box(-W / 2, 14, W / 2, 32).buffer(-3).buffer(3), 0, 2.4, .4)
     k = prism(gladko(unary_union([box(-W / 2 + .5, 22, W / 2 - .5, 32), box(-1.3, -6, 1.3, 24), P(0, -6, 2.6)]).difference(unary_union([P(s * 15.6, 27, 2.1) for s in (-1, 1)])), .4), 0, 1.6) + walec(1.2, 1.5, 5.2, 0, -6, n=20)
     m += suma(oska(1.6, s * 15.6, 27, 10.9, 1.9) for s in (-1, 1))
-    wid = m + su.translate((0, -2.0, 2.2)) + k.rotate((0, 180, 0)).translate((0, 0, 12.6))
-    return [("obudowa|housing", m), ("suwak|slider", su), ("ramie|arm", k)], wid
+    wid = m + s_.translate((0, 0, 2.1)) + su.translate((0, -2.0, 2.2)) + k.rotate((0, 180, 0)).translate((0, 0, 12.6))
+    return [("obudowa|housing", m), ("suwak|slider", su), ("sprezynka|spring", s_), ("ramie|arm", k)], wid
 
 
 @dom(921, "Dźwignia przeskakuje przez garb na sprężynującym języku. Do niczego nie służy, tylko klika.", "The lever jumps over a hump on a springy tongue. It does nothing but click.", kam=(-58, 28), tyl=False, zmiany=MOC)
@@ -543,8 +544,8 @@ def sejf():
     for s in (0, 180):
         lu = [(21 * np.cos(q), 21 * np.sin(q)) for q in np.linspace(0, 1.25, 24)]
         g = LineString(lu).buffer(.8).union(P(*lu[-1], 1.5)).union(affinity.rotate(box(18.4, -5, 23.6, 1), 0, origin=(0, 0)))
-        b += (prism(g, 5.4, 9.4) + prism(affinity.rotate(box(18.4, -5, 23.6, 0), 0, origin=(0, 0)), 4.9, 9.4)).rotate((0, 0, s)) - Manifold()
-        b -= Manifold()
+        b -= prism(g.buffer(.7).difference(box(17, -9, 25, .8)), -1, 9).rotate((0, 0, s))      # okienko w plycie, jezyczek drukuje sie od stolu
+        b += prism(g, 0, 9.4).rotate((0, 0, s))
     we = P(0, 0, 24.2, 96).union(unary_union([P(23.7 * np.cos(np.radians(30 * i)), 23.7 * np.sin(np.radians(30 * i)), 2.0, 20) for i in range(12)]))
     we = P(0, 0, 21.4, 96).union(unary_union([P(21.2 * np.cos(np.radians(30 * i)), 21.2 * np.sin(np.radians(30 * i)), 1.7, 20) for i in range(12)]))
     k = fazowany(P(0, 0, 31, 128), 0, 9, .8)
@@ -576,11 +577,14 @@ def kostka_kulki():
     a, r = 38.0, 6.0
     m = Manifold.batch_hull([prism(R(a - 4, a - 4, 3), 0, .1), prism(R(a, a, 5), 2, a - 2), prism(R(a - 4, a - 4, 3), a - .1, a)])
     osie = [(0, 0, 0), (180, 0, 0), (90, 0, 0), (-90, 0, 0), (0, 90, 0), (0, -90, 0)]
-    gn = Manifold.sphere(r + .22, 48).translate((0, 0, a / 2 - 3.9)) + walec(1.4, a / 2 - 13, a / 2 - 6, n=8)
+    gn = Manifold.sphere(r + .22, 48).translate((0, 0, a / 2 - 3.9)) + walec(2.7, a / 2 - 13, a / 2 - 6, n=16)
     na = suma(klocek(-.5, .5, -r - 2.4, r + 2.4, a / 2 - 5, a / 2 + 1).rotate((0, 0, k)) for k in (45, 135))
     m = m.translate((0, 0, -a / 2)) - suma((gn + na).rotate(o) for o in osie)
+    # boczne gniazda maja daszek zamiast plaskiego sufitu
+    m -= suma(Manifold.batch_hull([Manifold.sphere(r + .22, 48), klocek(-.3, .3, -.3, .3, 8.6, 8.8)]).translate(v) for v in ((a / 2 - 3.9, 0, 0), (3.9 - a / 2, 0, 0), (0, a / 2 - 3.9, 0), (0, 3.9 - a / 2, 0)))
     k = Manifold.sphere(r, 48)
     kd = k.trim_by_plane((0, 0, 1), -r + .5)
+    m = podparte(m)
     return [("kostka|cube", m.translate((0, 0, a / 2)))] + wiele("kulka|ball", kd.translate((0, 0, r - .5)), 6), (m + suma(k.translate((0, 0, a / 2 - 3.9)).rotate(o) for o in osie)).translate((0, 0, a / 2))
 
 

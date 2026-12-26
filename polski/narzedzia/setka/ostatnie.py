@@ -194,7 +194,7 @@ def aparat():
     # spust na jezyczku
     m -= prism(box(13.2, 8, 13.8, 20).union(box(19.4, 8, 20, 20)), -1, 20)
     m += klocek(14.6, 18.6, 15.8, 18, 1, t - 1)
-    return [("aparat|camera", m + k, 2)]
+    return [("aparat|photo_camera", m + k, 2)]
 
 
 # ---------- bizuteria ----------
@@ -608,7 +608,9 @@ def fala_masz():
     L = n * p
     e, r = 6.0, 6.4
     wl = skret(P(e, 0, r, 48), L, 360 * 1.5, co=.8)
-    w0 = walec(5, 0, 12.1, n=48) + walec(13, 11.0, 12.1, n=48) + wl.translate((0, 0, 12)) + walec(5, 11.9 + L, 24 + L, n=48) + walec(4.0, 23.9 + L, 32 + L, n=8)
+    wl = wl ^ Manifold.batch_hull([walec(8.7, 0, .1, n=48), walec(14, 5, L + 9, n=48)])
+    kon = 540 % 360
+    w0 = obrot([(0, 0), (5, 0), (5, 8.3), (8.7, 12), (8.7, 12.1), (0, 12.1)], 48) + wl.translate((0, 0, 12)) + Manifold.batch_hull([walec(r - .1, 11.9 + L, 12 + L, e * np.cos(np.radians(kon)), e * np.sin(np.radians(kon)), n=48), walec(5, 15.8 + L, 15.9 + L, n=48)]) + walec(5, 15.8 + L, 24 + L, n=48) + walec(4.0, 23.9 + L, 32 + L, n=8)
     hs = 22.0
     bo = gladko(Polygon([(-24, 0), (24, 0), (16, hs + 8), (-16, hs + 8)]), 2).difference(P(0, hs, 5.3)).difference(box(-4.7, hs, 4.7, 60))
     pl = fazowany(R(L + 40, 56, 6), 0, 5, .8) - suma(klocek(x - .1, x + 6.1, -24.1, 24.1, 1.4, 9) for x in (-L / 2 - 10, L / 2 + 4))

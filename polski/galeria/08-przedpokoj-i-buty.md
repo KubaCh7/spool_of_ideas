@@ -32,17 +32,20 @@ To rendery, nie zdjęcia wydruku. Kliknij obrazek, żeby zobaczyć opis i pobra�
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="../pomysly/291-haczyk-na-siatke-na-klamke/"><img src="../pomysly/291-haczyk-na-siatke-na-klamke/podglad.jpg" width="280" alt="Haczyk na siatkę na klamkę"></a><br><b>291. Haczyk na siatkę na klamkę</b><br>ręce wolne, gdy szukasz kluczy<br>20 g, 37 min</td>
+<td width="33%" valign="top"><a href="../pomysly/292-oslonka-na-klucz/"><img src="../pomysly/292-oslonka-na-klucz/podglad.jpg" width="280" alt="Osłonka na klucz"></a><br><b>292. Osłonka na klucz</b><br>rozpoznajesz go po dotyku<br>30 g, 1 h 4 min</td>
 <td width="33%" valign="top"><a href="../pomysly/293-etui-na-klucze/"><img src="../pomysly/293-etui-na-klucze/podglad.jpg" width="280" alt="Etui na klucze"></a><br><b>293. Etui na klucze</b><br>jak scyzoryk, bez brzęczenia<br>13 g, 31 min</td>
-<td width="33%" valign="top"><a href="../pomysly/294-uchwyt-na-karte-do-bramy/"><img src="../pomysly/294-uchwyt-na-karte-do-bramy/podglad.jpg" width="280" alt="Uchwyt na kartę do bramy"></a><br><b>294. Uchwyt na kartę do bramy</b><br>wciskasz przycisk bez wyjmowania<br>14 g, 32 min</td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="../pomysly/294-uchwyt-na-karte-do-bramy/"><img src="../pomysly/294-uchwyt-na-karte-do-bramy/podglad.jpg" width="280" alt="Uchwyt na kartę do bramy"></a><br><b>294. Uchwyt na kartę do bramy</b><br>wciskasz przycisk bez wyjmowania<br>14 g, 32 min</td>
 <td width="33%" valign="top"><a href="../pomysly/295-szczotka-do-butow-podstawka/"><img src="../pomysly/295-szczotka-do-butow-podstawka/podglad.jpg" width="280" alt="Szczotka do butów: podstawka"></a><br><b>295. Szczotka do butów: podstawka</b><br>przecierasz podeszwę o krawędź<br>113 g, 3 h 0 min</td>
 <td width="33%" valign="top"><a href="../pomysly/296-wieszak-dla-gosci-na-drzwi/"><img src="../pomysly/296-wieszak-dla-gosci-na-drzwi/podglad.jpg" width="280" alt="Wieszak dla gości na drzwi"></a><br><b>296. Wieszak dla gości na drzwi</b><br>pięć haków bez wiercenia<br>77 g, 2 h 18 min</td>
-<td width="33%" valign="top"><a href="../pomysly/297-pudelko-na-drobne/"><img src="../pomysly/297-pudelko-na-drobne/podglad.jpg" width="280" alt="Pudełko na drobne"></a><br><b>297. Pudełko na drobne</b><br>monety same wpadają do rurek<br>94 g, 3 h 38 min</td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="../pomysly/297-pudelko-na-drobne/"><img src="../pomysly/297-pudelko-na-drobne/podglad.jpg" width="280" alt="Pudełko na drobne"></a><br><b>297. Pudełko na drobne</b><br>monety same wpadają do rurek<br>94 g, 3 h 38 min</td>
 <td width="33%" valign="top"><a href="../pomysly/298-uchwyt-na-latarke-przy-bezpiecznikach/"><img src="../pomysly/298-uchwyt-na-latarke-przy-bezpiecznikach/podglad.jpg" width="280" alt="Uchwyt na latarkę przy bezpiecznikach"></a><br><b>298. Uchwyt na latarkę przy bezpiecznikach</b><br>po ciemku trafiasz od razu<br>17 g, 35 min</td>
 <td width="33%" valign="top"><a href="../pomysly/299-tablica-kto-jest-w-domu/"><img src="../pomysly/299-tablica-kto-jest-w-domu/podglad.jpg" width="280" alt="Tablica kto jest w domu"></a><br><b>299. Tablica kto jest w domu</b><br>przesuwasz swój suwak<br>38 g, 1 h 9 min</td>
+</tr>
+<tr>
 <td width="33%" valign="top"><a href="../pomysly/300-licznik-dni-bez-zgubionych-kluczy/"><img src="../pomysly/300-licznik-dni-bez-zgubionych-kluczy/podglad.jpg" width="280" alt="Licznik dni bez zgubionych kluczy"></a><br><b>300. Licznik dni bez zgubionych kluczy</b><br>przekręcane cyfry, dla śmiechu<br>86 g, 3 h 7 min</td>
 </tr>
 </table>

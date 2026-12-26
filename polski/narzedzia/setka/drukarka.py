@@ -137,7 +137,7 @@ def klej():
     D, T = 28.0, 8.0
     y = D / 2 + 3.4
     m = walec(D / 2 + 2, 0, 46, n=96) + klocek(-14, 14, 4, y, 0, 66) - walec(D / 2 + .4, 2, 99, n=96)
-    m -= klocek(-11.12, 11.12, y - 3.4, y + 1, 54, 57.52) + klocek(-60, 60, -60, y - 3.4, 46, 99)
+    m -= klocek(-11.12, 11.12, y - 3.4, y + 1, 54, 57.52) + klocek(-60, 60, -60, y - 2.9, 46, 99)
     h, _, _ = hak_plytki(T, 22)
     w = h.transform(np.array([[0, 0, 1, -11], [1, 0, 0, y], [0, 1, 0, 54.06]], float))
     return [("uchwyt|holder", m), ("hak|hook", h)], m + w

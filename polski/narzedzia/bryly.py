@@ -76,6 +76,10 @@ def zapisz(sciezka, czesci):
         assert t.is_watertight, nazwa
         b = t.bounds
         t.apply_translation((x - (b[0][0] + b[1][0]) / 2, y - (b[0][1] + b[1][1]) / 2, -b[0][2]))
+        # zaokraglenie jak w pliku; trojkaty, ktore przy tym znikaja, wypadaja zamiast otwierac siatke
+        t = trimesh.Trimesh(t.vertices.round(4), t.faces)
+        f = t.faces
+        t.update_faces((f[:, 0] != f[:, 1]) & (f[:, 1] != f[:, 2]) & (f[:, 0] != f[:, 2]))
         print(f"  {nazwa}: {t.extents.round(1)}, {t.volume / 1000:.1f} cm3")
         scene.add_geometry(t, geom_name=nazwa)
     scene.export(sciezka)

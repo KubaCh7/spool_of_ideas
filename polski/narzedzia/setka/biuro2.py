@@ -243,7 +243,7 @@ def puszka_karma():
 def nakarmiony(en=False):
     m, n = suwaki(["MORNING", "EVENING"] if en else ["RANO", "WIECZÓR"], 1, 10, 62, 24)
     b = m.bounding_box()
-    return [("tabliczka|board", m + prism(LAPA(1.1), 4.9, 6).translate((-34, b[4] - 13, 0)), n)]
+    return [("tabliczka|board", m + prism(LAPA(.62), 4.9, 6).translate((36, b[4] - 9, 0)), n)]
 
 
 @dom(582, "Szczeliny 9 mm (`S`) na żwirek do 6 mm, szerokość 12 cm. Zmień `S`, jeśli grudki przelatują.", "9 mm slots (`S`) for litter up to 6 mm, 12 cm wide. Change `S` if clumps fall through.", kam=(-55, 32), tyl=False, zmiany=ZM)

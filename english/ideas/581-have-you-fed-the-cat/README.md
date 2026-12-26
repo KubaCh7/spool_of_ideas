@@ -6,11 +6,11 @@
 
 **What it is:** slide it, no second dinner.
 
-**Size:** 112 x 73 x 6 mm.
+**Size:** 112 x 70 x 6 mm.
 
 ## Printing (Bambu Lab P2S)
 
-Open `have_you_fed_the_cat.3mf` in Bambu Studio, click **Slice plate** and print. The settings are in the file: PLA, 0.4 nozzle, 0.20 mm layers, no supports. Usage: approx. 24 g, approx. 49 min.
+Open `have_you_fed_the_cat.3mf` in Bambu Studio, click **Slice plate** and print. The settings are in the file: PLA, 0.4 nozzle, 0.20 mm layers, no supports. Usage: approx. 24 g, approx. 48 min.
 
 ## How to use it
 

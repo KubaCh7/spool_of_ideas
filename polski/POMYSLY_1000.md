@@ -1,6 +1,6 @@
 # 1000 kolejnych pomysłów na wydruki
 
-Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Połowa to rzeczy do domu, reszta to hobby, gry, zabawki i ozdoby. [60 rzeczy do domu ma obrazki](DO_DOMU.md), jak wyglądają w użyciu. **Te z podaną wagą i czasem są już zaprojektowane** (498 z 1000): klikasz nazwę i masz plik 3mf. Reszta dochodzi działami.
+Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Połowa to rzeczy do domu, reszta to hobby, gry, zabawki i ozdoby. [60 rzeczy do domu ma obrazki](DO_DOMU.md), jak wyglądają w użyciu. **Wszystkie są zaprojektowane:** klikasz nazwę i masz plik 3mf z ustawieniami, obrazki i opis. Nic z tej listy nie było jeszcze drukowane na próbę.
 
 **Uwagi w tabeli**
 
@@ -258,7 +258,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 243 | **[Zgniatacz do butelek PET](pomysly/243-zgniatacz-do-butelek-pet/)** | zwijasz butelkę jak tubkę |  | 45 g, 1 h 11 min |
 | 244 | **[Koszyk na środki czystości](pomysly/244-koszyk-na-srodki-czystosci/)** | z rączką, idzie z tobą przez dom |  | 142 g, 5 h 37 min |
 | 245 | **[Stojak na butelki z atomizerem](pomysly/245-stojak-na-butelki-z-atomizerem/)** | wiszą za spust na drążku |  | 53 g, 1 h 49 min |
-| 246 | **Szczotka do fug: uchwyt na szczoteczkę** | stara szczoteczka z porządną rączką | zmierz |  |
+| 246 | **[Szczotka do fug: uchwyt na szczoteczkę](pomysly/246-szczotka-do-fug-uchwyt-na-szczoteczke/)** | stara szczoteczka z porządną rączką | zmierz | 53 g, 1 h 33 min |
 | 247 | **[Wyciągacz włosów ze szczotki](pomysly/247-wyciagacz-wlosow-ze-szczotki/)** | haczyk do czyszczenia |  | 12 g, 28 min |
 | 248 | **[Czyścik do butelek: uchwyt na gąbkę](pomysly/248-czyscik-do-butelek-uchwyt-na-gabke/)** | dosięga dna bidonu |  | 20 g, 42 min |
 | 249 | **[Wieszak na mopa płaskiego](pomysly/249-wieszak-na-mopa-plaskiego/)** | nakładki schną obok | zmierz | 37 g, 1 h 19 min |
@@ -318,7 +318,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 289 | **[Klips na sznurówki](pomysly/289-klips-na-sznurowki/)** | zawiązujesz raz na zawsze |  | 6 g, 22 min |
 | 290 | **[Stoper na dywanik](pomysly/290-stoper-na-dywanik/)** | wycieraczka nie jeździ | zmierz | 33 g, 58 min |
 | 291 | **[Haczyk na siatkę na klamkę](pomysly/291-haczyk-na-siatke-na-klamke/)** | ręce wolne, gdy szukasz kluczy | zmierz | 20 g, 37 min |
-| 292 | **Osłonka na klucz** | rozpoznajesz go po dotyku | zmierz |  |
+| 292 | **[Osłonka na klucz](pomysly/292-oslonka-na-klucz/)** | rozpoznajesz go po dotyku | zmierz | 30 g, 1 h 4 min |
 | 293 | **[Etui na klucze](pomysly/293-etui-na-klucze/)** | jak scyzoryk, bez brzęczenia | dokup część | 13 g, 31 min |
 | 294 | **[Uchwyt na kartę do bramy](pomysly/294-uchwyt-na-karte-do-bramy/)** | wciskasz przycisk bez wyjmowania | zmierz | 14 g, 32 min |
 | 295 | **[Szczotka do butów: podstawka](pomysly/295-szczotka-do-butow-podstawka/)** | przecierasz podeszwę o krawędź |  | 113 g, 3 h 0 min |
@@ -691,7 +691,7 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 578 | **[Łopatka do karmy](pomysly/578-lopatka-do-karmy/)** | jedna porcja to jedno zanurzenie | zmierz | 31 g, 1 h 3 min |
 | 579 | **[Klips na worek z karmą](pomysly/579-klips-na-worek-z-karma/)** | szeroki na dwadzieścia centymetrów |  | 61 g, 1 h 43 min |
 | 580 | **[Przykrywka na puszkę karmy](pomysly/580-przykrywka-na-puszke-karmy/)** | pasuje na jeden rozmiar puszki | zmierz | 30 g, 55 min |
-| 581 | **[Zawieszka nakarmiony](pomysly/581-zawieszka-nakarmiony/)** | przesuwasz, nikt nie karmi drugi raz |  | 24 g, 49 min |
+| 581 | **[Zawieszka nakarmiony](pomysly/581-zawieszka-nakarmiony/)** | przesuwasz, nikt nie karmi drugi raz |  | 24 g, 48 min |
 | 582 | **[Łopatka do żwirku](pomysly/582-lopatka-do-zwirku/)** | otwory pod twój żwirek | zmierz | 64 g, 1 h 49 min |
 | 583 | **[Uchwyt na łopatkę do żwirku](pomysly/583-uchwyt-na-lopatke-do-zwirku/)** | z kieszenią na okruchy |  | 102 g, 2 h 30 min |
 | 584 | **[Piłka z dzwonkiem](pomysly/584-pilka-z-dzwonkiem/)** | dzwonek wkładasz w przerwie druku | dokup część | 33 g, 1 h 29 min |
@@ -714,363 +714,387 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 ## Rower i hulajnoga
 
+**[Obrazki tego działu](galeria/21-rower-i-hulajnoga.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 601 | **Łyżki do opon** | zestaw trzech, spinają się razem | PETG |  |
-| 602 | **Uchwyt na licznik** | na kierownicę | zmierz, PETG |  |
-| 603 | **Uchwyt na lampkę rowerową** | gdy pęknie gumka | zmierz, PETG |  |
-| 604 | **Zaślepki na kierownicę** | z własnym znaczkiem | zmierz |  |
-| 605 | **Kapturki na wentyle** | kształt korony, kości albo kota |  |  |
-| 606 | **Uchwyt na pompkę** | do ramy obok bidonu | zmierz, PETG |  |
-| 607 | **Koszyk na bidon** | sprężynuje i trzyma | dokup część, PETG |  |
-| 608 | **Osłona łańcucha na nogawkę** | spinka zamiast skarpety |  |  |
-| 609 | **Wieszak na rower na ścianę: osłony** | obręcz nie rysuje się o hak | zmierz |  |
-| 610 | **Podstawka pod koło** | rower stoi prosto w pokoju | zmierz, PETG |  |
-| 611 | **Tabliczka na rower** | numer albo ksywka |  |  |
-| 612 | **Uchwyt na zapięcie** | do sztycy | zmierz, PETG |  |
-| 613 | **Pudełko na łatki** | łatki, klej i papier ścierny |  |  |
-| 614 | **Miarka zużycia łańcucha** | orientacyjna, w dwie strony |  |  |
-| 615 | **Prowadnica kabli hamulcowych** | linki przestają dzwonić | zmierz |  |
-| 616 | **Błotnik mini** | składany, pod siodełko | PETG |  |
-| 617 | **Uchwyt na odblask** | na tylny widelec | zmierz, PETG |  |
-| 618 | **Haczyk do hulajnogi na torbę** | na kolumnę kierownicy | zmierz, dokup część, PETG |  |
-| 619 | **Dzwonek: podstawka** | na gruby drążek | zmierz, PETG |  |
-| 620 | **Zatyczka portu ładowania hulajnogi** | błoto nie wchodzi do gniazda | zmierz, PETG |  |
-| 621 | **Stojak na hulajnogę** | koło wchodzi w szczelinę | zmierz |  |
-| 622 | **Uchwyt na telefon: zaślepka** | gdy telefonu nie ma w uchwycie | zmierz |  |
-| 623 | **Spinki do kasku** | kable od słuchawek wzdłuż paska | zmierz |  |
-| 624 | **Klocek do opaski na hamulec** | rower stoi na pochyłym | zmierz |  |
-| 625 | **Stojak na szprychy ozdobny** | koraliki na szprychy | zmierz |  |
+| 601 | **[Łyżki do opon](pomysly/601-lyzki-do-opon/)** | zestaw trzech, spinają się razem | PETG | 40 g, 1 h 8 min |
+| 602 | **[Uchwyt na licznik](pomysly/602-uchwyt-na-licznik/)** | na kierownicę | zmierz, PETG | 24 g, 45 min |
+| 603 | **[Uchwyt na lampkę rowerową](pomysly/603-uchwyt-na-lampke-rowerowa/)** | gdy pęknie gumka | zmierz, PETG | 22 g, 45 min |
+| 604 | **[Zaślepki na kierownicę](pomysly/604-zaslepki-na-kierownice/)** | z własnym znaczkiem | zmierz | 27 g, 1 h 16 min |
+| 605 | **[Kapturki na wentyle](pomysly/605-kapturki-na-wentyle/)** | kształt korony, kości albo kota |  | 12 g, 1 h |
+| 606 | **[Uchwyt na pompkę](pomysly/606-uchwyt-na-pompke/)** | do ramy obok bidonu | zmierz, PETG | 13 g, 41 min |
+| 607 | **[Koszyk na bidon](pomysly/607-koszyk-na-bidon/)** | sprężynuje i trzyma | dokup część, PETG | 107 g, 2 h 58 min |
+| 608 | **[Osłona łańcucha na nogawkę](pomysly/608-oslona-lancucha-na-nogawke/)** | spinka zamiast skarpety |  | 38 g, 1 h 2 min |
+| 609 | **[Wieszak na rower na ścianę: osłony](pomysly/609-wieszak-na-rower-na-sciane-oslony/)** | obręcz nie rysuje się o hak | zmierz | 21 g, 55 min |
+| 610 | **[Podstawka pod koło](pomysly/610-podstawka-pod-kolo/)** | rower stoi prosto w pokoju | zmierz, PETG | 75 g, 2 h 10 min |
+| 611 | **[Tabliczka na rower](pomysly/611-tabliczka-na-rower/)** | numer albo ksywka |  | 17 g, 35 min |
+| 612 | **[Uchwyt na zapięcie](pomysly/612-uchwyt-na-zapiecie/)** | do sztycy | zmierz, PETG | 29 g, 55 min |
+| 613 | **[Pudełko na łatki](pomysly/613-pudelko-na-latki/)** | łatki, klej i papier ścierny |  | 39 g, 1 h 4 min |
+| 614 | **[Miarka zużycia łańcucha](pomysly/614-miarka-zuzycia-lancucha/)** | orientacyjna, w dwie strony |  | 5 g, 16 min |
+| 615 | **[Prowadnica kabli hamulcowych](pomysly/615-prowadnica-kabli-hamulcowych/)** | linki przestają dzwonić | zmierz | 15 g, 1 h 4 min |
+| 616 | **[Błotnik mini](pomysly/616-blotnik-mini/)** | składany, pod siodełko | PETG | 31 g, 51 min |
+| 617 | **[Uchwyt na odblask](pomysly/617-uchwyt-na-odblask/)** | na tylny widelec | zmierz, PETG | 13 g, 30 min |
+| 618 | **[Haczyk do hulajnogi na torbę](pomysly/618-haczyk-do-hulajnogi-na-torbe/)** | na kolumnę kierownicy | zmierz, dokup część, PETG | 52 g, 1 h 26 min |
+| 619 | **[Dzwonek: podstawka](pomysly/619-dzwonek-podstawka/)** | na gruby drążek | zmierz, PETG | 19 g, 42 min |
+| 620 | **[Zatyczka portu ładowania hulajnogi](pomysly/620-zatyczka-portu-ladowania-hulajnogi/)** | błoto nie wchodzi do gniazda | zmierz, PETG | 3 g, 16 min |
+| 621 | **[Stojak na hulajnogę](pomysly/621-stojak-na-hulajnoge/)** | koło wchodzi w szczelinę | zmierz | 85 g, 2 h 49 min |
+| 622 | **[Uchwyt na telefon: zaślepka](pomysly/622-uchwyt-na-telefon-zaslepka/)** | gdy telefonu nie ma w uchwycie | zmierz | 6 g, 18 min |
+| 623 | **[Spinki do kasku](pomysly/623-spinki-do-kasku/)** | kable od słuchawek wzdłuż paska | zmierz | 12 g, 31 min |
+| 624 | **[Klocek do opaski na hamulec](pomysly/624-klocek-do-opaski-na-hamulec/)** | rower stoi na pochyłym | zmierz | 21 g, 47 min |
+| 625 | **[Stojak na szprychy ozdobny](pomysly/625-stojak-na-szprychy-ozdobny/)** | koraliki na szprychy | zmierz | 43 g, 1 h 57 min |
 
 ## Samochód
 
+**[Obrazki tego działu](galeria/22-samochod.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 626 | **Haczyk na siatkę za zagłówkiem** | zakupy nie latają po aucie | zmierz, PETG |  |
-| 627 | **Kosz na śmieci do drzwi** | mieści się w kieszeni | zmierz, PETG |  |
-| 628 | **Uchwyt na bilet parkingowy** | widoczny za szybą | PETG |  |
-| 629 | **Zegar parkingowy** | obracana tarcza | PETG |  |
-| 630 | **Schowek na monety** | obok hamulca | zmierz, PETG |  |
-| 631 | **Organizer do schowka** | dokumenty, ładowarka, chusteczki | zmierz, PETG |  |
-| 632 | **Zaślepka przycisku** | w miejsce pustego | zmierz, PETG |  |
-| 633 | **Uchwyt na kable w aucie** | ładowarka nie spada pod fotel | PETG |  |
-| 634 | **Skrobak do szyb** | z miejscem na rękawicę | PETG |  |
-| 635 | **Klin pod koło do modelu przyczepki** | do zabawkowych aut z przyczepą |  |  |
-| 636 | **Uchwyt na okulary na osłonę** | okulary pod ręką | zmierz, PETG |  |
-| 637 | **Łącznik do dywanika** | dywanik nie jeździ | zmierz, PETG |  |
-| 638 | **Zaczep do tapicerki** | spinka drzwi | zmierz, PETG |  |
-| 639 | **Narzędzie do zdejmowania plastików** | nie rysuje | PETG |  |
-| 640 | **Lejek do płynu do spryskiwaczy** | długi, omija silnik | PETG |  |
-| 641 | **Miarka bieżnika** | wkładasz i widzisz, ile zostało |  |  |
-| 642 | **Pudełko na żarówki** | zapasowe nie stłuką się w bagażniku | zmierz, PETG |  |
-| 643 | **Brelok z numerem miejsca** | poziom i sektor na tarczy |  |  |
-| 644 | **Uchwyt na tablet dla pasażera z tyłu** | między zagłówkami | zmierz, PETG |  |
-| 645 | **Haczyki do bagażnika** | siatka trzyma zakupy | zmierz, PETG |  |
-| 646 | **Przegrody do bagażnika** | na rzep | dokup część, PETG |  |
-| 647 | **Uchwyt na mokry parasol w aucie** | woda ścieka do rurki | zmierz, PETG |  |
-| 648 | **Uchwyt na odświeżacz** | kratka wentylacji i kulka zapachowa | PETG |  |
-| 649 | **Podstawka pod model twojego auta** | z nazwą i rokiem |  |  |
-| 650 | **Kluczyk na ścianę** | ramka z obrysem auta | dokup część |  |
+| 626 | **[Haczyk na siatkę za zagłówkiem](pomysly/626-haczyk-na-siatke-za-zaglowkiem/)** | zakupy nie latają po aucie | zmierz, PETG | 38 g, 1 h 8 min |
+| 627 | **[Kosz na śmieci do drzwi](pomysly/627-kosz-na-smieci-do-drzwi/)** | mieści się w kieszeni | zmierz, PETG | 214 g, 4 h 53 min |
+| 628 | **[Uchwyt na bilet parkingowy](pomysly/628-uchwyt-na-bilet-parkingowy/)** | widoczny za szybą | PETG | 6 g, 30 min |
+| 629 | **[Zegar parkingowy](pomysly/629-zegar-parkingowy/)** | obracana tarcza | PETG | 54 g, 1 h 35 min |
+| 630 | **[Schowek na monety](pomysly/630-schowek-na-monety/)** | obok hamulca | zmierz, PETG | 70 g, 2 h 7 min |
+| 631 | **[Organizer do schowka](pomysly/631-organizer-do-schowka/)** | dokumenty, ładowarka, chusteczki | zmierz, PETG | 115 g, 3 h 36 min |
+| 632 | **[Zaślepka przycisku](pomysly/632-zaslepka-przycisku/)** | w miejsce pustego | zmierz, PETG | 10 g, 27 min |
+| 633 | **[Uchwyt na kable w aucie](pomysly/633-uchwyt-na-kable-w-aucie/)** | ładowarka nie spada pod fotel | PETG | 12 g, 43 min |
+| 634 | **[Skrobak do szyb](pomysly/634-skrobak-do-szyb/)** | z miejscem na rękawicę | PETG | 42 g, 1 h 14 min |
+| 635 | **[Klin pod koło do modelu przyczepki](pomysly/635-klin-pod-kolo-do-modelu-przyczepki/)** | do zabawkowych aut z przyczepą |  | 8 g, 31 min |
+| 636 | **[Uchwyt na okulary na osłonę](pomysly/636-uchwyt-na-okulary-na-oslone/)** | okulary pod ręką | zmierz, PETG | 14 g, 33 min |
+| 637 | **[Łącznik do dywanika](pomysly/637-lacznik-do-dywanika/)** | dywanik nie jeździ | zmierz, PETG | 14 g, 40 min |
+| 638 | **[Zaczep do tapicerki](pomysly/638-zaczep-do-tapicerki/)** | spinka drzwi | zmierz, PETG | 13 g, 53 min |
+| 639 | **[Narzędzie do zdejmowania plastików](pomysly/639-narzedzie-do-zdejmowania-plastikow/)** | nie rysuje | PETG | 69 g, 2 h 1 min |
+| 640 | **[Lejek do płynu do spryskiwaczy](pomysly/640-lejek-do-plynu-do-spryskiwaczy/)** | długi, omija silnik | PETG | 94 g, 3 h 18 min |
+| 641 | **[Miarka bieżnika](pomysly/641-miarka-bieznika/)** | wkładasz i widzisz, ile zostało |  | 5 g, 17 min |
+| 642 | **[Pudełko na żarówki](pomysly/642-pudelko-na-zarowki/)** | zapasowe nie stłuką się w bagażniku | zmierz, PETG | 102 g, 2 h 33 min |
+| 643 | **[Brelok z numerem miejsca](pomysly/643-brelok-z-numerem-miejsca/)** | poziom i sektor na tarczy |  | 12 g, 32 min |
+| 644 | **[Uchwyt na tablet dla pasażera z tyłu](pomysly/644-uchwyt-na-tablet-dla-pasazera-z-tylu/)** | między zagłówkami | zmierz, PETG | 54 g, 1 h 34 min |
+| 645 | **[Haczyki do bagażnika](pomysly/645-haczyki-do-bagaznika/)** | siatka trzyma zakupy | zmierz, PETG | 27 g, 50 min |
+| 646 | **[Przegrody do bagażnika](pomysly/646-przegrody-do-bagaznika/)** | na rzep | dokup część, PETG | 93 g, 2 h 44 min |
+| 647 | **[Uchwyt na mokry parasol w aucie](pomysly/647-uchwyt-na-mokry-parasol-w-aucie/)** | woda ścieka do rurki | zmierz, PETG | 163 g, 5 h 11 min |
+| 648 | **[Uchwyt na odświeżacz](pomysly/648-uchwyt-na-odswiezacz/)** | kratka wentylacji i kulka zapachowa | PETG | 7 g, 33 min |
+| 649 | **[Podstawka pod model twojego auta](pomysly/649-podstawka-pod-model-twojego-auta/)** | z nazwą i rokiem |  | 101 g, 2 h 25 min |
+| 650 | **[Kluczyk na ścianę](pomysly/650-kluczyk-na-sciane/)** | ramka z obrysem auta | dokup część | 16 g, 52 min |
 
 ## Plecak i podróż
 
+**[Obrazki tego działu](galeria/23-plecak-i-podroz.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 651 | **Etykieta do walizki** | dane schowane pod klapką |  |  |
-| 652 | **Klips do kabli podróżny** | cztery kable na płasko |  |  |
-| 653 | **Pudełko na lekarstwa na wyjazd** | płaskie, trzy komory |  |  |
-| 654 | **Zestaw do prania w podróży** | korek i sznurek z zaczepami | dokup część |  |
-| 655 | **Uchwyt na bilet i paszport** | przy łóżku hotelowym |  |  |
-| 656 | **Hak pod stolik** | torba nie leży na podłodze kawiarni |  |  |
-| 657 | **Wieszak podróżny składany** | mieści się w kieszeni plecaka | PETG |  |
-| 658 | **Uchwyt na telefon do samolotu** | zaczepiasz o stolik |  |  |
-| 659 | **Pudełko na mydło w kostce** | z odpływem | PETG |  |
-| 660 | **Zatyczki na butelki po szamponie** | nic się nie wylewa | zmierz |  |
-| 661 | **Szpulka na nitkę dentystyczną i igłę** | mini zestaw do szycia |  |  |
-| 662 | **Kółko do liczenia dni wyjazdu** | obracasz codziennie rano |  |  |
-| 663 | **Karabińczyk** | do kluczy i butelki, nie do wspinania | PETG |  |
-| 664 | **Klips na szelki plecaka** | szelki nie zsuwają się z ramion | zmierz, PETG |  |
-| 665 | **Rurka na plakat** | dokładasz kolejne odcinki |  |  |
-| 666 | **Osłona na okulary** | twarda, na rzep albo zatrzask |  |  |
-| 667 | **Uchwyt na słuchawki na szelce** | gumki nie giną |  |  |
-| 668 | **Zawieszka na plecak kot podróżnik** | kot z walizką |  |  |
-| 669 | **Mapa świata z pinezkami** | kontynenty na ścianę, wpinasz miasta | dokup część |  |
-| 670 | **Pudełko na pamiątkowe monety** | po jednej z każdego kraju |  |  |
-| 671 | **Miarka bagażu podręcznego** | składana ramka z wymiarami |  |  |
-| 672 | **Kłódka: tabliczka z podpowiedzią** | kod, który rozumiesz tylko ty |  |  |
-| 673 | **Uchwyt na butelkę do plecaka** | na pasku, z karabińczykiem | zmierz, PETG |  |
-| 674 | **Stoper do rolki worków** | sprężynuje przy otworze | zmierz |  |
-| 675 | **Podróżna gra w kółko i krzyżyk na breloku** | pionki przesuwne |  |  |
+| 651 | **[Etykieta do walizki](pomysly/651-etykieta-do-walizki/)** | dane schowane pod klapką |  | 15 g, 32 min |
+| 652 | **[Klips do kabli podróżny](pomysly/652-klips-do-kabli-podrozny/)** | cztery kable na płasko |  | 23 g, 45 min |
+| 653 | **[Pudełko na lekarstwa na wyjazd](pomysly/653-pudelko-na-lekarstwa-na-wyjazd/)** | płaskie, trzy komory |  | 21 g, 40 min |
+| 654 | **[Zestaw do prania w podróży](pomysly/654-zestaw-do-prania-w-podrozy/)** | korek i sznurek z zaczepami | dokup część | 29 g, 1 h 7 min |
+| 655 | **[Uchwyt na bilet i paszport](pomysly/655-uchwyt-na-bilet-i-paszport/)** | przy łóżku hotelowym |  | 88 g, 2 h 40 min |
+| 656 | **[Hak pod stolik](pomysly/656-hak-pod-stolik/)** | torba nie leży na podłodze kawiarni |  | 33 g, 58 min |
+| 657 | **[Wieszak podróżny składany](pomysly/657-wieszak-podrozny-skladany/)** | mieści się w kieszeni plecaka | PETG | 39 g, 1 h 13 min |
+| 658 | **[Uchwyt na telefon do samolotu](pomysly/658-uchwyt-na-telefon-do-samolotu/)** | zaczepiasz o stolik |  | 39 g, 1 h 8 min |
+| 659 | **[Pudełko na mydło w kostce](pomysly/659-pudelko-na-mydlo-w-kostce/)** | z odpływem | PETG | 72 g, 1 h 49 min |
+| 660 | **[Zatyczki na butelki po szamponie](pomysly/660-zatyczki-na-butelki-po-szamponie/)** | nic się nie wylewa | zmierz | 5 g, 18 min |
+| 661 | **[Szpulka na nitkę dentystyczną i igłę](pomysly/661-szpulka-na-nitke-dentystyczna-i-igle/)** | mini zestaw do szycia |  | 32 g, 1 h 24 min |
+| 662 | **[Kółko do liczenia dni wyjazdu](pomysly/662-kolko-do-liczenia-dni-wyjazdu/)** | obracasz codziennie rano |  | 13 g, 35 min |
+| 663 | **[Karabińczyk](pomysly/663-karabinczyk/)** | do kluczy i butelki, nie do wspinania | PETG | 15 g, 34 min |
+| 664 | **[Klips na szelki plecaka](pomysly/664-klips-na-szelki-plecaka/)** | szelki nie zsuwają się z ramion | zmierz, PETG | 11 g, 28 min |
+| 665 | **[Rurka na plakat](pomysly/665-rurka-na-plakat/)** | dokładasz kolejne odcinki |  | 148 g, 3 h 38 min |
+| 666 | **[Osłona na okulary](pomysly/666-oslona-na-okulary/)** | twarda, na rzep albo zatrzask |  | 85 g, 2 h 24 min |
+| 667 | **[Uchwyt na słuchawki na szelce](pomysly/667-uchwyt-na-sluchawki-na-szelce/)** | gumki nie giną |  | 13 g, 33 min |
+| 668 | **[Zawieszka na plecak kot podróżnik](pomysly/668-zawieszka-na-plecak-kot-podroznik/)** | kot z walizką |  | 7 g, 21 min |
+| 669 | **[Mapa świata z pinezkami](pomysly/669-mapa-swiata-z-pinezkami/)** | kontynenty na ścianę, wpinasz miasta | dokup część | 83 g, 3 h 57 min |
+| 670 | **[Pudełko na pamiątkowe monety](pomysly/670-pudelko-na-pamiatkowe-monety/)** | po jednej z każdego kraju |  | 64 g, 1 h 46 min |
+| 671 | **[Miarka bagażu podręcznego](pomysly/671-miarka-bagazu-podrecznego/)** | składana ramka z wymiarami |  | 49 g, 1 h 30 min |
+| 672 | **[Kłódka: tabliczka z podpowiedzią](pomysly/672-klodka-tabliczka-z-podpowiedzia/)** | kod, który rozumiesz tylko ty |  | 5 g, 18 min |
+| 673 | **[Uchwyt na butelkę do plecaka](pomysly/673-uchwyt-na-butelke-do-plecaka/)** | na pasku, z karabińczykiem | zmierz, PETG | 7 g, 19 min |
+| 674 | **[Stoper do rolki worków](pomysly/674-stoper-do-rolki-workow/)** | sprężynuje przy otworze | zmierz | 18 g, 36 min |
+| 675 | **[Podróżna gra w kółko i krzyżyk na breloku](pomysly/675-podrozna-gra-w-kolko-i-krzyzyk-na-breloku/)** | pionki przesuwne |  | 13 g, 39 min |
 
 ## Szkoła
 
+**[Obrazki tego działu](galeria/24-szkola.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 676 | **Piórnik stojący** | otwierasz i staje się kubkiem |  |  |
-| 677 | **Uchwyt na ołówek** | krótki ołówek da się dalej trzymać |  |  |
-| 678 | **Nakładka do nauki trzymania długopisu** | trójkątna |  |  |
-| 679 | **Strugaczka: pudełko** | wióry zostają w środku | dokup część |  |
-| 680 | **Linijka z kotem** | dwadzieścia centymetrów i uszy |  |  |
-| 681 | **Ekierka i kątomierz w jednym** | z oknem na linijkę zeszytu |  |  |
-| 682 | **Szablon kół i elips** | od trzech do trzydziestu milimetrów |  |  |
-| 683 | **Szablon do schematów** | bramki, bloki i strzałki |  |  |
-| 684 | **Krzywik** | do ładnych wykresów |  |  |
-| 685 | **Zakładka z miarką** | linijka i zakładka |  |  |
-| 686 | **Pudełko na karty do nauki** | umiem, prawie, nie umiem |  |  |
-| 687 | **Ring na fiszki** | otwierany, z numerkami |  |  |
-| 688 | **Plan lekcji z klocków** | przekładasz kafelki z przedmiotami |  |  |
-| 689 | **Klips do kartkówek** | spina i nie dziurawi |  |  |
-| 690 | **Podstawka pod zeszyt** | zeszyt lekko pochylony |  |  |
-| 691 | **Uchwyt na lekturę** | dwie ręce wolne do notatek |  |  |
-| 692 | **Tarcza z tabliczką mnożenia** | obracasz i sprawdzasz |  |  |
-| 693 | **Układanka ułamki** | połówki, trzecie, ósme |  |  |
-| 694 | **Bryły do geometrii** | graniastosłupy, ostrosłupy i stożek |  |  |
-| 695 | **Siatki brył na zawiasach** | płaska siatka składa się w bryłę |  |  |
-| 696 | **Model twierdzenia Pitagorasa** | klocki przechodzą z dwóch kwadratów do jednego |  |  |
-| 697 | **Tabliczki z wzorami na biurko** | obracany trójkąt |  |  |
-| 698 | **Czasomierz na sprawdzian** | klepsydra na piasek | zmierz, dokup część |  |
-| 699 | **Pieczątka z własnym podpisem** | na gumę do stempli | dokup część |  |
-| 700 | **Wieszak na plecak do ławki** | zaczepia się o blat | zmierz, PETG |  |
+| 676 | **[Piórnik stojący](pomysly/676-piornik-stojacy/)** | otwierasz i staje się kubkiem |  | 89 g, 2 h 13 min |
+| 677 | **[Uchwyt na ołówek](pomysly/677-uchwyt-na-olowek/)** | krótki ołówek da się dalej trzymać |  | 20 g, 1 h 26 min |
+| 678 | **[Nakładka do nauki trzymania długopisu](pomysly/678-nakladka-do-nauki-trzymania-dlugopisu/)** | trójkątna |  | 24 g, 1 h 8 min |
+| 679 | **[Strugaczka: pudełko](pomysly/679-strugaczka-pudelko/)** | wióry zostają w środku | dokup część | 21 g, 45 min |
+| 680 | **[Linijka z kotem](pomysly/680-linijka-z-kotem/)** | dwadzieścia centymetrów i uszy |  | 14 g, 37 min |
+| 681 | **[Ekierka i kątomierz w jednym](pomysly/681-ekierka-i-katomierz-w-jednym/)** | z oknem na linijkę zeszytu |  | 17 g, 42 min |
+| 682 | **[Szablon kół i elips](pomysly/682-szablon-kol-i-elips/)** | od trzech do trzydziestu milimetrów |  | 31 g, 1 h 6 min |
+| 683 | **[Szablon do schematów](pomysly/683-szablon-do-schematow/)** | bramki, bloki i strzałki |  | 21 g, 44 min |
+| 684 | **[Krzywik](pomysly/684-krzywik/)** | do ładnych wykresów |  | 17 g, 38 min |
+| 685 | **[Zakładka z miarką](pomysly/685-zakladka-z-miarka/)** | linijka i zakładka |  | 5 g, 18 min |
+| 686 | **[Pudełko na karty do nauki](pomysly/686-pudelko-na-karty-do-nauki/)** | umiem, prawie, nie umiem |  | 98 g, 2 h 31 min |
+| 687 | **[Ring na fiszki](pomysly/687-ring-na-fiszki/)** | otwierany, z numerkami |  | 14 g, 32 min |
+| 688 | **[Plan lekcji z klocków](pomysly/688-plan-lekcji-z-klockow/)** | przekładasz kafelki z przedmiotami |  | 121 g, 3 h 56 min |
+| 689 | **[Klips do kartkówek](pomysly/689-klips-do-kartkowek/)** | spina i nie dziurawi |  | 25 g, 55 min |
+| 690 | **[Podstawka pod zeszyt](pomysly/690-podstawka-pod-zeszyt/)** | zeszyt lekko pochylony |  | 59 g, 1 h 45 min |
+| 691 | **[Uchwyt na lekturę](pomysly/691-uchwyt-na-lekture/)** | dwie ręce wolne do notatek |  | 162 g, 4 h 7 min |
+| 692 | **[Tarcza z tabliczką mnożenia](pomysly/692-tarcza-z-tabliczka-mnozenia/)** | obracasz i sprawdzasz |  | 67 g, 2 h 11 min |
+| 693 | **[Układanka ułamki](pomysly/693-ukladanka-ulamki/)** | połówki, trzecie, ósme |  | 66 g, 2 h 10 min |
+| 694 | **[Bryły do geometrii](pomysly/694-bryly-do-geometrii/)** | graniastosłupy, ostrosłupy i stożek |  | 53 g, 1 h 35 min |
+| 695 | **[Siatki brył na zawiasach](pomysly/695-siatki-bryl-na-zawiasach/)** | płaska siatka składa się w bryłę |  | 34 g, 1 h 4 min |
+| 696 | **[Model twierdzenia Pitagorasa](pomysly/696-model-twierdzenia-pitagorasa/)** | klocki przechodzą z dwóch kwadratów do jednego |  | 40 g, 1 h 18 min |
+| 697 | **[Tabliczki z wzorami na biurko](pomysly/697-tabliczki-z-wzorami-na-biurko/)** | obracany trójkąt |  | 50 g, 2 h 13 min |
+| 698 | **[Czasomierz na sprawdzian](pomysly/698-czasomierz-na-sprawdzian/)** | klepsydra na piasek | zmierz, dokup część | 70 g, 2 h 11 min |
+| 699 | **[Pieczątka z własnym podpisem](pomysly/699-pieczatka-z-wlasnym-podpisem/)** | na gumę do stempli | dokup część | 11 g, 50 min |
+| 700 | **[Wieszak na plecak do ławki](pomysly/700-wieszak-na-plecak-do-lawki/)** | zaczepia się o blat | zmierz, PETG | 51 g, 1 h 23 min |
 
 ## Granie
 
+**[Obrazki tego działu](galeria/25-granie.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 701 | **Stojak na dwa pady** | jeden nad drugim | zmierz |  |
-| 702 | **Uchwyt na pada na ścianę** | płaskie haki | zmierz, dokup część |  |
-| 703 | **Nakładki na analogi** | wyższe, lepsza celność | zmierz |  |
-| 704 | **Nakładki na spusty** | szersze pod palec | zmierz |  |
-| 705 | **Uchwyt na telefon do pada** | granie na telefonie | zmierz |  |
-| 706 | **Podstawka pod przenośną konsolę** | pochylona, kabel z tyłu | zmierz |  |
-| 707 | **Pudełko na karty z grami** | szesnaście kart w siatce | zmierz |  |
-| 708 | **Stojak na słuchawki smok** | smok trzyma pałąk |  |  |
-| 709 | **Organizer na biurko gracza** | pad, kable, pudełka |  |  |
-| 710 | **Bungee do myszki** | kabel nie ciągnie się po blacie |  |  |
-| 711 | **Ślizgacze pod klawiaturę: klin** | większy kąt | zmierz |  |
-| 712 | **Klawisze ozdobne** | nakładki na zwykłe przełączniki | zmierz |  |
-| 713 | **Ściągacz do klawiszy** | nie rysuje |  |  |
-| 714 | **Tester przełączników** | dziewięć w kratce | dokup część |  |
-| 715 | **Tabliczka na żywo** | podświetlana LED | dokup część |  |
-| 716 | **Tabliczka AFK** | zakładasz na monitor |  |  |
-| 717 | **Licznik wygranych i przegranych** | dwa koła z cyframi |  |  |
-| 718 | **Miecz pikselowy mini** | na ścianę, dziesięć centymetrów |  |  |
-| 719 | **Pikselowe serca** | trzy: pełne, pół i puste |  |  |
-| 720 | **Stojak na figurki schodki** | trzy poziomy |  |  |
-| 721 | **Trofeum dla najlepszego** | z wymienną tabliczką |  |  |
-| 722 | **Trofeum dla najgorszego** | żółw na podium |  |  |
-| 723 | **Pudełko na żetony ze strimu** | zakładasz się i wrzucasz |  |  |
-| 724 | **Osłona na kamerkę kot** | uszy nad monitorem | zmierz |  |
-| 725 | **Uchwyt na kierownicę do gier** | ściski do blatu | zmierz |  |
+| 701 | **[Stojak na dwa pady](pomysly/701-stojak-na-dwa-pady/)** | jeden nad drugim | zmierz | 70 g, 1 h 56 min |
+| 702 | **[Uchwyt na pada na ścianę](pomysly/702-uchwyt-na-pada-na-sciane/)** | płaskie haki | zmierz, dokup część | 41 g, 1 h 7 min |
+| 703 | **[Nakładki na analogi](pomysly/703-nakladki-na-analogi/)** | wyższe, lepsza celność | zmierz | 9 g, 29 min |
+| 704 | **[Nakładki na spusty](pomysly/704-nakladki-na-spusty/)** | szersze pod palec | zmierz | 8 g, 28 min |
+| 705 | **[Uchwyt na telefon do pada](pomysly/705-uchwyt-na-telefon-do-pada/)** | granie na telefonie | zmierz | 29 g, 1 h 2 min |
+| 706 | **[Podstawka pod przenośną konsolę](pomysly/706-podstawka-pod-przenosna-konsole/)** | pochylona, kabel z tyłu | zmierz | 147 g, 4 h 12 min |
+| 707 | **[Pudełko na karty z grami](pomysly/707-pudelko-na-karty-z-grami/)** | szesnaście kart w siatce | zmierz | 76 g, 2 h 4 min |
+| 708 | **[Stojak na słuchawki smok](pomysly/708-stojak-na-sluchawki-smok/)** | smok trzyma pałąk |  | 62 g, 1 h 47 min |
+| 709 | **[Organizer na biurko gracza](pomysly/709-organizer-na-biurko-gracza/)** | pad, kable, pudełka |  | 119 g, 3 h 15 min |
+| 710 | **[Bungee do myszki](pomysly/710-bungee-do-myszki/)** | kabel nie ciągnie się po blacie |  | 69 g, 2 h 9 min |
+| 711 | **[Ślizgacze pod klawiaturę: klin](pomysly/711-slizgacze-pod-klawiature-klin/)** | większy kąt | zmierz | 26 g, 59 min |
+| 712 | **[Klawisze ozdobne](pomysly/712-klawisze-ozdobne/)** | nakładki na zwykłe przełączniki | zmierz | 5 g, 31 min |
+| 713 | **[Ściągacz do klawiszy](pomysly/713-sciagacz-do-klawiszy/)** | nie rysuje |  | 5 g, 18 min |
+| 714 | **[Tester przełączników](pomysly/714-tester-przelacznikow/)** | dziewięć w kratce | dokup część | 19 g, 38 min |
+| 715 | **[Tabliczka na żywo](pomysly/715-tabliczka-na-zywo/)** | podświetlana LED | dokup część | 85 g, 2 h 14 min |
+| 716 | **[Tabliczka AFK](pomysly/716-tabliczka-afk/)** | zakładasz na monitor |  | 28 g, 1 h |
+| 717 | **[Licznik wygranych i przegranych](pomysly/717-licznik-wygranych-i-przegranych/)** | dwa koła z cyframi |  | 36 g, 1 h 12 min |
+| 718 | **[Miecz pikselowy mini](pomysly/718-miecz-pikselowy-mini/)** | na ścianę, dziesięć centymetrów |  | 10 g, 27 min |
+| 719 | **[Pikselowe serca](pomysly/719-pikselowe-serca/)** | trzy: pełne, pół i puste |  | 21 g, 46 min |
+| 720 | **[Stojak na figurki schodki](pomysly/720-stojak-na-figurki-schodki/)** | trzy poziomy |  | 72 g, 2 h 26 min |
+| 721 | **[Trofeum dla najlepszego](pomysly/721-trofeum-dla-najlepszego/)** | z wymienną tabliczką |  | 92 g, 2 h 26 min |
+| 722 | **[Trofeum dla najgorszego](pomysly/722-trofeum-dla-najgorszego/)** | żółw na podium |  | 67 g, 1 h 58 min |
+| 723 | **[Pudełko na żetony ze strimu](pomysly/723-pudelko-na-zetony-ze-strimu/)** | zakładasz się i wrzucasz |  | 114 g, 3 h 24 min |
+| 724 | **[Osłona na kamerkę kot](pomysly/724-oslona-na-kamerke-kot/)** | uszy nad monitorem | zmierz | 7 g, 31 min |
+| 725 | **[Uchwyt na kierownicę do gier](pomysly/725-uchwyt-na-kierownice-do-gier/)** | ściski do blatu | zmierz | 156 g, 5 h 11 min |
 
 ## Do drukarki i filamentu
 
+**[Obrazki tego działu](galeria/26-do-drukarki-i-filamentu.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 726 | **Prowadnica filamentu** | filament wchodzi pod dobrym kątem | zmierz |  |
-| 727 | **Uchwyt na narzędzia do drukarki** | szczypce, dysze i klucze z boku | zmierz |  |
-| 728 | **Pudełko na pochłaniacz wilgoci** | do pojemnika z filamentem | dokup część |  |
-| 729 | **Uchwyt na higrometr** | na ściance pudła | zmierz |  |
-| 730 | **Rolki do suchego pudła** | szpula kręci się w środku | dokup część |  |
-| 731 | **Adapter do kartonowych szpul** | pierścień na rant | zmierz |  |
-| 732 | **Próbki kolorów** | płytka z nazwą i trzema grubościami |  |  |
-| 733 | **Pudełko na próbki** | jak talia kart |  |  |
-| 734 | **Wieszak na szpule na ścianę** | rząd na jednym drążku | dokup część |  |
-| 735 | **Szpula na resztki** | nawijasz końcówki |  |  |
-| 736 | **Łącznik do końcówek filamentu: szablon** | równe cięcie pod skosem |  |  |
-| 737 | **Czyścik do płyty** | uchwyt na ściereczkę |  |  |
-| 738 | **Uchwyt na klej w sztyfcie** | przy samej drukarce |  |  |
-| 739 | **Test mostów** | od pięciu do pięćdziesięciu milimetrów |  |  |
-| 740 | **Test nawisów** | kąty od trzydziestu do osiemdziesięciu stopni |  |  |
-| 741 | **Test nitek** | dwa słupki i nic pomiędzy |  |  |
-| 742 | **Test wymiarów** | kostka z krzyżem |  |  |
-| 743 | **Test gwintów** | M3 do M12 |  |  |
-| 744 | **Test zatrzasków** | pięć różnych sprężyn |  |  |
-| 745 | **Test zawiasów** | od ciasnego do luźnego |  |  |
-| 746 | **Test faktur** | dwanaście wzorów powierzchni |  |  |
-| 747 | **Podstawki antywibracyjne: gniazda** | pod piłeczki tenisowe | zmierz, dokup część |  |
-| 748 | **Kosz na podpory i brim** | przyczepiany do stołu | zmierz |  |
-| 749 | **Tabliczka drukuję, nie dotykać** | z czasem końca na tarczy |  |  |
-| 750 | **Zegar zużycia szpuli** | ile gramów zostało, przykładasz do krążka | zmierz |  |
+| 726 | **[Prowadnica filamentu](pomysly/726-prowadnica-filamentu/)** | filament wchodzi pod dobrym kątem | zmierz | 7 g, 26 min |
+| 727 | **[Uchwyt na narzędzia do drukarki](pomysly/727-uchwyt-na-narzedzia-do-drukarki/)** | szczypce, dysze i klucze z boku | zmierz | 81 g, 2 h 15 min |
+| 728 | **[Pudełko na pochłaniacz wilgoci](pomysly/728-pudelko-na-pochlaniacz-wilgoci/)** | do pojemnika z filamentem | dokup część | 43 g, 2 h 45 min |
+| 729 | **[Uchwyt na higrometr](pomysly/729-uchwyt-na-higrometr/)** | na ściance pudła | zmierz | 11 g, 30 min |
+| 730 | **[Rolki do suchego pudła](pomysly/730-rolki-do-suchego-pudla/)** | szpula kręci się w środku | dokup część | 63 g, 2 h 12 min |
+| 731 | **[Adapter do kartonowych szpul](pomysly/731-adapter-do-kartonowych-szpul/)** | pierścień na rant | zmierz | 20 g, 41 min |
+| 732 | **[Próbki kolorów](pomysly/732-probki-kolorow/)** | płytka z nazwą i trzema grubościami |  | 29 g, 1 h 2 min |
+| 733 | **[Pudełko na próbki](pomysly/733-pudelko-na-probki/)** | jak talia kart |  | 27 g, 44 min |
+| 734 | **[Wieszak na szpule na ścianę](pomysly/734-wieszak-na-szpule-na-sciane/)** | rząd na jednym drążku | dokup część | 200 g, 6 h 14 min |
+| 735 | **[Szpula na resztki](pomysly/735-szpula-na-resztki/)** | nawijasz końcówki |  | 38 g, 1 h 22 min |
+| 736 | **[Łącznik do końcówek filamentu: szablon](pomysly/736-lacznik-do-koncowek-filamentu-szablon/)** | równe cięcie pod skosem |  | 14 g, 30 min |
+| 737 | **[Czyścik do płyty](pomysly/737-czyscik-do-plyty/)** | uchwyt na ściereczkę |  | 37 g, 1 h 19 min |
+| 738 | **[Uchwyt na klej w sztyfcie](pomysly/738-uchwyt-na-klej-w-sztyfcie/)** | przy samej drukarce |  | 18 g, 58 min |
+| 739 | **[Test mostów](pomysly/739-test-mostow/)** | od pięciu do pięćdziesięciu milimetrów |  | 16 g, 40 min |
+| 740 | **[Test nawisów](pomysly/740-test-nawisow/)** | kąty od trzydziestu do osiemdziesięciu stopni |  | 28 g, 1 h |
+| 741 | **[Test nitek](pomysly/741-test-nitek/)** | dwa słupki i nic pomiędzy |  | 7 g, 43 min |
+| 742 | **[Test wymiarów](pomysly/742-test-wymiarow/)** | kostka z krzyżem |  | 5 g, 29 min |
+| 743 | **[Test gwintów](pomysly/743-test-gwintow/)** | M3 do M12 |  | 24 g, 1 h 14 min |
+| 744 | **[Test zatrzasków](pomysly/744-test-zatrzaskow/)** | pięć różnych sprężyn |  | 16 g, 47 min |
+| 745 | **[Test zawiasów](pomysly/745-test-zawiasow/)** | od ciasnego do luźnego |  | 14 g, 41 min |
+| 746 | **[Test faktur](pomysly/746-test-faktur/)** | dwanaście wzorów powierzchni |  | 35 g, 1 h 14 min |
+| 747 | **[Podstawki antywibracyjne: gniazda](pomysly/747-podstawki-antywibracyjne-gniazda/)** | pod piłeczki tenisowe | zmierz, dokup część | 204 g, 5 h 5 min |
+| 748 | **[Kosz na podpory i brim](pomysly/748-kosz-na-podpory-i-brim/)** | przyczepiany do stołu | zmierz | 85 g, 3 h 23 min |
+| 749 | **[Tabliczka drukuję, nie dotykać](pomysly/749-tabliczka-drukuje-nie-dotykac/)** | z czasem końca na tarczy |  | 44 g, 1 h 21 min |
+| 750 | **[Zegar zużycia szpuli](pomysly/750-zegar-zuzycia-szpuli/)** | ile gramów zostało, przykładasz do krążka | zmierz | 6 g, 22 min |
 
 ## Tablica SKÅDIS, część druga
 
+**[Obrazki tego działu](galeria/27-tablica-sk-dis-czesc-druga.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 751 | **Uchwyt na suwmiarkę** | szczęki schowane |  |  |
-| 752 | **Uchwyt na szpulę filamentu** | jedna szpula na ramieniu | dokup część |  |
-| 753 | **Półka na telefon** | telefon stoi i się ładuje | zmierz |  |
-| 754 | **Uchwyt na pada** | dwa haki | zmierz |  |
-| 755 | **Uchwyt na długopisy** | pięć pochylonych rurek |  |  |
-| 756 | **Uchwyt na notes** | z miejscem na ołówek | zmierz |  |
-| 757 | **Zegar na tablicę** | mały mechanizm | dokup część |  |
-| 758 | **Uchwyt na kubek** | nic się nie wylewa na biurko | zmierz |  |
-| 759 | **Uchwyt na powerbank** | wsuwasz od góry | zmierz |  |
-| 760 | **Uchwyt na router** | kable w dół | zmierz |  |
-| 761 | **Uchwyt na lampkę** | klips za ramię | zmierz |  |
-| 762 | **Uchwyt na pędzle** | włosiem w górę |  |  |
-| 763 | **Uchwyt na lakiery i farbki** | dwa rzędy |  |  |
-| 764 | **Szeroka płytka tacka** | na luźne części |  |  |
-| 765 | **Uchwyt na sznurki i wstążki** | szpulki na pręcie |  |  |
-| 766 | **Uchwyt na kartki i pocztówki** | klips z listewką |  |  |
-| 767 | **Uchwyt na kalkulator** | wsuwasz z boku | zmierz |  |
-| 768 | **Uchwyt na rękawiczki jednorazowe** | pudełko na boku | zmierz |  |
-| 769 | **Uchwyt na termometr** | z małym okienkiem | zmierz |  |
-| 770 | **Uchwyt na rolkę naklejek** | odrywasz jedną ręką |  |  |
-| 771 | **Półka narożna** | na róg tablicy |  |  |
-| 772 | **Uchwyt na książkę** | okładką do przodu |  |  |
-| 773 | **Ramka na zdjęcie** | wpinana jak haczyk |  |  |
-| 774 | **Doniczka na tablicę** | na małego sukulenta |  |  |
-| 775 | **Tor kulkowy na tablicę** | kulka zjeżdża po rynnach | dokup część |  |
+| 751 | **[Uchwyt na suwmiarkę](pomysly/751-uchwyt-na-suwmiarke/)** | szczęki schowane |  | 52 g, 1 h 38 min |
+| 752 | **[Uchwyt na szpulę filamentu](pomysly/752-uchwyt-na-szpule-filamentu/)** | jedna szpula na ramieniu | dokup część | 99 g, 2 h 44 min |
+| 753 | **[Półka na telefon](pomysly/753-polka-na-telefon/)** | telefon stoi i się ładuje | zmierz | 33 g, 1 h 12 min |
+| 754 | **[Uchwyt na pada](pomysly/754-uchwyt-na-pada/)** | dwa haki | zmierz | 55 g, 1 h 39 min |
+| 755 | **[Uchwyt na długopisy](pomysly/755-uchwyt-na-dlugopisy/)** | pięć pochylonych rurek |  | 71 g, 2 h 24 min |
+| 756 | **[Uchwyt na notes](pomysly/756-uchwyt-na-notes/)** | z miejscem na ołówek | zmierz | 72 g, 2 h 15 min |
+| 757 | **[Zegar na tablicę](pomysly/757-zegar-na-tablice/)** | mały mechanizm | dokup część | 58 g, 1 h 46 min |
+| 758 | **[Uchwyt na kubek](pomysly/758-uchwyt-na-kubek/)** | nic się nie wylewa na biurko | zmierz | 79 g, 2 h 12 min |
+| 759 | **[Uchwyt na powerbank](pomysly/759-uchwyt-na-powerbank/)** | wsuwasz od góry | zmierz | 41 g, 1 h 16 min |
+| 760 | **[Uchwyt na router](pomysly/760-uchwyt-na-router/)** | kable w dół | zmierz | 68 g, 2 h 1 min |
+| 761 | **[Uchwyt na lampkę](pomysly/761-uchwyt-na-lampke/)** | klips za ramię | zmierz | 29 g, 1 h 2 min |
+| 762 | **[Uchwyt na pędzle](pomysly/762-uchwyt-na-pedzle/)** | włosiem w górę |  | 56 g, 1 h 46 min |
+| 763 | **[Uchwyt na lakiery i farbki](pomysly/763-uchwyt-na-lakiery-i-farbki/)** | dwa rzędy |  | 109 g, 3 h 6 min |
+| 764 | **[Szeroka płytka tacka](pomysly/764-szeroka-plytka-tacka/)** | na luźne części |  | 95 g, 2 h 29 min |
+| 765 | **[Uchwyt na sznurki i wstążki](pomysly/765-uchwyt-na-sznurki-i-wstazki/)** | szpulki na pręcie |  | 71 g, 2 h 10 min |
+| 766 | **[Uchwyt na kartki i pocztówki](pomysly/766-uchwyt-na-kartki-i-pocztowki/)** | klips z listewką |  | 36 g, 1 h 7 min |
+| 767 | **[Uchwyt na kalkulator](pomysly/767-uchwyt-na-kalkulator/)** | wsuwasz z boku | zmierz | 42 g, 1 h 18 min |
+| 768 | **[Uchwyt na rękawiczki jednorazowe](pomysly/768-uchwyt-na-rekawiczki-jednorazowe/)** | pudełko na boku | zmierz | 78 g, 2 h 31 min |
+| 769 | **[Uchwyt na termometr](pomysly/769-uchwyt-na-termometr/)** | z małym okienkiem | zmierz | 21 g, 54 min |
+| 770 | **[Uchwyt na rolkę naklejek](pomysly/770-uchwyt-na-rolke-naklejek/)** | odrywasz jedną ręką |  | 66 g, 2 h 3 min |
+| 771 | **[Półka narożna](pomysly/771-polka-narozna/)** | na róg tablicy |  | 55 g, 1 h 34 min |
+| 772 | **[Uchwyt na książkę](pomysly/772-uchwyt-na-ksiazke/)** | okładką do przodu |  | 62 g, 1 h 46 min |
+| 773 | **[Ramka na zdjęcie](pomysly/773-ramka-na-zdjecie/)** | wpinana jak haczyk |  | 69 g, 2 h 53 min |
+| 774 | **[Doniczka na tablicę](pomysly/774-doniczka-na-tablice/)** | na małego sukulenta |  | 80 g, 2 h 8 min |
+| 775 | **[Tor kulkowy na tablicę](pomysly/775-tor-kulkowy-na-tablice/)** | kulka zjeżdża po rynnach | dokup część | 116 g, 3 h 17 min |
 
 ## Telefon, zdjęcia i filmy
 
+**[Obrazki tego działu](galeria/28-telefon-zdjecia-i-filmy.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 776 | **Etui na kartę SIM i szpilkę** | na brelok |  |  |
-| 777 | **Statyw kieszonkowy** | trzy nóżki składane w kartę |  |  |
-| 778 | **Adapter telefonu na statyw** | na zwykłą śrubę 1/4 cala | zmierz, dokup część |  |
-| 779 | **Rączka do nagrywania** | telefon leży pewnie w dłoni | zmierz |  |
-| 780 | **Wózek do ujęć** | telefon jedzie po blacie | dokup część |  |
-| 781 | **Obrotnica do filmów o wydrukach** | kręcisz równo palcem | dokup część |  |
-| 782 | **Tło do zdjęć: uchwyty** | trzymają karton w łuku |  |  |
-| 783 | **Lampka LED: ramka na dyfuzor** | kartka zamiast softboxu | zmierz |  |
-| 784 | **Kolorowe filtry do lampki** | ramki na folię | zmierz |  |
-| 785 | **Znacznik wysokości kamery** | zawsze ten sam kadr |  |  |
-| 786 | **Klaps filmowy** | z zawiasem, naprawdę klapie |  |  |
-| 787 | **Uchwyt na mikrofon krawatowy** | do bluzy albo na stół | zmierz |  |
-| 788 | **Osłonka na mikrofon: stojak** | trzyma mikrofon pod kątem | zmierz |  |
-| 789 | **Mini telefon dla ludzika z klocków** | robi sobie selfie |  |  |
-| 790 | **Zaślepka na port** | z oczkiem na smycz | zmierz |  |
-| 791 | **Uchwyt na tablet do rysowania** | dwa kąty | zmierz |  |
-| 792 | **Nakładka na rysik** | grubsza, wygodna | zmierz |  |
-| 793 | **Stojak na rysik** | obok tabletu |  |  |
-| 794 | **Wzmacniacz głośności** | telefon wstawiasz w tubę | zmierz |  |
-| 795 | **Uchwyt na słuchawki nauszne na monitor** | na górną krawędź | zmierz |  |
-| 796 | **Pierścień do telefonu** | rozkładana podpórka | dokup część |  |
-| 797 | **Smycz do telefonu: płytka** | wkładana pod etui | PETG |  |
-| 798 | **Łóżeczko dla telefonu** | telefon śpi ekranem w dół |  |  |
-| 799 | **Domek dla telefonu** | wkładasz i masz spokój od ekranu |  |  |
-| 800 | **Ramka na zdjęcia instax** | dziesięć w rzędzie |  |  |
+| 776 | **[Etui na kartę SIM i szpilkę](pomysly/776-etui-na-karte-sim-i-szpilke/)** | na brelok |  | 8 g, 24 min |
+| 777 | **[Statyw kieszonkowy](pomysly/777-statyw-kieszonkowy/)** | trzy nóżki składane w kartę |  | 22 g, 41 min |
+| 778 | **[Adapter telefonu na statyw](pomysly/778-adapter-telefonu-na-statyw/)** | na zwykłą śrubę 1/4 cala | zmierz, dokup część | 37 g, 1 h 34 min |
+| 779 | **[Rączka do nagrywania](pomysly/779-raczka-do-nagrywania/)** | telefon leży pewnie w dłoni | zmierz | 69 g, 2 h 15 min |
+| 780 | **[Wózek do ujęć](pomysly/780-wozek-do-ujec/)** | telefon jedzie po blacie | dokup część | 67 g, 2 h 1 min |
+| 781 | **[Obrotnica do filmów o wydrukach](pomysly/781-obrotnica-do-filmow-o-wydrukach/)** | kręcisz równo palcem | dokup część | 74 g, 2 h 1 min |
+| 782 | **[Tło do zdjęć: uchwyty](pomysly/782-tlo-do-zdjec-uchwyty/)** | trzymają karton w łuku |  | 41 g, 1 h 15 min |
+| 783 | **[Lampka LED: ramka na dyfuzor](pomysly/783-lampka-led-ramka-na-dyfuzor/)** | kartka zamiast softboxu | zmierz | 74 g, 1 h 54 min |
+| 784 | **[Kolorowe filtry do lampki](pomysly/784-kolorowe-filtry-do-lampki/)** | ramki na folię | zmierz | 21 g, 53 min |
+| 785 | **[Znacznik wysokości kamery](pomysly/785-znacznik-wysokosci-kamery/)** | zawsze ten sam kadr |  | 31 g, 1 h 2 min |
+| 786 | **[Klaps filmowy](pomysly/786-klaps-filmowy/)** | z zawiasem, naprawdę klapie |  | 75 g, 2 h 4 min |
+| 787 | **[Uchwyt na mikrofon krawatowy](pomysly/787-uchwyt-na-mikrofon-krawatowy/)** | do bluzy albo na stół | zmierz | 12 g, 29 min |
+| 788 | **[Osłonka na mikrofon: stojak](pomysly/788-oslonka-na-mikrofon-stojak/)** | trzyma mikrofon pod kątem | zmierz | 51 g, 1 h 36 min |
+| 789 | **[Mini telefon dla ludzika z klocków](pomysly/789-mini-telefon-dla-ludzika-z-klockow/)** | robi sobie selfie |  | 5 g, 21 min |
+| 790 | **[Zaślepka na port](pomysly/790-zaslepka-na-port/)** | z oczkiem na smycz | zmierz | 2 g, 18 min |
+| 791 | **[Uchwyt na tablet do rysowania](pomysly/791-uchwyt-na-tablet-do-rysowania/)** | dwa kąty | zmierz | 91 g, 2 h 37 min |
+| 792 | **[Nakładka na rysik](pomysly/792-nakladka-na-rysik/)** | grubsza, wygodna | zmierz | 29 g, 1 h 21 min |
+| 793 | **[Stojak na rysik](pomysly/793-stojak-na-rysik/)** | obok tabletu |  | 27 g, 50 min |
+| 794 | **[Wzmacniacz głośności](pomysly/794-wzmacniacz-glosnosci/)** | telefon wstawiasz w tubę | zmierz | 100 g, 2 h 40 min |
+| 795 | **[Uchwyt na słuchawki nauszne na monitor](pomysly/795-uchwyt-na-sluchawki-nauszne-na-monitor/)** | na górną krawędź | zmierz | 38 g, 1 h 7 min |
+| 796 | **[Pierścień do telefonu](pomysly/796-pierscien-do-telefonu/)** | rozkładana podpórka | dokup część | 9 g, 26 min |
+| 797 | **[Smycz do telefonu: płytka](pomysly/797-smycz-do-telefonu-plytka/)** | wkładana pod etui | PETG | 6 g, 17 min |
+| 798 | **[Łóżeczko dla telefonu](pomysly/798-lozeczko-dla-telefonu/)** | telefon śpi ekranem w dół |  | 89 g, 2 h 28 min |
+| 799 | **[Domek dla telefonu](pomysly/799-domek-dla-telefonu/)** | wkładasz i masz spokój od ekranu |  | 108 g, 2 h 43 min |
+| 800 | **[Ramka na zdjęcia instax](pomysly/800-ramka-na-zdjecia-instax/)** | dziesięć w rzędzie |  | 70 g, 1 h 51 min |
 
 ## Sport i ruch
 
+**[Obrazki tego działu](galeria/29-sport-i-ruch.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 801 | **Uchwyt na skakankę** | zwinięta na haku | dokup część |  |
-| 802 | **Rączki do skakanki** | z łożyskowaniem z druku | dokup część |  |
-| 803 | **Podpórki do pompek mini** | do rozgrzewki, sprawdź wytrzymałość | PETG |  |
-| 804 | **Uchwyt na gumy do ćwiczeń** | od słabej do mocnej | dokup część |  |
-| 805 | **Stojak na hantle małe** | para do dwóch kilo | zmierz |  |
-| 806 | **Licznik powtórzeń** | klikasz kciukiem |  |  |
-| 807 | **Licznik okrążeń** | na palec |  |  |
-| 808 | **Tablica wyników** | przekładane cyfry |  |  |
-| 809 | **Medale na zawody domowe** | złoty, srebrny i brązowy kształt |  |  |
-| 810 | **Pachołki do ćwiczeń** | osiem niskich, jeden w drugim |  |  |
-| 811 | **Tory do golfa domowego** | dołek, mostek i górka |  |  |
-| 812 | **Kij do minigolfa: główka** | na zwykły kij | zmierz, dokup część |  |
-| 813 | **Uchwyt na rakietkę do ping-ponga** | dwie rakietki i piłeczki |  |  |
-| 814 | **Siatka do ping-ponga: ściski** | na stół w kuchni | zmierz |  |
-| 815 | **Kosz do koszykówki na drzwi** | na małą piłkę | zmierz |  |
-| 816 | **Celownik do rzutów** | kręgle z numerami |  |  |
-| 817 | **Kręgle** | dziesięć pustych i lekkich |  |  |
-| 818 | **Bule miękkie** | do mieszkania, wypełnione ryżem |  |  |
-| 819 | **Uchwyt na bidon na matę** | nie turla się |  |  |
-| 820 | **Pasek do maty** | mata zwinięta w rulon | zmierz |  |
-| 821 | **Haczyk na strój** | torba, kask, ochraniacze | dokup część |  |
-| 822 | **Pompka: pudełko na igły** | igły do piłek nie giną |  |  |
-| 823 | **Kij do mieszania odżywki: kulka** | sprężynka do bidonu | PETG |  |
-| 824 | **Klips do sznurówek** | sznurówki nie dyndają |  |  |
-| 825 | **Gwizdek** | głośny, bez kulki w środku |  |  |
+| 801 | **[Uchwyt na skakankę](pomysly/801-uchwyt-na-skakanke/)** | zwinięta na haku | dokup część | 35 g, 1 h 18 min |
+| 802 | **[Rączki do skakanki](pomysly/802-raczki-do-skakanki/)** | z łożyskowaniem z druku | dokup część | 128 g, 3 h 56 min |
+| 803 | **[Podpórki do pompek mini](pomysly/803-podporki-do-pompek-mini/)** | do rozgrzewki, sprawdź wytrzymałość | PETG | 362 g, 8 h 20 min |
+| 804 | **[Uchwyt na gumy do ćwiczeń](pomysly/804-uchwyt-na-gumy-do-cwiczen/)** | od słabej do mocnej | dokup część | 59 g, 1 h 52 min |
+| 805 | **[Stojak na hantle małe](pomysly/805-stojak-na-hantle-male/)** | para do dwóch kilo | zmierz | 92 g, 2 h 25 min |
+| 806 | **[Licznik powtórzeń](pomysly/806-licznik-powtorzen/)** | klikasz kciukiem |  | 23 g, 50 min |
+| 807 | **[Licznik okrążeń](pomysly/807-licznik-okrazen/)** | na palec |  | 5 g, 17 min |
+| 808 | **[Tablica wyników](pomysly/808-tablica-wynikow/)** | przekładane cyfry |  | 112 g, 3 h 20 min |
+| 809 | **[Medale na zawody domowe](pomysly/809-medale-na-zawody-domowe/)** | złoty, srebrny i brązowy kształt |  | 25 g, 50 min |
+| 810 | **[Pachołki do ćwiczeń](pomysly/810-pacholki-do-cwiczen/)** | osiem niskich, jeden w drugim |  | 112 g, 3 h 27 min |
+| 811 | **[Tory do golfa domowego](pomysly/811-tory-do-golfa-domowego/)** | dołek, mostek i górka |  | 126 g, 3 h 58 min |
+| 812 | **[Kij do minigolfa: główka](pomysly/812-kij-do-minigolfa-glowka/)** | na zwykły kij | zmierz, dokup część | 62 g, 1 h 36 min |
+| 813 | **[Uchwyt na rakietkę do ping-ponga](pomysly/813-uchwyt-na-rakietke-do-ping-ponga/)** | dwie rakietki i piłeczki |  | 123 g, 3 h 41 min |
+| 814 | **[Siatka do ping-ponga: ściski](pomysly/814-siatka-do-ping-ponga-sciski/)** | na stół w kuchni | zmierz | 108 g, 3 h 44 min |
+| 815 | **[Kosz do koszykówki na drzwi](pomysly/815-kosz-do-koszykowki-na-drzwi/)** | na małą piłkę | zmierz | 93 g, 2 h 51 min |
+| 816 | **[Celownik do rzutów](pomysly/816-celownik-do-rzutow/)** | kręgle z numerami |  | 95 g, 3 h 31 min |
+| 817 | **[Kręgle](pomysly/817-kregle/)** | dziesięć pustych i lekkich |  | 205 g, 6 h 39 min |
+| 818 | **[Bule miękkie](pomysly/818-bule-miekkie/)** | do mieszkania, wypełnione ryżem |  | 242 g, 7 h 21 min |
+| 819 | **[Uchwyt na bidon na matę](pomysly/819-uchwyt-na-bidon-na-mate/)** | nie turla się |  | 51 g, 1 h 34 min |
+| 820 | **[Pasek do maty](pomysly/820-pasek-do-maty/)** | mata zwinięta w rulon | zmierz | 27 g, 49 min |
+| 821 | **[Haczyk na strój](pomysly/821-haczyk-na-stroj/)** | torba, kask, ochraniacze | dokup część | 122 g, 3 h 24 min |
+| 822 | **[Pompka: pudełko na igły](pomysly/822-pompka-pudelko-na-igly/)** | igły do piłek nie giną |  | 18 g, 58 min |
+| 823 | **[Kij do mieszania odżywki: kulka](pomysly/823-kij-do-mieszania-odzywki-kulka/)** | sprężynka do bidonu | PETG | 6 g, 48 min |
+| 824 | **[Klips do sznurówek](pomysly/824-klips-do-sznurowek/)** | sznurówki nie dyndają |  | 13 g, 33 min |
+| 825 | **[Gwizdek](pomysly/825-gwizdek/)** | głośny, bez kulki w środku |  | 23 g, 54 min |
 
 ## Kemping i na zewnątrz
 
+**[Obrazki tego działu](galeria/30-kemping-i-na-zewnatrz.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 826 | **Śledzie do namiotu zapasowe** | na miękką ziemię | PETG |  |
-| 827 | **Napinacz linek** | sznurek nie ślizga się | PETG |  |
-| 828 | **Odblaskowe klipsy na linki: ramki** | nikt się nie potknie | dokup część, PETG |  |
-| 829 | **Uchwyt na latarkę w namiocie** | światło z góry | PETG |  |
-| 830 | **Klips do plandeki** | zaciska się na brzegu | PETG |  |
-| 831 | **Korek do bidonu na karabińczyk** | zakrętka się nie gubi | zmierz, PETG |  |
-| 832 | **Pudełko na zapałki** | zakręcane, szczelne na deszcz |  |  |
-| 833 | **Szczypce do papierków** | nie dotykasz śmieci |  |  |
-| 834 | **Lupa: oprawka** | na szkiełko | dokup część |  |
-| 835 | **Pudełko na robaki do oglądania** | z otworami i okienkiem | dokup część |  |
-| 836 | **Kompas: obudowa** | na gotową igłę | dokup część |  |
-| 837 | **Zegar słoneczny** | ustawiony na szerokość twojego miasta | zmierz |  |
-| 838 | **Gwizdek i lusterko: brelok** | zestaw na szlak | dokup część |  |
-| 839 | **Sztućce: etui** | widelec i nóż razem | zmierz |  |
-| 840 | **Uchwyt na kubek na krzesło turystyczne** | na rurkę | zmierz, PETG |  |
-| 841 | **Nóżki pod krzesło na piasek** | krzesło się nie zapada | zmierz, PETG |  |
-| 842 | **Kotwica do parasola** | wkręcasz w piasek | PETG |  |
-| 843 | **Forma do zamków z piasku** | wieża z blankami |  |  |
-| 844 | **Łódeczka** | pływa i niesie ładunek |  |  |
-| 845 | **Zwijacz na sznur do latawca** | z rączką |  |  |
-| 846 | **Latawiec: łączniki** | na cztery kije i folię | dokup część |  |
-| 847 | **Miarka do ryb** | z jednej strony centymetry, z drugiej żarty |  |  |
-| 848 | **Pudełko na haczyki** | z piankowym gniazdem | dokup część |  |
-| 849 | **Foremka na cegły ze śniegu** | budujesz mur igloo | PETG |  |
-| 850 | **Foremka do śnieżek kaczka** | kaczka ze śniegu w sekundę | PETG |  |
+| 826 | **[Śledzie do namiotu zapasowe](pomysly/826-sledzie-do-namiotu-zapasowe/)** | na miękką ziemię | PETG | 68 g, 1 h 54 min |
+| 827 | **[Napinacz linek](pomysly/827-napinacz-linek/)** | sznurek nie ślizga się | PETG | 22 g, 1 h 3 min |
+| 828 | **[Odblaskowe klipsy na linki: ramki](pomysly/828-odblaskowe-klipsy-na-linki-ramki/)** | nikt się nie potknie | dokup część, PETG | 25 g, 53 min |
+| 829 | **[Uchwyt na latarkę w namiocie](pomysly/829-uchwyt-na-latarke-w-namiocie/)** | światło z góry | PETG | 14 g, 1 h 22 min |
+| 830 | **[Klips do plandeki](pomysly/830-klips-do-plandeki/)** | zaciska się na brzegu | PETG | 177 g, 5 h 44 min |
+| 831 | **[Korek do bidonu na karabińczyk](pomysly/831-korek-do-bidonu-na-karabinczyk/)** | zakrętka się nie gubi | zmierz, PETG | 6 g, 18 min |
+| 832 | **[Pudełko na zapałki](pomysly/832-pudelko-na-zapalki/)** | zakręcane, szczelne na deszcz |  | 31 g, 1 h 21 min |
+| 833 | **[Szczypce do papierków](pomysly/833-szczypce-do-papierkow/)** | nie dotykasz śmieci |  | 43 g, 1 h 7 min |
+| 834 | **[Lupa: oprawka](pomysly/834-lupa-oprawka/)** | na szkiełko | dokup część | 19 g, 39 min |
+| 835 | **[Pudełko na robaki do oglądania](pomysly/835-pudelko-na-robaki-do-ogladania/)** | z otworami i okienkiem | dokup część | 40 g, 1 h 36 min |
+| 836 | **[Kompas: obudowa](pomysly/836-kompas-obudowa/)** | na gotową igłę | dokup część | 16 g, 38 min |
+| 837 | **[Zegar słoneczny](pomysly/837-zegar-sloneczny/)** | ustawiony na szerokość twojego miasta | zmierz | 53 g, 1 h 35 min |
+| 838 | **[Gwizdek i lusterko: brelok](pomysly/838-gwizdek-i-lusterko-brelok/)** | zestaw na szlak | dokup część | 11 g, 31 min |
+| 839 | **[Sztućce: etui](pomysly/839-sztucce-etui/)** | widelec i nóż razem | zmierz | 87 g, 2 h 7 min |
+| 840 | **[Uchwyt na kubek na krzesło turystyczne](pomysly/840-uchwyt-na-kubek-na-krzeslo-turystyczne/)** | na rurkę | zmierz, PETG | 46 g, 1 h 16 min |
+| 841 | **[Nóżki pod krzesło na piasek](pomysly/841-nozki-pod-krzeslo-na-piasek/)** | krzesło się nie zapada | zmierz, PETG | 129 g, 4 h 3 min |
+| 842 | **[Kotwica do parasola](pomysly/842-kotwica-do-parasola/)** | wkręcasz w piasek | PETG | 131 g, 3 h 40 min |
+| 843 | **[Forma do zamków z piasku](pomysly/843-forma-do-zamkow-z-piasku/)** | wieża z blankami |  | 198 g, 4 h 42 min |
+| 844 | **[Łódeczka](pomysly/844-lodeczka/)** | pływa i niesie ładunek |  | 70 g, 1 h 52 min |
+| 845 | **[Zwijacz na sznur do latawca](pomysly/845-zwijacz-na-sznur-do-latawca/)** | z rączką |  | 64 g, 1 h 47 min |
+| 846 | **[Latawiec: łączniki](pomysly/846-latawiec-laczniki/)** | na cztery kije i folię | dokup część | 25 g, 1 h 1 min |
+| 847 | **[Miarka do ryb](pomysly/847-miarka-do-ryb/)** | z jednej strony centymetry, z drugiej żarty |  | 23 g, 58 min |
+| 848 | **[Pudełko na haczyki](pomysly/848-pudelko-na-haczyki/)** | z piankowym gniazdem | dokup część | 54 g, 1 h 24 min |
+| 849 | **[Foremka na cegły ze śniegu](pomysly/849-foremka-na-cegly-ze-sniegu/)** | budujesz mur igloo | PETG | 203 g, 4 h 52 min |
+| 850 | **[Foremka do śnieżek kaczka](pomysly/850-foremka-do-sniezek-kaczka/)** | kaczka ze śniegu w sekundę | PETG | 129 g, 3 h 27 min |
 
 ## Gry planszowe i karciane
 
+**[Obrazki tego działu](galeria/31-gry-planszowe-i-karciane.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 851 | **Warcaby** | pionki z koroną na odwrocie |  |  |
-| 852 | **Młynek** | plansza i osiemnaście pionków |  |  |
-| 853 | **Kółko i krzyżyk 3D** | cztery poziomy na słupkach |  |  |
-| 854 | **Gra typu Quarto** | szesnaście figur, cztery cechy |  |  |
-| 855 | **Gra Hex** | plansza z sześciokątów na zatrzaski |  |  |
-| 856 | **Halma** | gwiazda i sześć drużyn w kształtach |  |  |
-| 857 | **Reversi** | pionki gładkie i w paski |  |  |
-| 858 | **Backgammon podróżny** | składana plansza |  |  |
-| 859 | **Tryktrak dla dwojga: kubki** | z progiem na uczciwe rzuty |  |  |
-| 860 | **Taca do kości** | kości nie spadają ze stołu |  |  |
-| 861 | **Tacka na karty talia i odrzucone** | dwa miejsca obok siebie |  |  |
-| 862 | **Pudełko na talię kart** | z wycięciem na palec |  |  |
-| 863 | **Tasownica do kart** | dwie kupki w jedną, korbką | dokup część |  |
-| 864 | **Znacznik pierwszego gracza** | korona, którą podajecie dalej |  |  |
-| 865 | **Licznik punktów życia** | dwa koła, od zera do dziewięćdziesięciu dziewięciu |  |  |
-| 866 | **Żetony do gier zestaw** | monety, drewno, kamień i zboże |  |  |
-| 867 | **Organizer do pudełka z grą** | przegródki pod twoje elementy | zmierz |  |
-| 868 | **Pionki dla rodziny** | kot, czołg, kwiat, rakieta, duch i kaktus |  |  |
-| 869 | **Klepsydra obrotowa** | ramka na mały piasek | dokup część |  |
-| 870 | **Mikado** | bierki do zebrania bez ruszenia reszty |  |  |
-| 871 | **Wieża z klocków mini** | pięćdziesiąt cztery klocki |  |  |
-| 872 | **Makao dla niewidzących: znaczniki** | wypukłe symbole na rogi kart |  |  |
-| 873 | **Ringo na szyje butelek** | pięć kółek i stojak |  |  |
-| 874 | **Łowienie rybek** | wędka z magnesem | dokup część |  |
-| 875 | **Zgadnij kto własnej roboty** | ramki na zdjęcia znajomych |  |  |
+| 851 | **[Warcaby](pomysly/851-warcaby/)** | pionki z koroną na odwrocie |  | 77 g, 2 h 28 min |
+| 852 | **[Młynek](pomysly/852-mlynek/)** | plansza i osiemnaście pionków |  | 78 g, 2 h 19 min |
+| 853 | **[Kółko i krzyżyk 3D](pomysly/853-kolko-i-krzyzyk-3d/)** | cztery poziomy na słupkach |  | 116 g, 4 h 16 min |
+| 854 | **[Gra typu Quarto](pomysly/854-gra-typu-quarto/)** | szesnaście figur, cztery cechy |  | 124 g, 3 h 44 min |
+| 855 | **[Gra Hex](pomysly/855-gra-hex/)** | plansza z sześciokątów na zatrzaski |  | 80 g, 2 h 55 min |
+| 856 | **[Halma](pomysly/856-halma/)** | gwiazda i sześć drużyn w kształtach |  | 107 g, 4 h 14 min |
+| 857 | **[Reversi](pomysly/857-reversi/)** | pionki gładkie i w paski |  | 96 g, 3 h 19 min |
+| 858 | **[Backgammon podróżny](pomysly/858-backgammon-podrozny/)** | składana plansza |  | 119 g, 3 h 29 min |
+| 859 | **[Tryktrak dla dwojga: kubki](pomysly/859-tryktrak-dla-dwojga-kubki/)** | z progiem na uczciwe rzuty |  | 84 g, 2 h 2 min |
+| 860 | **[Taca do kości](pomysly/860-taca-do-kosci/)** | kości nie spadają ze stołu |  | 101 g, 2 h 22 min |
+| 861 | **[Tacka na karty talia i odrzucone](pomysly/861-tacka-na-karty-talia-i-odrzucone/)** | dwa miejsca obok siebie |  | 58 g, 1 h 31 min |
+| 862 | **[Pudełko na talię kart](pomysly/862-pudelko-na-talie-kart/)** | z wycięciem na palec |  | 35 g, 1 h 13 min |
+| 863 | **[Tasownica do kart](pomysly/863-tasownica-do-kart/)** | dwie kupki w jedną, korbką | dokup część | 153 g, 4 h 47 min |
+| 864 | **[Znacznik pierwszego gracza](pomysly/864-znacznik-pierwszego-gracza/)** | korona, którą podajecie dalej |  | 19 g, 53 min |
+| 865 | **[Licznik punktów życia](pomysly/865-licznik-punktow-zycia/)** | dwa koła, od zera do dziewięćdziesięciu dziewięciu |  | 45 g, 1 h 30 min |
+| 866 | **[Żetony do gier zestaw](pomysly/866-zetony-do-gier-zestaw/)** | monety, drewno, kamień i zboże |  | 39 g, 1 h 41 min |
+| 867 | **[Organizer do pudełka z grą](pomysly/867-organizer-do-pudelka-z-gra/)** | przegródki pod twoje elementy | zmierz | 126 g, 3 h 13 min |
+| 868 | **[Pionki dla rodziny](pomysly/868-pionki-dla-rodziny/)** | kot, czołg, kwiat, rakieta, duch i kaktus |  | 22 g, 1 h 13 min |
+| 869 | **[Klepsydra obrotowa](pomysly/869-klepsydra-obrotowa/)** | ramka na mały piasek | dokup część | 58 g, 2 h 10 min |
+| 870 | **[Mikado](pomysly/870-mikado/)** | bierki do zebrania bez ruszenia reszty |  | 67 g, 2 h 2 min |
+| 871 | **[Wieża z klocków mini](pomysly/871-wieza-z-klockow-mini/)** | pięćdziesiąt cztery klocki |  | 141 g, 4 h 8 min |
+| 872 | **[Makao dla niewidzących: znaczniki](pomysly/872-makao-dla-niewidzacych-znaczniki/)** | wypukłe symbole na rogi kart |  | 8 g, 36 min |
+| 873 | **[Ringo na szyje butelek](pomysly/873-ringo-na-szyje-butelek/)** | pięć kółek i stojak |  | 75 g, 3 h 14 min |
+| 874 | **[Łowienie rybek](pomysly/874-lowienie-rybek/)** | wędka z magnesem | dokup część | 46 g, 1 h 40 min |
+| 875 | **[Zgadnij kto własnej roboty](pomysly/875-zgadnij-kto-wlasnej-roboty/)** | ramki na zdjęcia znajomych |  | 51 g, 1 h 51 min |
 
 ## Łamigłówki
 
+**[Obrazki tego działu](galeria/32-lamiglowki.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 876 | **Kostka z sześciu belek** | klasyczny węzeł |  |  |
-| 877 | **Pudełko, które otwierasz dmuchnięciem** | kulka odsuwa się od powietrza | dokup część |  |
-| 878 | **Labirynt na walcu** | zdejmujesz tuleję po ścieżce |  |  |
-| 879 | **Podwójne serce** | dwa serca, które da się rozłączyć |  |  |
-| 880 | **Klucz i pierścień** | wyjmij kółko z klucza |  |  |
-| 881 | **Sześć kawałków litery T** | tylko cztery, a i tak ciężko |  |  |
-| 882 | **Pakowanie dziewięciu klocków** | wszystkie do jednego pudełka |  |  |
-| 883 | **Kwadrat z pięciu części** | dokładasz piątą i dalej jest kwadrat |  |  |
-| 884 | **Kula z sześciu części** | rozsypuje się przy jednym ruchu |  |  |
-| 885 | **Sudoku do dotykania** | cyfry na kołkach |  |  |
-| 886 | **Solitaire samotnik** | trzydzieści trzy kołki, zostaw jeden |  |  |
-| 887 | **Kostka 2x2 z zębatek** | obraca się cała naraz |  |  |
-| 888 | **Ambigram** | z jednej strony jedno słowo, z drugiej drugie |  |  |
-| 889 | **Cień dwóch liter** | klocek rzuca dwie różne litery |  |  |
-| 890 | **Niemożliwy trójkąt** | działa z jednego miejsca |  |  |
-| 891 | **Niemożliwy jaskółczy ogon** | jakby nie dało się go rozłożyć |  |  |
-| 892 | **Puzzle z mapą Polski** | szesnaście województw |  |  |
-| 893 | **Puzzle z mapą Europy** | kraje na zatrzask w ramce |  |  |
-| 894 | **Puzzle bez obrazka** | sto takich samych wypustek |  |  |
-| 895 | **Puzzle koty Eschera** | kafelki jeden w drugi |  |  |
-| 896 | **Blokada z pięcioma suwakami** | dobra kolejność otwiera |  |  |
-| 897 | **Skrzynka z labiryntem w wieku** | kulka musi dojść do końca | dokup część |  |
-| 898 | **Kryptex** | pięć pierścieni z literami |  |  |
-| 899 | **Szyfr Cezara** | dwie tarcze z literami |  |  |
-| 900 | **Moneta w klatce** | wyciągnij monetę bez łamania | dokup część |  |
+| 876 | **[Kostka z sześciu belek](pomysly/876-kostka-z-szesciu-belek/)** | klasyczny węzeł |  | 45 g, 1 h 22 min |
+| 877 | **[Pudełko, które otwierasz dmuchnięciem](pomysly/877-pudelko-ktore-otwierasz-dmuchnieciem/)** | kulka odsuwa się od powietrza | dokup część | 50 g, 1 h 24 min |
+| 878 | **[Labirynt na walcu](pomysly/878-labirynt-na-walcu/)** | zdejmujesz tuleję po ścieżce |  | 98 g, 3 h 2 min |
+| 879 | **[Podwójne serce](pomysly/879-podwojne-serce/)** | dwa serca, które da się rozłączyć |  | 10 g, 24 min |
+| 880 | **[Klucz i pierścień](pomysly/880-klucz-i-pierscien/)** | wyjmij kółko z klucza |  | 11 g, 27 min |
+| 881 | **[Sześć kawałków litery T](pomysly/881-szesc-kawalkow-litery-t/)** | tylko cztery, a i tak ciężko |  | 27 g, 50 min |
+| 882 | **[Pakowanie dziewięciu klocków](pomysly/882-pakowanie-dziewieciu-klockow/)** | wszystkie do jednego pudełka |  | 88 g, 2 h 24 min |
+| 883 | **[Kwadrat z pięciu części](pomysly/883-kwadrat-z-pieciu-czesci/)** | dokładasz piątą i dalej jest kwadrat |  | 77 g, 1 h 58 min |
+| 884 | **[Kula z sześciu części](pomysly/884-kula-z-szesciu-czesci/)** | rozsypuje się przy jednym ruchu |  | 68 g, 2 h 28 min |
+| 885 | **[Sudoku do dotykania](pomysly/885-sudoku-do-dotykania/)** | cyfry na kołkach |  | 121 g, 4 h 17 min |
+| 886 | **[Solitaire samotnik](pomysly/886-solitaire-samotnik/)** | trzydzieści trzy kołki, zostaw jeden |  | 98 g, 4 h 6 min |
+| 887 | **[Kostka 2x2 z zębatek](pomysly/887-kostka-2x2-z-zebatek/)** | obraca się cała naraz |  | 65 g, 3 h 15 min |
+| 888 | **[Ambigram](pomysly/888-ambigram/)** | z jednej strony jedno słowo, z drugiej drugie |  | 39 g, 1 h 16 min |
+| 889 | **[Cień dwóch liter](pomysly/889-cien-dwoch-liter/)** | klocek rzuca dwie różne litery |  | 13 g, 40 min |
+| 890 | **[Niemożliwy trójkąt](pomysly/890-niemozliwy-trojkat/)** | działa z jednego miejsca |  | 15 g, 1 h 4 min |
+| 891 | **[Niemożliwy jaskółczy ogon](pomysly/891-niemozliwy-jaskolczy-ogon/)** | jakby nie dało się go rozłożyć |  | 32 g, 59 min |
+| 892 | **[Puzzle z mapą Polski](pomysly/892-puzzle-z-mapa-polski/)** | szesnaście województw |  | 103 g, 3 h 27 min |
+| 893 | **[Puzzle z mapą Europy](pomysly/893-puzzle-z-mapa-europy/)** | kraje na zatrzask w ramce |  | 112 g, 4 h 8 min |
+| 894 | **[Puzzle bez obrazka](pomysly/894-puzzle-bez-obrazka/)** | sto takich samych wypustek |  | 116 g, 4 h 39 min |
+| 895 | **[Puzzle koty Eschera](pomysly/895-puzzle-koty-eschera/)** | kafelki jeden w drugi |  | 56 g, 1 h 54 min |
+| 896 | **[Blokada z pięcioma suwakami](pomysly/896-blokada-z-piecioma-suwakami/)** | dobra kolejność otwiera |  | 78 g, 2 h 7 min |
+| 897 | **[Skrzynka z labiryntem w wieku](pomysly/897-skrzynka-z-labiryntem-w-wieku/)** | kulka musi dojść do końca | dokup część | 92 g, 2 h 22 min |
+| 898 | **[Kryptex](pomysly/898-kryptex/)** | pięć pierścieni z literami |  | 91 g, 3 h 14 min |
+| 899 | **[Szyfr Cezara](pomysly/899-szyfr-cezara/)** | dwie tarcze z literami |  | 49 g, 1 h 35 min |
+| 900 | **[Moneta w klatce](pomysly/900-moneta-w-klatce/)** | wyciągnij monetę bez łamania | dokup część | 23 g, 1 h 17 min |
 
 ## Fidgety i mechanizmy
 

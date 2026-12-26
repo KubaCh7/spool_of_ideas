@@ -13,9 +13,15 @@ PL = Path(__file__).resolve().parent.parent.parent / "pomysly"
 EN = PL.parent.parent / "english" / "ideas"
 
 
-def szczelna(m, lekka=False):
+def wczytany_szczelny(plik):
+    """Czy siatki sa szczelne po zapisie i ponownym wczytaniu, czyli takie, jakie dostaje slicer."""
+    import trimesh
+    return all(g.is_watertight for g in trimesh.load(plik).geometry.values())
+
+
+def szczelna(m, lekka=False, od=0):
     """Zlewa wierzcholki tak, zeby siatka w pliku byla szczelna. lekka = mniejszy plik, blad do 0,012 mm."""
-    for t in ((.012, .016, .008, .02, .025, .03, .04, .05, .004, 0) if lekka else (0, .008, .015, .025, .04)):
+    for t in ((.012, .016, .008, .02, .025, .03, .04, .05, .004, 0) if lekka else (0, .008, .015, .025, .04))[od:]:
         q = m.simplify(t) if t else m
         if to_trimesh(q).is_watertight:
             return q
@@ -33,7 +39,12 @@ def zbuduj(nr):
         w = p["fun"](en=bool(j)) if dwa else czesci.get(0) or p["fun"]()
         czesci[0 if not dwa else j] = w
         c = w[0] if isinstance(w, tuple) else w
-        zapisz(plik, [(q[0].split("|")[j], szczelna(q[1], nr > 100), *q[2:]) for q in rozloz(c)])
+        for od in range(9 if nr > 100 else 4):                                # inne uproszczenie, gdy zaokraglenie w pliku otwiera siatke
+            zapisz(plik, [(q[0].split("|")[j], szczelna(q[1], nr > 100, od), *q[2:]) for q in rozloz(c)])
+            if wczytany_szczelny(plik):
+                break
+        else:
+            raise AssertionError(f"{plik.name}: siatka nieszczelna po zapisie")
     return czesci
 
 

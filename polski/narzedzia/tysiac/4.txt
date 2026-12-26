@@ -135,7 +135,7 @@ Ruchoma jaszczurka|wygina się w S|Articulated lizard|bends into an S|
 Ruchomy krab|szczypce się zamykają|Articulated crab|the claws close|
 Ruchoma gąsienica|do biurkowego spacerowania|Articulated caterpillar|crawls across the desk|
 Ruchomy pancernik|zwija się w kulę|Articulated armadillo|rolls into a ball|
-Ruchoma stonoga|trzydzieści segmentów|Articulated centipede|thirty segments|
+Ruchoma stonoga|dwadzieścia segmentów|Articulated centipede|twenty segments|
 Ruchomy lisek|puszysty ogon na stawach|Articulated fox|a bushy jointed tail|
 Ruchoma płaszczka|skrzydła falują|Articulated ray|the wings ripple|
 Ruchomy szkielet|macha rękami|Articulated skeleton|waves its arms|

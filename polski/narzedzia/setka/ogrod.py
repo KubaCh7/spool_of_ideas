@@ -253,7 +253,7 @@ def lopata():
 def narty():
     S_ = 95.0
     m = fazowany(R(S_ + 60, 70, 10), 0, 7, 1)
-    k = (walec(15, 0, 10, r2=12) + walec(12, 0, 88)).trim_by_plane((0, 0, 1), -6).rotate((-10, 0, 0))
+    k = (walec(17, -7, 10, r2=12, n=64) + walec(12, 0, 88)).trim_by_plane((0, 0, 1), -6).rotate((-10, 0, 0))
     m += suma(k.translate((s * (S_ / 2 + 13), 0, 5)) for s in (-1, 1))
     m = m.trim_by_plane((0, 0, 1), 0)
     m -= suma(walec(2.6, -1, 20, x, y, n=24) + walec(2.6, 4.2, 7.1, x, y, r2=5.4, n=32) for x in (-30, 30) for y in (-24, 24))

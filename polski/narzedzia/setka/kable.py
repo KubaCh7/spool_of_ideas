@@ -113,7 +113,7 @@ def zasilacz():
 @dom(367, "Kosz 22 x 15 cm z przegrodą: z jednej strony piloty na sztorc, z drugiej pad i ładowarki.", "A 22 x 15 cm basket with a divider: remotes upright on one side, a controller and chargers on the other.", kam=(-58, 32))
 def elektronika():
     m = kosz(222, 150, 88, 16, 1.4, 1.3, 19, 3.6)
-    return [("kosz|basket", m + klocek(-52, -50.8, -74, 74, .5, 78) + klocek(-110, -51, -.6, .6, .5, 78))]
+    return [("kosz|basket", m + klocek(-52, -50.8, -74, 74, .5, 78) + klocek(-110, -51, -.6, .6, .5, 78) + klocek(-54, -48.8, -74, 74, 0, 1.3) + klocek(-110, -51, -2.6, 2.6, 0, 1.3))]
 
 
 @dom(368, "Cztery telefony do 14 mm grubości z etui (`G`). Kable wychodzą od tyłu przez wycięcia.", "Four phones up to 14 mm thick with a case (`G`). The cables leave at the back through the notches.", kam=(-60, 26), zmiany={**TYL, "wall_loops": "3", "sparse_infill_density": "8%"})

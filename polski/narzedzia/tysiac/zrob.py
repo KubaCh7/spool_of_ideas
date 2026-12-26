@@ -21,17 +21,38 @@ TOP = {"Przegródki do szuflady na wcisk": ("w każdej szufladzie w domu się pr
        "Kaczka na sznurku": ("kłania się i każdy się uśmiecha", "it bows and everyone smiles")}
 TXT = (
     ("# 1000 kolejnych pomysłów na wydruki",
-     "Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Połowa to rzeczy do domu, reszta to hobby, gry, zabawki i ozdoby. [60 rzeczy do domu ma obrazki](DO_DOMU.md), jak wyglądają w użyciu. **Te z obrazkiem i wagą są już zaprojektowane** ({n} z 1000): klikasz nazwę i masz plik 3mf. Reszta dochodzi działami.",
+     "Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Połowa to rzeczy do domu, reszta to hobby, gry, zabawki i ozdoby. [60 rzeczy do domu ma obrazki](DO_DOMU.md), jak wyglądają w użyciu. **Te z podaną wagą i czasem są już zaprojektowane** ({n} z 1000): klikasz nazwę i masz plik 3mf. Reszta dochodzi działami.",
      "**Uwagi w tabeli**\n\n- **zmierz:** musi do czegoś pasować, więc najpierw wymiary\n- **dokup część:** śruba, magnes, dioda LED albo inny drobiazg\n- **PETG:** ciepło, słońce, woda albo większe obciążenie, zwykły PLA może tam zmięknąć albo pęknąć\n\n**Zanim wydrukujesz:** wydruk nie jest naczyniem ani zabezpieczeniem. Nie trzymaj w nim jedzenia na dłużej, nie wkładaj do zmywarki i nie polegaj na nim tam, gdzie pęknięcie może zrobić komuś krzywdę. Małe części nie są dla dzieci poniżej 3 lat.",
-     "## Od czego zacząć", "## Spis treści", "Do domu", "Reszta", "| Nr | Pomysł | Co robi | Uwagi | Obrazek | Waga i czas |", "Lista powstaje z plików w [`narzedzia/tysiac`](narzedzia/tysiac/)."),
+     "## Od czego zacząć", "## Spis treści", "Do domu", "Reszta", "| Nr | Pomysł | Co robi | Uwagi | Waga i czas |", "Lista powstaje z plików w [`narzedzia/tysiac`](narzedzia/tysiac/)."),
     ("# 1000 more print ideas",
-     "Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half of them are for the home, the rest are hobbies, games, toys and decorations. [60 home ideas have pictures](HOME.md) that show them in use. **The ones with a picture and a weight are already designed** ({n} of 1000): click the name for the 3mf file. The rest follow section by section.",
+     "Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half of them are for the home, the rest are hobbies, games, toys and decorations. [60 home ideas have pictures](HOME.md) that show them in use. **The ones with a weight and a time are already designed** ({n} of 1000): click the name for the 3mf file. The rest follow section by section.",
      "**Notes in the tables**\n\n- **measure:** it has to fit something, so sizes come first\n- **extra part:** a screw, a magnet, an LED or another small thing\n- **PETG:** heat, sun, water or a bigger load, where plain PLA can soften or crack\n\n**Before you print:** a print is not tableware or safety gear. Don't store food in it, don't put it in the dishwasher and don't rely on it where a break could hurt someone. Small parts are not for children under 3.",
-     "## Where to start", "## Contents", "For the home", "Everything else", "| No. | Idea | What it does | Notes | Picture | Weight and time |", "The list is built from the files in [`narzedzia/tysiac`](../polski/narzedzia/tysiac/)."))
+     "## Where to start", "## Contents", "For the home", "Everything else", "| No. | Idea | What it does | Notes | Weight and time |", "The list is built from the files in [`narzedzia/tysiac`](../polski/narzedzia/tysiac/)."))
 
 
 def kotwica(t):
     return re.sub(r"[^\w\- ]", "", t.lower()).replace(" ", "-")
+
+
+def slug(t):
+    for a, b in zip("ąćęłńóśźżĄĆĘŁŃÓŚŹŻ", "acelnoszzACELNOSZZ"):
+        t = t.replace(a, b)
+    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+
+
+def galeria(plik, j, i, h, L, kat, obraz, nazwa, lista):
+    """Strona jednego dzialu: 25 obrazkow po trzy w rzedzie, z linkami do folderow."""
+    sas = [f"[{x} {dzialy[k][0][j]}]({nazwa(k, dzialy[k][0])})" for x, k in ((("Poprzedni:", "Previous:")[j], i - 1), (("Następny:", "Next:")[j], i + 1)) if 0 <= k < len(dzialy) and any(q[0] in GOT for q in dzialy[k][1])]
+    o = [f"# {h[j]}", "", ("To rendery, nie zdjęcia wydruku. Kliknij obrazek, żeby zobaczyć opis i pobrać plik 3mf.", "These are renders, not photos of prints. Click a picture for the description and the 3mf file.")[j], "",
+         f"[{('Cała lista', 'Full list')[j]}](../{lista}#{kotwica(h[j])}) · " + " · ".join(sas), "", "<table>"]
+    W = [q for q in L if q[0] in GOT]
+    for k in range(0, len(W), 3):
+        o.append("<tr>")
+        for q in W[k:k + 3]:
+            f = f"../{kat}/{FOLD[j][q[0]]}/"
+            o.append(f'<td width="33%" valign="top"><a href="{f}"><img src="{f}{obraz}.jpg" width="280" alt="{q[1 + 2 * j]}"></a><br><b>{q[0]}. {q[1 + 2 * j]}</b><br>{q[2 + 2 * j]}<br>{GOT[q[0]][0]} g, {GOT[q[0]][1]}</td>')
+        o.append("</tr>")
+    plik.write_text("\n".join(o + ["</table>", "", " · ".join(sas), ""]), encoding="utf-8")
 
 
 SCENY = {m[0]: m[1:] for m in re.findall(r'^@scena\("(.*?)", "(.*?)", "(.*?)"\)$', (TU / "sceny.py").read_text(encoding="utf-8"), re.M)}
@@ -60,11 +81,18 @@ for j, plik in enumerate((TU.parent.parent / "POMYSLY_1000.md", TU.parent.parent
         if q[0] in GOT:
             return f"**[{q[1 + 2 * j]}]({kat}/{FOLD[j][q[0]]}/)**"
         return f"**[{q[1 + 2 * j]}]({kat}-1000/{q[0]}.jpg)**" if q[1] in SCENY else f"**{q[1 + 2 * j]}**"
-    mini = lambda q: f'<img src="{kat}/{FOLD[j][q[0]]}/{("podglad", "preview")[j]}.jpg" width="150">' if q[0] in GOT else ""
+    obraz = ("podglad", "preview")[j]
+    gal = plik.parent / ("galeria", "gallery")[j]
+    gal.mkdir(exist_ok=True)
+    nazwa = lambda i, h: f"{i + 1:02d}-{slug(h[j])}.md"
     ile = lambda q: f"{GOT[q[0]][0]} g, {GOT[q[0]][1]}" if q[0] in GOT else ""
-    for h, L in dzialy:
-        o += [f"## {h[j]}", "", t[7], "|---|---|---|---|---|---|"]
-        o += [f"| {q[0]} | {obr(q)} | {q[2 + 2 * j]} | {', '.join(UW[j][u] for u in q[5])} | {mini(q)} | {ile(q)} |" for q in L] + [""]
+    for i, (h, L) in enumerate(dzialy):
+        o += [f"## {h[j]}", ""]
+        if any(q[0] in GOT for q in L):
+            o += [f"**[{('Obrazki tego działu', 'Pictures of this section')[j]}]({gal.name}/{nazwa(i, h)})**", ""]
+            galeria(gal / nazwa(i, h), j, i, h, L, kat, obraz, nazwa, plik.name)
+        o += [t[7], "|---|---|---|---|---|"]
+        o += [f"| {q[0]} | {obr(q)} | {q[2 + 2 * j]} | {', '.join(UW[j][u] for u in q[5])} | {ile(q)} |" for q in L] + [""]
     plik.write_text("\n".join(o + [t[8], ""]), encoding="utf-8")
 
 GAL = (("# 60 pomysłów do domu na obrazkach", "Czarne to wydruk, reszta pokazuje, gdzie go użyć. Po trzy rzeczy z każdego domowego działu z [listy 1000 pomysłów](POMYSLY_1000.md).",

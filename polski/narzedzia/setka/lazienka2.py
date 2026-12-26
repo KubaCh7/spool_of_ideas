@@ -67,7 +67,7 @@ def patyczki():
 def platki_kosm():
     r, h = 30.0, 190.0
     m = prism(P(0, 0, r + 1.6, 96).union(box(-22, 20, 22, r + 3)), 0, h) - walec(r, 2, h + 9, n=96)
-    m -= przod(gladko(Polygon([(-r - 9, 2.0), (r + 9, 2.0), (r + 9, 6), (0, 54), (-r - 9, 6)]), 2), -99, 4)
+    m -= przod(gladko(Polygon([(-r - 9, 2.0), (r + 9, 2.0), (r + 9, 6), (0, 54), (-r - 9, 6)]), 2), -99, 0)
     m -= przod(Polygon([(-7, 66), (7, 66), (7, h - 24), (0, h - 16), (-7, h - 24)]), -99, 0)
     m -= suma(wkret(0, z, 0, 99) for z in (70, h - 24))
     return [("dozownik|dispenser", m)]
@@ -533,7 +533,7 @@ def fugi():
     sr = skret(P(.7, 0, 5.4, 48), 16, 360 * 16 / 3.2, co=.25)
     gw = skret(P(.7, 0, 5.78, 48), 20, 360 * 20 / 3.2, co=.25)
     m = fazowany(gladko(R(150, 34, 14), 1), 0, 26, 4)
-    m -= bok(affinity.translate(gladko(R(10, 16.4, 3), .1).union(Polygon([(-5, 6), (5, 6), (.3, 10.7)])), 0, 11), 0, 90)
+    m -= bok(affinity.translate(gladko(R(10, 16.4, 3), .1).union(Polygon([(-5, 6), (5, 6), (.5, 12.7)])), 0, 11), 0, 90)
     m -= gw.translate((52, 0, 14)) + prism(unary_union([box(-60 + 14 * i, -20, -57 + 14 * i, 20) for i in range(4)]), 24.6, 40)
     s = fazowany(fala(11, .8, 12), 0, 7, 1) + sr.translate((0, 0, 6.9))
     return [("raczka|handle", m), ("sruba|screw", s)], m + s.rotate((180, 0, 0)).translate((52, 0, 38))

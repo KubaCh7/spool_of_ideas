@@ -317,7 +317,7 @@ def dywanik():
 
 @dom(292, "Sześć osłonek z innym kształtem i wypukłym znakiem. Na główkę klucza do 26 x 26 x 2,6 mm: zmierz swój.", "Six covers, each with its own shape and raised mark. For key heads up to 26 x 26 x 2.6 mm: measure yours.", kam=(-75, 46), tyl=False)
 def oslonki():
-    KS = [P(0, 0, 17.4, 48), R(32, 32, 5), szesciokat(17), R(31, 34, 14), Polygon([(20.5 * np.cos(q), 20.5 * np.sin(q)) for q in np.radians(range(90, 450, 72))]).buffer(1.6), fala(20, 1.0, 9)]
+    KS = [P(0, 0, 17.4, 48), R(32, 32, 5), szesciokat(17), R(31, 34, 14), Polygon([(20.5 * np.cos(q), 20.5 * np.sin(q)) for q in np.radians(range(90, 450, 72))]).buffer(1.6), R(33, 37, 9)]
     Z = [P(0, 0, 3), box(-5, -1.2, 5, 1.2), unary_union([P(-4, 0, 2), P(4, 0, 2)]), unary_union([P(-6, 0, 1.8), P(0, 0, 1.8), P(6, 0, 1.8)]), box(-1.2, -6, 1.2, 6).union(box(-6, -1.2, 6, 1.2)), P(0, 0, 6).difference(P(0, 0, 4))]
     out = []
     for i, (k, z) in enumerate(zip(KS, Z)):

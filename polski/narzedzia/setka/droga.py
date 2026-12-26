@@ -82,14 +82,12 @@ def pompka():
 
 @dom(607, "Na bidon 74 mm (`D`), śruby M5 co 64 mm. PETG. Obręcz jest rozcięta, więc ściska butelkę.", "For a 74 mm bottle (`D`), M5 bolts 64 mm apart. PETG. The rings are split, so they grip the bottle.", kam=(-60, 22), tyl=False, zmiany=MOC)
 def bidon():
-    D = 74.0
-    r = D / 2 + .3
+    r = 74.0 / 2 + .3
     ob = P(0, 0, r + 4, 128).difference(P(0, 0, r, 128))
-    m = prism(ob, 0, 12) + prism(P(0, 0, r + 1, 96).difference(P(0, 0, r - 8, 96)), 0, 4)
-    m += (prism(ob, 0, 130) ^ przod(gladko(unary_union([box(-15, 0, 15, 130), box(-60, 92, 60, 112), Polygon([(-15, 50), (15, 50), (40, 96), (-40, 96)])]), 5), 0, 99))
-    m += (prism(ob, 0, 130) ^ przod(unary_union([LineString([(s * 40, 4), (s * 15, 100)]).buffer(5) for s in (-1, 1)] + [box(-60, 96, 60, 108)]), -99, 0))
-    m = m - klocek(-9, 9, -99, 0, 14, 200)
-    m += klocek(-11, 11, r + 1, r + 7, 0, 116)
+    m = prism(ob, 0, 112) + prism(P(0, 0, r + 1, 96).difference(P(0, 0, r - 8, 96)), 0, 4)
+    m -= suma(bok(gladko(Polygon([(-12, z), (0, z - 22), (12, z), (0, z + 22)]), 1), 0, 99).rotate((0, 0, k)) for k in (0, 40, 140, 180, 220, 320) for z in (36, 82))
+    m -= klocek(-9, 9, -99, 0, 14, 200)
+    m += klocek(-11, 11, r + 1, r + 7, 0, 112)
     m -= suma((walec(2.8, 0, 40, n=8) + walec(5, 0, 9.2, n=32)).rotate((-90, 0, 0)).translate((0, r - 6, z)) for z in (22, 86))
     return [("koszyk|cage", glowna(m))]
 
@@ -547,7 +545,7 @@ def szycie():
 def dni():
     t, d = obrotowe(15, 4.0)
     m = fazowany(gladko(P(0, 0, 36, 96).union(box(-8, 0, 8, 46)), 2), 0, 4, .5) - d - walec(3, -1, 9, 0, 40)
-    m -= suma(prism(affinity.translate(zmiesc(str(i + 1), 5, 5.6), (30.4 if i % 2 else 22.6) * np.sin(2 * np.pi * i / 31), (30.4 if i % 2 else 22.6) * np.cos(2 * np.pi * i / 31)), 3.4, 9) for i in range(31))
+    m -= suma(prism(affinity.translate(zmiesc(str(i + 1), 5, 5.6), (30.4 if i % 2 else 22.6) * np.sin(2 * np.pi * i / 32), (30.4 if i % 2 else 22.6) * np.cos(2 * np.pi * i / 32)), 3.4, 9) for i in range(31))
     t -= prism(Polygon([(-3, -10), (3, -10), (2, 4), (5, 4), (0, 13.4), (-5, 4), (-2, 4)]), 3.2, 9)
     return [("tarcza|dial", m + t, 2)]
 
@@ -641,7 +639,7 @@ def bagaz():
 
 @dom(672, "Tabliczka 5 x 3 cm. Napis z podpowiedzią wpiszesz w pliku (`T`). Nigdy nie pisz na niej samego kodu.", "A 5 x 3 cm tag. Set your hint in the source (`T`). Never write the code itself.", kam=(-78, 46), tyl=False, zmiany=ZM)
 def klodka(en=False):
-    T = ("DAD'S CAR", "+ FLOOR") if en else ("AUTO TATY", "+ PIĘTRO")
+    T = ("FIRST CAT", "+ FLOOR") if en else ("PIERWSZY KOT", "+ PIĘTRO")
     m = profil(R(56, 32, 6).union(P(-32, 0, 7)).difference(P(-33, 0, 3)), 3, .5)
     return [("tabliczka|tag", m - prism(affinity.translate(zmiesc(T[0], 7, 44), 2, 6).union(affinity.translate(zmiesc(T[1], 7, 44), 2, -6)), 2.2, 9))]
 

@@ -150,10 +150,10 @@ def cien():
 @dom(410, "Dwa wkręty 4 mm w blat od spodu i gotowe. Plecak do około 6 kg, na wydruku jeszcze niesprawdzone. Blat musi mieć przynajmniej 18 mm.",
      "Two 4 mm screws up into the desktop and it is done. For a backpack up to about 6 kg, not yet tested on a real print. The desktop must be at least 18 mm thick.", kam=(-50, 14), zmiany={**TYL, "wall_loops": "6"})
 def hak_blat():
-    g = unary_union([box(-36, -6.5, 36, 0), krzywa2([(10, -4), (12, -34), (2, -52), (-18, -55), (-30, -42), (-30, -32)], 50).buffer(5), Polygon([(4, -6), (30, -6), (13, -24)])])
+    g = unary_union([box(-54, -6.5, 36, 0), krzywa2([(10, -4), (12, -34), (2, -52), (-18, -55), (-30, -42), (-30, -32)], 50).buffer(5), Polygon([(4, -6), (30, -6), (13, -24)])])
     m = profil(g, 26, 1.4)
-    for x in (-26, 26):
-        m -= (walec(2.4, -20, 20, n=24) + walec(2.4, -6.6, -3.4, r2=2.4, n=24)).rotate((90, 0, 0)).translate((x, 0, 13)) + walec(5.4, 0, 60, n=32).rotate((90, 0, 0)).translate((x, -6.5 + 2.6, 13)) + walec(5.0, 0, 3, r2=2.4, n=32).rotate((-90, 0, 0)).translate((x, -3.9, 13))
+    for x in (-45, 26):
+        m -= (walec(2.4, -20, 20, n=24) + walec(2.4, -6.6, -3.4, r2=2.4, n=24)).rotate((90, 0, 0)).translate((x, 0, 13)) + (walec(5.4, 0, 60, n=32) + walec(7.6, 0, 60, n=4)).rotate((90, 0, 0)).translate((x, -6.5 + 2.6, 13)) + walec(5.0, 0, 3, r2=2.4, n=32).rotate((-90, 0, 0)).translate((x, -3.9, 13))
     return [("hak|hook", m)], stoi(m)
 
 

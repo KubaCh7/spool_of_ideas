@@ -209,6 +209,16 @@ def zawieszka(T, przod_, tyl, reszta, szer=20.0, t=3.4):
     return profil(g, szer, .7)
 
 
+def hak_plytki(T, szer=24.0, tyl=22.0, t=3.4, gr=3.4):
+    """Osobny hak na krawedz grubosci T, wciskany w szczeliny plaskiej plytki o grubosci gr.
+    Zwraca (hak do druku, funkcja szczelina(x, y), funkcja na_plytce(x, y)). Plytka lezy licem na stole, plecy u gory, y = gora."""
+    g = unary_union([box(-gr, 0, .1, t), box(0, -5, 3, t), box(0, 0, T + 3.4, t), box(T, -tyl, T + 3.4, t), P(T + .2, -tyl + 2, 1.1)])
+    h = profil(gladko(g, .3).union(box(-gr, 0, .1, t)), szer, .4)
+    sz = lambda x, y: klocek(x - szer / 2 - .12, x + szer / 2 + .12, y - .06, y + t + .06, -1, gr + 1)
+    na = lambda x, y: h.transform(np.array([[0, 0, 1, x - szer / 2], [0, 1, 0, y], [1, 0, 0, gr]], float))
+    return h, sz, na
+
+
 def z_oczkiem(ksz, x, r=3.4, gr=3.0):
     """Plaska zawieszka z oczkiem na wcisk na kabel, ucho albo pasek."""
     g = ksz.union(P(x, 0, r + 2.8)).union(box(min(0, x), -3, max(0, x), 3).difference(P(x, 0, r)))

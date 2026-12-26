@@ -2,7 +2,7 @@
 
 These are renders, not photos of prints. Click a picture for the description and the 3mf file.
 
-[Full list](../IDEAS_1000.md#puzzles) · [Previous: Board and card games](31-board-and-card-games.md)
+[Full list](../IDEAS_1000.md#puzzles) · [Previous: Board and card games](31-board-and-card-games.md) · [Next: Fidgets and mechanisms](33-fidgets-and-mechanisms.md)
 
 <table>
 <tr>
@@ -50,4 +50,4 @@ These are renders, not photos of prints. Click a picture for the description and
 </tr>
 </table>
 
-[Previous: Board and card games](31-board-and-card-games.md)
+[Previous: Board and card games](31-board-and-card-games.md) · [Next: Fidgets and mechanisms](33-fidgets-and-mechanisms.md)

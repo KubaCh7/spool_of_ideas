@@ -2,7 +2,7 @@
 
 To rendery, nie zdjęcia wydruku. Kliknij obrazek, żeby zobaczyć opis i pobrać plik 3mf.
 
-[Cała lista](../POMYSLY_1000.md#łamigłówki) · [Poprzedni: Gry planszowe i karciane](31-gry-planszowe-i-karciane.md)
+[Cała lista](../POMYSLY_1000.md#łamigłówki) · [Poprzedni: Gry planszowe i karciane](31-gry-planszowe-i-karciane.md) · [Następny: Fidgety i mechanizmy](33-fidgety-i-mechanizmy.md)
 
 <table>
 <tr>
@@ -50,4 +50,4 @@ To rendery, nie zdjęcia wydruku. Kliknij obrazek, żeby zobaczyć opis i pobra�
 </tr>
 </table>
 
-[Poprzedni: Gry planszowe i karciane](31-gry-planszowe-i-karciane.md)
+[Poprzedni: Gry planszowe i karciane](31-gry-planszowe-i-karciane.md) · [Następny: Fidgety i mechanizmy](33-fidgety-i-mechanizmy.md)

@@ -1098,148 +1098,158 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 
 ## Fidgets and mechanisms
 
+**[Pictures of this section](gallery/33-fidgets-and-mechanisms.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 901 | **Printed bike chain** | bends and clicks |  |  |
-| 902 | **Chainmail patch** | fabric made of rings |  |  |
-| 903 | **Folding infinity cube** | eight cubes on hinges |  |  |
-| 904 | **Kaleidocycle** | a ring that turns inside out |  |  |
-| 905 | **Heart gears** | two hearts turning together |  |  |
-| 906 | **Oval gears** | speeds up and slows down |  |  |
-| 907 | **Square gears** | and yes, they work |  |  |
-| 908 | **Geneva drive** | steps like a watch |  |  |
-| 909 | **Worm drive** | lots of turns, little motion |  |  |
-| 910 | **Universal joint** | spins at an angle |  |  |
-| 911 | **Million-to-one gearbox** | the last wheel won't move in your lifetime |  |  |
-| 912 | **Clock escapement** | ticks on a weight | extra part |  |
-| 913 | **Hand-crank piston engine** | the pistons really move |  |  |
-| 914 | **Radial engine** | five cylinders in a circle |  |  |
-| 915 | **Two-speed gearbox** | shift with a lever |  |  |
-| 916 | **Differential** | shows why cars need one |  |  |
-| 917 | **Ratchet winch** | lifts and holds |  |  |
-| 918 | **Camera iris** | opens with a dial |  |  |
-| 919 | **Expanding sphere** | grows and shrinks |  |  |
-| 920 | **Pen click fidget** | all click, no pen |  |  |
-| 921 | **Toggle switch fidget** | a proper snap |  |  |
-| 922 | **Safe dial** | twelve clicks per turn |  |  |
-| 923 | **Pop panel** | printed spring bubbles |  |  |
-| 924 | **Ball roller cube** | press the balls in |  |  |
-| 925 | **Hand-crank useless box** | a finger pops out and shuts it |  |  |
+| 901 | **[Printed bike chain](ideas/901-printed-bike-chain/)** | bends and clicks |  | 22 g, 1 h 11 min |
+| 902 | **[Chainmail patch](ideas/902-chainmail-patch/)** | fabric made of rings |  | 19 g, 56 min |
+| 903 | **[Folding infinity cube](ideas/903-folding-infinity-cube/)** | eight cubes on hinges |  | 49 g, 1 h 48 min |
+| 904 | **[Kaleidocycle](ideas/904-kaleidocycle/)** | a ring that turns inside out |  | 27 g, 53 min |
+| 905 | **[Heart gears](ideas/905-heart-gears/)** | two hearts turning together |  | 23 g, 1 h 6 min |
+| 906 | **[Oval gears](ideas/906-oval-gears/)** | speeds up and slows down |  | 24 g, 1 h 5 min |
+| 907 | **[Square gears](ideas/907-square-gears/)** | and yes, they work |  | 24 g, 1 h 8 min |
+| 908 | **[Geneva drive](ideas/908-geneva-drive/)** | steps like a watch |  | 34 g, 1 h 11 min |
+| 909 | **[Worm drive](ideas/909-worm-drive/)** | lots of turns, little motion |  | 32 g, 1 h 34 min |
+| 910 | **[Universal joint](ideas/910-universal-joint/)** | spins at an angle |  | 28 g, 1 h 8 min |
+| 911 | **[Million-to-one gearbox](ideas/911-million-to-one-gearbox/)** | the last wheel won't move in your lifetime |  | 68 g, 3 h 21 min |
+| 912 | **[Clock escapement](ideas/912-clock-escapement/)** | ticks on a weight | extra part | 42 g, 1 h 35 min |
+| 913 | **[Hand-crank piston engine](ideas/913-hand-crank-piston-engine/)** | the pistons really move |  | 41 g, 1 h 18 min |
+| 914 | **[Radial engine](ideas/914-radial-engine/)** | five cylinders in a circle |  | 85 g, 2 h 34 min |
+| 915 | **[Two-speed gearbox](ideas/915-two-speed-gearbox/)** | shift with a lever |  | 80 g, 2 h 52 min |
+| 916 | **[Differential](ideas/916-differential/)** | shows why cars need one |  | 64 g, 2 h 28 min |
+| 917 | **[Ratchet winch](ideas/917-ratchet-winch/)** | lifts and holds |  | 45 g, 1 h 39 min |
+| 918 | **[Camera iris](ideas/918-camera-iris/)** | opens with a dial |  | 43 g, 1 h 24 min |
+| 919 | **[Expanding sphere](ideas/919-expanding-sphere/)** | grows and shrinks |  | 29 g, 1 h 24 min |
+| 920 | **[Pen click fidget](ideas/920-pen-click-fidget/)** | all click, no pen |  | 22 g, 46 min |
+| 921 | **[Toggle switch fidget](ideas/921-toggle-switch-fidget/)** | a proper snap |  | 40 g, 1 h 15 min |
+| 922 | **[Safe dial](ideas/922-safe-dial/)** | twelve clicks per turn |  | 35 g, 1 h 14 min |
+| 923 | **[Pop panel](ideas/923-pop-panel/)** | printed spring bubbles |  | 50 g, 1 h 54 min |
+| 924 | **[Ball roller cube](ideas/924-ball-roller-cube/)** | press the balls in |  | 30 g, 1 h 10 min |
+| 925 | **[Hand-crank useless box](ideas/925-hand-crank-useless-box/)** | a finger pops out and shuts it |  | 38 g, 1 h 13 min |
 
 ## Toys
 
+**[Pictures of this section](gallery/34-toys.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 926 | **Modular marble run** | bends, funnels and slides | extra part |  |
-| 927 | **Rubber band plane** | a printed propeller | extra part |  |
-| 928 | **Pull-string flyer** | flies to the ceiling |  |  |
-| 929 | **Indoor boomerang** | light, and it comes back |  |  |
-| 930 | **Flying ring** | thin rings fly far |  |  |
-| 931 | **Crocodile hand puppet** | snaps its jaws |  |  |
-| 932 | **Finger puppets** | five characters |  |  |
-| 933 | **Ball-joint robot** | poses any way you like |  |  |
-| 934 | **Ramp walker** | walks downhill by itself |  |  |
-| 935 | **Balancing bird** | stands on its beak |  |  |
-| 936 | **Pull-along duck** | bows as it rolls |  |  |
-| 937 | **Rocking horse** | a small one on rockers |  |  |
-| 938 | **Spinning top launcher** | a gear and a rip strip |  |  |
-| 939 | **Dolls' house furniture** | a table, chairs and a bed |  |  |
-| 940 | **Toy pots and pans** | with lids |  |  |
-| 941 | **Cut-apart vegetables** | halves that snap together |  |  |
-| 942 | **Toy cash register** | a drawer and buttons |  |  |
-| 943 | **Chunky blocks** | big ones for small hands |  |  |
-| 944 | **Track adapters** | join wooden track to blocks | measure |  |
-| 945 | **Shape sorter** | every block has one hole |  |  |
-| 946 | **Number puzzle** | zero to nine in a tray |  |  |
-| 947 | **Tin can stilt caps** | caps for cans and string | measure |  |
-| 948 | **Pinwheel** | spins on a pencil |  |  |
-| 949 | **Bubble wands** | five shapes and a tray |  |  |
-| 950 | **String telephone** | two cups that really work |  |  |
+| 926 | **[Modular marble run](ideas/926-modular-marble-run/)** | bends, funnels and slides | extra part | 69 g, 2 h 23 min |
+| 927 | **[Rubber band plane](ideas/927-rubber-band-plane/)** | a printed propeller | extra part | 15 g, 53 min |
+| 928 | **[Pull-string flyer](ideas/928-pull-string-flyer/)** | flies to the ceiling |  | 49 g, 2 h 11 min |
+| 929 | **[Indoor boomerang](ideas/929-indoor-boomerang/)** | light, and it comes back |  | 17 g, 36 min |
+| 930 | **[Flying ring](ideas/930-flying-ring/)** | thin rings fly far |  | 44 g, 1 h 23 min |
+| 931 | **[Crocodile hand puppet](ideas/931-crocodile-hand-puppet/)** | snaps its jaws |  | 64 g, 2 h 0 min |
+| 932 | **[Finger puppets](ideas/932-finger-puppets/)** | five characters |  | 44 g, 1 h 53 min |
+| 933 | **[Ball-joint robot](ideas/933-ball-joint-robot/)** | poses any way you like |  | 61 g, 2 h 16 min |
+| 934 | **[Ramp walker](ideas/934-ramp-walker/)** | walks downhill by itself |  | 24 g, 50 min |
+| 935 | **[Balancing bird](ideas/935-balancing-bird/)** | stands on its beak |  | 48 g, 1 h 57 min |
+| 936 | **[Pull-along duck](ideas/936-pull-along-duck/)** | bows as it rolls |  | 41 g, 1 h 32 min |
+| 937 | **[Rocking horse](ideas/937-rocking-horse/)** | a small one on rockers |  | 37 g, 1 h 14 min |
+| 938 | **[Spinning top launcher](ideas/938-spinning-top-launcher/)** | a gear and a rip strip |  | 46 g, 1 h 37 min |
+| 939 | **[Dolls' house furniture](ideas/939-dolls-house-furniture/)** | a table, chairs and a bed |  | 167 g, 4 h 47 min |
+| 940 | **[Toy pots and pans](ideas/940-toy-pots-and-pans/)** | with lids |  | 106 g, 2 h 53 min |
+| 941 | **[Cut-apart vegetables](ideas/941-cut-apart-vegetables/)** | halves that snap together |  | 68 g, 2 h 22 min |
+| 942 | **[Toy cash register](ideas/942-toy-cash-register/)** | a drawer and buttons |  | 260 g, 6 h 36 min |
+| 943 | **[Chunky blocks](ideas/943-chunky-blocks/)** | big ones for small hands |  | 204 g, 6 h 55 min |
+| 944 | **[Track adapters](ideas/944-track-adapters/)** | join wooden track to blocks | measure | 42 g, 1 h 12 min |
+| 945 | **[Shape sorter](ideas/945-shape-sorter/)** | every block has one hole |  | 175 g, 4 h 28 min |
+| 946 | **[Number puzzle](ideas/946-number-puzzle/)** | zero to nine in a tray |  | 159 g, 4 h 41 min |
+| 947 | **[Tin can stilt caps](ideas/947-tin-can-stilt-caps/)** | caps for cans and string | measure | 73 g, 1 h 51 min |
+| 948 | **[Pinwheel](ideas/948-pinwheel/)** | spins on a pencil |  | 19 g, 54 min |
+| 949 | **[Bubble wands](ideas/949-bubble-wands/)** | five shapes and a tray |  | 59 g, 1 h 37 min |
+| 950 | **[String telephone](ideas/950-string-telephone/)** | two cups that really work |  | 53 g, 1 h 21 min |
 
 ## Vehicles and models
 
+**[Pictures of this section](gallery/35-vehicles-and-models.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 951 | **Steam locomotive** | the rods move with the wheels |  |  |
-| 952 | **Train wagons** | coal, tank and passenger |  |  |
-| 953 | **Tram** | the doors slide |  |  |
-| 954 | **Double-decker bus** | with stairs and seats |  |  |
-| 955 | **Tractor and trailer** | the trailer tips |  |  |
-| 956 | **Bin lorry** | lifts a bin |  |  |
-| 957 | **Fire engine** | the ladder extends and turns |  |  |
-| 958 | **Mobile crane** | a hook, a string and a crank | extra part |  |
-| 959 | **Road roller** | for building toy roads |  |  |
-| 960 | **Racing car** | slim with big wings |  |  |
-| 961 | **50s convertible** | fins and whitewall rims |  |  |
-| 962 | **Camper van** | the roof lifts to show a bed |  |  |
-| 963 | **Motorbike** | steers and has a stand |  |  |
-| 964 | **Scooter** | straight from an Italian holiday |  |  |
-| 965 | **Sailing boat** | press-fit sails |  |  |
-| 966 | **Pirate ship** | snap-in masts |  |  |
-| 967 | **Submarine** | the periscope turns |  |  |
-| 968 | **Aircraft carrier** | six planes on deck |  |  |
-| 969 | **Airliner on a stand** | like at a travel agent's |  |  |
-| 970 | **Biplane** | the propeller spins |  |  |
-| 971 | **Hot-air balloon** | hangs from the ceiling |  |  |
-| 972 | **Airship** | flies above the desk |  |  |
-| 973 | **Space shuttle** | the bay doors open |  |  |
-| 974 | **Mars rover** | six wheels on rockers |  |  |
-| 975 | **Space station** | snap-together modules |  |  |
+| 951 | **[Steam locomotive](ideas/951-steam-locomotive/)** | the rods move with the wheels |  | 62 g, 2 h 3 min |
+| 952 | **[Train wagons](ideas/952-train-wagons/)** | coal, tank and passenger |  | 119 g, 3 h 51 min |
+| 953 | **[Tram](ideas/953-tram/)** | the doors slide |  | 91 g, 2 h 59 min |
+| 954 | **[Double-decker bus](ideas/954-double-decker-bus/)** | with stairs and seats |  | 100 g, 3 h 27 min |
+| 955 | **[Tractor and trailer](ideas/955-tractor-and-trailer/)** | the trailer tips |  | 57 g, 2 h 26 min |
+| 956 | **[Bin lorry](ideas/956-bin-lorry/)** | lifts a bin |  | 71 g, 2 h 46 min |
+| 957 | **[Fire engine](ideas/957-fire-engine/)** | the ladder extends and turns |  | 62 g, 2 h 21 min |
+| 958 | **[Mobile crane](ideas/958-mobile-crane/)** | a hook, a string and a crank | extra part | 62 g, 2 h 40 min |
+| 959 | **[Road roller](ideas/959-road-roller/)** | for building toy roads |  | 43 g, 1 h 53 min |
+| 960 | **[Racing car](ideas/960-racing-car/)** | slim with big wings |  | 29 g, 1 h 27 min |
+| 961 | **[50s convertible](ideas/961-50s-convertible/)** | fins and whitewall rims |  | 43 g, 1 h 53 min |
+| 962 | **[Camper van](ideas/962-camper-van/)** | the roof lifts to show a bed |  | 70 g, 2 h 31 min |
+| 963 | **[Motorbike](ideas/963-motorbike/)** | steers and has a stand |  | 26 g, 1 h 19 min |
+| 964 | **[Scooter](ideas/964-scooter/)** | straight from an Italian holiday |  | 36 g, 1 h 26 min |
+| 965 | **[Sailing boat](ideas/965-sailing-boat/)** | press-fit sails |  | 42 g, 1 h 12 min |
+| 966 | **[Pirate ship](ideas/966-pirate-ship/)** | snap-in masts |  | 77 g, 3 h 2 min |
+| 967 | **[Submarine](ideas/967-submarine/)** | the periscope turns |  | 51 g, 1 h 57 min |
+| 968 | **[Aircraft carrier](ideas/968-aircraft-carrier/)** | six planes on deck |  | 78 g, 2 h 20 min |
+| 969 | **[Airliner on a stand](ideas/969-airliner-on-a-stand/)** | like at a travel agent's |  | 53 g, 1 h 46 min |
+| 970 | **[Biplane](ideas/970-biplane/)** | the propeller spins |  | 33 g, 1 h 21 min |
+| 971 | **[Hot-air balloon](ideas/971-hot-air-balloon/)** | hangs from the ceiling |  | 52 g, 1 h 53 min |
+| 972 | **[Airship](ideas/972-airship/)** | flies above the desk |  | 54 g, 2 h 1 min |
+| 973 | **[Space shuttle](ideas/973-space-shuttle/)** | the bay doors open |  | 47 g, 1 h 49 min |
+| 974 | **[Mars rover](ideas/974-mars-rover/)** | six wheels on rockers |  | 58 g, 2 h 59 min |
+| 975 | **[Space station](ideas/975-space-station/)** | snap-together modules |  | 77 g, 2 h 39 min |
 
 ## Animals and figures
 
+**[Pictures of this section](gallery/36-animals-and-figures.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 976 | **Articulated axolotl** | moving gills and tail |  |  |
-| 977 | **Articulated dachshund** | long and bendy |  |  |
-| 978 | **Articulated lizard** | bends into an S |  |  |
-| 979 | **Articulated crab** | the claws close |  |  |
-| 980 | **Articulated caterpillar** | crawls across the desk |  |  |
-| 981 | **Articulated armadillo** | rolls into a ball |  |  |
-| 982 | **Articulated centipede** | twenty segments |  |  |
-| 983 | **Articulated fox** | a bushy jointed tail |  |  |
-| 984 | **Articulated ray** | the wings ripple |  |  |
-| 985 | **Articulated skeleton** | waves its arms |  |  |
-| 986 | **Frog on a leaf** | the leaf holds your rings |  |  |
-| 987 | **Shelf owl** | perches on the edge |  |  |
-| 988 | **Whale pen holder** | pens instead of a spout |  |  |
-| 989 | **Elephant phone stand** | the trunk holds the screen |  |  |
-| 990 | **Sticky note lion** | the notes are its mane |  |  |
-| 991 | **Toothpick hedgehog** | you add the spikes |  |  |
-| 992 | **Monitor sloth** | hangs from the edge | measure |  |
-| 993 | **Wobble penguin** | always stands back up | extra part |  |
-| 994 | **Duck family** | one big and four small |  |  |
-| 995 | **Cat in a box** | only ears and a tail stick out |  |  |
-| 996 | **Sushi cat** | asleep on rice |  |  |
-| 997 | **Doughnut cat** | curled around the hole |  |  |
-| 998 | **Knight cat** | small armour, big ego |  |  |
-| 999 | **Astronaut cat** | the helmet comes off |  |  |
-| 1000 | **King cat on a throne** | other cats can sit there too |  |  |
+| 976 | **[Articulated axolotl](ideas/976-articulated-axolotl/)** | moving gills and tail |  | 33 g, 1 h 26 min |
+| 977 | **[Articulated dachshund](ideas/977-articulated-dachshund/)** | long and bendy |  | 33 g, 1 h 20 min |
+| 978 | **[Articulated lizard](ideas/978-articulated-lizard/)** | bends into an S |  | 23 g, 1 h 2 min |
+| 979 | **[Articulated crab](ideas/979-articulated-crab/)** | the claws close |  | 33 g, 1 h 19 min |
+| 980 | **[Articulated caterpillar](ideas/980-articulated-caterpillar/)** | crawls across the desk |  | 30 g, 1 h 20 min |
+| 981 | **[Articulated armadillo](ideas/981-articulated-armadillo/)** | rolls into a ball |  | 71 g, 2 h 25 min |
+| 982 | **[Articulated centipede](ideas/982-articulated-centipede/)** | twenty segments |  | 22 g, 1 h 18 min |
+| 983 | **[Articulated fox](ideas/983-articulated-fox/)** | a bushy jointed tail |  | 29 g, 1 h 10 min |
+| 984 | **[Articulated ray](ideas/984-articulated-ray/)** | the wings ripple |  | 37 g, 1 h 19 min |
+| 985 | **[Articulated skeleton](ideas/985-articulated-skeleton/)** | waves its arms |  | 14 g, 52 min |
+| 986 | **[Frog on a leaf](ideas/986-frog-on-a-leaf/)** | the leaf holds your rings |  | 49 g, 1 h 36 min |
+| 987 | **[Shelf owl](ideas/987-shelf-owl/)** | perches on the edge |  | 33 g, 1 h 17 min |
+| 988 | **[Whale pen holder](ideas/988-whale-pen-holder/)** | pens instead of a spout |  | 75 g, 2 h 30 min |
+| 989 | **[Elephant phone stand](ideas/989-elephant-phone-stand/)** | the trunk holds the screen |  | 74 g, 2 h 22 min |
+| 990 | **[Sticky note lion](ideas/990-sticky-note-lion/)** | the notes are its mane |  | 55 g, 2 h 0 min |
+| 991 | **[Toothpick hedgehog](ideas/991-toothpick-hedgehog/)** | you add the spikes |  | 31 g, 1 h 17 min |
+| 992 | **[Monitor sloth](ideas/992-monitor-sloth/)** | hangs from the edge | measure | 24 g, 57 min |
+| 993 | **[Wobble penguin](ideas/993-wobble-penguin/)** | always stands back up | extra part | 27 g, 1 h 6 min |
+| 994 | **[Duck family](ideas/994-duck-family/)** | one big and four small |  | 37 g, 1 h 33 min |
+| 995 | **[Cat in a box](ideas/995-cat-in-a-box/)** | only ears and a tail stick out |  | 67 g, 1 h 56 min |
+| 996 | **[Sushi cat](ideas/996-sushi-cat/)** | asleep on rice |  | 41 g, 1 h 27 min |
+| 997 | **[Doughnut cat](ideas/997-doughnut-cat/)** | curled around the hole |  | 45 g, 1 h 31 min |
+| 998 | **[Knight cat](ideas/998-knight-cat/)** | small armour, big ego |  | 41 g, 1 h 28 min |
+| 999 | **[Astronaut cat](ideas/999-astronaut-cat/)** | the helmet comes off |  | 55 g, 1 h 53 min |
+| 1000 | **[King cat on a throne](ideas/1000-king-cat-on-a-throne/)** | other cats can sit there too |  | 93 g, 3 h 3 min |
 
 ## Decorations
 
+**[Pictures of this section](gallery/37-decorations.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 1001 | **Forest lantern** | deer among the trees | extra part |  |
-| 1002 | **Ocean lantern** | fish and seaweed | extra part |  |
-| 1003 | **Rooftop cats lantern** | cats and a moon | extra part |  |
-| 1004 | **One-line wall art** | a face or a cat in one stroke |  |  |
-| 1005 | **Hexagon wall tiles** | arrange your own pattern |  |  |
-| 1006 | **Shelf letter** | big, filled with flowers |  |  |
-| 1007 | **Name sign** | a name on one base |  |  |
-| 1008 | **Single-stem vase** | for dried grass or a tube | measure |  |
-| 1009 | **Wave vase** | walls like frozen water |  |  |
-| 1010 | **Leaf bowl** | overlapping leaves |  |  |
-| 1011 | **Stepped LED candle holder** | five levels | extra part |  |
-| 1012 | **Triangle bunting** | threaded on a string |  |  |
-| 1013 | **Dreamcatcher** | a lace ring and feathers |  |  |
-| 1014 | **Wind chime** | a soft clatter |  |  |
-| 1015 | **Planet mobile** | planets on threads |  |  |
-| 1016 | **Wall moon** | a crescent with craters | extra part |  |
-| 1017 | **Moon phases** | seven in a row |  |  |
-| 1018 | **Layered mountains** | three layers of depth |  |  |
-| 1019 | **Forest shadow box** | trees behind trees |  |  |
-| 1020 | **Leaf skeleton** | for a frame |  |  |
+| 1001 | **[Forest lantern](ideas/1001-forest-lantern/)** | deer among the trees | extra part | 43 g, 1 h 44 min |
+| 1002 | **[Ocean lantern](ideas/1002-ocean-lantern/)** | fish and seaweed | extra part | 52 g, 1 h 44 min |
+| 1003 | **[Rooftop cats lantern](ideas/1003-rooftop-cats-lantern/)** | cats and a moon | extra part | 42 g, 1 h 47 min |
+| 1004 | **[One-line wall art](ideas/1004-one-line-wall-art/)** | a face or a cat in one stroke |  | 10 g, 27 min |
+| 1005 | **[Hexagon wall tiles](ideas/1005-hexagon-wall-tiles/)** | arrange your own pattern |  | 102 g, 3 h 23 min |
+| 1006 | **[Shelf letter](ideas/1006-shelf-letter/)** | big, filled with flowers |  | 110 g, 3 h 58 min |
+| 1007 | **[Name sign](ideas/1007-name-sign/)** | a name on one base |  | 57 g, 1 h 43 min |
+| 1008 | **[Single-stem vase](ideas/1008-single-stem-vase/)** | for dried grass or a tube | measure | 64 g, 1 h 55 min |
+| 1009 | **[Wave vase](ideas/1009-wave-vase/)** | walls like frozen water |  | 88 g, 4 h 19 min |
+| 1010 | **[Leaf bowl](ideas/1010-leaf-bowl/)** | overlapping leaves |  | 51 g, 2 h 46 min |
+| 1011 | **[Stepped LED candle holder](ideas/1011-stepped-led-candle-holder/)** | five levels | extra part | 108 g, 2 h 46 min |
+| 1012 | **[Triangle bunting](ideas/1012-triangle-bunting/)** | threaded on a string |  | 33 g, 1 h 17 min |
+| 1013 | **[Dreamcatcher](ideas/1013-dreamcatcher/)** | a lace ring and feathers |  | 25 g, 1 h 6 min |
+| 1014 | **[Wind chime](ideas/1014-wind-chime/)** | a soft clatter |  | 63 g, 2 h 56 min |
+| 1015 | **[Planet mobile](ideas/1015-planet-mobile/)** | planets on threads |  | 49 g, 1 h 58 min |
+| 1016 | **[Wall moon](ideas/1016-wall-moon/)** | a crescent with craters | extra part | 57 g, 1 h 55 min |
+| 1017 | **[Moon phases](ideas/1017-moon-phases/)** | seven in a row |  | 10 g, 29 min |
+| 1018 | **[Layered mountains](ideas/1018-layered-mountains/)** | three layers of depth |  | 76 g, 2 h 8 min |
+| 1019 | **[Forest shadow box](ideas/1019-forest-shadow-box/)** | trees behind trees |  | 102 g, 2 h 53 min |
+| 1020 | **[Leaf skeleton](ideas/1020-leaf-skeleton/)** | for a frame |  | 5 g, 26 min |
 | 1021 | **Möbius sculpture** | a loop with one side |  |  |
 | 1022 | **Low poly skull** | for books or an LED candle |  |  |
 | 1023 | **Museum cat bust** | on a plinth |  |  |

@@ -1098,148 +1098,158 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 
 ## Fidgety i mechanizmy
 
+**[Obrazki tego działu](galeria/33-fidgety-i-mechanizmy.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 901 | **Łańcuch rowerowy z druku** | zgina się i klika |  |  |
-| 902 | **Siatka kolczuga** | materiał z kółek |  |  |
-| 903 | **Kostka składana w nieskończoność** | osiem kostek na zawiasach |  |  |
-| 904 | **Kalejdocykl** | pierścień czworościanów, kręcisz w kółko |  |  |
-| 905 | **Zębatki serca** | dwa serca kręcą się razem |  |  |
-| 906 | **Zębatka owalna** | przyspiesza i zwalnia |  |  |
-| 907 | **Zębatka kwadratowa** | naprawdę działa |  |  |
-| 908 | **Krzyż maltański** | obrót skokowy jak w zegarku |  |  |
-| 909 | **Przekładnia ślimakowa** | dużo kręcenia, mało ruchu |  |  |
-| 910 | **Przegub Cardana** | kręci się pod kątem |  |  |
-| 911 | **Przekładnia na dwa miliony** | ostatnie koło nie drgnie za twojego życia |  |  |
-| 912 | **Mechanizm zegara: wychwyt** | tyka na ciężarku | dokup część |  |
-| 913 | **Silnik tłokowy na korbkę** | tłoki chodzą w górę i w dół |  |  |
-| 914 | **Silnik gwiazdowy** | pięć cylindrów w kole |  |  |
-| 915 | **Skrzynia biegów z dwoma biegami** | wrzucasz drążkiem |  |  |
-| 916 | **Dyferencjał** | widać, po co jest w aucie |  |  |
-| 917 | **Blokada zapadkowa** | podnosi ciężarek i nie puszcza |  |  |
-| 918 | **Iris jak w aparacie** | przesłona otwiera się pokrętłem |  |  |
-| 919 | **Kula Hobermana mini** | rozciąga się i zwija |  |  |
-| 920 | **Długopis kliknięty bez długopisu** | sam mechanizm |  |  |
-| 921 | **Przełącznik dźwigniowy** | przeskakuje z porządnym kliknięciem |  |  |
-| 922 | **Pokrętło sejfowe** | dwanaście kliknięć na obrót |  |  |
-| 923 | **Łamacz bąbelków** | bąbelki na sprężynach z druku |  |  |
-| 924 | **Kostka z kulkami do turlania** | kulki wciskane po druku |  |  |
-| 925 | **Maszyna bezużyteczna na korbkę** | palec wychodzi i ją wyłącza |  |  |
+| 901 | **[Łańcuch rowerowy z druku](pomysly/901-lancuch-rowerowy-z-druku/)** | zgina się i klika |  | 22 g, 1 h 11 min |
+| 902 | **[Siatka kolczuga](pomysly/902-siatka-kolczuga/)** | materiał z kółek |  | 19 g, 56 min |
+| 903 | **[Kostka składana w nieskończoność](pomysly/903-kostka-skladana-w-nieskonczonosc/)** | osiem kostek na zawiasach |  | 49 g, 1 h 48 min |
+| 904 | **[Kalejdocykl](pomysly/904-kalejdocykl/)** | pierścień czworościanów, kręcisz w kółko |  | 27 g, 53 min |
+| 905 | **[Zębatki serca](pomysly/905-zebatki-serca/)** | dwa serca kręcą się razem |  | 23 g, 1 h 6 min |
+| 906 | **[Zębatka owalna](pomysly/906-zebatka-owalna/)** | przyspiesza i zwalnia |  | 24 g, 1 h 5 min |
+| 907 | **[Zębatka kwadratowa](pomysly/907-zebatka-kwadratowa/)** | naprawdę działa |  | 24 g, 1 h 8 min |
+| 908 | **[Krzyż maltański](pomysly/908-krzyz-maltanski/)** | obrót skokowy jak w zegarku |  | 34 g, 1 h 11 min |
+| 909 | **[Przekładnia ślimakowa](pomysly/909-przekladnia-slimakowa/)** | dużo kręcenia, mało ruchu |  | 32 g, 1 h 34 min |
+| 910 | **[Przegub Cardana](pomysly/910-przegub-cardana/)** | kręci się pod kątem |  | 28 g, 1 h 8 min |
+| 911 | **[Przekładnia na dwa miliony](pomysly/911-przekladnia-na-dwa-miliony/)** | ostatnie koło nie drgnie za twojego życia |  | 68 g, 3 h 21 min |
+| 912 | **[Mechanizm zegara: wychwyt](pomysly/912-mechanizm-zegara-wychwyt/)** | tyka na ciężarku | dokup część | 42 g, 1 h 35 min |
+| 913 | **[Silnik tłokowy na korbkę](pomysly/913-silnik-tlokowy-na-korbke/)** | tłoki chodzą w górę i w dół |  | 41 g, 1 h 18 min |
+| 914 | **[Silnik gwiazdowy](pomysly/914-silnik-gwiazdowy/)** | pięć cylindrów w kole |  | 85 g, 2 h 34 min |
+| 915 | **[Skrzynia biegów z dwoma biegami](pomysly/915-skrzynia-biegow-z-dwoma-biegami/)** | wrzucasz drążkiem |  | 80 g, 2 h 52 min |
+| 916 | **[Dyferencjał](pomysly/916-dyferencjal/)** | widać, po co jest w aucie |  | 64 g, 2 h 28 min |
+| 917 | **[Blokada zapadkowa](pomysly/917-blokada-zapadkowa/)** | podnosi ciężarek i nie puszcza |  | 45 g, 1 h 39 min |
+| 918 | **[Iris jak w aparacie](pomysly/918-iris-jak-w-aparacie/)** | przesłona otwiera się pokrętłem |  | 43 g, 1 h 24 min |
+| 919 | **[Kula Hobermana mini](pomysly/919-kula-hobermana-mini/)** | rozciąga się i zwija |  | 29 g, 1 h 24 min |
+| 920 | **[Długopis kliknięty bez długopisu](pomysly/920-dlugopis-klikniety-bez-dlugopisu/)** | sam mechanizm |  | 22 g, 46 min |
+| 921 | **[Przełącznik dźwigniowy](pomysly/921-przelacznik-dzwigniowy/)** | przeskakuje z porządnym kliknięciem |  | 40 g, 1 h 15 min |
+| 922 | **[Pokrętło sejfowe](pomysly/922-pokretlo-sejfowe/)** | dwanaście kliknięć na obrót |  | 35 g, 1 h 14 min |
+| 923 | **[Łamacz bąbelków](pomysly/923-lamacz-babelkow/)** | bąbelki na sprężynach z druku |  | 50 g, 1 h 54 min |
+| 924 | **[Kostka z kulkami do turlania](pomysly/924-kostka-z-kulkami-do-turlania/)** | kulki wciskane po druku |  | 30 g, 1 h 10 min |
+| 925 | **[Maszyna bezużyteczna na korbkę](pomysly/925-maszyna-bezuzyteczna-na-korbke/)** | palec wychodzi i ją wyłącza |  | 38 g, 1 h 13 min |
 
 ## Zabawki
 
+**[Obrazki tego działu](galeria/34-zabawki.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 926 | **Tor kulkowy modułowy** | zakręty, lejki i zjeżdżalnie | dokup część |  |
-| 927 | **Zakręcany samolocik z gumką** | śmigło z druku | dokup część |  |
-| 928 | **Helikopter na sznurek** | pociągasz i leci pod sufit |  |  |
-| 929 | **Bumerang do pokoju** | lekki, wraca |  |  |
-| 930 | **Ringo latające** | cienki pierścień lata daleko |  |  |
-| 931 | **Pacynka krokodyl** | kłapie paszczą |  |  |
-| 932 | **Teatrzyk palcowy** | pięć postaci |  |  |
-| 933 | **Robot na przegubach kulowych** | ustawiasz każdą pozę |  |  |
-| 934 | **Chodząca zabawka z pochyłej deski** | sama schodzi |  |  |
-| 935 | **Ptaszek balansujący** | stoi na dziobie |  |  |
-| 936 | **Kaczka na sznurku** | kłania się, gdy jedzie |  |  |
-| 937 | **Kołyszący się koń** | mały, na biegunach |  |  |
-| 938 | **Bączek z wyrzutnią** | zębatka i pasek |  |  |
-| 939 | **Domek dla lalek: mebelki** | stół, krzesła, łóżko |  |  |
-| 940 | **Kuchnia dla dzieci: garnki** | z pokrywkami |  |  |
-| 941 | **Warzywa do krojenia** | połówki na zatrzask |  |  |
-| 942 | **Kasa sklepowa** | szuflada i guziki |  |  |
-| 943 | **Klocki kompatybilne tylko ze sobą** | duże, dla maluchów |  |  |
-| 944 | **Łącznik klocków i torów** | tory drewniane łączą się z klockami | zmierz |  |
-| 945 | **Sortery kształtów** | każdy klocek ma swój otwór |  |  |
-| 946 | **Układanka z cyframi** | od zera do dziewięciu w ramce |  |  |
-| 947 | **Szczudła na sznurku niskie: nakładki** | na puszki | zmierz |  |
-| 948 | **Wiatraczek** | kręci się na ołówku |  |  |
-| 949 | **Bańki mydlane: obręcze** | pięć kształtów i tacka |  |  |
-| 950 | **Telefon na sznurek** | dwa kubki, które naprawdę działają |  |  |
+| 926 | **[Tor kulkowy modułowy](pomysly/926-tor-kulkowy-modulowy/)** | zakręty, lejki i zjeżdżalnie | dokup część | 69 g, 2 h 23 min |
+| 927 | **[Zakręcany samolocik z gumką](pomysly/927-zakrecany-samolocik-z-gumka/)** | śmigło z druku | dokup część | 15 g, 53 min |
+| 928 | **[Helikopter na sznurek](pomysly/928-helikopter-na-sznurek/)** | pociągasz i leci pod sufit |  | 49 g, 2 h 11 min |
+| 929 | **[Bumerang do pokoju](pomysly/929-bumerang-do-pokoju/)** | lekki, wraca |  | 17 g, 36 min |
+| 930 | **[Ringo latające](pomysly/930-ringo-latajace/)** | cienki pierścień lata daleko |  | 44 g, 1 h 23 min |
+| 931 | **[Pacynka krokodyl](pomysly/931-pacynka-krokodyl/)** | kłapie paszczą |  | 64 g, 2 h 0 min |
+| 932 | **[Teatrzyk palcowy](pomysly/932-teatrzyk-palcowy/)** | pięć postaci |  | 44 g, 1 h 53 min |
+| 933 | **[Robot na przegubach kulowych](pomysly/933-robot-na-przegubach-kulowych/)** | ustawiasz każdą pozę |  | 61 g, 2 h 16 min |
+| 934 | **[Chodząca zabawka z pochyłej deski](pomysly/934-chodzaca-zabawka-z-pochylej-deski/)** | sama schodzi |  | 24 g, 50 min |
+| 935 | **[Ptaszek balansujący](pomysly/935-ptaszek-balansujacy/)** | stoi na dziobie |  | 48 g, 1 h 57 min |
+| 936 | **[Kaczka na sznurku](pomysly/936-kaczka-na-sznurku/)** | kłania się, gdy jedzie |  | 41 g, 1 h 32 min |
+| 937 | **[Kołyszący się koń](pomysly/937-kolyszacy-sie-kon/)** | mały, na biegunach |  | 37 g, 1 h 14 min |
+| 938 | **[Bączek z wyrzutnią](pomysly/938-baczek-z-wyrzutnia/)** | zębatka i pasek |  | 46 g, 1 h 37 min |
+| 939 | **[Domek dla lalek: mebelki](pomysly/939-domek-dla-lalek-mebelki/)** | stół, krzesła, łóżko |  | 167 g, 4 h 47 min |
+| 940 | **[Kuchnia dla dzieci: garnki](pomysly/940-kuchnia-dla-dzieci-garnki/)** | z pokrywkami |  | 106 g, 2 h 53 min |
+| 941 | **[Warzywa do krojenia](pomysly/941-warzywa-do-krojenia/)** | połówki na zatrzask |  | 68 g, 2 h 22 min |
+| 942 | **[Kasa sklepowa](pomysly/942-kasa-sklepowa/)** | szuflada i guziki |  | 260 g, 6 h 36 min |
+| 943 | **[Klocki kompatybilne tylko ze sobą](pomysly/943-klocki-kompatybilne-tylko-ze-soba/)** | duże, dla maluchów |  | 204 g, 6 h 55 min |
+| 944 | **[Łącznik klocków i torów](pomysly/944-lacznik-klockow-i-torow/)** | tory drewniane łączą się z klockami | zmierz | 42 g, 1 h 12 min |
+| 945 | **[Sortery kształtów](pomysly/945-sortery-ksztaltow/)** | każdy klocek ma swój otwór |  | 175 g, 4 h 28 min |
+| 946 | **[Układanka z cyframi](pomysly/946-ukladanka-z-cyframi/)** | od zera do dziewięciu w ramce |  | 159 g, 4 h 41 min |
+| 947 | **[Szczudła na sznurku niskie: nakładki](pomysly/947-szczudla-na-sznurku-niskie-nakladki/)** | na puszki | zmierz | 73 g, 1 h 51 min |
+| 948 | **[Wiatraczek](pomysly/948-wiatraczek/)** | kręci się na ołówku |  | 19 g, 54 min |
+| 949 | **[Bańki mydlane: obręcze](pomysly/949-banki-mydlane-obrecze/)** | pięć kształtów i tacka |  | 59 g, 1 h 37 min |
+| 950 | **[Telefon na sznurek](pomysly/950-telefon-na-sznurek/)** | dwa kubki, które naprawdę działają |  | 53 g, 1 h 21 min |
 
 ## Pojazdy i modele
 
+**[Obrazki tego działu](galeria/35-pojazdy-i-modele.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 951 | **Lokomotywa parowa** | korbowody ruszają się z kołami |  |  |
-| 952 | **Wagoniki do pociągu** | węglarka, cysterna, osobowy |  |  |
-| 953 | **Tramwaj** | z otwieranymi drzwiami |  |  |
-| 954 | **Autobus piętrowy** | schodki i siedzenia w środku |  |  |
-| 955 | **Traktor z przyczepą** | przyczepa się przechyla |  |  |
-| 956 | **Śmieciarka** | podnosi kubeł |  |  |
-| 957 | **Wóz strażacki** | drabina wysuwa się i obraca |  |  |
-| 958 | **Dźwig na kółkach** | haczyk na sznurku i korbka | dokup część |  |
-| 959 | **Walec drogowy** | ciężki przód do zabawy w drogę |  |  |
-| 960 | **Bolid wyścigowy** | cienki, z wielkimi spojlerami |  |  |
-| 961 | **Kabriolet z lat 50.** | płetwy i opony z białym rantem |  |  |
-| 962 | **Kamper** | dach się podnosi, w środku łóżko |  |  |
-| 963 | **Motocykl** | skręca i stoi na nóżce |  |  |
-| 964 | **Skuter** | jak na włoskich wakacjach |  |  |
-| 965 | **Żaglówka** | żagle na wcisk |  |  |
-| 966 | **Statek piracki** | maszty składane na zatrzask |  |  |
-| 967 | **Łódź podwodna** | peryskop się obraca |  |  |
-| 968 | **Lotniskowiec z samolocikami** | sześć na pokładzie |  |  |
-| 969 | **Samolot pasażerski** | na stojaku, jak w biurze podróży |  |  |
-| 970 | **Dwupłatowiec** | śmigło się kręci |  |  |
-| 971 | **Balon na ogrzane powietrze** | wisi pod sufitem |  |  |
-| 972 | **Sterowiec** | na nitkę nad biurko |  |  |
-| 973 | **Prom kosmiczny** | ładownia się otwiera |  |  |
-| 974 | **Łazik marsjański** | sześć kół na wahaczach |  |  |
-| 975 | **Stacja kosmiczna** | moduły na zatrzaski |  |  |
+| 951 | **[Lokomotywa parowa](pomysly/951-lokomotywa-parowa/)** | korbowody ruszają się z kołami |  | 62 g, 2 h 3 min |
+| 952 | **[Wagoniki do pociągu](pomysly/952-wagoniki-do-pociagu/)** | węglarka, cysterna, osobowy |  | 119 g, 3 h 51 min |
+| 953 | **[Tramwaj](pomysly/953-tramwaj/)** | z otwieranymi drzwiami |  | 91 g, 2 h 59 min |
+| 954 | **[Autobus piętrowy](pomysly/954-autobus-pietrowy/)** | schodki i siedzenia w środku |  | 100 g, 3 h 27 min |
+| 955 | **[Traktor z przyczepą](pomysly/955-traktor-z-przyczepa/)** | przyczepa się przechyla |  | 57 g, 2 h 26 min |
+| 956 | **[Śmieciarka](pomysly/956-smieciarka/)** | podnosi kubeł |  | 71 g, 2 h 46 min |
+| 957 | **[Wóz strażacki](pomysly/957-woz-strazacki/)** | drabina wysuwa się i obraca |  | 62 g, 2 h 21 min |
+| 958 | **[Dźwig na kółkach](pomysly/958-dzwig-na-kolkach/)** | haczyk na sznurku i korbka | dokup część | 62 g, 2 h 40 min |
+| 959 | **[Walec drogowy](pomysly/959-walec-drogowy/)** | ciężki przód do zabawy w drogę |  | 43 g, 1 h 53 min |
+| 960 | **[Bolid wyścigowy](pomysly/960-bolid-wyscigowy/)** | cienki, z wielkimi spojlerami |  | 29 g, 1 h 27 min |
+| 961 | **[Kabriolet z lat 50.](pomysly/961-kabriolet-z-lat-50/)** | płetwy i opony z białym rantem |  | 43 g, 1 h 53 min |
+| 962 | **[Kamper](pomysly/962-kamper/)** | dach się podnosi, w środku łóżko |  | 70 g, 2 h 31 min |
+| 963 | **[Motocykl](pomysly/963-motocykl/)** | skręca i stoi na nóżce |  | 26 g, 1 h 19 min |
+| 964 | **[Skuter](pomysly/964-skuter/)** | jak na włoskich wakacjach |  | 36 g, 1 h 26 min |
+| 965 | **[Żaglówka](pomysly/965-zaglowka/)** | żagle na wcisk |  | 42 g, 1 h 12 min |
+| 966 | **[Statek piracki](pomysly/966-statek-piracki/)** | maszty składane na zatrzask |  | 77 g, 3 h 2 min |
+| 967 | **[Łódź podwodna](pomysly/967-lodz-podwodna/)** | peryskop się obraca |  | 51 g, 1 h 57 min |
+| 968 | **[Lotniskowiec z samolocikami](pomysly/968-lotniskowiec-z-samolocikami/)** | sześć na pokładzie |  | 78 g, 2 h 20 min |
+| 969 | **[Samolot pasażerski](pomysly/969-samolot-pasazerski/)** | na stojaku, jak w biurze podróży |  | 53 g, 1 h 46 min |
+| 970 | **[Dwupłatowiec](pomysly/970-dwuplatowiec/)** | śmigło się kręci |  | 33 g, 1 h 21 min |
+| 971 | **[Balon na ogrzane powietrze](pomysly/971-balon-na-ogrzane-powietrze/)** | wisi pod sufitem |  | 52 g, 1 h 53 min |
+| 972 | **[Sterowiec](pomysly/972-sterowiec/)** | na nitkę nad biurko |  | 54 g, 2 h 1 min |
+| 973 | **[Prom kosmiczny](pomysly/973-prom-kosmiczny/)** | ładownia się otwiera |  | 47 g, 1 h 49 min |
+| 974 | **[Łazik marsjański](pomysly/974-lazik-marsjanski/)** | sześć kół na wahaczach |  | 58 g, 2 h 59 min |
+| 975 | **[Stacja kosmiczna](pomysly/975-stacja-kosmiczna/)** | moduły na zatrzaski |  | 77 g, 2 h 39 min |
 
 ## Zwierzaki i figurki
 
+**[Obrazki tego działu](galeria/36-zwierzaki-i-figurki.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 976 | **Ruchomy axolotl** | skrzela i ogon na stawach |  |  |
-| 977 | **Ruchomy jamnik** | długi i giętki |  |  |
-| 978 | **Ruchoma jaszczurka** | wygina się w S |  |  |
-| 979 | **Ruchomy krab** | szczypce się zamykają |  |  |
-| 980 | **Ruchoma gąsienica** | do biurkowego spacerowania |  |  |
-| 981 | **Ruchomy pancernik** | zwija się w kulę |  |  |
-| 982 | **Ruchoma stonoga** | dwadzieścia segmentów |  |  |
-| 983 | **Ruchomy lisek** | puszysty ogon na stawach |  |  |
-| 984 | **Ruchoma płaszczka** | skrzydła falują |  |  |
-| 985 | **Ruchomy szkielet** | macha rękami |  |  |
-| 986 | **Żaba na liściu** | liść to podstawka na pierścionki |  |  |
-| 987 | **Sowa na książki** | siedzi na krawędzi półki |  |  |
-| 988 | **Wieloryb na długopisy** | długopisy zamiast fontanny |  |  |
-| 989 | **Słoń na telefon** | trąba trzyma ekran |  |  |
-| 990 | **Lew z grzywą z kartek** | wsuwasz karteczki jako grzywę |  |  |
-| 991 | **Jeż na wykałaczki** | kolce wkładasz sam |  |  |
-| 992 | **Leniwiec na monitor** | wisi na krawędzi | zmierz |  |
-| 993 | **Pingwin kołysanka** | okrągły spód, zawsze wstaje | dokup część |  |
-| 994 | **Rodzina kaczek** | jedna duża i cztery małe |  |  |
-| 995 | **Kot w pudełku** | wystają uszy i ogon |  |  |
-| 996 | **Kot sushi** | leży na ryżu |  |  |
-| 997 | **Kot donut** | zwinięty dookoła dziurki |  |  |
-| 998 | **Kot rycerz** | mała zbroja, wielkie ego |  |  |
-| 999 | **Kot astronauta** | hełm zdejmuje się |  |  |
-| 1000 | **Kot król na tronie** | tron jest osobno, też dla innych kotów |  |  |
+| 976 | **[Ruchomy axolotl](pomysly/976-ruchomy-axolotl/)** | skrzela i ogon na stawach |  | 33 g, 1 h 26 min |
+| 977 | **[Ruchomy jamnik](pomysly/977-ruchomy-jamnik/)** | długi i giętki |  | 33 g, 1 h 20 min |
+| 978 | **[Ruchoma jaszczurka](pomysly/978-ruchoma-jaszczurka/)** | wygina się w S |  | 23 g, 1 h 2 min |
+| 979 | **[Ruchomy krab](pomysly/979-ruchomy-krab/)** | szczypce się zamykają |  | 33 g, 1 h 19 min |
+| 980 | **[Ruchoma gąsienica](pomysly/980-ruchoma-gasienica/)** | do biurkowego spacerowania |  | 30 g, 1 h 20 min |
+| 981 | **[Ruchomy pancernik](pomysly/981-ruchomy-pancernik/)** | zwija się w kulę |  | 71 g, 2 h 25 min |
+| 982 | **[Ruchoma stonoga](pomysly/982-ruchoma-stonoga/)** | dwadzieścia segmentów |  | 22 g, 1 h 18 min |
+| 983 | **[Ruchomy lisek](pomysly/983-ruchomy-lisek/)** | puszysty ogon na stawach |  | 29 g, 1 h 10 min |
+| 984 | **[Ruchoma płaszczka](pomysly/984-ruchoma-plaszczka/)** | skrzydła falują |  | 37 g, 1 h 19 min |
+| 985 | **[Ruchomy szkielet](pomysly/985-ruchomy-szkielet/)** | macha rękami |  | 14 g, 52 min |
+| 986 | **[Żaba na liściu](pomysly/986-zaba-na-lisciu/)** | liść to podstawka na pierścionki |  | 49 g, 1 h 36 min |
+| 987 | **[Sowa na książki](pomysly/987-sowa-na-ksiazki/)** | siedzi na krawędzi półki |  | 33 g, 1 h 17 min |
+| 988 | **[Wieloryb na długopisy](pomysly/988-wieloryb-na-dlugopisy/)** | długopisy zamiast fontanny |  | 75 g, 2 h 30 min |
+| 989 | **[Słoń na telefon](pomysly/989-slon-na-telefon/)** | trąba trzyma ekran |  | 74 g, 2 h 22 min |
+| 990 | **[Lew z grzywą z kartek](pomysly/990-lew-z-grzywa-z-kartek/)** | wsuwasz karteczki jako grzywę |  | 55 g, 2 h 0 min |
+| 991 | **[Jeż na wykałaczki](pomysly/991-jez-na-wykalaczki/)** | kolce wkładasz sam |  | 31 g, 1 h 17 min |
+| 992 | **[Leniwiec na monitor](pomysly/992-leniwiec-na-monitor/)** | wisi na krawędzi | zmierz | 24 g, 57 min |
+| 993 | **[Pingwin kołysanka](pomysly/993-pingwin-kolysanka/)** | okrągły spód, zawsze wstaje | dokup część | 27 g, 1 h 6 min |
+| 994 | **[Rodzina kaczek](pomysly/994-rodzina-kaczek/)** | jedna duża i cztery małe |  | 37 g, 1 h 33 min |
+| 995 | **[Kot w pudełku](pomysly/995-kot-w-pudelku/)** | wystają uszy i ogon |  | 67 g, 1 h 56 min |
+| 996 | **[Kot sushi](pomysly/996-kot-sushi/)** | leży na ryżu |  | 41 g, 1 h 27 min |
+| 997 | **[Kot donut](pomysly/997-kot-donut/)** | zwinięty dookoła dziurki |  | 45 g, 1 h 31 min |
+| 998 | **[Kot rycerz](pomysly/998-kot-rycerz/)** | mała zbroja, wielkie ego |  | 41 g, 1 h 28 min |
+| 999 | **[Kot astronauta](pomysly/999-kot-astronauta/)** | hełm zdejmuje się |  | 55 g, 1 h 53 min |
+| 1000 | **[Kot król na tronie](pomysly/1000-kot-krol-na-tronie/)** | tron jest osobno, też dla innych kotów |  | 93 g, 3 h 3 min |
 
 ## Dekoracje
 
+**[Obrazki tego działu](galeria/37-dekoracje.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 1001 | **Lampion las** | jelenie między drzewami | dokup część |  |
-| 1002 | **Lampion ocean** | ryby i wodorosty | dokup część |  |
-| 1003 | **Lampion koty na dachach** | koty i księżyc | dokup część |  |
-| 1004 | **Obraz z linii** | twarz albo kot z jednej kreski |  |  |
-| 1005 | **Panele geometryczne na ścianę** | sześciokąty, układasz wzór |  |  |
-| 1006 | **Litera na półkę** | duża, z kwiatami w środku |  |  |
-| 1007 | **Napis do pokoju** | imię na jednej listwie |  |  |
-| 1008 | **Wazon na jedną łodygę** | próbówka albo sucha trawa | zmierz |  |
-| 1009 | **Wazon z fal** | ściana jak zamrożona woda |  |  |
-| 1010 | **Misa z listków** | nakładające się liście |  |  |
-| 1011 | **Świecznik na świeczki LED schodki** | pięć poziomów | dokup część |  |
-| 1012 | **Girlanda z trójkątów** | na sznurek |  |  |
-| 1013 | **Łapacz snów** | ażurowe koło i piórka |  |  |
-| 1014 | **Dzwonek wietrzny** | rurki stukają cicho |  |  |
-| 1015 | **Mobil nad biurko** | planety na nitkach |  |  |
-| 1016 | **Księżyc na ścianę** | sierp z kraterami | dokup część |  |
-| 1017 | **Fazy księżyca** | siedem na jednej listwie |  |  |
-| 1018 | **Góry warstwowe** | trzy plany, każdy ciemniejszy od cienia |  |  |
-| 1019 | **Las warstwowy w ramce** | drzewa jedno za drugim |  |  |
-| 1020 | **Szkielet liścia** | ozdoba do ramki |  |  |
+| 1001 | **[Lampion las](pomysly/1001-lampion-las/)** | jelenie między drzewami | dokup część | 43 g, 1 h 44 min |
+| 1002 | **[Lampion ocean](pomysly/1002-lampion-ocean/)** | ryby i wodorosty | dokup część | 52 g, 1 h 44 min |
+| 1003 | **[Lampion koty na dachach](pomysly/1003-lampion-koty-na-dachach/)** | koty i księżyc | dokup część | 42 g, 1 h 47 min |
+| 1004 | **[Obraz z linii](pomysly/1004-obraz-z-linii/)** | twarz albo kot z jednej kreski |  | 10 g, 27 min |
+| 1005 | **[Panele geometryczne na ścianę](pomysly/1005-panele-geometryczne-na-sciane/)** | sześciokąty, układasz wzór |  | 102 g, 3 h 23 min |
+| 1006 | **[Litera na półkę](pomysly/1006-litera-na-polke/)** | duża, z kwiatami w środku |  | 110 g, 3 h 58 min |
+| 1007 | **[Napis do pokoju](pomysly/1007-napis-do-pokoju/)** | imię na jednej listwie |  | 57 g, 1 h 43 min |
+| 1008 | **[Wazon na jedną łodygę](pomysly/1008-wazon-na-jedna-lodyge/)** | próbówka albo sucha trawa | zmierz | 64 g, 1 h 55 min |
+| 1009 | **[Wazon z fal](pomysly/1009-wazon-z-fal/)** | ściana jak zamrożona woda |  | 88 g, 4 h 19 min |
+| 1010 | **[Misa z listków](pomysly/1010-misa-z-listkow/)** | nakładające się liście |  | 51 g, 2 h 46 min |
+| 1011 | **[Świecznik na świeczki LED schodki](pomysly/1011-swiecznik-na-swieczki-led-schodki/)** | pięć poziomów | dokup część | 108 g, 2 h 46 min |
+| 1012 | **[Girlanda z trójkątów](pomysly/1012-girlanda-z-trojkatow/)** | na sznurek |  | 33 g, 1 h 17 min |
+| 1013 | **[Łapacz snów](pomysly/1013-lapacz-snow/)** | ażurowe koło i piórka |  | 25 g, 1 h 6 min |
+| 1014 | **[Dzwonek wietrzny](pomysly/1014-dzwonek-wietrzny/)** | rurki stukają cicho |  | 63 g, 2 h 56 min |
+| 1015 | **[Mobil nad biurko](pomysly/1015-mobil-nad-biurko/)** | planety na nitkach |  | 49 g, 1 h 58 min |
+| 1016 | **[Księżyc na ścianę](pomysly/1016-ksiezyc-na-sciane/)** | sierp z kraterami | dokup część | 57 g, 1 h 55 min |
+| 1017 | **[Fazy księżyca](pomysly/1017-fazy-ksiezyca/)** | siedem na jednej listwie |  | 10 g, 29 min |
+| 1018 | **[Góry warstwowe](pomysly/1018-gory-warstwowe/)** | trzy plany, każdy ciemniejszy od cienia |  | 76 g, 2 h 8 min |
+| 1019 | **[Las warstwowy w ramce](pomysly/1019-las-warstwowy-w-ramce/)** | drzewa jedno za drugim |  | 102 g, 2 h 53 min |
+| 1020 | **[Szkielet liścia](pomysly/1020-szkielet-liscia/)** | ozdoba do ramki |  | 5 g, 26 min |
 | 1021 | **Rzeźba z jednej wstęgi** | pętla bez początku |  |  |
 | 1022 | **Czaszka z trójkątów** | na książki albo na świeczkę LED |  |  |
 | 1023 | **Popiersie kota jak z muzeum** | na postumencie |  |  |

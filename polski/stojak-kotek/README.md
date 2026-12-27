@@ -20,18 +20,31 @@
 
 ![Kąty](katy.jpg)
 
+## Dwie wersje
+
+| Wersja | Zwykła, stoi pewniej | Lekka |
+|---|---|---|
+| plik i zużycie | [`stojak_kotek.3mf`](stojak_kotek.3mf), 80 g, 3 h 0 min | [`stojak_kotek_lekki.3mf`](lekkie/stojak_kotek_lekki.3mf), 48 g, 2 h 0 min |
+| po złożeniu | 104 x 119 x 39 mm | 92 x 106 x 35 mm |
+| szerokość przodu | 78 mm | 70 mm |
+
+![Lekka wersja](lekka.jpg)
+
+Lekka ma cieńsze ścianki, cieńszą śrubę i pusty środek wałka. Mieści te same telefony, ale łatwiej ją bujnąć, stukając w górę ekranu.
+
 ## Druk (Bambu Lab P2S)
 
-Otwórz `stojak_kotek.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór. Zużycie: ok. 80 g, ok. 2 h 59 min. Wszystkie cztery części są na jednej płycie.
+Otwórz `stojak_kotek.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór. Zużycie: ok. 80 g, ok. 3 h 0 min. Wszystkie cztery części są na jednej płycie.
 
 ## Składanie (bez kleju)
 
 ![Składanie krok po kroku](skladanie.jpg)
 
-1. Nałóż uszy nogi na wałek z tyłu przodu.
-2. Wsuń śrubę przez ucho z okrągłym otworem, aż wyjdzie z drugiej strony.
-3. Od strony sześciokątnego gniazda wkręć nakrętkę i wsuń jej sześciokąt w gniazdo.
-4. Dokręć pokrętło po stronie śruby tak, żeby noga chodziła z oporem. Gdyby stojak się rozjeżdżał, dokręć mocniej.
+1. Obejrzyj uszy nogi. Jedno ma okrągły otwór (na śrubę), drugie sześciokątne gniazdo (na nakrętkę).
+2. Nałóż uszy na wałek z tyłu przodu.
+3. Włóż nakrętkę sześciokątem w gniazdo i przytrzymaj palcem. Nie kręć nią, gniazdo ją blokuje.
+4. Z drugiej strony wsuń śrubę przez cały wałek, aż dotknie nakrętki.
+5. Kręć pokrętłem śruby w prawo, aż noga chodzi z oporem. Gdyby stojak się rozjeżdżał, dokręć mocniej.
 
 ## Jak używać
 
@@ -41,8 +54,8 @@ Otwórz `stojak_kotek.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ust
 
 ## Pliki
 
-- `stojak_kotek.3mf`: do druku
-- [`../narzedzia/stojak_kotek.py`](../narzedzia/stojak_kotek.py): źródło; szerokość, grubość telefonu i długość nogi zmienisz na górze pliku
+- `stojak_kotek.3mf` i `lekkie/stojak_kotek_lekki.3mf`: do druku
+- [`../narzedzia/stojak_kotek.py`](../narzedzia/stojak_kotek.py): źródło (`python stojak_kotek.py lekki` robi lekką wersję); szerokość, grubość telefonu i długość nogi zmienisz na górze pliku
 
 ## Licencja
 

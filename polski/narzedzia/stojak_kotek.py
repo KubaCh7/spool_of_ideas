@@ -1,10 +1,12 @@
 """Skladany stojak na telefon z kotkiem: przod z uchwytem, noga i sruba z nakretka. Bez kleju, bez podpor.
 python stojak_kotek.py  -> ../stojak-kotek/stojak_kotek.3mf i ../../english/kitten-phone-stand/kitten_phone_stand.3mf
+python stojak_kotek.py lekki  -> wersja lekka: ../stojak-kotek/lekkie/ i ../../english/kitten-phone-stand/light/
 Uklad stojaka: x w prawo, y w gore po plycie, z do patrzacego; y=0 to polka pod telefonem, z=0 to plecy telefonu. Wymiary w mm."""
+import sys
 from pathlib import Path
 
 import numpy as np
-from manifold3d import Manifold
+from manifold3d import CrossSection, Manifold
 from scipy.interpolate import splev, splprep
 from shapely import affinity
 from shapely.geometry import LineString, Point, Polygon, box
@@ -25,6 +27,12 @@ R = 10.0               # promien walka zawiasu
 LZ, UCHO = .2, 5.0     # luz nogi na strone, grubosc ucha
 D, SKOK, E = 10.0, 2.0, .55      # gwint
 HEX, KN = 14.0, 7.5    # szesciokat nakretki (plaskie), grubosc pokretel
+GNI = 2.8              # glebokosc gniazda nakretki w uchu
+RYS, PUSTY = .8, 0.0   # glebokosc rysunku; promien pustego srodka walka (0: pelny)
+LEKKI = "lekki" in sys.argv[1:]
+if LEKKI:
+    B, H, NOGA, G, GN, R, UCHO, D, HEX, KN, GNI, RYS, PUSTY = 70.0, 94.0, 90.0, 3.2, 3.0, 8.4, 4.2, 8.0, 11.6, 6.5, 2.3, .6, 6.4
+SK = B / 78
 OS = (H, -R)           # os zawiasu w (y, z)
 CALE = B + 2 * (LZ + UCHO)
 P = lambda x, y, r, n=48: Point(x, y).buffer(r, n)
@@ -105,42 +113,45 @@ def przod():
     wal = P(y, z, R, 96)
     zew = unary_union([zew, wal, box(y - 6, -G, y, 0)])
     m = wzdluz(zew, -B / 2, B / 2) - wzdluz(P(y, z, D / 2 + .3), -B, B)
+    if PUSTY:                                                                        # pusty srodek walka, scianki pod 45 stopni
+        r, a = D / 2 + .3, B / 2 - 7
+        m -= Manifold.revolve(CrossSection([[(0, -a), (r, -a), (PUSTY, -a + PUSTY - r), (PUSTY, a - PUSTY + r), (r, a), (0, a)]]), 96).rotate((0, 90, 0)).translate((0, y, z))
     # przerwa miedzy haczykami i okno na wtyczke, gorne scianki pod 45 stopni (druk na boku)
     w = Polygon([(-13, .02), (13, .02), (13 + WARGA + 1, WARGA + 1), (-14 - WARGA, WARGA + 1)])
     m -= prism(w, KIESZEN - 1.5, 40)
     ok = Polygon([(-8, 3.4), (8, 3.4), (10, 5.4), (10, 11), (8, 13), (-8, 13), (-10, 11), (-10, 5.4)])
     m -= prism(affinity.scale(ok, 1, -1, origin=(0, 0)), -20, 1).rotate((-90, 0, 0)).trim_by_plane((0, -1, 0), -.5)     # (x, z) przez polke
-    for x in (-24, -19, -14, 14, 19, 24):                                            # szczeliny jak w oryginale
+    for x in np.array((-24, -19, -14, 14, 19, 24)) * SK:                                            # szczeliny jak w oryginale
         m -= prism(kreska([(x, 13.5), (x, 24)], 2.2), -20, 5)
-    m -= prism(affinity.translate(rysunek(), 0, 1.5), -.8, 5)
+    m -= prism(affinity.translate(affinity.scale(rysunek(), SK, SK, origin=(0, 0)), 0, 1.5 if SK == 1 else 3), -RYS, 5)
     return m
 
 
 def noga():
     """Uklad jak zlozony stojak: os w (0, 0), noga idzie w dol za przodem."""
     m = Manifold()
-    pl = box(-CALE / 2, -NOGA, CALE / 2, -9.6).buffer(-5).buffer(5, 24)
+    pl = box(-CALE / 2, -NOGA, CALE / 2, -R + .4).buffer(-5).buffer(5, 24)
     m += fazowany(pl, -R, -R + GN, .8)
     k = R * (np.sqrt(2) - 1)
-    ucho = unary_union([P(0, 0, R, 96), Polygon([(-26, -R + .4), (-26, -R + GN - .4), (-9, 2), (0, 6), (k, -R)]).buffer(0), box(-20, -R, k, 0)])
-    ucho = ucho.union(Polygon([(0, 0), (R / np.sqrt(2), -R / np.sqrt(2)), (k, -R), (0, -R)])).difference(box(-40, -R - 5, 40, -R))
-    lza = P(0, 0, D / 2 + .35).union(Polygon([(-3.78, 3.78), (3.78, 3.78), (0, 7.56)])).buffer(0)
+    ucho = unary_union([P(0, 0, R, 96), Polygon([(-34, -R + .8), (-33.2, -R), (k, -R), (-34, -R + GN - .8)])]).convex_hull      # gladko przechodzi w noge
+    t = (D / 2 + .35) / np.sqrt(2)
+    lza = P(0, 0, D / 2 + .35).union(Polygon([(-t, t), (t, t), (0, 2 * t)])).buffer(0)
     for s in (-1, 1):
         a, b = sorted((s * (B / 2 + LZ), s * CALE / 2))
         m += wzdluz(ucho, a, b)
     m -= wzdluz(P(0, 0, R + .7, 96), -B / 2 - LZ, B / 2 + LZ)
     m -= wzdluz(lza, -60, 60)
-    m -= wzdluz(szesciokat(HEX / np.sqrt(3) + .2), CALE / 2 - 2.8, 60)       # gniazdo nakretki
-    return m - prism(affinity.translate(lapa(2.6), 0, -56), -20, 5)
+    m -= wzdluz(szesciokat(HEX / np.sqrt(3) + .2), CALE / 2 - GNI, 60)       # gniazdo nakretki
+    return m - prism(affinity.translate(lapa(2.6 if SK == 1 else 2.9), 0, -.56 * NOGA), -20, 5)
 
 
 def pokretlo():
-    zab = unary_union([P(0, 0, 10.6)]).difference(unary_union([P(11.6 * np.cos(t), 11.6 * np.sin(t), 1.5) for t in np.linspace(0, 2 * np.pi, 20, endpoint=False)]))
-    return fazowany(gladko(zab, .3), 0, KN, .8) - prism(affinity.scale(lapa(.82), -1, 1, origin=(0, 0)), -1, .6)
+    zab = unary_union([P(0, 0, R + .6)]).difference(unary_union([P((R + 1.6) * np.cos(t), (R + 1.6) * np.sin(t), 1.5) for t in np.linspace(0, 2 * np.pi, 20, endpoint=False)]))
+    return fazowany(gladko(zab, .3), 0, KN, .8) - prism(affinity.scale(lapa(.082 * R), -1, 1, origin=(0, 0)), -1, .6)
 
 
 def sruba():
-    L = KN + CALE + 5.0
+    L = KN + CALE + KN - 2.5
     m = pokretlo() + Manifold.cylinder(L - 9 - KN + .1, D / 2 - .2, D / 2 - .2, 64).translate((0, 0, KN - .1))
     m += Manifold.cylinder(1.2, D / 2 + .1, D / 2 - .2, 64).translate((0, 0, KN - .01))
     g = skret(P(E, 0, D / 2 - E - .15), 9, 360 * 9 / SKOK, co=.12)
@@ -148,9 +159,9 @@ def sruba():
 
 
 def nakretka():
-    m = pokretlo() + fazowany(szesciokat(HEX / np.sqrt(3)), KN - .5, KN + 2.4, .3)
-    m -= skret(P(E, 0, D / 2 - E + .2), 9, 360 * 9 / SKOK, co=.12).translate((0, 0, 1.5))
-    return m - Manifold.cylinder(1.2, D / 2 - .8, D / 2 + .5, 64).translate((0, 0, KN + 1.3))
+    m = pokretlo() + fazowany(szesciokat(HEX / np.sqrt(3)), KN - .5, KN + GNI - .4, .3)
+    m -= skret(P(E, 0, D / 2 - E + .2), KN + 1.5, 360 * (KN + 1.5) / SKOK, co=.12).translate((0, 0, 1.5))
+    return m - Manifold.cylinder(1.2, D / 2 - .8, D / 2 + .5, 64).translate((0, 0, KN + GNI - 1.5))
 
 
 def zloz(kat):
@@ -170,6 +181,6 @@ def na_stole():
 
 if __name__ == "__main__":
     p, n, s, k = na_stole()
-    for f, N in ((TU.parent / "stojak-kotek/stojak_kotek.3mf", ("przod", "noga", "sruba", "nakretka")), (TU.parent.parent / "english/kitten-phone-stand/kitten_phone_stand.3mf", ("front", "leg", "bolt", "nut"))):
+    for f, N in ((TU.parent / ("stojak-kotek/lekkie/stojak_kotek_lekki.3mf" if LEKKI else "stojak-kotek/stojak_kotek.3mf"), ("przod", "noga", "sruba", "nakretka")), (TU.parent.parent / ("english/kitten-phone-stand/light/kitten_phone_stand_light.3mf" if LEKKI else "english/kitten-phone-stand/kitten_phone_stand.3mf"), ("front", "leg", "bolt", "nut"))):
         f.parent.mkdir(exist_ok=True)
         zapisz(f, [(N[0], p, (62, 0)), (N[1], n, (-10, -10)), (N[2], s, (-36, 64)), (N[3], k, (6, 64))])

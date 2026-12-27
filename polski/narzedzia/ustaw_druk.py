@@ -59,8 +59,9 @@ for _p, _e in {"gladki": "plain", "kwiaty": "flowers", "kocie": "kitten", "tacka
     PROJEKTY[f"kot-na-telefon/kot_{_p}.3mf"] = PROJEKTY[f"../english/loaf-cat-phone-stand/cat_{_e}.3mf"] = (_W[16], {**TYL, "sparse_infill_density": "8%"}, {})
     PROJEKTY[f"kot-na-telefon/lekkie/kot_{_p}_lekki.3mf"] = PROJEKTY[f"../english/loaf-cat-phone-stand/light/cat_{_e}_light.3mf"] = (_W[20], {**TYL, "wall_loops": "2", "sparse_infill_density": "7%", "sparse_infill_pattern": "lightning", "bottom_shell_layers": "3", "bottom_shell_thickness": "0", "top_shell_layers": "4", "top_shell_thickness": "0.6"}, {})
 PROJEKTY["kot-lezy-telefon/kot_lezy_telefon.3mf"] = PROJEKTY["../english/loaf-cat-phone-bed/loaf_cat_phone_bed.3mf"] = (_W[20], {**TYL, "wall_loops": "2", "sparse_infill_pattern": "gyroid", "sparse_infill_density": "6%", "bottom_shell_layers": "3", "bottom_shell_thickness": "0", "top_shell_layers": "4", "top_shell_thickness": "0.8"}, {})
-for _p, _s in (("stojak-kotek/stojak_kotek", "sruba"), ("../english/kitten-phone-stand/kitten_phone_stand", "bolt")):       # sruba zawiasu mocniejsza
-    PROJEKTY[f"{_p}.3mf"] = (_W[20], {**TYL, "wall_loops": "3", "sparse_infill_pattern": "gyroid", "sparse_infill_density": "12%"}, {_s: {"wall_loops": "5", "sparse_infill_density": "30%"}})
+for _p, _s, _l in (("stojak-kotek/stojak_kotek", "sruba", "3"), ("../english/kitten-phone-stand/kitten_phone_stand", "bolt", "3"),
+                   ("stojak-kotek/lekkie/stojak_kotek_lekki", "sruba", "2"), ("../english/kitten-phone-stand/light/kitten_phone_stand_light", "bolt", "2")):       # sruba zawiasu mocniejsza
+    PROJEKTY[f"{_p}.3mf"] = (_W[20], {**TYL, "wall_loops": _l, "sparse_infill_pattern": "gyroid", "sparse_infill_density": "12%"}, {_s: {"wall_loops": "5", "sparse_infill_density": "30%"}})
 PROJEKTY["../english/loaf-cat/loaf_cat.3mf"], PROJEKTY["../english/loaf-cat/loaf_cat_3x.3mf"] = PROJEKTY["kot/kot.3mf"], PROJEKTY["kot/kot_3x.3mf"]   # napis po angielsku
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",
         "compatible_printers", "compatible_prints", "compatible_printers_condition", "compatible_prints_condition"}

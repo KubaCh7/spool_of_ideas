@@ -1484,7 +1484,7 @@ Na lekcji i przy domowych doświadczeniach.
 | <img src="kot/podglad.jpg" width="320" alt="Kot chlebek"> | [Kot chlebek](kot/) | Śpiący, z napisem PURRMAGEDDON na spodzie (23 g, 2 h 47 min). Dodatkowo wersja 3x większa (262 g, 6 h 51 min) |
 | <img src="kot-na-telefon/podglad.jpg" width="320" alt="Kot chlebek na telefon"> | [Kot chlebek na telefon](kot-na-telefon/) | Stacja na iPhone'a 17 z kablem USB-C, też w etui. Osiem wersji przodu, od 84 g |
 | <img src="kot-lezy-telefon/podglad.jpg" width="320" alt="Kot chlebek, telefon leży"> | [Kot chlebek, telefon leży](kot-lezy-telefon/) | Telefon leży na kocie, pasuje każdy kabel (86 g, 2 h 41 min) |
-| <img src="stojak-kotek/podglad.jpg" width="320" alt="Składany stojak na telefon z kotkiem"> | [Składany stojak na telefon z kotkiem](stojak-kotek/) | Składa się, zawias ustawiasz pokrętłem (80 g, 2 h 59 min) |
+| <img src="stojak-kotek/podglad.jpg" width="320" alt="Składany stojak na telefon z kotkiem"> | [Składany stojak na telefon z kotkiem](stojak-kotek/) | Składa się, zawias ustawiasz pokrętłem (80 g albo lekki 48 g) |
 | <img src="maine-coon/podglad.jpg" width="320" alt="Kot maine coon"> | [Kot maine coon](maine-coon/) | Siedzący, z futrem i pędzelkami na uszach (32 g, 2 h 42 min) |
 | <img src="gyroid/podglad.jpg" width="320" alt="Kostka gyroid"> | [Kostka gyroid](gyroid/) | Matematyczna kostka (50 g, 2 h 47 min) |
 | <img src="menger/podglad.jpg" width="320" alt="Kostka Mengera"> | [Kostka Mengera](menger/) | Fraktal (44 g, 1 h 48 min) |

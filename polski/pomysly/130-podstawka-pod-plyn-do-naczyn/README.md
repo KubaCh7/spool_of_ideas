@@ -17,7 +17,7 @@ Otwórz `podstawka_pod_plyn_do_naczyn.3mf` w Bambu Studio, kliknij **Slice plate
 | Rozmiar | Plik i zużycie | |
 |---|---|---|
 | 22,4 x 8,8 cm | [`podstawka_pod_plyn_do_naczyn.3mf`](podstawka_pod_plyn_do_naczyn.3mf), 58 g, 1 h 28 min | |
-| 20 x 10 cm | [`podstawka_20x10.3mf`](podstawka_20x10.3mf), 58 g, 1 h 29 min | |
+| 20 x 10 cm, bez przegrody | [`podstawka_20x10.3mf`](podstawka_20x10.3mf), 57 g, 1 h 26 min | |
 
 ## Jak używać
 

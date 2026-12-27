@@ -17,7 +17,7 @@ Open `dish_soap_tray.3mf` in Bambu Studio, click **Slice plate** and print. The 
 | Size | File and usage | |
 |---|---|---|
 | 22.4 x 8.8 cm | [`dish_soap_tray.3mf`](dish_soap_tray.3mf), 58 g, 1 h 28 min | |
-| 20 x 10 cm | [`tray_20x10.3mf`](tray_20x10.3mf), 58 g, 1 h 29 min | |
+| 20 x 10 cm, no divider | [`tray_20x10.3mf`](tray_20x10.3mf), 57 g, 1 h 26 min | |
 
 ## How to use it
 

@@ -193,11 +193,13 @@ def sitko():
 
 
 @dom(130, "Dwie butelki i gąbka obok siebie. Żeberka trzymają je nad wodą.", "Two bottles and a sponge side by side. The ribs keep them above the water.", kam=(-60, 34), tyl=False)
-def pod_plyn(A=224, B=88):
-    """A x B: wymiar zewnetrzny. Wersja 20 x 10 cm: pod_plyn(200, 100)."""
+def pod_plyn(A=224, B=88, przegroda=True):
+    """A x B: wymiar zewnetrzny. Wersja 20 x 10 cm: pod_plyn(200, 100, False)."""
     g = R(A, B, 14)
     m = fazowany(g, 0, 13, .8).trim_by_plane((0, 0, -1), -12) - prism(g.buffer(-1.8, 16), 1.4, 20)
-    m += prism(unary_union([LineString([(-140 + 13 * i, -60), (-100 + 13 * i, 60)]).buffer(.9) for i in range(24)]).intersection(g.buffer(-6)), 1.3, 5) + klocek(A / 8, A / 8 + 1.6, 1 - B / 2, B / 2 - 1, 1, 11)
+    m += prism(unary_union([LineString([(-140 + 13 * i, -60), (-100 + 13 * i, 60)]).buffer(.9) for i in range(24)]).intersection(g.buffer(-6)), 1.3, 5)
+    if przegroda:
+        m += klocek(A / 8, A / 8 + 1.6, 1 - B / 2, B / 2 - 1, 1, 11)
     return [("tacka|tray", m)]
 
 

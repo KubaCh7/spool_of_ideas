@@ -7,6 +7,8 @@
 
 **1141 things to print.** Click a category, then open its list. Every name leads to pictures, a description and the 3mf file. Most of these models have not been test printed yet: the pictures are renders.
 
+Everything with pictures and search: **[catalog site](https://spool-of-ideas.vercel.app)**.
+
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="#pegboard-skådis"><img src="ideas/027-pegboard-model-car-shelf/preview.jpg" width="200" alt="Pegboard (SKÅDIS)"><br><b>Pegboard (SKÅDIS)</b></a><br>36</td>

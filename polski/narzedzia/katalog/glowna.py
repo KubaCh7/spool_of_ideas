@@ -8,7 +8,7 @@ from urllib.parse import quote
 R = Path(__file__).resolve().parent.parent.parent.parent
 D = json.loads((R / "strona/dane.json").read_text(encoding="utf-8"))
 KOL = 4
-STRONA = ""                                                                    # adres strony na Vercelu; pusty = bez linku
+STRONA = "https://spool-of-ideas.vercel.app"
 TX = {"pl": ("## Wszystko w kategoriach", "**{n} rzeczy do druku.** Kliknij kategorię, a potem rozwiń jej listę. Nazwa prowadzi do obrazków, opisu i pliku 3mf.", "Rozwiń listę", "Większości tych modeli nikt jeszcze nie drukował na próbę: obrazki to rendery.", "Wszystko ze zdjęciami i wyszukiwarką: **[strona z katalogiem]({u})**.", "Wróć do kategorii"),
       "en": ("## Everything by category", "**{n} things to print.** Click a category, then open its list. Every name leads to pictures, a description and the 3mf file.", "Open the list", "Most of these models have not been test printed yet: the pictures are renders.", "Everything with pictures and search: **[catalog site]({u})**.", "Back to categories")}
 

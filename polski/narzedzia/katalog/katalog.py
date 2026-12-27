@@ -1,5 +1,5 @@
 """Spis wszystkich modeli z podzialem na kategorie. Czyta opisy z ../../ i ../../../english, zapisuje ../../../strona/dane.json.
-python katalog.py  (potem glowna.py sklada tabele kategorii na strone glowna repo)"""
+Po dodaniu modelu: python katalog.py, potem python glowna.py i push. Strona https://spool-of-ideas.vercel.app buduje sie sama z folderu ../../../strona."""
 import json
 import re
 import sys

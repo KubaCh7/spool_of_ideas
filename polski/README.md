@@ -7,6 +7,8 @@
 
 **1141 rzeczy do druku.** Kliknij kategorię, a potem rozwiń jej listę. Nazwa prowadzi do obrazków, opisu i pliku 3mf. Większości tych modeli nikt jeszcze nie drukował na próbę: obrazki to rendery.
 
+Wszystko ze zdjęciami i wyszukiwarką: **[strona z katalogiem](https://spool-of-ideas.vercel.app)**.
+
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="#na-tablicę-pegboard-skådis"><img src="pomysly/027-polka-na-model-auta/podglad.jpg" width="200" alt="Na tablicę (pegboard SKÅDIS)"><br><b>Na tablicę (pegboard SKÅDIS)</b></a><br>36</td>

@@ -97,7 +97,7 @@ def main():
             uzyte.add(f)
         if "kot-na-telefon" in k[7]:                                               # dwie wersje: do tabeli idzie lzejsza
             for q in ("pl", "en"):
-                next(r for r in out if r["id"] == "kot-na-telefon")[q].update(g=85, czas="3 h")
+                next(r for r in out if r["id"] == "kot-na-telefon")[q].update(g=89, czas="3 h 20 min")
         for x in nry:
             assert x not in uzyte, x
             uzyte.add(x)

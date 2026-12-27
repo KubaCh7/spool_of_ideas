@@ -1480,7 +1480,7 @@ In class and in home experiments.
 | <img src="cable-organizer/preview.jpg" width="320" alt="Cable Organizer"> | [Cable Organizer](cable-organizer/) | Holds five cables on your desk (48 g, 1 h 18 min) |
 | <img src="duck/preview.jpg" width="320" alt="Duck"> | [Duck](duck/) | A classic, for your desk (20 g, 1 h 00 min) |
 | <img src="loaf-cat/preview.jpg" width="320" alt="Loaf Cat"> | [Loaf Cat](loaf-cat/) | Asleep, with PURRMAGEDDON on the bottom (23 g, 2 h 47 min). Extra 3x bigger version (262 g, 6 h 51 min) |
-| <img src="loaf-cat-phone-stand/preview.jpg" width="320" alt="Loaf cat phone stand"> | [Loaf cat phone stand](loaf-cat-phone-stand/) | iPhone 17 with a USB-C cable, also in a case. Two versions: 140 g and 85 g |
+| <img src="loaf-cat-phone-stand/preview.jpg" width="320" alt="Loaf cat phone stand"> | [Loaf cat phone stand](loaf-cat-phone-stand/) | iPhone 17 with a USB-C cable, also in a case. Two versions: 156 g and 89 g |
 | <img src="maine-coon-cat/preview.jpg" width="320" alt="Maine Coon Cat"> | [Maine Coon Cat](maine-coon-cat/) | Sitting, with fur and ear tufts (32 g, 2 h 42 min) |
 | <img src="gyroid-cube/preview.jpg" width="320" alt="Gyroid Cube"> | [Gyroid Cube](gyroid-cube/) | Mathematical cube (50 g, 2 h 47 min) |
 | <img src="menger-sponge/preview.jpg" width="320" alt="Menger Sponge"> | [Menger Sponge](menger-sponge/) | Fractal (44 g, 1 h 48 min) |

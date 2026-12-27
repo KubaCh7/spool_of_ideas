@@ -10,52 +10,70 @@
 
 *These are renders, not photos of a print. The model has not been printed yet.*
 
-**What it is:** a folding phone stand with a kitten and a daisy on the front. You set any angle you like, and a big knob locks the leg on a cone so it does not spread open.
+**What it is:** a folding phone stand with a kitten and a daisy on the front. You turn one knob on the left and the stand goes up or down. Nothing to loosen or tighten.
 
 **What it's for:** the phone stands on a desk upright or in landscape, and the folded stand fits in a bag.
 
 **What fits:** designed for the realme GT2 Pro in a case (163.2 x 74.7 x 8.2 mm without it). Any phone or small tablet up to 15 mm thick with its case fits. The hooks cover only 6.5 mm at the bottom, with a gap between them for the swipe up gesture.
 
-**Size:** 102 x 111 x 43 mm folded. Front width: 70 mm.
+**Size:** 102 x 112 x 45 mm folded. Front width: 70 mm.
 
-## Any angle, with a scale
+## How it works
+
+![The gears inside](gears.jpg)
+
+There is a gear drive inside the hinge. One turn of the knob moves the leg by about 22°, which is roughly one number. The drive is self-locking: by calculation the leg cannot push it back, so the stand stays where you stop turning. Do not grease it, the friction is needed.
 
 ![Angles](levels.jpg)
 
 | Number on the barrel | Screen tilt |
 |---|---|
 | 0 | folded |
-| 1 | approx. 66° |
-| 2 | approx. 57° |
-| 3 | approx. 48° |
+| 1 | approx. 67° |
+| 2 | approx. 58° |
+| 3 | approx. 49° |
 | 4 | approx. 39° |
-| 5 | approx. 29° |
+| 5 | approx. 30° |
 
-The numbers are only a scale. You can stop anywhere, for example between 4 and 5 (approx. 34°). The marks without numbers are halfway. The higher the number, the flatter the screen and the firmer the stand.
+The numbers are only a scale. You can stop anywhere, for example between 4 and 5 (approx. 35°).
 
 ## Printing (Bambu Lab P2S)
 
-Open `kitten_phone_stand.3mf` in Bambu Studio, click **Slice plate** and print. The settings are in the file: PLA, 0.4 nozzle, 0.20 mm layers, no supports. Usage: approx. 56 g, approx. 2 h 8 min. All four parts are on one plate, in one colour.
+Open `kitten_phone_stand_knob.3mf` in Bambu Studio, click **Slice plate** and print. The settings are in the file: PLA, 0.4 nozzle, 0.20 mm layers, no supports. Usage: approx. 62 g, approx. 2 h 29 min. All seven parts are on one plate, in one colour.
 
 ## Assembly (no glue)
 
 ![Assembly step by step](assembly.jpg)
 
-1. Put the ears of the leg over the barrel from behind. The ear with the arrow goes on the side with the numbers.
-2. On the side without numbers, screw the short pin in all the way. You leave it alone after that.
-3. On the side with the numbers, screw in the tall knob.
+1. Slide the arm onto the left end of the barrel (where the numbers are).
+2. Put the gear wheel in, smaller side first. Wiggle it until it drops between the teeth.
+3. Push the knob all the way in while turning it both ways.
+4. Press the clip into the slot at the back of the barrel. It holds the knob, so pull the knob to check.
+5. Slide the leg plate from the right into the arm, with its ear over the end of the barrel.
+6. Screw the pin in on the right, all the way. You leave it alone after that.
 
 ## How to use it
 
-1. Loosen the big knob by half a turn. If the leg still holds, pull it a little towards the knob.
-2. Turn the leg to where you want it. The arrow on the ear shows the place on the scale.
-3. Tighten the knob firmly with your fingers. If the leg slips, tighten it a bit more.
+1. Turn the knob clockwise to raise the screen, or the other way to lower it.
+2. Look at the arrow on the arm, it shows the place on the scale.
+3. Do not force the leg by hand, always use the knob.
 4. Charging: lay the phone in landscape. A straight plug does not fit upright, there is only about 1 cm under the shelf.
+
+## Two versions
+
+| Version | File and usage | |
+|---|---|---|
+| one knob, gears, 7 parts | [`kitten_phone_stand_knob.3mf`](kitten_phone_stand_knob.3mf), 62 g, 2 h 29 min | |
+| simpler: loosen, set by hand, tighten, 4 parts | [`kitten_phone_stand.3mf`](kitten_phone_stand.3mf), 56 g, 2 h 8 min | |
+
+The simpler version also has any angle and a scale. You assemble it like this:
+
+![Assembly of the simpler version](simple_assembly.jpg)
 
 ## Files
 
-- `kitten_phone_stand.3mf`: for printing
-- [`stojak_kotek.py`](../../polski/narzedzia/stojak_kotek.py): source; change the width, phone thickness, leg length and scale at the top of the file
+- `kitten_phone_stand_knob.3mf` and `kitten_phone_stand.3mf`: for printing
+- [`stojak_kotek_przekladnia.py`](../../polski/narzedzia/stojak_kotek_przekladnia.py) and [`stojak_kotek.py`](../../polski/narzedzia/stojak_kotek.py): sources; change the sizes at the top of the files
 
 ## License
 

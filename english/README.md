@@ -1484,7 +1484,7 @@ In class and in home experiments.
 | <img src="loaf-cat/preview.jpg" width="320" alt="Loaf Cat"> | [Loaf Cat](loaf-cat/) | Asleep, with PURRMAGEDDON on the bottom (23 g, 2 h 47 min). Extra 3x bigger version (262 g, 6 h 51 min) |
 | <img src="loaf-cat-phone-stand/preview.jpg" width="320" alt="Loaf cat phone stand"> | [Loaf cat phone stand](loaf-cat-phone-stand/) | Dock for the iPhone 17 with a USB-C cable, also in a case. Eight fronts, from 84 g |
 | <img src="loaf-cat-phone-bed/preview.jpg" width="320" alt="Loaf cat phone bed"> | [Loaf cat phone bed](loaf-cat-phone-bed/) | The phone lies on the cat, any cable fits (86 g, 2 h 41 min) |
-| <img src="kitten-phone-stand/preview.jpg" width="320" alt="Folding phone stand with a kitten"> | [Folding phone stand with a kitten](kitten-phone-stand/) | Folds flat, any angle with a scale (56 g, 2 h 8 min) |
+| <img src="kitten-phone-stand/preview.jpg" width="320" alt="Folding phone stand with a kitten"> | [Folding phone stand with a kitten](kitten-phone-stand/) | Turn one knob and the stand goes up or down (62 g, 2 h 29 min) |
 | <img src="maine-coon-cat/preview.jpg" width="320" alt="Maine Coon Cat"> | [Maine Coon Cat](maine-coon-cat/) | Sitting, with fur and ear tufts (32 g, 2 h 42 min) |
 | <img src="gyroid-cube/preview.jpg" width="320" alt="Gyroid Cube"> | [Gyroid Cube](gyroid-cube/) | Mathematical cube (50 g, 2 h 47 min) |
 | <img src="menger-sponge/preview.jpg" width="320" alt="Menger Sponge"> | [Menger Sponge](menger-sponge/) | Fractal (44 g, 1 h 48 min) |

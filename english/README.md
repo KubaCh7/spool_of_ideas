@@ -5,7 +5,7 @@
 <!-- kategorie -->
 ## Everything by category
 
-**1141 things to print.** Click a category, then open its list. Every name leads to pictures, a description and the 3mf file. Most of these models have not been test printed yet: the pictures are renders.
+**1142 things to print.** Click a category, then open its list. Every name leads to pictures, a description and the 3mf file. Most of these models have not been test printed yet: the pictures are renders.
 
 Everything with pictures and search: **[catalog site](https://spool-of-ideas.vercel.app)**.
 
@@ -26,7 +26,7 @@ Everything with pictures and search: **[catalog site](https://spool-of-ideas.ver
 <td align="center" valign="top" width="25%"><a href="#workshop-and-garage"><img src="ideas/452-bit-carousel/preview.jpg" width="200" alt="Workshop and garage"><br><b>Workshop and garage</b></a><br>76</td>
 <td align="center" valign="top" width="25%"><a href="#plants-and-garden"><img src="ideas/503-cat-planter/preview.jpg" width="200" alt="Plants and garden"><br><b>Plants and garden</b></a><br>27</td>
 <td align="center" valign="top" width="25%"><a href="#desk-office-and-school"><img src="ideas/019-controller-stand/preview.jpg" width="200" alt="Desk, office and school"><br><b>Desk, office and school</b></a><br>61</td>
-<td align="center" valign="top" width="25%"><a href="#phone-watch-and-earbuds"><img src="loaf-cat-phone-stand/preview.jpg" width="200" alt="Phone, watch and earbuds"><br><b>Phone, watch and earbuds</b></a><br>38</td>
+<td align="center" valign="top" width="25%"><a href="#phone-watch-and-earbuds"><img src="loaf-cat-phone-stand/preview.jpg" width="200" alt="Phone, watch and earbuds"><br><b>Phone, watch and earbuds</b></a><br>39</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="#for-pets"><img src="ideas/578-pet-food-scoop/preview.jpg" width="200" alt="For pets"><br><b>For pets</b></a><br>25</td>
@@ -732,9 +732,10 @@ On the desk and in a school bag.
 
 On a desk or bedside table, next to the charger.
 
-<details><summary>Open the list (38)</summary>
+<details><summary>Open the list (39)</summary>
 
 - [Loaf cat phone stand](loaf-cat-phone-stand/): a charging dock for a phone with USB-C
+- [Loaf cat phone bed](loaf-cat-phone-bed/): a holder where the phone lies with the screen up, tilted a little towards you
 - [Apple Watch Stand](watch-stand/): a one-piece Apple Watch charging stand with an engraved logo and WATCH lettering
 - [Apple Watch Stand Base](watch-stand-base/): a heavy base with a logo and WATCH lettering, plus a crossbar, for the "Modern Apple Watch Charging Stand" (by LemonArts, MakerWorld)
 - [Magnetic charger stand](ideas/031-magnetic-charger-stand/): the phone stands sideways like a clock
@@ -1481,6 +1482,7 @@ In class and in home experiments.
 | <img src="duck/preview.jpg" width="320" alt="Duck"> | [Duck](duck/) | A classic, for your desk (20 g, 1 h 00 min) |
 | <img src="loaf-cat/preview.jpg" width="320" alt="Loaf Cat"> | [Loaf Cat](loaf-cat/) | Asleep, with PURRMAGEDDON on the bottom (23 g, 2 h 47 min). Extra 3x bigger version (262 g, 6 h 51 min) |
 | <img src="loaf-cat-phone-stand/preview.jpg" width="320" alt="Loaf cat phone stand"> | [Loaf cat phone stand](loaf-cat-phone-stand/) | Dock for the iPhone 17 with a USB-C cable, also in a case. Eight fronts, from 84 g |
+| <img src="loaf-cat-phone-bed/preview.jpg" width="320" alt="Loaf cat phone bed"> | [Loaf cat phone bed](loaf-cat-phone-bed/) | The phone lies on the cat, any cable fits (86 g, 2 h 41 min) |
 | <img src="maine-coon-cat/preview.jpg" width="320" alt="Maine Coon Cat"> | [Maine Coon Cat](maine-coon-cat/) | Sitting, with fur and ear tufts (32 g, 2 h 42 min) |
 | <img src="gyroid-cube/preview.jpg" width="320" alt="Gyroid Cube"> | [Gyroid Cube](gyroid-cube/) | Mathematical cube (50 g, 2 h 47 min) |
 | <img src="menger-sponge/preview.jpg" width="320" alt="Menger Sponge"> | [Menger Sponge](menger-sponge/) | Fractal (44 g, 1 h 48 min) |

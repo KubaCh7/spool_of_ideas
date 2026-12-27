@@ -115,21 +115,9 @@ def przody(k, en=False, tylko=None):
     return w
 
 
-def kot(krok=.4, lekki=False):
-    """lekki: do druku z dwiema sciankami; cienki kanalik w ogonie robi w nim dodatkowe scianki, zeby sie nie ulamal."""
-    m = Rzezba((-52, -64, -2), (46, 106, 156), krok)
-
-    def tulow(X, Y, Z):
-        c, r = (-7, 8, 23), (41, 72, 43)
-        return ((np.abs((X - c[0]) / r[0]) ** 3 + np.abs((Y - c[1]) / r[1]) ** 5 + np.abs((Z - c[2]) / r[2]) ** 3) ** (1 / 3) - 1) * 39
-    m.funkcja(tulow, (-52, -66, -2), (40, 84, 70))
-    m.elipsa((-6, -36, 23), (41, 24, 31), 6)                                       # zad
-    p, r = ogon()
-    m.linia(p, r, 0)
-    m.elipsa(p[0] + (0, 3, -6), (13, 13, 14), 6)
-    s = SKALA
-    m.elipsa(GL, (13.5 * s, 15.5 * s, 12.5 * s), 8)
-    m.elipsa((18, 70, 20), (24, 23, 28), 8)                                        # piers pod glowa
+def buzia(m, GL):
+    """Uszy, lapki i pyszczek na rzezbie m, ktora ma juz glowe w GL; wspolne dla kota stojacego i lezacego."""
+    s, Y0 = SKALA, GL[1]
     for b in (-1, 1):
         # ucho: splaszczony stozek z zaokraglonym czubkiem
         def ucho(X, Y, Z, b=b):
@@ -137,7 +125,7 @@ def kot(krok=.4, lekki=False):
             t = np.clip((z - 37) / 15, 0, 1)
             return (np.sqrt(((x - 15 + 2 * t) / .72) ** 2 + (y - b * (7.6 + 2.8 * t)) ** 2 + (np.maximum(z - 50, 0) + np.maximum(37 - z, 0)) ** 2) - 7.8 + 6.0 * t ** 1.1) * .68 * s
         m.funkcja(ucho, GL + (-34, b * 15 - 32, -14), GL + (28, b * 15 + 32, 48), 7)
-        m.elipsa((34, 71 + b * 12.5, 7), (12, 9, 9), 3)                            # lapki
+        m.elipsa((GL[0] + 21, Y0 + b * 12.5, 7), (12, 9, 9), 3)                            # lapki
     # buzia: rowki z malego kota, rzutowane na wieksza glowe
     def przod(y, z):
         t = np.linspace(52, 10, 841)
@@ -160,8 +148,26 @@ def kot(krok=.4, lekki=False):
         m.elipsa((nos - 1.7 * s * v, GL[1], GL[2] + s * (-1.6 - 1.9 * v)), ((1.5 - .5 * v) * s, (2.0 - 1.1 * v) * s, (1.4 - .6 * v) * s), .4 if v == 0 else .1)
     for b in (-1, 1):
         for d in (-3.2, 3.2):                                                      # palce
-            x = przod(71 + b * 12.5 + d, 6)
-            m.linia([(x - .2, 71 + b * 12.5 + d, 3), (x - .6, 71 + b * 12.5 + d, 9)], [.8, .5], .2, True)
+            x = przod(Y0 + b * 12.5 + d, 6)
+            m.linia([(x - .2, Y0 + b * 12.5 + d, 3), (x - .6, Y0 + b * 12.5 + d, 9)], [.8, .5], .2, True)
+
+
+def kot(krok=.4, lekki=False):
+    """lekki: do druku z dwiema sciankami; cienki kanalik w ogonie robi w nim dodatkowe scianki, zeby sie nie ulamal."""
+    m = Rzezba((-52, -64, -2), (46, 106, 156), krok)
+
+    def tulow(X, Y, Z):
+        c, r = (-7, 8, 23), (41, 72, 43)
+        return ((np.abs((X - c[0]) / r[0]) ** 3 + np.abs((Y - c[1]) / r[1]) ** 5 + np.abs((Z - c[2]) / r[2]) ** 3) ** (1 / 3) - 1) * 39
+    m.funkcja(tulow, (-52, -66, -2), (40, 84, 70))
+    m.elipsa((-6, -36, 23), (41, 24, 31), 6)                                       # zad
+    p, r = ogon()
+    m.linia(p, r, 0)
+    m.elipsa(p[0] + (0, 3, -6), (13, 13, 14), 6)
+    s = SKALA
+    m.elipsa(GL, (13.5 * s, 15.5 * s, 12.5 * s), 8)
+    m.elipsa((18, 70, 20), (24, 23, 28), 8)                                        # piers pod glowa
+    buzia(m, GL)
     # telefon: gladkie gniazdo, wszystkie krawedzie zaokraglone; przed szyba nic nie wystaje
     def wytnij(a0, a1, b0, b1, y0, y1, zaokr, w):
         c = P0 + T * (a0 + a1) / 2 + N * (b0 + b1) / 2 + np.array([0, (y0 + y1) / 2, 0])

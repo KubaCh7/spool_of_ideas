@@ -27,6 +27,10 @@ Open `watch_stand_base.3mf` in Bambu Studio, click **Slice plate** and print. Th
 
 ## Assembly (no glue)
 
+![Assembly step by step: dark base, light stand, orange crossbar](assembly.jpg)
+
+The light stand in the picture is the LemonArts model, shown only so you can see where it goes.
+
 1. Lower the stand in from the top: its front into the groove between the lugs, its back onto the lowered part of the base. The lettering should face forward.
 2. Pull the charger cable through the stand.
 3. Slide the crossbar in from the side through both lugs, under the cable, until its head reaches the lug. It keeps the stand from leaning forward.

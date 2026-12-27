@@ -27,6 +27,10 @@ Otwórz `podstawka.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawi
 
 ## Składanie (bez kleju)
 
+![Montaż krok po kroku: podstawka ciemna, stojak jasny, poprzeczka pomarańczowa](montaz.jpg)
+
+Jasny stojak na obrazku to model LemonArts, pokazany tylko po to, żeby było widać, gdzie wchodzi.
+
 1. Wstaw stojak z góry: przód w rowek między uszami, tył na obniżoną część podstawki. Napis ma być z przodu.
 2. Przeciągnij kabel ładowarki przez stojak.
 3. Wsuń poprzeczkę z boku przez oba uszy, pod kablem, aż główka dojdzie do ucha. Nie pozwala stojakowi wychylić się do przodu.

@@ -5,7 +5,7 @@
 <!-- kategorie -->
 ## Wszystko w kategoriach
 
-**1141 rzeczy do druku.** Kliknij kategorię, a potem rozwiń jej listę. Nazwa prowadzi do obrazków, opisu i pliku 3mf. Większości tych modeli nikt jeszcze nie drukował na próbę: obrazki to rendery.
+**1142 rzeczy do druku.** Kliknij kategorię, a potem rozwiń jej listę. Nazwa prowadzi do obrazków, opisu i pliku 3mf. Większości tych modeli nikt jeszcze nie drukował na próbę: obrazki to rendery.
 
 Wszystko ze zdjęciami i wyszukiwarką: **[strona z katalogiem](https://spool-of-ideas.vercel.app)**.
 
@@ -26,7 +26,7 @@ Wszystko ze zdjęciami i wyszukiwarką: **[strona z katalogiem](https://spool-of
 <td align="center" valign="top" width="25%"><a href="#warsztat-i-garaż"><img src="pomysly/452-stojak-na-bity/podglad.jpg" width="200" alt="Warsztat i garaż"><br><b>Warsztat i garaż</b></a><br>76</td>
 <td align="center" valign="top" width="25%"><a href="#rośliny-i-ogród"><img src="pomysly/503-doniczka-kot/podglad.jpg" width="200" alt="Rośliny i ogród"><br><b>Rośliny i ogród</b></a><br>27</td>
 <td align="center" valign="top" width="25%"><a href="#biurko-biuro-i-szkoła"><img src="pomysly/019-stojak-na-pada/podglad.jpg" width="200" alt="Biurko, biuro i szkoła"><br><b>Biurko, biuro i szkoła</b></a><br>61</td>
-<td align="center" valign="top" width="25%"><a href="#telefon-zegarek-i-słuchawki"><img src="kot-na-telefon/podglad.jpg" width="200" alt="Telefon, zegarek i słuchawki"><br><b>Telefon, zegarek i słuchawki</b></a><br>38</td>
+<td align="center" valign="top" width="25%"><a href="#telefon-zegarek-i-słuchawki"><img src="kot-na-telefon/podglad.jpg" width="200" alt="Telefon, zegarek i słuchawki"><br><b>Telefon, zegarek i słuchawki</b></a><br>39</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="#dla-zwierzaków"><img src="pomysly/578-lopatka-do-karmy/podglad.jpg" width="200" alt="Dla zwierzaków"><br><b>Dla zwierzaków</b></a><br>25</td>
@@ -732,9 +732,10 @@ Na biurku i w plecaku szkolnym.
 
 Na biurku albo szafce nocnej, przy ładowarce.
 
-<details><summary>Rozwiń listę (38)</summary>
+<details><summary>Rozwiń listę (39)</summary>
 
 - [Kot chlebek na telefon](kot-na-telefon/): stacja ładująca na telefon z USB-C
+- [Kot chlebek, telefon leży](kot-lezy-telefon/): podstawka, na której telefon leży ekranem do góry, lekko pochylony w Twoją stronę
 - [Stojak na Apple Watch](stojak-watch/): stojak do ładowania Apple Watcha w jednym kawałku, z grawerowanym logo i napisem WATCH
 - [Podstawka pod stojak na Apple Watch](podstawka-zegarek/): ciężka podstawka z logo i napisem WATCH oraz poprzeczka, do stojaka „Modern Apple Watch Charging Stand" (autor: LemonArts, MakerWorld)
 - [Podstawka pod ładowarkę magnetyczną](pomysly/031-podstawka-pod-ladowarke-magnetyczna/): telefon stoi poziomo jak zegar
@@ -1481,6 +1482,7 @@ Na lekcji i przy domowych doświadczeniach.
 | <img src="kaczka/podglad.jpg" width="320" alt="Kaczka"> | [Kaczka](kaczka/) | Klasyczna, na biurko (20 g, 1 h 00 min) |
 | <img src="kot/podglad.jpg" width="320" alt="Kot chlebek"> | [Kot chlebek](kot/) | Śpiący, z napisem PURRMAGEDDON na spodzie (23 g, 2 h 47 min). Dodatkowo wersja 3x większa (262 g, 6 h 51 min) |
 | <img src="kot-na-telefon/podglad.jpg" width="320" alt="Kot chlebek na telefon"> | [Kot chlebek na telefon](kot-na-telefon/) | Stacja na iPhone'a 17 z kablem USB-C, też w etui. Osiem wersji przodu, od 84 g |
+| <img src="kot-lezy-telefon/podglad.jpg" width="320" alt="Kot chlebek, telefon leży"> | [Kot chlebek, telefon leży](kot-lezy-telefon/) | Telefon leży na kocie, pasuje każdy kabel (86 g, 2 h 41 min) |
 | <img src="maine-coon/podglad.jpg" width="320" alt="Kot maine coon"> | [Kot maine coon](maine-coon/) | Siedzący, z futrem i pędzelkami na uszach (32 g, 2 h 42 min) |
 | <img src="gyroid/podglad.jpg" width="320" alt="Kostka gyroid"> | [Kostka gyroid](gyroid/) | Matematyczna kostka (50 g, 2 h 47 min) |
 | <img src="menger/podglad.jpg" width="320" alt="Kostka Mengera"> | [Kostka Mengera](menger/) | Fraktal (44 g, 1 h 48 min) |

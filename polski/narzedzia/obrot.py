@@ -11,7 +11,7 @@ import numpy as np
 R = Path(__file__).resolve().parent.parent.parent
 # Tylko rzeczy z twarza. Plaskie modele, pudelka, uchwyty i pojazdy zostaja, jak byly.
 TYLEM = [980, 981, 988, 989, 991, 994, 995, 996, 998, 999, 1000, 936,
-         "kot-na-telefon", "loaf-cat-phone-stand"]                      # przod w +x
+         "kot-na-telefon", "loaf-cat-phone-stand", "kot-lezy-telefon", "loaf-cat-phone-bed"]                      # przod w +x
 BOKIEM = [42, 46, 47, "kot", "kaczka", "loaf-cat", "duck", 987, 990, 993, 997, 1022, 1023, 1032, 1038, 1039, 1073, "maine-coon", "maine-coon-cat"]          # przod w -y
 OBROT = {**dict.fromkeys(TYLEM, 180), **dict.fromkeys(BOKIEM, -45)}
 

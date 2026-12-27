@@ -47,6 +47,8 @@ Open the file in Bambu Studio, click **Slice plate** and print. The settings are
 
 The fork is held by friction and does not fall out. To remove the cable, grip the notches at the back and pull.
 
+<img src="assembly.jpg" width="700" alt="Assembly step by step">
+
 ## The cable and the screen
 
 ![Section: the cable follows a gentle curve](cable_section.jpg)

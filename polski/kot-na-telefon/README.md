@@ -47,6 +47,8 @@ Otwórz plik w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w 
 
 Widełki siedzą na wcisk i same nie wypadają. Żeby wyjąć kabel, złap za wcięcia z tyłu i pociągnij.
 
+<img src="skladanie.jpg" width="700" alt="Składanie krok po kroku">
+
 ## Kabel i szyba
 
 ![Przekrój: kabel idzie łagodnym łukiem](kabel_przekroj.jpg)

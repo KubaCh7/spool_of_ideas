@@ -59,7 +59,7 @@ def czytaj(d, en):
     wagi = {a: [int(b), c.strip()] for a, b, c in re.findall(r"\]\(([^)]+\.3mf)\), (\d+) g, ([^|]+?) \|", t)}
     uz = next((rel(b) for a, b in im if "1000/" in b), None)
     ob = [rel(b) for a, b in im if "1000/" not in b]
-    return {"n": naz, "co": goly(co[1]) if co else "", "po": goly(po[1]) if po else "", "wym": goly(wy[1]) if wy else "", "jak": [goly(re.sub(r"^(\d+\.|-) ", "", x)) for x in jak[1].strip().split("\n") if x.strip() and not x.startswith("|")] if jak else [],
+    return {"n": naz, "co": goly(co[1]) if co else "", "po": goly(po[1]) if po else "", "wym": goly(wy[1]) if wy else "", "jak": [goly(re.sub(r"^(\d+\.|-) ", "", x)) for x in jak[1].strip().split("\n") if x.strip() and not x.startswith(("|", "<"))] if jak else [],
             "uw": uw, "g": int(g[1]) if g else None, "czas": g[2].strip() if g else "", "pliki": pl, **({"wagi": wagi} if wagi else {}), "d": str(d.relative_to(R)), "im": ob, "uz": uz}
 
 

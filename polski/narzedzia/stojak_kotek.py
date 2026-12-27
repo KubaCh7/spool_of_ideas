@@ -1,8 +1,6 @@
-"""Skladany stojak na telefon z kotkiem: przod z uchwytem, noga i sruba z nakretka. Bez kleju, bez podpor.
+"""Skladany stojak na telefon z kotkiem. Kat ustawia sie plynnie, a pokretlo klinuje noge na stozku. Bez kleju, bez podpor.
 python stojak_kotek.py  -> ../stojak-kotek/stojak_kotek.3mf i ../../english/kitten-phone-stand/kitten_phone_stand.3mf
-python stojak_kotek.py lekki  -> wersja lekka: ../stojak-kotek/lekkie/ i ../../english/kitten-phone-stand/light/
 Uklad stojaka: x w prawo, y w gore po plycie, z do patrzacego; y=0 to polka pod telefonem, z=0 to plecy telefonu. Wymiary w mm."""
-import sys
 from pathlib import Path
 
 import numpy as np
@@ -12,29 +10,28 @@ from shapely import affinity
 from shapely.geometry import LineString, Point, Polygon, box
 from shapely.ops import unary_union
 
-from bryly import fazowany, prism, skret, szesciokat, zapisz
+from bryly import fazowany, napis, prism, skret, zapisz
 
 TU = Path(__file__).resolve().parent
 # ---- do zmiany ----
-B = 78.0               # szerokosc przodu
+B = 70.0               # szerokosc przodu
 KIESZEN = 15.0         # miejsce na grubosc telefonu z etui
 WARGA = 6.5            # wysokosc haczykow przed ekranem
-H = 104.0              # wysokosc osi zawiasu nad polka
-NOGA = 100.0           # dlugosc nogi od osi
+H = 96.0               # wysokosc osi zawiasu nad polka
+NOGA = 92.0            # dlugosc nogi od osi
 # -------------------
-G, GN = 4.6, 4.2       # grubosc przodu i nogi
-R = 10.0               # promien walka zawiasu
-LZ, UCHO = .2, 5.0     # luz nogi na strone, grubosc ucha
-D, SKOK, E = 10.0, 2.0, .55      # gwint
-HEX, KN = 14.0, 7.5    # szesciokat nakretki (plaskie), grubosc pokretel
-GNI = 2.8              # glebokosc gniazda nakretki w uchu
-RYS, PUSTY = .8, 0.0   # glebokosc rysunku; promien pustego srodka walka (0: pelny)
-LEKKI = "lekki" in sys.argv[1:]
-if LEKKI:
-    B, H, NOGA, G, GN, R, UCHO, D, HEX, KN, GNI, RYS, PUSTY = 70.0, 94.0, 90.0, 3.2, 3.0, 8.4, 4.2, 8.0, 11.6, 6.5, 2.3, .6, 6.4
-SK = B / 78
+G, GN = 3.2, 3.2       # grubosc przodu i nogi
+R = 12.0               # promien walka zawiasu
+SK = B / 78            # skala rysunku
+D, SKOK, E = 11.0, 3.0, .7       # gwint: gruby, zeby starczyl jeden obrot
+RS, HS, SS = 9.8, 2.4, np.tan(np.radians(25))            # stozek: promien u podstawy, wysokosc, pochylenie (25 stopni od osi)
+POZIOMY = {0: 0, 1: 40, 2: 60, 3: 80, 4: 100, 5: 120}    # cyfra: kat miedzy przodem a noga
+UP, UL = 6.0, 4.2      # ucho ze stozkiem (prawe) i ucho na kolku (lewe)
+LUZ = 2.8              # z lewej: tyle miejsca, zeby noga weszla na stozek
+XL, XP = -B / 2 - LUZ, B / 2 + .5                        # wewnetrzne scianki uszu
+WSK = -40              # gdzie na uchu jest strzalka (stopnie od gory w strone patrzacego, noga zlozona)
+RK = 7.4               # promien kolka
 OS = (H, -R)           # os zawiasu w (y, z)
-CALE = B + 2 * (LZ + UCHO)
 P = lambda x, y, r, n=48: Point(x, y).buffer(r, n)
 gladko = lambda g, r: g.buffer(r, 16).buffer(-2 * r, 16).buffer(r, 16)
 
@@ -105,82 +102,111 @@ def lapa(s):
     return affinity.scale(unary_union([pod] + [el(x, y, a, b, k) for x, y, a, b, k in ((-7.6, 4, 2.1, 3, 24), (-2.9, 7.8, 2.2, 3.3, 7), (2.9, 7.8, 2.2, 3.3, -7), (7.6, 4, 2.1, 3, -24))]), s, s, origin=(0, 0))
 
 
+def stozek(luz=0.0):
+    """Stozek na prawym koncu walka, os zawiasu w (0, 0). Z luzem: gniazdo w uchu, z daszkiem do druku."""
+    if not luz:
+        return Manifold.cylinder(HS + .5, RS + .5 * SS, RS - HS * SS, 128).rotate((0, 90, 0)).translate((B / 2 - .5, 0, 0))
+    h = HS + .5                                                                       # dno gniazda nie dotyka stozka
+    m = Manifold.cylinder(h + 1, RS + SS, RS - h * SS, 128).rotate((0, 90, 0)).translate((B / 2 - 1, 0, 0))
+    r = RS - .5 * SS
+    t = r / np.sqrt(2)
+    return m + wzdluz(Polygon([(-t, t), (t, t), (0, 2 * t)]).intersection(box(-20, 0, 20, r + .8)), B / 2 - 1, B / 2 + h)
+
+
+def na_walku(g, kat, x, gl=.6):
+    """Plaski ksztalt wyciety w powierzchni walka: gora ksztaltu w strone tylu, kat od gory w strone patrzacego."""
+    return prism(g, R - gl, R + 2).rotate((kat - 90, 0, 0)).translate((x, 0, 0))
+
+
+def gwint(luz, dl):
+    return skret(P(E, 0, D / 2 - E + luz), dl, 360 * dl / SKOK, co=.12)
+
+
 def przod():
     y, z = OS
     zew = gladko(unary_union([box(-G, -G, H, 0), box(-G, -G, 0, KIESZEN + 3.6), box(-G, KIESZEN, WARGA, KIESZEN + 3.6)]), 1.2)
     zew = zew.intersection(box(-G, -G, H, 40).buffer(-5).buffer(5, 32).union(box(-G, 5, 20, 40)))             # duzy luk z tylu na dole
     zew = zew.difference(box(-1.4, 3.6, .1, 8.8))                                    # rowek: boczne przyciski nie sa wciskane
-    wal = P(y, z, R, 96)
-    zew = unary_union([zew, wal, box(y - 6, -G, y, 0)])
-    m = wzdluz(zew, -B / 2, B / 2) - wzdluz(P(y, z, D / 2 + .3), -B, B)
-    if PUSTY:                                                                        # pusty srodek walka, scianki pod 45 stopni
-        r, a = D / 2 + .3, B / 2 - 7
-        m -= Manifold.revolve(CrossSection([[(0, -a), (r, -a), (PUSTY, -a + PUSTY - r), (PUSTY, a - PUSTY + r), (r, a), (0, a)]]), 96).rotate((0, 90, 0)).translate((0, y, z))
-    # przerwa miedzy haczykami i okno na wtyczke, gorne scianki pod 45 stopni (druk na boku)
-    w = Polygon([(-13, .02), (13, .02), (13 + WARGA + 1, WARGA + 1), (-14 - WARGA, WARGA + 1)])
-    m -= prism(w, KIESZEN - 1.5, 40)
+    zew = unary_union([zew, P(y, z, R, 96), box(y - 6, -G, y, 0)])
+    m = wzdluz(zew, -B / 2, B / 2)
+    # srodek walka pusty, na koncach gwinty; scianki pod 45 stopni
+    r, a, c, k = D / 2 - .6, B / 2 - 11, R - 1.8, B / 2 + 1
+    w = Manifold.revolve(CrossSection([[(0, -k), (r, -k), (r, -a), (c, -a + c - r), (c, a - c + r), (r, a), (r, k), (0, k)]]), 96).rotate((0, 90, 0))
+    for s in (0, 180):
+        w += gwint(.2, 12).rotate((0, 90, 0)).translate((B / 2 - 11.5, 0, 0)).rotate((0, 0, s))
+        w += Manifold.cylinder(1.21, D / 2 - .8, D / 2 + .45, 64).rotate((0, 90, 0)).translate((B / 2 - 1.2, 0, 0)).rotate((0, 0, s))
+    zw = stozek() - w - wzdluz(P(0, 0, D / 2 + .3), 0, B)
+    for n, kat in POZIOMY.items():
+        g = napis(str(n), 3.3)
+        g = affinity.translate(g, -(g.bounds[0] + g.bounds[2]) / 2, -(g.bounds[1] + g.bounds[3]) / 2)
+        w += na_walku(g, WSK + kat, B / 2 - 5.6) + na_walku(box(-1.9, -.35, 1.2, .35), WSK + kat, B / 2 - .9)
+    for kat in (50, 70, 90, 110):                                                    # kreski w polowie miedzy cyframi
+        w += na_walku(box(-.4, -.3, 1.2, .3), WSK + kat, B / 2 - .9)
+    m = m - w.translate((0, y, z)) + zw.translate((0, y, z))
+    # przerwa miedzy haczykami i okno w polce, gorne scianki pod 45 stopni (druk na boku)
+    m -= prism(Polygon([(-13, .02), (13, .02), (13 + WARGA + 1, WARGA + 1), (-14 - WARGA, WARGA + 1)]), KIESZEN - 1.5, 40)
     ok = Polygon([(-8, 3.4), (8, 3.4), (10, 5.4), (10, 11), (8, 13), (-8, 13), (-10, 11), (-10, 5.4)])
     m -= prism(affinity.scale(ok, 1, -1, origin=(0, 0)), -20, 1).rotate((-90, 0, 0)).trim_by_plane((0, -1, 0), -.5)     # (x, z) przez polke
-    for x in np.array((-24, -19, -14, 14, 19, 24)) * SK:                                            # szczeliny jak w oryginale
+    for x in np.array((-24, -19, -14, 14, 19, 24)) * SK:
         m -= prism(kreska([(x, 13.5), (x, 24)], 2.2), -20, 5)
-    m -= prism(affinity.translate(affinity.scale(rysunek(), SK, SK, origin=(0, 0)), 0, 1.5 if SK == 1 else 3), -RYS, 5)
-    return m
+    return m - prism(affinity.translate(affinity.scale(rysunek(), SK, SK, origin=(0, 0)), 0, 2), -.6, 5)
 
 
 def noga():
     """Uklad jak zlozony stojak: os w (0, 0), noga idzie w dol za przodem."""
-    m = Manifold()
-    pl = box(-CALE / 2, -NOGA, CALE / 2, -R + .4).buffer(-5).buffer(5, 24)
-    m += fazowany(pl, -R, -R + GN, .8)
+    a, b = XL - UL, XP + UP
+    m = fazowany(box(a, -NOGA, b, -R + .4).buffer(-5).buffer(5, 24), -R, -R + GN, .8)
     k = R * (np.sqrt(2) - 1)
-    ucho = unary_union([P(0, 0, R, 96), Polygon([(-34, -R + .8), (-33.2, -R), (k, -R), (-34, -R + GN - .8)])]).convex_hull      # gladko przechodzi w noge
-    t = (D / 2 + .35) / np.sqrt(2)
-    lza = P(0, 0, D / 2 + .35).union(Polygon([(-t, t), (t, t), (0, 2 * t)])).buffer(0)
-    for s in (-1, 1):
-        a, b = sorted((s * (B / 2 + LZ), s * CALE / 2))
-        m += wzdluz(ucho, a, b)
-    m -= wzdluz(P(0, 0, R + .7, 96), -B / 2 - LZ, B / 2 + LZ)
-    m -= wzdluz(lza, -60, 60)
-    m -= wzdluz(szesciokat(HEX / np.sqrt(3) + .2), CALE / 2 - GNI, 60)       # gniazdo nakretki
-    return m - prism(affinity.translate(lapa(2.6 if SK == 1 else 2.9), 0, -.56 * NOGA), -20, 5)
+    ucho = unary_union([P(0, 0, R, 96), Polygon([(-34, -R + .8), (-33.2, -R), (k, -R), (-34, -R + GN - .8)])]).convex_hull       # gladko przechodzi w noge
+    m += wzdluz(ucho, a, XL) + wzdluz(ucho, XP, b)
+    m -= wzdluz(P(0, 0, R + .7, 96), XL, XP)
+    for x0, x1, r in ((a - 1, XL + .5, RK + .3), (XP - .5, b + 1, D / 2 + .4)):         # otwory z daszkiem 45 stopni
+        t = r / np.sqrt(2)
+        m -= wzdluz(P(0, 0, r).union(Polygon([(-t, t), (t, t), (0, 2 * t)])).intersection(box(-20, -20, 20, r + 1.8)), x0, x1)
+    m -= stozek(.05)
+    m -= na_walku(Polygon([(XP + .8, 0), (XP + 4.6, 2.2), (XP + 4.6, -2.2)]), WSK, 0, .8)                # strzalka
+    return m - prism(affinity.translate(lapa(2.9), (a + b) / 2, -.56 * NOGA), -20, 5)
+
+
+def glowka(h, n=8):
+    """Pokretlo z glebokimi wrebami, latwo je zlapac palcami."""
+    g = gladko(P(0, 0, R, 96).difference(unary_union([P(13.9 * np.cos(t), 13.9 * np.sin(t), 3.3) for t in np.linspace(0, 2 * np.pi, n, endpoint=False)])), .8)
+    return fazowany(g, 0, h, 1.0) - prism(affinity.scale(lapa(.78), -1, 1, origin=(0, 0)), -1, .6)
+
+
+def koniec(dl):
+    """Gwint z fazka na koncu."""
+    return gwint(-.15, dl) ^ (Manifold.cylinder(dl - 1.4, 9, 9, 64) + Manifold.cylinder(1.41, D / 2 + .1, D / 2 - 1.3, 64).translate((0, 0, dl - 1.41)))
 
 
 def pokretlo():
-    zab = unary_union([P(0, 0, R + .6)]).difference(unary_union([P((R + 1.6) * np.cos(t), (R + 1.6) * np.sin(t), 1.5) for t in np.linspace(0, 2 * np.pi, 20, endpoint=False)]))
-    return fazowany(gladko(zab, .3), 0, KN, .8) - prism(affinity.scale(lapa(.082 * R), -1, 1, origin=(0, 0)), -1, .6)
+    """Prawa strona: wciska ucho nogi na stozek."""
+    return glowka(13) + Manifold.cylinder(UP + 1.1, D / 2 - .15, D / 2 - .15, 64).translate((0, 0, 12.9)) + koniec(10.5).translate((0, 0, 13.9 + UP))
 
 
-def sruba():
-    L = KN + CALE + KN - 2.5
-    m = pokretlo() + Manifold.cylinder(L - 9 - KN + .1, D / 2 - .2, D / 2 - .2, 64).translate((0, 0, KN - .1))
-    m += Manifold.cylinder(1.2, D / 2 + .1, D / 2 - .2, 64).translate((0, 0, KN - .01))
-    g = skret(P(E, 0, D / 2 - E - .15), 9, 360 * 9 / SKOK, co=.12)
-    return m + (g ^ (Manifold.cylinder(7.6, 9, 9, 64) + Manifold.cylinder(1.41, D / 2 + .1, D / 2 - 1.3, 64).translate((0, 0, 7.59)))).translate((0, 0, L - 9))
+def kolek():
+    """Lewa strona: oparty o walek, ucho nogi obraca sie na nim i przesuwa."""
+    h = LUZ + UL + .3
+    return glowka(5) + Manifold.cylinder(h + .1, RK, RK, 96).translate((0, 0, 4.9)) + koniec(9.5).translate((0, 0, 4.9 + h))
 
 
-def nakretka():
-    m = pokretlo() + fazowany(szesciokat(HEX / np.sqrt(3)), KN - .5, KN + GNI - .4, .3)
-    m -= skret(P(E, 0, D / 2 - E + .2), KN + 1.5, 360 * (KN + 1.5) / SKOK, co=.12).translate((0, 0, 1.5))
-    return m - Manifold.cylinder(1.2, D / 2 - .8, D / 2 + .5, 64).translate((0, 0, KN + GNI - 1.5))
-
-
-def zloz(kat):
-    """Zlozony stojak, noga odchylona o kat od przodu. Zwraca (przod, noga, sruba, nakretka) w ukladzie przodu."""
+def zloz(kat, luzno=0.0):
+    """Zlozony stojak, noga odchylona o kat od przodu; luzno: noga i pokretlo odsuniete w prawo."""
     y, z = OS
-    na = lambda m: m.rotate((kat, 0, 0)).translate((0, y, z))
-    s = sruba().rotate((0, 90, 0)).translate((-CALE / 2 - KN, 0, 0))
-    n = nakretka().rotate((0, 0, 30)).rotate((0, -90, 0)).translate((CALE / 2 + KN, 0, 0))
-    return przod(), na(noga()), na(s), na(n)
+    na = lambda m: m.rotate((kat, 0, 0)).translate((luzno, y, z))
+    p = pokretlo().rotate((0, -90, 0)).translate((XP + UP + 13 + luzno, y, z))
+    k = kolek().rotate((0, 90, 0)).translate((-B / 2 - LUZ - UL - .3 - 5, y, z))
+    return przod(), na(noga()), p, k
 
 
 def na_stole():
-    """Przod na boku, twarza do kamery P2S; noga plasko, pokretla na wierzchu lezacym na plycie."""
+    """Przod na boku, twarza do kamery P2S, stozek na gorze; noga plasko, pokretlo i kolek na lebku."""
     p = przod().transform(np.array([[0, 0, -1, 0], [0, 1, 0, 0], [1, 0, 0, B / 2]], float))
-    return p, noga().translate((0, 0, R)), sruba(), nakretka()
+    return p, noga().translate((0, 0, R)), pokretlo(), kolek()
 
 
 if __name__ == "__main__":
     p, n, s, k = na_stole()
-    for f, N in ((TU.parent / ("stojak-kotek/lekkie/stojak_kotek_lekki.3mf" if LEKKI else "stojak-kotek/stojak_kotek.3mf"), ("przod", "noga", "sruba", "nakretka")), (TU.parent.parent / ("english/kitten-phone-stand/light/kitten_phone_stand_light.3mf" if LEKKI else "english/kitten-phone-stand/kitten_phone_stand.3mf"), ("front", "leg", "bolt", "nut"))):
+    for f, N_ in ((TU.parent / "stojak-kotek/stojak_kotek.3mf", ("przod", "noga", "pokretlo", "kolek")), (TU.parent.parent / "english/kitten-phone-stand/kitten_phone_stand.3mf", ("front", "leg", "knob", "pin"))):
         f.parent.mkdir(exist_ok=True)
-        zapisz(f, [(N[0], p, (62, 0)), (N[1], n, (-10, -10)), (N[2], s, (-36, 64)), (N[3], k, (6, 64))])
+        zapisz(f, [(N_[0], p, (62, 0)), (N_[1], n, (-10, -10)), (N_[2], s, (-36, 64)), (N_[3], k, (6, 64))])

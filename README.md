@@ -1484,7 +1484,7 @@ In class and in home experiments.
 | <img src="english/loaf-cat/preview.jpg" width="320" alt="Loaf Cat"> | [Loaf Cat](english/loaf-cat/) | Asleep, with PURRMAGEDDON on the bottom (23 g, 2 h 47 min). Extra 3x bigger version (262 g, 6 h 51 min) |
 | <img src="english/loaf-cat-phone-stand/preview.jpg" width="320" alt="Loaf cat phone stand"> | [Loaf cat phone stand](english/loaf-cat-phone-stand/) | Dock for the iPhone 17 with a USB-C cable, also in a case. Eight fronts, from 84 g |
 | <img src="english/loaf-cat-phone-bed/preview.jpg" width="320" alt="Loaf cat phone bed"> | [Loaf cat phone bed](english/loaf-cat-phone-bed/) | The phone lies on the cat, any cable fits (86 g, 2 h 41 min) |
-| <img src="english/kitten-phone-stand/preview.jpg" width="320" alt="Folding phone stand with a kitten"> | [Folding phone stand with a kitten](english/kitten-phone-stand/) | Folds flat, a knob sets the hinge (80 g, or light 48 g) |
+| <img src="english/kitten-phone-stand/preview.jpg" width="320" alt="Folding phone stand with a kitten"> | [Folding phone stand with a kitten](english/kitten-phone-stand/) | Folds flat, any angle with a scale (56 g, 2 h 8 min) |
 | <img src="english/maine-coon-cat/preview.jpg" width="320" alt="Maine Coon Cat"> | [Maine Coon Cat](english/maine-coon-cat/) | Sitting, with fur and ear tufts (32 g, 2 h 42 min) |
 | <img src="english/gyroid-cube/preview.jpg" width="320" alt="Gyroid Cube"> | [Gyroid Cube](english/gyroid-cube/) | Mathematical cube (50 g, 2 h 47 min) |
 | <img src="english/menger-sponge/preview.jpg" width="320" alt="Menger Sponge"> | [Menger Sponge](english/menger-sponge/) | Fractal (44 g, 1 h 48 min) |
@@ -2994,7 +2994,7 @@ Na lekcji i przy domowych doświadczeniach.
 | <img src="polski/kot/podglad.jpg" width="320" alt="Kot chlebek"> | [Kot chlebek](polski/kot/) | Śpiący, z napisem PURRMAGEDDON na spodzie (23 g, 2 h 47 min). Dodatkowo wersja 3x większa (262 g, 6 h 51 min) |
 | <img src="polski/kot-na-telefon/podglad.jpg" width="320" alt="Kot chlebek na telefon"> | [Kot chlebek na telefon](polski/kot-na-telefon/) | Stacja na iPhone'a 17 z kablem USB-C, też w etui. Osiem wersji przodu, od 84 g |
 | <img src="polski/kot-lezy-telefon/podglad.jpg" width="320" alt="Kot chlebek, telefon leży"> | [Kot chlebek, telefon leży](polski/kot-lezy-telefon/) | Telefon leży na kocie, pasuje każdy kabel (86 g, 2 h 41 min) |
-| <img src="polski/stojak-kotek/podglad.jpg" width="320" alt="Składany stojak na telefon z kotkiem"> | [Składany stojak na telefon z kotkiem](polski/stojak-kotek/) | Składa się, zawias ustawiasz pokrętłem (80 g albo lekki 48 g) |
+| <img src="polski/stojak-kotek/podglad.jpg" width="320" alt="Składany stojak na telefon z kotkiem"> | [Składany stojak na telefon z kotkiem](polski/stojak-kotek/) | Składany, płynny kąt z podziałką (56 g, 2 h 8 min) |
 | <img src="polski/maine-coon/podglad.jpg" width="320" alt="Kot maine coon"> | [Kot maine coon](polski/maine-coon/) | Siedzący, z futrem i pędzelkami na uszach (32 g, 2 h 42 min) |
 | <img src="polski/gyroid/podglad.jpg" width="320" alt="Kostka gyroid"> | [Kostka gyroid](polski/gyroid/) | Matematyczna kostka (50 g, 2 h 47 min) |
 | <img src="polski/menger/podglad.jpg" width="320" alt="Kostka Mengera"> | [Kostka Mengera](polski/menger/) | Fraktal (44 g, 1 h 48 min) |

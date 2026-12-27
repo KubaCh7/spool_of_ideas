@@ -10,52 +10,52 @@
 
 *To rendery, nie zdjęcia wydruku. Model nie był jeszcze drukowany.*
 
-**Co to:** składany stojak na telefon z kotkiem i stokrotką na przodzie. Zawias ma pokrętło, którym ustawiasz, jak ciężko chodzi noga.
+**Co to:** składany stojak na telefon z kotkiem i stokrotką na przodzie. Kąt ustawiasz płynnie, a duże pokrętło blokuje nogę na stożku, żeby się nie rozjeżdżała.
 
 **Po co:** telefon stoi na biurku pionowo albo poziomo, a po złożeniu stojak mieści się w torbie.
 
 **Do czego pasuje:** zaprojektowany pod realme GT2 Pro w etui (goły ma 163,2 x 74,7 x 8,2 mm). Wejdzie każdy telefon i mały tablet, który z etui ma do 15 mm grubości. Haczyki zasłaniają tylko 6,5 mm na dole, a między nimi jest przerwa na gest „w górę”.
 
-**Wymiary:** po złożeniu 104 x 119 x 39 mm. Szerokość przodu: 78 mm.
+**Wymiary:** po złożeniu 102 x 111 x 43 mm. Szerokość przodu: 70 mm.
 
-![Kąty](katy.jpg)
+## Płynny kąt z podziałką
 
-## Dwie wersje
+![Kąty](poziomy.jpg)
 
-| Wersja | Zwykła, stoi pewniej | Lekka |
-|---|---|---|
-| plik i zużycie | [`stojak_kotek.3mf`](stojak_kotek.3mf), 80 g, 3 h 0 min | [`stojak_kotek_lekki.3mf`](lekkie/stojak_kotek_lekki.3mf), 48 g, 2 h 0 min |
-| po złożeniu | 104 x 119 x 39 mm | 92 x 106 x 35 mm |
-| szerokość przodu | 78 mm | 70 mm |
+| Cyfra na wałku | Pochylenie ekranu |
+|---|---|
+| 0 | złożony |
+| 1 | ok. 66° |
+| 2 | ok. 57° |
+| 3 | ok. 48° |
+| 4 | ok. 39° |
+| 5 | ok. 29° |
 
-![Lekka wersja](lekka.jpg)
-
-Lekka ma cieńsze ścianki, cieńszą śrubę i pusty środek wałka. Mieści te same telefony, ale łatwiej ją bujnąć, stukając w górę ekranu.
+Cyfry to tylko podziałka. Możesz stanąć w dowolnym miejscu, np. między 4 a 5 (ok. 34°). Kreski bez cyfr to połowa drogi. Im wyższa cyfra, tym niżej leży ekran i tym pewniej stoi stojak.
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz `stojak_kotek.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór. Zużycie: ok. 80 g, ok. 3 h 0 min. Wszystkie cztery części są na jednej płycie.
+Otwórz `stojak_kotek.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór. Zużycie: ok. 56 g, ok. 2 h 8 min. Wszystkie cztery części są na jednej płycie, z jednego koloru.
 
 ## Składanie (bez kleju)
 
 ![Składanie krok po kroku](skladanie.jpg)
 
-1. Obejrzyj uszy nogi. Jedno ma okrągły otwór (na śrubę), drugie sześciokątne gniazdo (na nakrętkę).
-2. Nałóż uszy na wałek z tyłu przodu.
-3. Włóż nakrętkę sześciokątem w gniazdo i przytrzymaj palcem. Nie kręć nią, gniazdo ją blokuje.
-4. Z drugiej strony wsuń śrubę przez cały wałek, aż dotknie nakrętki.
-5. Kręć pokrętłem śruby w prawo, aż noga chodzi z oporem. Gdyby stojak się rozjeżdżał, dokręć mocniej.
+1. Załóż uszy nogi na wałek od tyłu. Ucho ze strzałką idzie na stronę z cyframi.
+2. Po stronie bez cyfr wkręć niski kołek do końca. Potem go nie ruszasz.
+3. Po stronie z cyframi wkręć wysokie pokrętło.
 
 ## Jak używać
 
-1. Odchyl nogę i postaw stojak. Im szerzej, tym pewniej stoi.
-2. Ładowanie: połóż telefon poziomo. Pionowo prosta wtyczka się nie zmieści, pod półką jest tylko ok. 1 cm.
-3. Przyciski z boku wpadają w rowek na półce. Gdyby telefon na nich stał, przesuń go trochę w bok.
+1. Poluzuj duże pokrętło o pół obrotu. Gdyby noga nadal trzymała, pociągnij ją lekko w stronę pokrętła.
+2. Przekręć nogę tam, gdzie chcesz. Strzałka na uchu pokazuje miejsce na podziałce.
+3. Dokręć pokrętło mocno, palcami. Gdyby noga się ślizgała, dokręć jeszcze trochę.
+4. Ładowanie: połóż telefon poziomo. Pionowo prosta wtyczka się nie zmieści, pod półką jest tylko ok. 1 cm.
 
 ## Pliki
 
-- `stojak_kotek.3mf` i `lekkie/stojak_kotek_lekki.3mf`: do druku
-- [`../narzedzia/stojak_kotek.py`](../narzedzia/stojak_kotek.py): źródło (`python stojak_kotek.py lekki` robi lekką wersję); szerokość, grubość telefonu i długość nogi zmienisz na górze pliku
+- `stojak_kotek.3mf`: do druku
+- [`../narzedzia/stojak_kotek.py`](../narzedzia/stojak_kotek.py): źródło; szerokość, grubość telefonu, długość nogi i podziałkę zmienisz na górze pliku
 
 ## Licencja
 

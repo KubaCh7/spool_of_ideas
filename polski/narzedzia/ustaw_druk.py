@@ -14,6 +14,8 @@ from xml.sax.saxutils import quoteattr
 
 import trimesh
 
+from obrot import kat, macierz
+
 REPO = Path(__file__).resolve().parent.parent                 # folder polski
 DRUKARKA = "Bambu Lab P2S 0.4 nozzle"
 FILAMENT = "Generic PLA @BBL P2S"
@@ -87,7 +89,7 @@ def konfiguracja(bbl, proces, zmiany):
     return cfg
 
 
-def model_xml(czesci):
+def model_xml(czesci, st=0):
     x = ['<?xml version="1.0" encoding="UTF-8"?>\n<model unit="millimeter" xml:lang="en-US" '
          'xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02" '
          'xmlns:BambuStudio="http://schemas.bambulab.com/package/2021">\n'
@@ -100,7 +102,7 @@ def model_xml(czesci):
         x += [f'     <triangle v1="{a}" v2="{b}" v3="{c}"/>\n' for a, b, c in t.faces]
         x.append("    </triangles>\n   </mesh>\n  </object>\n")
     x.append(" </resources>\n <build>\n")
-    x += [f'  <item objectid="{i}" transform="1 0 0 0 1 0 0 0 1 {p[0]:.4f} {p[1]:.4f} {p[2]:.4f}" printable="1"/>\n'
+    x += [f'  <item objectid="{i}" transform="{macierz(st, *p)}" printable="1"/>\n'
           for i, (_, _, p) in enumerate(czesci, 1)]
     return "".join(x) + " </build>\n</model>\n"
 
@@ -145,7 +147,7 @@ def main(bbl):
         with zipfile.ZipFile(REPO / plik, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
             z.writestr("[Content_Types].xml", TYPY)
             z.writestr("_rels/.rels", RELACJE)
-            z.writestr("3D/3dmodel.model", model_xml(czesci))
+            z.writestr("3D/3dmodel.model", model_xml(czesci, kat(plik)))
             z.writestr("Metadata/model_settings.config", ustawienia_czesci(czesci, osobne))
             z.writestr("Metadata/project_settings.config", json.dumps(konfiguracja(bbl, proces, zmiany), indent=4, ensure_ascii=False))
         print(plik, proces, [n for n, _, _ in czesci])

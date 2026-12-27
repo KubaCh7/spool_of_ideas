@@ -37,6 +37,8 @@ PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojed
     "auto-terenowe/auto.3mf": ("0.16mm Standard @BBL P2S", {}, {"kolo_z_oska_1": BRIM, "kolo_z_oska_2": BRIM}),
     "organizer-parapet/organizer_parapet.3mf": ("0.20mm Standard @BBL P2S", TYL, {}),
     "pudelka-skadis/haki_skadis.3mf": ("0.20mm Standard @BBL P2S", {}, {}),
+    "kot-na-telefon/kot_na_telefon.3mf": ("0.16mm Standard @BBL P2S", {**TYL, "sparse_infill_density": "8%"}, {}),
+    "kot-na-telefon/kot_na_telefon_lekki.3mf": ("0.20mm Standard @BBL P2S", {**TYL, "wall_loops": "2", "sparse_infill_density": "10%", "sparse_infill_pattern": "lightning", "bottom_shell_layers": "9"}, {}),   # do 90 g
     "lampion-kwiaty/lampion.3mf": ("0.20mm Standard @BBL P2S", TYL, {}),
 }
 PROJEKTY["kot/kot_3x.3mf"] = ("0.20mm Standard @BBL P2S", {**TYL, "wall_loops": "2", "sparse_infill_density": "8%"}, {})   # dodatkowy, lekki
@@ -53,6 +55,8 @@ for _n, (_w, _z) in {
     "kaczka": (16, TYL), "kot": (8, TYL), "maine_coon": (16, {**BRIM, **TYL}), "gyroid": (20, TYL), "menger": (20, {}), "wazon": (20, TYL), "rakieta": (16, {**BRIM, **TYL}),
 }.items():
     PROJEKTY[f"{_n.replace('_', '-')}/{_n}.3mf"] = (_W[_w], _z, {})
+PROJEKTY["../english/loaf-cat-phone-stand/loaf_cat_phone_stand.3mf"] = PROJEKTY["kot-na-telefon/kot_na_telefon.3mf"]
+PROJEKTY["../english/loaf-cat-phone-stand/loaf_cat_phone_stand_light.3mf"] = PROJEKTY["kot-na-telefon/kot_na_telefon_lekki.3mf"]
 PROJEKTY["../english/loaf-cat/loaf_cat.3mf"], PROJEKTY["../english/loaf-cat/loaf_cat_3x.3mf"] = PROJEKTY["kot/kot.3mf"], PROJEKTY["kot/kot_3x.3mf"]   # napis po angielsku
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",
         "compatible_printers", "compatible_prints", "compatible_printers_condition", "compatible_prints_condition"}

@@ -23,7 +23,7 @@ KAT = [
     ("warsztat", "Warsztat i garaż", "Workshop and garage", "W warsztacie, garażu i piwnicy", "In the workshop, garage and basement", [15, 16, 18], [], ["pudelko"], [], 452),
     ("rosliny", "Rośliny i ogród", "Plants and garden", "Na parapecie, balkonie i w ogrodzie", "On the windowsill, balcony and in the garden", [17], [], [], [81, 82], 503),
     ("biurko", "Biurko, biuro i szkoła", "Desk, office and school", "Na biurku i w plecaku szkolnym", "On the desk and in a school bag", [19, 24], ["Na biurko"], ["kubek"], [], 19),
-    ("telefon", "Telefon, zegarek i słuchawki", "Phone, watch and earbuds", "Na biurku albo szafce nocnej, przy ładowarce", "On a desk or bedside table, next to the charger", [28], ["Do telefonu, zegarka i słuchawek"], ["kot-na-telefon", "kot-lezy-telefon", "stojak-watch", "podstawka-zegarek"], [], "kot-na-telefon"),
+    ("telefon", "Telefon, zegarek i słuchawki", "Phone, watch and earbuds", "Na biurku albo szafce nocnej, przy ładowarce", "On a desk or bedside table, next to the charger", [28], ["Do telefonu, zegarka i słuchawek"], ["kot-na-telefon", "kot-lezy-telefon", "stojak-kotek", "stojak-watch", "podstawka-zegarek"], [], "kot-na-telefon"),
     ("zwierzaki", "Dla zwierzaków", "For pets", "Przy misce, kuwecie, akwarium i na spacerze", "By the bowl, litter box, aquarium and on walks", [20], [], [], [], 578),
     ("auto", "Auto, rower i podróż", "Car, bike and travel", "W samochodzie, na rowerze i w walizce", "In the car, on the bike and in a suitcase", [21, 22, 23], [], [], [90], 604),
     ("sport", "Sport i kemping", "Sport and camping", "Na treningu, pod namiotem i na wycieczce", "At training, in a tent and on a trip", [29, 30], [], [], [], 830),

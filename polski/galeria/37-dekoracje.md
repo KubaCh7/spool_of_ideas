@@ -2,7 +2,7 @@
 
 To rendery, nie zdjęcia wydruku. Kliknij obrazek, żeby zobaczyć opis i pobrać plik 3mf.
 
-[Cała lista](../POMYSLY_1000.md#dekoracje) · [Poprzedni: Zwierzaki i figurki](36-zwierzaki-i-figurki.md)
+[Cała lista](../POMYSLY_1000.md#dekoracje) · [Poprzedni: Zwierzaki i figurki](36-zwierzaki-i-figurki.md) · [Następny: Święta i okazje](38-swieta-i-okazje.md)
 
 <table>
 <tr>
@@ -38,7 +38,16 @@ To rendery, nie zdjęcia wydruku. Kliknij obrazek, żeby zobaczyć opis i pobra�
 <tr>
 <td width="33%" valign="top"><a href="../pomysly/1019-las-warstwowy-w-ramce/"><img src="../pomysly/1019-las-warstwowy-w-ramce/podglad.jpg" width="280" alt="Las warstwowy w ramce"></a><br><b>1019. Las warstwowy w ramce</b><br>drzewa jedno za drugim<br>102 g, 2 h 53 min</td>
 <td width="33%" valign="top"><a href="../pomysly/1020-szkielet-liscia/"><img src="../pomysly/1020-szkielet-liscia/podglad.jpg" width="280" alt="Szkielet liścia"></a><br><b>1020. Szkielet liścia</b><br>ozdoba do ramki<br>5 g, 26 min</td>
+<td width="33%" valign="top"><a href="../pomysly/1021-rzezba-z-jednej-wstegi/"><img src="../pomysly/1021-rzezba-z-jednej-wstegi/podglad.jpg" width="280" alt="Rzeźba z jednej wstęgi"></a><br><b>1021. Rzeźba z jednej wstęgi</b><br>pętla bez początku<br>111 g, 2 h 51 min</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="../pomysly/1022-czaszka-z-trojkatow/"><img src="../pomysly/1022-czaszka-z-trojkatow/podglad.jpg" width="280" alt="Czaszka z trójkątów"></a><br><b>1022. Czaszka z trójkątów</b><br>na książki albo na świeczkę LED<br>88 g, 2 h 49 min</td>
+<td width="33%" valign="top"><a href="../pomysly/1023-popiersie-kota-jak-z-muzeum/"><img src="../pomysly/1023-popiersie-kota-jak-z-muzeum/podglad.jpg" width="280" alt="Popiersie kota jak z muzeum"></a><br><b>1023. Popiersie kota jak z muzeum</b><br>na postumencie<br>49 g, 1 h 53 min</td>
+<td width="33%" valign="top"><a href="../pomysly/1024-zegar-bez-tarczy/"><img src="../pomysly/1024-zegar-bez-tarczy/podglad.jpg" width="280" alt="Zegar bez tarczy"></a><br><b>1024. Zegar bez tarczy</b><br>dwanaście znaczników na ścianę<br>22 g, 48 min</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="../pomysly/1025-kaktus-ktorego-nie-da-sie-ususzyc/"><img src="../pomysly/1025-kaktus-ktorego-nie-da-sie-ususzyc/podglad.jpg" width="280" alt="Kaktus, którego nie da się ususzyć"></a><br><b>1025. Kaktus, którego nie da się ususzyć</b><br>w doniczce, kolce wydrukowane<br>56 g, 2 h 10 min</td>
 </tr>
 </table>
 
-[Poprzedni: Zwierzaki i figurki](36-zwierzaki-i-figurki.md)
+[Poprzedni: Zwierzaki i figurki](36-zwierzaki-i-figurki.md) · [Następny: Święta i okazje](38-swieta-i-okazje.md)

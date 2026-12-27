@@ -2,7 +2,7 @@
 
 These are renders, not photos of prints. Click a picture for the description and the 3mf file.
 
-[Full list](../IDEAS_1000.md#decorations) · [Previous: Animals and figures](36-animals-and-figures.md)
+[Full list](../IDEAS_1000.md#decorations) · [Previous: Animals and figures](36-animals-and-figures.md) · [Next: Holidays and occasions](38-holidays-and-occasions.md)
 
 <table>
 <tr>
@@ -38,7 +38,16 @@ These are renders, not photos of prints. Click a picture for the description and
 <tr>
 <td width="33%" valign="top"><a href="../ideas/1019-forest-shadow-box/"><img src="../ideas/1019-forest-shadow-box/preview.jpg" width="280" alt="Forest shadow box"></a><br><b>1019. Forest shadow box</b><br>trees behind trees<br>102 g, 2 h 53 min</td>
 <td width="33%" valign="top"><a href="../ideas/1020-leaf-skeleton/"><img src="../ideas/1020-leaf-skeleton/preview.jpg" width="280" alt="Leaf skeleton"></a><br><b>1020. Leaf skeleton</b><br>for a frame<br>5 g, 26 min</td>
+<td width="33%" valign="top"><a href="../ideas/1021-möbius-sculpture/"><img src="../ideas/1021-möbius-sculpture/preview.jpg" width="280" alt="Möbius sculpture"></a><br><b>1021. Möbius sculpture</b><br>a loop with one side<br>111 g, 2 h 51 min</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="../ideas/1022-low-poly-skull/"><img src="../ideas/1022-low-poly-skull/preview.jpg" width="280" alt="Low poly skull"></a><br><b>1022. Low poly skull</b><br>for books or an LED candle<br>88 g, 2 h 49 min</td>
+<td width="33%" valign="top"><a href="../ideas/1023-museum-cat-bust/"><img src="../ideas/1023-museum-cat-bust/preview.jpg" width="280" alt="Museum cat bust"></a><br><b>1023. Museum cat bust</b><br>on a plinth<br>49 g, 1 h 53 min</td>
+<td width="33%" valign="top"><a href="../ideas/1024-frameless-clock-markers/"><img src="../ideas/1024-frameless-clock-markers/preview.jpg" width="280" alt="Frameless clock markers"></a><br><b>1024. Frameless clock markers</b><br>twelve marks for the wall<br>22 g, 48 min</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="../ideas/1025-immortal-cactus/"><img src="../ideas/1025-immortal-cactus/preview.jpg" width="280" alt="Immortal cactus"></a><br><b>1025. Immortal cactus</b><br>with printed spines<br>56 g, 2 h 10 min</td>
 </tr>
 </table>
 
-[Previous: Animals and figures](36-animals-and-figures.md)
+[Previous: Animals and figures](36-animals-and-figures.md) · [Next: Holidays and occasions](38-holidays-and-occasions.md)

@@ -1250,100 +1250,106 @@ Pomysły 101-1100, bo pierwsze sto jest już [zaprojektowane](POMYSLY.md). Poło
 | 1018 | **[Góry warstwowe](pomysly/1018-gory-warstwowe/)** | trzy plany, każdy ciemniejszy od cienia |  | 76 g, 2 h 8 min |
 | 1019 | **[Las warstwowy w ramce](pomysly/1019-las-warstwowy-w-ramce/)** | drzewa jedno za drugim |  | 102 g, 2 h 53 min |
 | 1020 | **[Szkielet liścia](pomysly/1020-szkielet-liscia/)** | ozdoba do ramki |  | 5 g, 26 min |
-| 1021 | **Rzeźba z jednej wstęgi** | pętla bez początku |  |  |
-| 1022 | **Czaszka z trójkątów** | na książki albo na świeczkę LED |  |  |
-| 1023 | **Popiersie kota jak z muzeum** | na postumencie |  |  |
-| 1024 | **Zegar bez tarczy** | dwanaście znaczników na ścianę | dokup część |  |
-| 1025 | **Kaktus, którego nie da się ususzyć** | w doniczce, kolce wydrukowane |  |  |
+| 1021 | **[Rzeźba z jednej wstęgi](pomysly/1021-rzezba-z-jednej-wstegi/)** | pętla bez początku |  | 111 g, 2 h 51 min |
+| 1022 | **[Czaszka z trójkątów](pomysly/1022-czaszka-z-trojkatow/)** | na książki albo na świeczkę LED |  | 88 g, 2 h 49 min |
+| 1023 | **[Popiersie kota jak z muzeum](pomysly/1023-popiersie-kota-jak-z-muzeum/)** | na postumencie |  | 49 g, 1 h 53 min |
+| 1024 | **[Zegar bez tarczy](pomysly/1024-zegar-bez-tarczy/)** | dwanaście znaczników na ścianę | dokup część | 22 g, 48 min |
+| 1025 | **[Kaktus, którego nie da się ususzyć](pomysly/1025-kaktus-ktorego-nie-da-sie-ususzyc/)** | w doniczce, kolce wydrukowane |  | 56 g, 2 h 10 min |
 
 ## Święta i okazje
 
+**[Obrazki tego działu](galeria/38-swieta-i-okazje.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 1026 | **Bombki ażurowe** | sześć wzorów z dwóch połówek |  |  |
-| 1027 | **Gwiazda na czubek** | na wcisk, ósemka z ramion | zmierz |  |
-| 1028 | **Foremki na pierniki domek** | ściany i dach |  |  |
-| 1029 | **Haczyki do bombek** | bombka nie spada |  |  |
-| 1030 | **Zawieszki na prezenty** | z imieniem, zostają jako bombka |  |  |
-| 1031 | **Kalendarz adwentowy** | dwadzieścia cztery szufladki |  |  |
-| 1032 | **Mikołaj w kominie** | wciskasz i chowa się |  |  |
-| 1033 | **Renifer z klamerek** | składany z płaskich części |  |  |
-| 1034 | **Szopka składana** | postacie z obrysów |  |  |
-| 1035 | **Choinka z krzyżaków** | dwie płaskie części |  |  |
-| 1036 | **Uchwyt na karty świąteczne** | na sznurku |  |  |
-| 1037 | **Pisanki w koszulkach** | ażurowa skorupka na jajko | zmierz |  |
-| 1038 | **Podstawki na pisanki** | kurczak, królik i korona |  |  |
-| 1039 | **Zajączek na czekoladki** | kosz między uszami |  |  |
-| 1040 | **Dynia z twarzami do podmiany** | cztery miny | dokup część |  |
-| 1041 | **Duchy na sznurku** | dziesięć małych |  |  |
-| 1042 | **Nietoperze na ścianę** | trzy rozmiary |  |  |
-| 1043 | **Serce, które się otwiera** | na liścik |  |  |
-| 1044 | **Róża, która nie więdnie** | płatek po płatku na wcisk |  |  |
-| 1045 | **Topper na tort** | liczba albo imię, na folii |  |  |
-| 1046 | **Świeczka LED z liczbą** | cyfra na torcie bez wosku | dokup część |  |
-| 1047 | **Pudełko na pieniądze** | prezent trzeba najpierw otworzyć zagadką |  |  |
-| 1048 | **Korona urodzinowa** | składana z pasków |  |  |
-| 1049 | **Tabliczka na sto dni i rok** | wymieniane liczby do zdjęć |  |  |
-| 1050 | **Medal najlepszej osoby** | z miejscem na powód |  |  |
+| 1026 | **[Bombki ażurowe](pomysly/1026-bombki-azurowe/)** | sześć wzorów z dwóch połówek |  | 72 g, 3 h 45 min |
+| 1027 | **[Gwiazda na czubek](pomysly/1027-gwiazda-na-czubek/)** | na wcisk, ósemka z ramion | zmierz | 37 g, 1 h 34 min |
+| 1028 | **[Foremki na pierniki domek](pomysly/1028-foremki-na-pierniki-domek/)** | ściany i dach |  | 27 g, 53 min |
+| 1029 | **[Haczyki do bombek](pomysly/1029-haczyki-do-bombek/)** | bombka nie spada |  | 11 g, 32 min |
+| 1030 | **[Zawieszki na prezenty](pomysly/1030-zawieszki-na-prezenty/)** | z imieniem, zostają jako bombka |  | 37 g, 1 h 18 min |
+| 1031 | **[Kalendarz adwentowy](pomysly/1031-kalendarz-adwentowy/)** | dwadzieścia cztery szufladki |  | 268 g, 8 h 12 min |
+| 1032 | **[Mikołaj w kominie](pomysly/1032-mikolaj-w-kominie/)** | wciskasz i chowa się |  | 58 g, 1 h 56 min |
+| 1033 | **[Renifer z klamerek](pomysly/1033-renifer-z-klamerek/)** | składany z płaskich części |  | 19 g, 42 min |
+| 1034 | **[Szopka składana](pomysly/1034-szopka-skladana/)** | postacie z obrysów |  | 68 g, 2 h 0 min |
+| 1035 | **[Choinka z krzyżaków](pomysly/1035-choinka-z-krzyzakow/)** | dwie płaskie części |  | 39 g, 1 h 21 min |
+| 1036 | **[Uchwyt na karty świąteczne](pomysly/1036-uchwyt-na-karty-swiateczne/)** | na sznurku |  | 29 g, 1 h 12 min |
+| 1037 | **[Pisanki w koszulkach](pomysly/1037-pisanki-w-koszulkach/)** | ażurowa skorupka na jajko | zmierz | 40 g, 2 h 13 min |
+| 1038 | **[Podstawki na pisanki](pomysly/1038-podstawki-na-pisanki/)** | kurczak, królik i korona |  | 40 g, 1 h 45 min |
+| 1039 | **[Zajączek na czekoladki](pomysly/1039-zajaczek-na-czekoladki/)** | kosz między uszami |  | 89 g, 3 h 10 min |
+| 1040 | **[Dynia z twarzami do podmiany](pomysly/1040-dynia-z-twarzami-do-podmiany/)** | cztery miny | dokup część | 126 g, 4 h 13 min |
+| 1041 | **[Duchy na sznurku](pomysly/1041-duchy-na-sznurku/)** | dziesięć małych |  | 72 g, 3 h 21 min |
+| 1042 | **[Nietoperze na ścianę](pomysly/1042-nietoperze-na-sciane/)** | trzy rozmiary |  | 31 g, 1 h 7 min |
+| 1043 | **[Serce, które się otwiera](pomysly/1043-serce-ktore-sie-otwiera/)** | na liścik |  | 18 g, 41 min |
+| 1044 | **[Róża, która nie więdnie](pomysly/1044-roza-ktora-nie-wiednie/)** | płatek po płatku na wcisk |  | 26 g, 1 h 9 min |
+| 1045 | **[Topper na tort](pomysly/1045-topper-na-tort/)** | liczba albo imię, na folii |  | 10 g, 30 min |
+| 1046 | **[Świeczka LED z liczbą](pomysly/1046-swieczka-led-z-liczba/)** | cyfra na torcie bez wosku | dokup część | 64 g, 2 h 17 min |
+| 1047 | **[Pudełko na pieniądze](pomysly/1047-pudelko-na-pieniadze/)** | prezent trzeba najpierw otworzyć zagadką |  | 58 g, 1 h 37 min |
+| 1048 | **[Korona urodzinowa](pomysly/1048-korona-urodzinowa/)** | składana z pasków |  | 35 g, 1 h 19 min |
+| 1049 | **[Tabliczka na sto dni i rok](pomysly/1049-tabliczka-na-sto-dni-i-rok/)** | wymieniane liczby do zdjęć |  | 88 g, 2 h 40 min |
+| 1050 | **[Medal najlepszej osoby](pomysly/1050-medal-najlepszej-osoby/)** | z miejscem na powód |  | 23 g, 48 min |
 
 ## Breloki i prezenty
 
+**[Obrazki tego działu](galeria/39-breloki-i-prezenty.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 1051 | **Brelok z odcinkiem melodii** | fala dźwięku ulubionej piosenki |  |  |
-| 1052 | **Brelok ze współrzędnymi** | miejsce, które coś znaczy |  |  |
-| 1053 | **Brelok z mapą osiedla** | ulice w kółku |  |  |
-| 1054 | **Brelok puzzle na dwie osoby** | dwie części pasują tylko do siebie |  |  |
-| 1055 | **Brelok żeton szczęścia** | tak albo nie |  |  |
-| 1056 | **Brelok otwieracz do paczek** | przecina taśmę, nie palce |  |  |
-| 1057 | **Brelok wkrętak** | na monetę i małą śrubkę |  |  |
-| 1058 | **Brelok miarka dziesięć centymetrów** | zawsze przy kluczach |  |  |
-| 1059 | **Brelok lampka: oprawka** | na małą diodę | zmierz, dokup część |  |
-| 1060 | **Brelok klawisz** | klika jak klawiatura | dokup część |  |
-| 1061 | **Brelok kawałek pizzy** | jeden dla każdego z paczki |  |  |
-| 1062 | **Brelok rakieta z gwizdkiem** | naprawdę gwiżdże |  |  |
-| 1063 | **Brelok pad do gier** | z klikającym krzyżakiem |  |  |
-| 1064 | **Brelok kaseta** | rolki się kręcą |  |  |
-| 1065 | **Brelok aparat** | obiektyw się kręci |  |  |
-| 1066 | **Naszyjnik z falą** | warstwa na warstwie |  |  |
-| 1067 | **Kolczyki geometryczne** | lekkie, na zwykłe bigle | dokup część |  |
-| 1068 | **Bransoletka z ogniw** | drukuje się w całości | zmierz |  |
-| 1069 | **Spinka do włosów liść** | z patyczkiem |  |  |
-| 1070 | **Zakładka z cytatem** | cienka jak kartka |  |  |
-| 1071 | **Pudełko na pierścionek** | otwiera się jak kwiat |  |  |
-| 1072 | **Kupony dla kogoś** | dziesięć żetonów: śniadanie, spacer, zmywanie |  |  |
-| 1073 | **Mini statuetka za coś małego** | na przykład za odkurzanie |  |  |
-| 1074 | **Zestaw do kawy: dozownik i klips** | jedna miarka i zamknięcie paczki |  |  |
-| 1075 | **Portret psa albo kota z obrysu** | ze zdjęcia, na stojaku |  |  |
+| 1051 | **[Brelok z odcinkiem melodii](pomysly/1051-brelok-z-odcinkiem-melodii/)** | fala dźwięku ulubionej piosenki |  | 4 g, 20 min |
+| 1052 | **[Brelok ze współrzędnymi](pomysly/1052-brelok-ze-wspolrzednymi/)** | miejsce, które coś znaczy |  | 9 g, 28 min |
+| 1053 | **[Brelok z mapą osiedla](pomysly/1053-brelok-z-mapa-osiedla/)** | ulice w kółku |  | 5 g, 18 min |
+| 1054 | **[Brelok puzzle na dwie osoby](pomysly/1054-brelok-puzzle-na-dwie-osoby/)** | dwie części pasują tylko do siebie |  | 7 g, 19 min |
+| 1055 | **[Brelok żeton szczęścia](pomysly/1055-brelok-zeton-szczescia/)** | tak albo nie |  | 5 g, 22 min |
+| 1056 | **[Brelok otwieracz do paczek](pomysly/1056-brelok-otwieracz-do-paczek/)** | przecina taśmę, nie palce |  | 6 g, 18 min |
+| 1057 | **[Brelok wkrętak](pomysly/1057-brelok-wkretak/)** | na monetę i małą śrubkę |  | 4 g, 17 min |
+| 1058 | **[Brelok miarka dziesięć centymetrów](pomysly/1058-brelok-miarka-dziesiec-centymetrow/)** | zawsze przy kluczach |  | 8 g, 26 min |
+| 1059 | **[Brelok lampka: oprawka](pomysly/1059-brelok-lampka-oprawka/)** | na małą diodę | zmierz, dokup część | 9 g, 29 min |
+| 1060 | **[Brelok klawisz](pomysly/1060-brelok-klawisz/)** | klika jak klawiatura | dokup część | 7 g, 27 min |
+| 1061 | **[Brelok kawałek pizzy](pomysly/1061-brelok-kawalek-pizzy/)** | jeden dla każdego z paczki |  | 22 g, 1 h |
+| 1062 | **[Brelok rakieta z gwizdkiem](pomysly/1062-brelok-rakieta-z-gwizdkiem/)** | naprawdę gwiżdże |  | 20 g, 53 min |
+| 1063 | **[Brelok pad do gier](pomysly/1063-brelok-pad-do-gier/)** | z klikającym krzyżakiem |  | 8 g, 29 min |
+| 1064 | **[Brelok kaseta](pomysly/1064-brelok-kaseta/)** | rolki się kręcą |  | 13 g, 35 min |
+| 1065 | **[Brelok aparat](pomysly/1065-brelok-aparat/)** | obiektyw się kręci |  | 11 g, 31 min |
+| 1066 | **[Naszyjnik z falą](pomysly/1066-naszyjnik-z-fala/)** | warstwa na warstwie |  | 4 g, 17 min |
+| 1067 | **[Kolczyki geometryczne](pomysly/1067-kolczyki-geometryczne/)** | lekkie, na zwykłe bigle | dokup część | 3 g, 20 min |
+| 1068 | **[Bransoletka z ogniw](pomysly/1068-bransoletka-z-ogniw/)** | drukuje się w całości | zmierz | 17 g, 1 h 7 min |
+| 1069 | **[Spinka do włosów liść](pomysly/1069-spinka-do-wlosow-lisc/)** | z patyczkiem |  | 7 g, 25 min |
+| 1070 | **[Zakładka z cytatem](pomysly/1070-zakladka-z-cytatem/)** | cienka jak kartka |  | 5 g, 24 min |
+| 1071 | **[Pudełko na pierścionek](pomysly/1071-pudelko-na-pierscionek/)** | otwiera się jak kwiat |  | 28 g, 1 h 1 min |
+| 1072 | **[Kupony dla kogoś](pomysly/1072-kupony-dla-kogos/)** | dziesięć żetonów: śniadanie, spacer, zmywanie |  | 35 g, 1 h 25 min |
+| 1073 | **[Mini statuetka za coś małego](pomysly/1073-mini-statuetka-za-cos-malego/)** | na przykład za odkurzanie |  | 24 g, 1 h 37 min |
+| 1074 | **[Zestaw do kawy: dozownik i klips](pomysly/1074-zestaw-do-kawy-dozownik-i-klips/)** | jedna miarka i zamknięcie paczki |  | 17 g, 42 min |
+| 1075 | **[Portret psa albo kota z obrysu](pomysly/1075-portret-psa-albo-kota-z-obrysu/)** | ze zdjęcia, na stojaku |  | 37 g, 1 h 5 min |
 
 ## Nauka i eksperymenty
 
+**[Obrazki tego działu](galeria/40-nauka-i-eksperymenty.md)**
+
 | Nr | Pomysł | Co robi | Uwagi | Waga i czas |
 |---|---|---|---|---|
-| 1076 | **Układ Słoneczny w skali** | średnice planet zgodne ze sobą |  |  |
-| 1077 | **Model Ziemi w przekroju** | warstwy jak cebula |  |  |
-| 1078 | **Zestaw cząsteczek** | atomy i wiązania na zatrzask |  |  |
-| 1079 | **Układ okresowy na ścianę** | sto osiemnaście kafelków |  |  |
-| 1080 | **Podwójna helisa** | DNA z rozłączanymi parami |  |  |
-| 1081 | **Serce w przekroju** | cztery komory i kierunek krwi |  |  |
-| 1082 | **Model komórki** | części wyjmujesz i podpisujesz |  |  |
-| 1083 | **Czaszka dinozaura** | z ruszającą się szczęką |  |  |
-| 1084 | **Skamieniałość do wykopania** | kości do zalania gipsem | dokup część |  |
-| 1085 | **Maszyna do fal** | kołki pokazują falę po jednym ruchu | dokup część |  |
-| 1086 | **Wahadło Newtona: rama** | na pięć stalowych kulek | dokup część |  |
-| 1087 | **Śruba Archimedesa** | przenosi wodę do góry |  |  |
-| 1088 | **Koło wodne** | kręci się pod kranem |  |  |
-| 1089 | **Turbina wiatrowa: łopaty** | do małego silniczka | zmierz, dokup część |  |
-| 1090 | **Auto na balonik** | balon pcha, koła jadą | dokup część |  |
-| 1091 | **Most do testów wytrzymałości** | trzy konstrukcje, dokładasz książki |  |  |
-| 1092 | **Łuk rzymski** | stoi bez niczego, dopóki jest klucz |  |  |
-| 1093 | **Kopuła geodezyjna: łączniki** | na patyczki | zmierz, dokup część |  |
-| 1094 | **Peryskop** | na dwa małe lusterka | dokup część |  |
-| 1095 | **Kamera otworkowa** | obraz do góry nogami | dokup część |  |
-| 1096 | **Mikroskop z telefonu: uchwyt** | na małą soczewkę | zmierz, dokup część |  |
-| 1097 | **Binarny licznik** | przekładasz bity i czytasz liczbę |  |  |
-| 1098 | **Suwak logarytmiczny** | mnożenie bez kalkulatora |  |  |
-| 1099 | **Liczydło** | dziesięć rzędów |  |  |
-| 1100 | **Bramki logiczne na kulki** | AND, OR i NOT, które widać | dokup część |  |
+| 1076 | **[Układ Słoneczny w skali](pomysly/1076-uklad-sloneczny-w-skali/)** | średnice planet zgodne ze sobą |  | 73 g, 2 h 6 min |
+| 1077 | **[Model Ziemi w przekroju](pomysly/1077-model-ziemi-w-przekroju/)** | warstwy jak cebula |  | 94 g, 2 h 38 min |
+| 1078 | **[Zestaw cząsteczek](pomysly/1078-zestaw-czasteczek/)** | atomy i wiązania na zatrzask |  | 46 g, 2 h 13 min |
+| 1079 | **[Układ okresowy na ścianę](pomysly/1079-uklad-okresowy-na-sciane/)** | sto osiemnaście kafelków |  | 80 g, 3 h 6 min |
+| 1080 | **[Podwójna helisa](pomysly/1080-podwojna-helisa/)** | DNA z rozłączanymi parami |  | 64 g, 2 h 44 min |
+| 1081 | **[Serce w przekroju](pomysly/1081-serce-w-przekroju/)** | cztery komory i kierunek krwi |  | 29 g, 1 h |
+| 1082 | **[Model komórki](pomysly/1082-model-komorki/)** | części wyjmujesz i podpisujesz |  | 46 g, 1 h 35 min |
+| 1083 | **[Czaszka dinozaura](pomysly/1083-czaszka-dinozaura/)** | z ruszającą się szczęką |  | 119 g, 3 h 42 min |
+| 1084 | **[Skamieniałość do wykopania](pomysly/1084-skamienialosc-do-wykopania/)** | kości do zalania gipsem | dokup część | 65 g, 1 h 50 min |
+| 1085 | **[Maszyna do fal](pomysly/1085-maszyna-do-fal/)** | kołki pokazują falę po jednym ruchu | dokup część | 105 g, 4 h 48 min |
+| 1086 | **[Wahadło Newtona: rama](pomysly/1086-wahadlo-newtona-rama/)** | na pięć stalowych kulek | dokup część | 59 g, 1 h 48 min |
+| 1087 | **[Śruba Archimedesa](pomysly/1087-sruba-archimedesa/)** | przenosi wodę do góry |  | 103 g, 3 h 29 min |
+| 1088 | **[Koło wodne](pomysly/1088-kolo-wodne/)** | kręci się pod kranem |  | 128 g, 4 h 22 min |
+| 1089 | **[Turbina wiatrowa: łopaty](pomysly/1089-turbina-wiatrowa-lopaty/)** | do małego silniczka | zmierz, dokup część | 11 g, 1 h 8 min |
+| 1090 | **[Auto na balonik](pomysly/1090-auto-na-balonik/)** | balon pcha, koła jadą | dokup część | 24 g, 1 h 16 min |
+| 1091 | **[Most do testów wytrzymałości](pomysly/1091-most-do-testow-wytrzymalosci/)** | trzy konstrukcje, dokładasz książki |  | 83 g, 2 h 27 min |
+| 1092 | **[Łuk rzymski](pomysly/1092-luk-rzymski/)** | stoi bez niczego, dopóki jest klucz |  | 74 g, 2 h 10 min |
+| 1093 | **[Kopuła geodezyjna: łączniki](pomysly/1093-kopula-geodezyjna-laczniki/)** | na patyczki | zmierz, dokup część | 81 g, 5 h 48 min |
+| 1094 | **[Peryskop](pomysly/1094-peryskop/)** | na dwa małe lusterka | dokup część | 108 g, 3 h 5 min |
+| 1095 | **[Kamera otworkowa](pomysly/1095-kamera-otworkowa/)** | obraz do góry nogami | dokup część | 160 g, 3 h 46 min |
+| 1096 | **[Mikroskop z telefonu: uchwyt](pomysly/1096-mikroskop-z-telefonu-uchwyt/)** | na małą soczewkę | zmierz, dokup część | 18 g, 38 min |
+| 1097 | **[Binarny licznik](pomysly/1097-binarny-licznik/)** | przekładasz bity i czytasz liczbę |  | 38 g, 1 h 20 min |
+| 1098 | **[Suwak logarytmiczny](pomysly/1098-suwak-logarytmiczny/)** | mnożenie bez kalkulatora |  | 57 g, 1 h 47 min |
+| 1099 | **[Liczydło](pomysly/1099-liczydlo/)** | dziesięć rzędów |  | 162 g, 6 h 32 min |
+| 1100 | **[Bramki logiczne na kulki](pomysly/1100-bramki-logiczne-na-kulki/)** | AND, OR i NOT, które widać | dokup część | 154 g, 4 h 52 min |
 
 Lista powstaje z plików w [`narzedzia/tysiac`](narzedzia/tysiac/).

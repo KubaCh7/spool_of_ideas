@@ -1250,100 +1250,106 @@ Ideas 101-1100, because the first hundred are already [designed](IDEAS.md). Half
 | 1018 | **[Layered mountains](ideas/1018-layered-mountains/)** | three layers of depth |  | 76 g, 2 h 8 min |
 | 1019 | **[Forest shadow box](ideas/1019-forest-shadow-box/)** | trees behind trees |  | 102 g, 2 h 53 min |
 | 1020 | **[Leaf skeleton](ideas/1020-leaf-skeleton/)** | for a frame |  | 5 g, 26 min |
-| 1021 | **Möbius sculpture** | a loop with one side |  |  |
-| 1022 | **Low poly skull** | for books or an LED candle |  |  |
-| 1023 | **Museum cat bust** | on a plinth |  |  |
-| 1024 | **Frameless clock markers** | twelve marks for the wall | extra part |  |
-| 1025 | **Immortal cactus** | with printed spines |  |  |
+| 1021 | **[Möbius sculpture](ideas/1021-möbius-sculpture/)** | a loop with one side |  | 111 g, 2 h 51 min |
+| 1022 | **[Low poly skull](ideas/1022-low-poly-skull/)** | for books or an LED candle |  | 88 g, 2 h 49 min |
+| 1023 | **[Museum cat bust](ideas/1023-museum-cat-bust/)** | on a plinth |  | 49 g, 1 h 53 min |
+| 1024 | **[Frameless clock markers](ideas/1024-frameless-clock-markers/)** | twelve marks for the wall | extra part | 22 g, 48 min |
+| 1025 | **[Immortal cactus](ideas/1025-immortal-cactus/)** | with printed spines |  | 56 g, 2 h 10 min |
 
 ## Holidays and occasions
 
+**[Pictures of this section](gallery/38-holidays-and-occasions.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 1026 | **Lattice baubles** | six patterns, two halves each |  |  |
-| 1027 | **Tree topper star** | eight points, push-on | measure |  |
-| 1028 | **Gingerbread house cutters** | walls and a roof |  |  |
-| 1029 | **Bauble hooks** | the baubles stay up |  |  |
-| 1030 | **Gift tags** | they become ornaments |  |  |
-| 1031 | **Advent calendar** | twenty-four small drawers |  |  |
-| 1032 | **Santa in a chimney** | press and he hides |  |  |
-| 1033 | **Slot-together reindeer** | made from flat parts |  |  |
-| 1034 | **Nativity set** | simple silhouettes |  |  |
-| 1035 | **Flat-pack Christmas tree** | two flat parts |  |  |
-| 1036 | **Christmas card line** | clips on a string |  |  |
-| 1037 | **Easter egg sleeves** | lace shells for eggs | measure |  |
-| 1038 | **Egg cups** | a chick, a bunny and a crown |  |  |
-| 1039 | **Bunny treat basket** | a basket between the ears |  |  |
-| 1040 | **Pumpkin with swappable faces** | four moods | extra part |  |
-| 1041 | **Ghost garland** | ten little ones |  |  |
-| 1042 | **Wall bats** | three sizes |  |  |
-| 1043 | **Opening heart** | for a note |  |  |
-| 1044 | **Everlasting rose** | petal by petal |  |  |
-| 1045 | **Cake topper** | a number or a name on a pick |  |  |
-| 1046 | **Number candle holder** | a digit without the wax | extra part |  |
-| 1047 | **Puzzle gift box** | solve it to get the money |  |  |
-| 1048 | **Birthday crown** | made of linked strips |  |  |
-| 1049 | **Milestone sign** | swappable numbers for photos |  |  |
-| 1050 | **Best person medal** | with space for the reason |  |  |
+| 1026 | **[Lattice baubles](ideas/1026-lattice-baubles/)** | six patterns, two halves each |  | 72 g, 3 h 45 min |
+| 1027 | **[Tree topper star](ideas/1027-tree-topper-star/)** | eight points, push-on | measure | 37 g, 1 h 34 min |
+| 1028 | **[Gingerbread house cutters](ideas/1028-gingerbread-house-cutters/)** | walls and a roof |  | 27 g, 53 min |
+| 1029 | **[Bauble hooks](ideas/1029-bauble-hooks/)** | the baubles stay up |  | 11 g, 32 min |
+| 1030 | **[Gift tags](ideas/1030-gift-tags/)** | they become ornaments |  | 37 g, 1 h 18 min |
+| 1031 | **[Advent calendar](ideas/1031-advent-calendar/)** | twenty-four small drawers |  | 268 g, 8 h 12 min |
+| 1032 | **[Santa in a chimney](ideas/1032-santa-in-a-chimney/)** | press and he hides |  | 58 g, 1 h 56 min |
+| 1033 | **[Slot-together reindeer](ideas/1033-slot-together-reindeer/)** | made from flat parts |  | 19 g, 42 min |
+| 1034 | **[Nativity set](ideas/1034-nativity-set/)** | simple silhouettes |  | 68 g, 2 h 0 min |
+| 1035 | **[Flat-pack Christmas tree](ideas/1035-flat-pack-christmas-tree/)** | two flat parts |  | 39 g, 1 h 21 min |
+| 1036 | **[Christmas card line](ideas/1036-christmas-card-line/)** | clips on a string |  | 29 g, 1 h 12 min |
+| 1037 | **[Easter egg sleeves](ideas/1037-easter-egg-sleeves/)** | lace shells for eggs | measure | 40 g, 2 h 13 min |
+| 1038 | **[Egg cups](ideas/1038-egg-cups/)** | a chick, a bunny and a crown |  | 40 g, 1 h 45 min |
+| 1039 | **[Bunny treat basket](ideas/1039-bunny-treat-basket/)** | a basket between the ears |  | 89 g, 3 h 10 min |
+| 1040 | **[Pumpkin with swappable faces](ideas/1040-pumpkin-with-swappable-faces/)** | four moods | extra part | 126 g, 4 h 13 min |
+| 1041 | **[Ghost garland](ideas/1041-ghost-garland/)** | ten little ones |  | 72 g, 3 h 21 min |
+| 1042 | **[Wall bats](ideas/1042-wall-bats/)** | three sizes |  | 31 g, 1 h 7 min |
+| 1043 | **[Opening heart](ideas/1043-opening-heart/)** | for a note |  | 18 g, 41 min |
+| 1044 | **[Everlasting rose](ideas/1044-everlasting-rose/)** | petal by petal |  | 26 g, 1 h 9 min |
+| 1045 | **[Cake topper](ideas/1045-cake-topper/)** | a number or a name on a pick |  | 10 g, 30 min |
+| 1046 | **[Number candle holder](ideas/1046-number-candle-holder/)** | a digit without the wax | extra part | 64 g, 2 h 17 min |
+| 1047 | **[Puzzle gift box](ideas/1047-puzzle-gift-box/)** | solve it to get the money |  | 58 g, 1 h 37 min |
+| 1048 | **[Birthday crown](ideas/1048-birthday-crown/)** | made of linked strips |  | 35 g, 1 h 19 min |
+| 1049 | **[Milestone sign](ideas/1049-milestone-sign/)** | swappable numbers for photos |  | 88 g, 2 h 40 min |
+| 1050 | **[Best person medal](ideas/1050-best-person-medal/)** | with space for the reason |  | 23 g, 48 min |
 
 ## Keychains and gifts
 
+**[Pictures of this section](gallery/39-keychains-and-gifts.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 1051 | **Sound wave keychain** | a few seconds of a favourite song |  |  |
-| 1052 | **Coordinates keychain** | a place that matters |  |  |
-| 1053 | **Street map keychain** | your streets in a circle |  |  |
-| 1054 | **Matching puzzle keychains** | two halves of one |  |  |
-| 1055 | **Decision coin** | yes on one side, no on the other |  |  |
-| 1056 | **Parcel opener keychain** | cuts tape, not fingers |  |  |
-| 1057 | **Coin-slot driver keychain** | for battery covers |  |  |
-| 1058 | **Ten-centimetre ruler keychain** | always with your keys |  |  |
-| 1059 | **Light keychain shell** | for a small LED | measure, extra part |  |
-| 1060 | **Clicky key keychain** | with a real switch | extra part |  |
-| 1061 | **Pizza slice keychains** | one for each friend |  |  |
-| 1062 | **Rocket whistle keychain** | and it does whistle |  |  |
-| 1063 | **Gamepad keychain** | the D-pad clicks |  |  |
-| 1064 | **Cassette keychain** | the reels turn |  |  |
-| 1065 | **Camera keychain** | the lens turns |  |  |
-| 1066 | **Wave pendant** | layer on layer |  |  |
-| 1067 | **Geometric earrings** | light, on standard hooks | extra part |  |
-| 1068 | **Link bracelet** | prints in one go | measure |  |
-| 1069 | **Leaf hair pin** | with a stick |  |  |
-| 1070 | **Quote bookmark** | thin as paper |  |  |
-| 1071 | **Flower ring box** | opens like a flower |  |  |
-| 1072 | **Favour tokens** | breakfast, a walk, the dishes |  |  |
-| 1073 | **Tiny award** | for vacuuming, for example |  |  |
-| 1074 | **Coffee scoop clip** | a scoop that seals the bag |  |  |
-| 1075 | **Pet silhouette** | from a photo, on a stand |  |  |
+| 1051 | **[Sound wave keychain](ideas/1051-sound-wave-keychain/)** | a few seconds of a favourite song |  | 4 g, 20 min |
+| 1052 | **[Coordinates keychain](ideas/1052-coordinates-keychain/)** | a place that matters |  | 9 g, 28 min |
+| 1053 | **[Street map keychain](ideas/1053-street-map-keychain/)** | your streets in a circle |  | 5 g, 18 min |
+| 1054 | **[Matching puzzle keychains](ideas/1054-matching-puzzle-keychains/)** | two halves of one |  | 7 g, 19 min |
+| 1055 | **[Decision coin](ideas/1055-decision-coin/)** | yes on one side, no on the other |  | 5 g, 22 min |
+| 1056 | **[Parcel opener keychain](ideas/1056-parcel-opener-keychain/)** | cuts tape, not fingers |  | 6 g, 18 min |
+| 1057 | **[Coin-slot driver keychain](ideas/1057-coin-slot-driver-keychain/)** | for battery covers |  | 4 g, 17 min |
+| 1058 | **[Ten-centimetre ruler keychain](ideas/1058-ten-centimetre-ruler-keychain/)** | always with your keys |  | 8 g, 26 min |
+| 1059 | **[Light keychain shell](ideas/1059-light-keychain-shell/)** | for a small LED | measure, extra part | 9 g, 29 min |
+| 1060 | **[Clicky key keychain](ideas/1060-clicky-key-keychain/)** | with a real switch | extra part | 7 g, 27 min |
+| 1061 | **[Pizza slice keychains](ideas/1061-pizza-slice-keychains/)** | one for each friend |  | 22 g, 1 h |
+| 1062 | **[Rocket whistle keychain](ideas/1062-rocket-whistle-keychain/)** | and it does whistle |  | 20 g, 53 min |
+| 1063 | **[Gamepad keychain](ideas/1063-gamepad-keychain/)** | the D-pad clicks |  | 8 g, 29 min |
+| 1064 | **[Cassette keychain](ideas/1064-cassette-keychain/)** | the reels turn |  | 13 g, 35 min |
+| 1065 | **[Camera keychain](ideas/1065-camera-keychain/)** | the lens turns |  | 11 g, 31 min |
+| 1066 | **[Wave pendant](ideas/1066-wave-pendant/)** | layer on layer |  | 4 g, 17 min |
+| 1067 | **[Geometric earrings](ideas/1067-geometric-earrings/)** | light, on standard hooks | extra part | 3 g, 20 min |
+| 1068 | **[Link bracelet](ideas/1068-link-bracelet/)** | prints in one go | measure | 17 g, 1 h 7 min |
+| 1069 | **[Leaf hair pin](ideas/1069-leaf-hair-pin/)** | with a stick |  | 7 g, 25 min |
+| 1070 | **[Quote bookmark](ideas/1070-quote-bookmark/)** | thin as paper |  | 5 g, 24 min |
+| 1071 | **[Flower ring box](ideas/1071-flower-ring-box/)** | opens like a flower |  | 28 g, 1 h 1 min |
+| 1072 | **[Favour tokens](ideas/1072-favour-tokens/)** | breakfast, a walk, the dishes |  | 35 g, 1 h 25 min |
+| 1073 | **[Tiny award](ideas/1073-tiny-award/)** | for vacuuming, for example |  | 24 g, 1 h 37 min |
+| 1074 | **[Coffee scoop clip](ideas/1074-coffee-scoop-clip/)** | a scoop that seals the bag |  | 17 g, 42 min |
+| 1075 | **[Pet silhouette](ideas/1075-pet-silhouette/)** | from a photo, on a stand |  | 37 g, 1 h 5 min |
 
 ## Science and experiments
 
+**[Pictures of this section](gallery/40-science-and-experiments.md)**
+
 | No. | Idea | What it does | Notes | Weight and time |
 |---|---|---|---|---|
-| 1076 | **Solar system to scale** | planet sizes in proportion |  |  |
-| 1077 | **Earth cross-section** | layers like an onion |  |  |
-| 1078 | **Molecule kit** | snap-on atoms and bonds |  |  |
-| 1079 | **Periodic table wall** | a hundred and eighteen tiles |  |  |
-| 1080 | **DNA model** | the pairs come apart |  |  |
-| 1081 | **Heart cross-section** | four chambers and the flow |  |  |
-| 1082 | **Cell model** | take the parts out and name them |  |  |
-| 1083 | **Dinosaur skull** | with a moving jaw |  |  |
-| 1084 | **Fossil dig kit** | bones to bury in plaster | extra part |  |
-| 1085 | **Wave machine** | one push and the wave travels | extra part |  |
-| 1086 | **Newton's cradle frame** | for five steel balls | extra part |  |
-| 1087 | **Archimedes screw** | moves water uphill |  |  |
-| 1088 | **Water wheel** | spins under the tap |  |  |
-| 1089 | **Wind turbine blades** | for a small motor | measure, extra part |  |
-| 1090 | **Balloon car** | the balloon pushes it | extra part |  |
-| 1091 | **Bridge strength test** | three designs, add books |  |  |
-| 1092 | **Roman arch** | stands until you pull the keystone |  |  |
-| 1093 | **Geodesic dome joints** | for wooden sticks | measure, extra part |  |
-| 1094 | **Periscope** | for two small mirrors | extra part |  |
-| 1095 | **Pinhole camera** | the picture is upside down | extra part |  |
-| 1096 | **Phone microscope clip** | for a small lens | measure, extra part |  |
-| 1097 | **Binary counter** | flip bits and read the number |  |  |
-| 1098 | **Slide rule** | multiply without a calculator |  |  |
-| 1099 | **Abacus** | ten rows |  |  |
-| 1100 | **Marble logic gates** | AND, OR and NOT you can see | extra part |  |
+| 1076 | **[Solar system to scale](ideas/1076-solar-system-to-scale/)** | planet sizes in proportion |  | 73 g, 2 h 6 min |
+| 1077 | **[Earth cross-section](ideas/1077-earth-cross-section/)** | layers like an onion |  | 94 g, 2 h 38 min |
+| 1078 | **[Molecule kit](ideas/1078-molecule-kit/)** | snap-on atoms and bonds |  | 46 g, 2 h 13 min |
+| 1079 | **[Periodic table wall](ideas/1079-periodic-table-wall/)** | a hundred and eighteen tiles |  | 80 g, 3 h 6 min |
+| 1080 | **[DNA model](ideas/1080-dna-model/)** | the pairs come apart |  | 64 g, 2 h 44 min |
+| 1081 | **[Heart cross-section](ideas/1081-heart-cross-section/)** | four chambers and the flow |  | 29 g, 1 h |
+| 1082 | **[Cell model](ideas/1082-cell-model/)** | take the parts out and name them |  | 46 g, 1 h 35 min |
+| 1083 | **[Dinosaur skull](ideas/1083-dinosaur-skull/)** | with a moving jaw |  | 119 g, 3 h 42 min |
+| 1084 | **[Fossil dig kit](ideas/1084-fossil-dig-kit/)** | bones to bury in plaster | extra part | 65 g, 1 h 50 min |
+| 1085 | **[Wave machine](ideas/1085-wave-machine/)** | one push and the wave travels | extra part | 105 g, 4 h 48 min |
+| 1086 | **[Newton's cradle frame](ideas/1086-newtons-cradle-frame/)** | for five steel balls | extra part | 59 g, 1 h 48 min |
+| 1087 | **[Archimedes screw](ideas/1087-archimedes-screw/)** | moves water uphill |  | 103 g, 3 h 29 min |
+| 1088 | **[Water wheel](ideas/1088-water-wheel/)** | spins under the tap |  | 128 g, 4 h 22 min |
+| 1089 | **[Wind turbine blades](ideas/1089-wind-turbine-blades/)** | for a small motor | measure, extra part | 11 g, 1 h 8 min |
+| 1090 | **[Balloon car](ideas/1090-balloon-car/)** | the balloon pushes it | extra part | 24 g, 1 h 16 min |
+| 1091 | **[Bridge strength test](ideas/1091-bridge-strength-test/)** | three designs, add books |  | 83 g, 2 h 27 min |
+| 1092 | **[Roman arch](ideas/1092-roman-arch/)** | stands until you pull the keystone |  | 74 g, 2 h 10 min |
+| 1093 | **[Geodesic dome joints](ideas/1093-geodesic-dome-joints/)** | for wooden sticks | measure, extra part | 81 g, 5 h 48 min |
+| 1094 | **[Periscope](ideas/1094-periscope/)** | for two small mirrors | extra part | 108 g, 3 h 5 min |
+| 1095 | **[Pinhole camera](ideas/1095-pinhole-camera/)** | the picture is upside down | extra part | 160 g, 3 h 46 min |
+| 1096 | **[Phone microscope clip](ideas/1096-phone-microscope-clip/)** | for a small lens | measure, extra part | 18 g, 38 min |
+| 1097 | **[Binary counter](ideas/1097-binary-counter/)** | flip bits and read the number |  | 38 g, 1 h 20 min |
+| 1098 | **[Slide rule](ideas/1098-slide-rule/)** | multiply without a calculator |  | 57 g, 1 h 47 min |
+| 1099 | **[Abacus](ideas/1099-abacus/)** | ten rows |  | 162 g, 6 h 32 min |
+| 1100 | **[Marble logic gates](ideas/1100-marble-logic-gates/)** | AND, OR and NOT you can see | extra part | 154 g, 4 h 52 min |
 
 The list is built from the files in [`narzedzia/tysiac`](../polski/narzedzia/tysiac/).

@@ -20,17 +20,17 @@
 
 ## Versions
 
-Every file has everything on one plate: the cat, two feet, two forks and three spacers. The weights are for the whole plate, the cat alone is about 157-175 g (heavier) or 82-97 g (light).
+Every file has everything on one plate: the cat, two feet, two forks and three spacers. The weights are for the whole plate, the extras alone are about 20 g. The light cat is almost hollow, so press the back feet in right away.
 
 | Front | Heavier (stands firmer) | Light |
 |---|---|---|
-| flowers | [`cat_flowers.3mf`](cat_flowers.3mf), 180 g, 5 h 51 min | [`cat_flowers_light.3mf`](light/cat_flowers_light.3mf), 105 g, 3 h 51 min |
-| MEOW | [`cat_meow.3mf`](cat_meow.3mf), 180 g, 5 h 46 min | [`cat_meow_light.3mf`](light/cat_meow_light.3mf), 105 g, 3 h 46 min |
-| tray for small things | [`cat_tray.3mf`](cat_tray.3mf), 194 g, 6 h 3 min | [`cat_tray_light.3mf`](light/cat_tray_light.3mf), 117 g, 4 h 2 min |
-| ball of yarn | [`cat_yarn.3mf`](cat_yarn.3mf), 187 g, 6 h 16 min | [`cat_yarn_light.3mf`](light/cat_yarn_light.3mf), 110 g, 4 h 8 min |
-| kitten | [`cat_kitten.3mf`](cat_kitten.3mf), 188 g, 5 h 58 min | [`cat_kitten_light.3mf`](light/cat_kitten_light.3mf), 110 g, 3 h 57 min |
-| cuts like on a loaf of bread | [`cat_bread.3mf`](cat_bread.3mf), 180 g, 5 h 45 min | [`cat_bread_light.3mf`](light/cat_bread_light.3mf), 104 g, 3 h 46 min |
-| MEOW, tray and yarn together | [`cat_everything.3mf`](cat_everything.3mf), 197 g, 6 h 30 min | [`cat_everything_light.3mf`](light/cat_everything_light.3mf), 120 g, 4 h 22 min |
+| flowers | [`cat_flowers.3mf`](cat_flowers.3mf), 180 g, 5 h 51 min | [`cat_flowers_light.3mf`](light/cat_flowers_light.3mf), 85 g, 3 h 19 min |
+| MEOW | [`cat_meow.3mf`](cat_meow.3mf), 180 g, 5 h 46 min | [`cat_meow_light.3mf`](light/cat_meow_light.3mf), 85 g, 3 h 14 min |
+| tray for small things | [`cat_tray.3mf`](cat_tray.3mf), 194 g, 6 h 3 min | [`cat_tray_light.3mf`](light/cat_tray_light.3mf), 95 g, 3 h 28 min |
+| ball of yarn | [`cat_yarn.3mf`](cat_yarn.3mf), 187 g, 6 h 16 min | [`cat_yarn_light.3mf`](light/cat_yarn_light.3mf), 89 g, 3 h 31 min |
+| kitten | [`cat_kitten.3mf`](cat_kitten.3mf), 188 g, 5 h 58 min | [`cat_kitten_light.3mf`](light/cat_kitten_light.3mf), 90 g, 3 h 25 min |
+| cuts like on a loaf of bread | [`cat_bread.3mf`](cat_bread.3mf), 180 g, 5 h 45 min | [`cat_bread_light.3mf`](light/cat_bread_light.3mf), 85 g, 3 h 14 min |
+| MEOW, tray and yarn together | [`cat_everything.3mf`](cat_everything.3mf), 197 g, 6 h 30 min | [`cat_everything_light.3mf`](light/cat_everything_light.3mf), 98 g, 3 h 44 min |
 
 ## Printing (Bambu Lab P2S)
 
@@ -56,7 +56,7 @@ The cable turns under the phone in a curve with a radius of about 1.8 cm. The ed
 
 ![Two feet that slide into the pockets at the back](extra_feet.jpg)
 
-The cat has two small pockets low at the back, and the feet print together with it. If it wobbles when you tap the screen, press them in, toes up. A small bump holds them, so they stay in but come out by hand, with no glue. By calculation it is then about twice as hard to tip it backwards.
+The cat has two small pockets low at the back, and the feet print together with it. Fit them to the light version right away, and to the heavier one if it wobbles when you tap the screen. Press them in, toes up. A small bump holds them, so they stay in but come out by hand, with no glue. By calculation it is then about twice as hard to tip it backwards.
 
 ## Files
 

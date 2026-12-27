@@ -20,17 +20,17 @@
 
 ## Wersje
 
-Każdy plik ma na jednej płycie wszystko naraz: kota, dwie łapki, dwie pary widełek i trzy podkładki. Wagi są z całą płytą, sam kot to ok. 157-175 g (cięższy) albo 82-97 g (lekki).
+Każdy plik ma na jednej płycie wszystko naraz: kota, dwie łapki, dwie pary widełek i trzy podkładki. Wagi są z całą płytą, same dodatki to ok. 20 g. Lekki kot jest prawie pusty, więc od razu wciśnij mu łapki z tyłu.
 
 | Przód | Cięższy (stoi pewniej) | Lekki |
 |---|---|---|
-| kwiaty | [`kot_kwiaty.3mf`](kot_kwiaty.3mf), 180 g, 5 h 51 min | [`kot_kwiaty_lekki.3mf`](lekkie/kot_kwiaty_lekki.3mf), 105 g, 3 h 51 min |
-| napis MIAU | [`kot_miau.3mf`](kot_miau.3mf), 180 g, 5 h 46 min | [`kot_miau_lekki.3mf`](lekkie/kot_miau_lekki.3mf), 105 g, 3 h 46 min |
-| pojemnik na drobiazgi | [`kot_tacka.3mf`](kot_tacka.3mf), 194 g, 6 h 3 min | [`kot_tacka_lekki.3mf`](lekkie/kot_tacka_lekki.3mf), 117 g, 4 h 2 min |
-| kłębek wełny | [`kot_klebek.3mf`](kot_klebek.3mf), 187 g, 6 h 16 min | [`kot_klebek_lekki.3mf`](lekkie/kot_klebek_lekki.3mf), 110 g, 4 h 8 min |
-| kocię | [`kot_kocie.3mf`](kot_kocie.3mf), 188 g, 5 h 58 min | [`kot_kocie_lekki.3mf`](lekkie/kot_kocie_lekki.3mf), 110 g, 3 h 57 min |
-| nacięcia jak na chlebie | [`kot_bochenek.3mf`](kot_bochenek.3mf), 180 g, 5 h 45 min | [`kot_bochenek_lekki.3mf`](lekkie/kot_bochenek_lekki.3mf), 104 g, 3 h 46 min |
-| MIAU, pojemnik i kłębek naraz | [`kot_wszystko.3mf`](kot_wszystko.3mf), 197 g, 6 h 30 min | [`kot_wszystko_lekki.3mf`](lekkie/kot_wszystko_lekki.3mf), 120 g, 4 h 22 min |
+| kwiaty | [`kot_kwiaty.3mf`](kot_kwiaty.3mf), 180 g, 5 h 51 min | [`kot_kwiaty_lekki.3mf`](lekkie/kot_kwiaty_lekki.3mf), 85 g, 3 h 19 min |
+| napis MIAU | [`kot_miau.3mf`](kot_miau.3mf), 180 g, 5 h 46 min | [`kot_miau_lekki.3mf`](lekkie/kot_miau_lekki.3mf), 85 g, 3 h 14 min |
+| pojemnik na drobiazgi | [`kot_tacka.3mf`](kot_tacka.3mf), 194 g, 6 h 3 min | [`kot_tacka_lekki.3mf`](lekkie/kot_tacka_lekki.3mf), 95 g, 3 h 28 min |
+| kłębek wełny | [`kot_klebek.3mf`](kot_klebek.3mf), 187 g, 6 h 16 min | [`kot_klebek_lekki.3mf`](lekkie/kot_klebek_lekki.3mf), 89 g, 3 h 31 min |
+| kocię | [`kot_kocie.3mf`](kot_kocie.3mf), 188 g, 5 h 58 min | [`kot_kocie_lekki.3mf`](lekkie/kot_kocie_lekki.3mf), 90 g, 3 h 25 min |
+| nacięcia jak na chlebie | [`kot_bochenek.3mf`](kot_bochenek.3mf), 180 g, 5 h 45 min | [`kot_bochenek_lekki.3mf`](lekkie/kot_bochenek_lekki.3mf), 85 g, 3 h 14 min |
+| MIAU, pojemnik i kłębek naraz | [`kot_wszystko.3mf`](kot_wszystko.3mf), 197 g, 6 h 30 min | [`kot_wszystko_lekki.3mf`](lekkie/kot_wszystko_lekki.3mf), 98 g, 3 h 44 min |
 
 ## Druk (Bambu Lab P2S)
 
@@ -56,7 +56,7 @@ Kabel skręca pod telefonem łukiem o promieniu ok. 1,8 cm. Krawędzie gniazda s
 
 ![Dwie łapki wsuwane w kieszonki z tyłu](lapki_dodatkowe.jpg)
 
-Kot ma z tyłu, na dole, dwie małe kieszonki, a łapki drukują się razem z nim. Jeśli chwieje się przy stukaniu w ekran, wciśnij je palcami do góry. Trzyma je mały garbek, więc nie wypadają, a wyciągniesz je ręką, bez kleju. Z obliczeń: przewrócić go do tyłu jest wtedy ok. dwa razy trudniej.
+Kot ma z tyłu, na dole, dwie małe kieszonki, a łapki drukują się razem z nim. Lekkiej wersji załóż je od razu, a cięższej, jeśli chwieje się przy stukaniu w ekran. Wciśnij je palcami do góry. Trzyma je mały garbek, więc nie wypadają, a wyciągniesz je ręką, bez kleju. Z obliczeń: przewrócić go do tyłu jest wtedy ok. dwa razy trudniej.
 
 ## Pliki
 

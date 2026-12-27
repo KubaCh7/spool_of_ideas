@@ -55,7 +55,7 @@ for _n, (_w, _z) in {
     PROJEKTY[f"{_n.replace('_', '-')}/{_n}.3mf"] = (_W[_w], _z, {})
 for _p, _e in {"kwiaty": "flowers", "kocie": "kitten", "tacka": "tray", "klebek": "yarn", "miau": "meow", "bochenek": "bread", "wszystko": "everything"}.items():   # kot na telefon: ciezszy i lekki
     PROJEKTY[f"kot-na-telefon/kot_{_p}.3mf"] = PROJEKTY[f"../english/loaf-cat-phone-stand/cat_{_e}.3mf"] = (_W[16], {**TYL, "sparse_infill_density": "8%"}, {})
-    PROJEKTY[f"kot-na-telefon/lekkie/kot_{_p}_lekki.3mf"] = PROJEKTY[f"../english/loaf-cat-phone-stand/light/cat_{_e}_light.3mf"] = (_W[20], {**TYL, "wall_loops": "2", "sparse_infill_density": "10%", "sparse_infill_pattern": "lightning", "bottom_shell_layers": "6"}, {})
+    PROJEKTY[f"kot-na-telefon/lekkie/kot_{_p}_lekki.3mf"] = PROJEKTY[f"../english/loaf-cat-phone-stand/light/cat_{_e}_light.3mf"] = (_W[20], {**TYL, "wall_loops": "2", "sparse_infill_density": "7%", "sparse_infill_pattern": "lightning", "bottom_shell_layers": "3", "bottom_shell_thickness": "0", "top_shell_layers": "4", "top_shell_thickness": "0.6"}, {})
 PROJEKTY["../english/loaf-cat/loaf_cat.3mf"], PROJEKTY["../english/loaf-cat/loaf_cat_3x.3mf"] = PROJEKTY["kot/kot.3mf"], PROJEKTY["kot/kot_3x.3mf"]   # napis po angielsku
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",
         "compatible_printers", "compatible_prints", "compatible_printers_condition", "compatible_prints_condition"}

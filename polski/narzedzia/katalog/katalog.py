@@ -97,7 +97,7 @@ def main():
             uzyte.add(f)
         if "kot-na-telefon" in k[7]:                                               # wiele plikow: do katalogu idzie lekki kot z kwiatami
             for q in ("pl", "en"):
-                next(r for r in out if r["id"] == "kot-na-telefon")[q].update(g=105, czas="3 h 51 min")
+                next(r for r in out if r["id"] == "kot-na-telefon")[q].update(g=85, czas="3 h 19 min")
         for x in nry:
             assert x not in uzyte, x
             uzyte.add(x)

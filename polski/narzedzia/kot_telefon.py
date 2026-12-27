@@ -65,7 +65,7 @@ def przody(k, en=False, tylko=None):
     LEZY = np.array([[0, 0, 1, 0], [1, 0, 0, 0], [0, 1, 0, 0]], float)             # rysunek (y, z) na przodzie
     bryla = lambda g: prism(g, 14, 60).transform(LEZY)
     wryj = lambda g, h=1.4: k - (bryla(g) - k.translate((-h, 0, 0)))
-    w = {}
+    w = {"gladki": k}
     # 1. male kocie spi pod telefonem
     w["kocie"] = k + chlebek().scale((.86, .86, .86)).translate((46, -12, 0))
     # 2. tacka na drobiazgi
@@ -260,7 +260,7 @@ def telefon(etui=0.0):
     return m.transform(np.c_[(0, 1, 0), T, N, P0])
 
 
-NAZWY = {"kwiaty": "flowers", "kocie": "kitten", "tacka": "tray", "klebek": "yarn", "miau": "meow", "bochenek": "bread", "wszystko": "everything"}
+NAZWY = {"gladki": "plain", "kwiaty": "flowers", "kocie": "kitten", "tacka": "tray", "klebek": "yarn", "miau": "meow", "bochenek": "bread", "wszystko": "everything"}
 
 if __name__ == "__main__":
     PL, EN = TU.parent / "kot-na-telefon", TU.parent.parent / "english/loaf-cat-phone-stand"

@@ -6,7 +6,7 @@
 
 ![Stacja bez telefonu: wtyczka stoi w gnieździe](stacja.jpg)
 
-![Siedem wersji przodu](wersje.jpg)
+![Osiem wersji przodu](wersje.jpg)
 
 *To rendery, nie zdjęcia wydruku. Model nie był jeszcze drukowany. Pomarańczowe części są w tym samym kolorze co kot, na obrazku mają się tylko wyróżniać.*
 
@@ -24,6 +24,7 @@ Każdy plik ma na jednej płycie wszystko naraz: kota, dwie łapki, dwie pary wi
 
 | Przód | Cięższy (stoi pewniej) | Lekki |
 |---|---|---|
+| gładki, bez niczego | [`kot_gladki.3mf`](kot_gladki.3mf), 179 g, 5 h 37 min | [`kot_gladki_lekki.3mf`](lekkie/kot_gladki_lekki.3mf), 84 g, 3 h 10 min |
 | kwiaty | [`kot_kwiaty.3mf`](kot_kwiaty.3mf), 180 g, 5 h 51 min | [`kot_kwiaty_lekki.3mf`](lekkie/kot_kwiaty_lekki.3mf), 85 g, 3 h 19 min |
 | napis MIAU | [`kot_miau.3mf`](kot_miau.3mf), 180 g, 5 h 46 min | [`kot_miau_lekki.3mf`](lekkie/kot_miau_lekki.3mf), 85 g, 3 h 14 min |
 | pojemnik na drobiazgi | [`kot_tacka.3mf`](kot_tacka.3mf), 194 g, 6 h 3 min | [`kot_tacka_lekki.3mf`](lekkie/kot_tacka_lekki.3mf), 95 g, 3 h 28 min |

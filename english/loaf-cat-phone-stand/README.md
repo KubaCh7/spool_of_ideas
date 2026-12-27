@@ -6,7 +6,7 @@
 
 ![The dock without a phone: the plug stands in its socket](dock.jpg)
 
-![Seven versions of the front](versions.jpg)
+![Eight versions of the front](versions.jpg)
 
 *These are renders, not photos of a print. The model has not been printed yet. The orange parts are the same color as the cat, they only stand out in the picture.*
 
@@ -24,6 +24,7 @@ Every file has everything on one plate: the cat, two feet, two forks and three s
 
 | Front | Heavier (stands firmer) | Light |
 |---|---|---|
+| plain | [`cat_plain.3mf`](cat_plain.3mf), 179 g, 5 h 37 min | [`cat_plain_light.3mf`](light/cat_plain_light.3mf), 84 g, 3 h 10 min |
 | flowers | [`cat_flowers.3mf`](cat_flowers.3mf), 180 g, 5 h 51 min | [`cat_flowers_light.3mf`](light/cat_flowers_light.3mf), 85 g, 3 h 19 min |
 | MEOW | [`cat_meow.3mf`](cat_meow.3mf), 180 g, 5 h 46 min | [`cat_meow_light.3mf`](light/cat_meow_light.3mf), 85 g, 3 h 14 min |
 | tray for small things | [`cat_tray.3mf`](cat_tray.3mf), 194 g, 6 h 3 min | [`cat_tray_light.3mf`](light/cat_tray_light.3mf), 95 g, 3 h 28 min |

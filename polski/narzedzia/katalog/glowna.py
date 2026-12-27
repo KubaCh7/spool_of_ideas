@@ -16,7 +16,7 @@ TX = {"pl": ("## Wszystko w kategoriach", "**{n} rzeczy do druku.** Kliknij kate
 def sekcja(j, pre):
     t = TX[j]
     kot = lambda t: re.sub(r"[^\w\- ]", "", t.lower()).replace(" ", "-")
-    sc = lambda q: quote(str(Path(q)) if not pre else str(Path(q).relative_to(pre)))
+    sc = lambda q: quote(str(Path(q.split("?")[0])) if not pre else str(Path(q.split("?")[0]).relative_to(pre)))
     W = {k["id"]: [r for r in D["rz"] if r["kat"] == k["id"]] for k in D["kat"]}
     o = ["<!-- kategorie -->", t[0], "", t[1].format(n=len(D["rz"])) + " " + t[3], ""]
     if STRONA:

@@ -1,5 +1,6 @@
 """Spis wszystkich modeli z podzialem na kategorie. Czyta opisy z ../../ i ../../../english, zapisuje ../../../strona/dane.json.
 Po dodaniu modelu: python katalog.py, potem python glowna.py i push. Strona https://spool-of-ideas.vercel.app buduje sie sama z folderu ../../../strona."""
+import hashlib
 import json
 import re
 import sys
@@ -45,7 +46,8 @@ def goly(t):
 def czytaj(d, en):
     t = (d / "README.md").read_text(encoding="utf-8")
     im = [(a, b) for a, b in re.findall(r"!\[([^\]]*)\]\(([^)]+)\)", t)]
-    rel = lambda p: str((d / p).resolve().relative_to(R))
+    # skrot pliku w adresie: po podmianie obrazka przegladarka bierze nowy, a nie ten z pamieci
+    rel = lambda p: str((d / p).resolve().relative_to(R)) + "?v=" + hashlib.md5((d / p).read_bytes()).hexdigest()[:6]
     naz = re.sub(r"^\d+\. ", "", re.match(r"# (.+)", t)[1])
     co = re.search(r"\*\*(?:What it is|Co to):\*\* (.+)", t)
     po = re.search(r"\*\*(?:What it's for|Po co):\*\* (.+)", t)
@@ -53,11 +55,12 @@ def czytaj(d, en):
     jak = re.search(r"\n## (?:How to use it|Jak używać|How to use|Składanie[^\n]*|Assembly[^\n]*)\n(.+?)(?=\n## |\Z)", t, re.S)
     uw = [goly(u) for u in re.findall(r"^(\*\*(?:Zanim wydrukujesz|Measure first|Dokup|Extra part|Materiał|Material)[^\n]*)$", t, re.M)]
     g = re.search(r"(?:Zużycie|Usage|Zużycie:|Uses)[^\d]{0,24}(\d+) g[^\d]{0,14}((?:\d+ h ?)?(?:\d+ min)?)", t)
-    pl = sorted(f.name for f in d.glob("*.3mf") if ".gcode" not in f.name)
+    pl = [str(f.relative_to(d)) for k in ("lekkie/*.3mf", "light/*.3mf", "*.3mf") for f in sorted(d.glob(k)) if ".gcode" not in f.name]
+    wagi = {a: [int(b), c.strip()] for a, b, c in re.findall(r"\]\(([^)]+\.3mf)\), (\d+) g, ([^|]+?) \|", t)}
     uz = next((rel(b) for a, b in im if "1000/" in b), None)
     ob = [rel(b) for a, b in im if "1000/" not in b]
     return {"n": naz, "co": goly(co[1]) if co else "", "po": goly(po[1]) if po else "", "wym": goly(wy[1]) if wy else "", "jak": [goly(re.sub(r"^(\d+\.|-) ", "", x)) for x in jak[1].strip().split("\n") if x.strip() and not x.startswith("|")] if jak else [],
-            "uw": uw, "g": int(g[1]) if g else None, "czas": g[2].strip() if g else "", "pliki": pl, "d": str(d.relative_to(R)), "im": ob, "uz": uz}
+            "uw": uw, "g": int(g[1]) if g else None, "czas": g[2].strip() if g else "", "pliki": pl, **({"wagi": wagi} if wagi else {}), "d": str(d.relative_to(R)), "im": ob, "uz": uz}
 
 
 def main():

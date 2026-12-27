@@ -65,6 +65,7 @@ for _p, _s in (("stojak-kotek/stojak_kotek", ("pokretlo", "kolek")), ("../englis
 _K = {"wall_loops": "4", "sparse_infill_density": "25%"}                 # przekladnia i gwinty mocniejsze
 for _p, _s in (("stojak-kotek/stojak_kotek_pokretlo", ("ramie", "kolo", "pokretlo", "kolek", "widelki")), ("../english/kitten-phone-stand/kitten_phone_stand_knob", ("arm", "wheel", "knob", "pin", "clip"))):
     PROJEKTY[f"{_p}.3mf"] = (_W[20], {**TYL, "wall_loops": "2", "sparse_infill_pattern": "gyroid", "sparse_infill_density": "12%"}, dict.fromkeys(_s, _K))
+PROJEKTY["stojak-kotek/dodatek_drobna_regulacja.3mf"] = PROJEKTY["../english/kitten-phone-stand/fine_adjustment_add_on.3mf"] = (_W[20], {**TYL, "sparse_infill_pattern": "gyroid", **_K}, {})
 PROJEKTY["../english/loaf-cat/loaf_cat.3mf"], PROJEKTY["../english/loaf-cat/loaf_cat_3x.3mf"] = PROJEKTY["kot/kot.3mf"], PROJEKTY["kot/kot_3x.3mf"]   # napis po angielsku
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",
         "compatible_printers", "compatible_prints", "compatible_printers_condition", "compatible_prints_condition"}

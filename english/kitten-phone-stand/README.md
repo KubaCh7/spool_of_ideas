@@ -39,7 +39,7 @@ The numbers are only a scale. You can stop anywhere, for example between 4 and 5
 
 ## Printing (Bambu Lab P2S)
 
-Open `kitten_phone_stand_knob.3mf` in Bambu Studio, click **Slice plate** and print. The settings are in the file: PLA, 0.4 nozzle, 0.20 mm layers, no supports. Usage: approx. 62 g, approx. 2 h 29 min. All seven parts are on one plate, in one colour.
+Open `kitten_phone_stand_knob.3mf` in Bambu Studio, click **Slice plate** and print. The settings are in the file: PLA, 0.4 nozzle, 0.20 mm layers, no supports. Usage: approx. 62 g, approx. 2 h 30 min. All seven parts are on one plate, in one colour.
 
 ## Assembly (no glue)
 
@@ -59,12 +59,26 @@ Open `kitten_phone_stand_knob.3mf` in Bambu Studio, click **Slice plate** and pr
 3. Do not force the leg by hand, always use the knob.
 4. Charging: lay the phone in landscape. A straight plug does not fit upright, there is only about 1 cm under the shelf.
 
-## Two versions
+## Add-on: finer adjustment
+
+![The three add-on parts: knob, arm and wheel](add_on.jpg)
+
+You can stop the stand anywhere even without the add-on, the numbers are only a scale. The add-on makes the knob more precise: one turn tilts the screen by about 6° instead of about 10°. You can print it any time later.
+
+It fits the one knob version. You swap the arm, the wheel and the knob, the rest stays. Always swap all three together:
+
+1. Unscrew the pin on the right and slide the leg plate out to the right.
+2. Pry out the clip at the back with a small screwdriver and take out the knob.
+3. Take out the old wheel and arm.
+4. Put it back together the same way as before, with the new arm, wheel and knob.
+
+## Two versions and an add-on
 
 | Version | File and usage | |
 |---|---|---|
-| one knob, gears, 7 parts | [`kitten_phone_stand_knob.3mf`](kitten_phone_stand_knob.3mf), 62 g, 2 h 29 min | |
+| one knob, gears, 7 parts | [`kitten_phone_stand_knob.3mf`](kitten_phone_stand_knob.3mf), 62 g, 2 h 30 min | |
 | simpler: loosen, set by hand, tighten, 4 parts | [`kitten_phone_stand.3mf`](kitten_phone_stand.3mf), 56 g, 2 h 8 min | |
+| add-on for the one knob version, 3 parts | [`fine_adjustment_add_on.3mf`](fine_adjustment_add_on.3mf), 13 g, 52 min | |
 
 The simpler version also has any angle and a scale. You assemble it like this:
 
@@ -72,7 +86,7 @@ The simpler version also has any angle and a scale. You assemble it like this:
 
 ## Files
 
-- `kitten_phone_stand_knob.3mf` and `kitten_phone_stand.3mf`: for printing
+- `kitten_phone_stand_knob.3mf`, `kitten_phone_stand.3mf` and `fine_adjustment_add_on.3mf`: for printing
 - [`stojak_kotek_przekladnia.py`](../../polski/narzedzia/stojak_kotek_przekladnia.py) and [`stojak_kotek.py`](../../polski/narzedzia/stojak_kotek.py): sources; change the sizes at the top of the files
 
 ## License

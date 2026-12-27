@@ -2,7 +2,9 @@
 python stojak_kotek_przekladnia.py  -> ../stojak-kotek/stojak_kotek_pokretlo.3mf i ../../english/kitten-phone-stand/kitten_phone_stand_knob.3mf
 Przekladnia cykloidalna w osi zawiasu: mimosrod pokretla toczy podwojne kolo (6 i 10 fal) po wiencu w walku (7 zebow) i w ramieniu nogi (11 zebow).
 Jeden obrot pokretla to 21,8 stopnia. Czop mimosrodu ma duzo wiekszy promien niz mimosrod, wiec tarcie nie puszcza jej od strony nogi.
+python stojak_kotek_przekladnia.py drobny  -> dodatek: samo ramie, kolo i pokretlo z wiencem 9 zebow, obrot pokretla to wtedy 13,3 stopnia. Reszta czesci pasuje bez zmian.
 Uklad jak w stojak_kotek.py: x w prawo, y w gore po plycie, z do patrzacego. Wymiary w mm."""
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -21,7 +23,8 @@ RP, GN, NOGA = 11.0, 3.2, 92.0             # promien prawego ucha, grubosc i dlu
 OS = (H, -R)
 MIM = .8                                   # mimosrod
 ZA, RA, FA = 7, 8.0, 1.5                   # wieniec w walku: zeby, promien, promien zeba
-ZB, RB, FB = 11, 10.3, 1.4                 # wieniec w ramieniu
+DROBNY = "drobny" in sys.argv[1:]
+ZB, RB, FB = (9, 10.3, 1.5) if DROBNY else (11, 10.3, 1.4)      # wieniec w ramieniu
 LA, LB = .11, .11                          # luz na bok
 CZOP, WALEK = 6.3, 3.4                     # promien czopu mimosrodu i walka pokretla
 X0 = -B / 2                                # lewy koniec walka
@@ -119,8 +122,8 @@ def kolo():
     hb, ha = XB - .1 - (XC + 2.7), XA - .2 - XB
     m = prism(fala(ZB, RB, FB, LB), 0, hb) + prism(fala(ZA, RA, FA, LA), hb - .01, hb + ha)
     b = WALEK + MIM + .2
-    m -= Manifold.cylinder(hb + .01, CZOP + .2, CZOP + .2, 96).translate((0, 0, -.01)) + Manifold.cylinder(CZOP + .2 - b, CZOP + .2, b, 96).translate((0, 0, hb - .01)) + Manifold.cylinder(40, b, b, 64)
-    return m
+    k, h1 = CZOP + .2 - b, hb - .4 - (CZOP + .2 - b)                                   # zwezenie w calosci w duzym kole, zeby male trzymalo sie calym przekrojem
+    return m - Manifold.cylinder(h1 + .01, CZOP + .2, CZOP + .2, 96).translate((0, 0, -.01)) - Manifold.cylinder(k, CZOP + .2, b, 96).translate((0, 0, h1 - .001)) - Manifold.cylinder(40, b, b, 96)
 
 
 def pokretlo():
@@ -129,8 +132,11 @@ def pokretlo():
     h, x = 11.0, lambda v: 11.0 + v - (XC - .3)                                      # x(v): wysokosc w druku dla polozenia v
     m = fazowany(g, 0, h, 1.0) - prism(affinity.scale(lapa(.85), -1, 1, origin=(0, 0)), -1, .6)
     m += Manifold.cylinder(x(XC + 2.5) - h + .1, 8.65, 8.65, 96).translate((0, 0, h - .1))
-    c0, c1 = x(XC + 2.4), x(XB - .4)
-    m += Manifold.cylinder(c1 - c0, CZOP, CZOP, 96).translate((MIM, 0, c0))
+    # mimosrod: gruby czop w duzym kole, stozek i cienszy czop przez male kolo
+    c0, r2 = x(XC + 2.4), WALEK + MIM
+    c2 = x(XB - .1) - .4 - (CZOP - r2) - .25
+    c1 = x(XA - .3)
+    m += (Manifold.cylinder(c2 - c0, CZOP, CZOP, 96).translate((0, 0, c0)) + Manifold.cylinder(CZOP - r2, CZOP, r2, 96).translate((0, 0, c2 - .001)) + Manifold.cylinder(c1 - c2, r2, r2, 96).translate((0, 0, c2))).translate((MIM, 0, 0))
     k = x(X0 + 19.0)
     m += Manifold.cylinder(k - c1 + .1 - .8, WALEK, WALEK, 64).translate((0, 0, c1 - .1)) + Manifold.cylinder(.81, WALEK, WALEK - .8, 64).translate((0, 0, k - .81))
     a, b, r = x(XW[1]) - .1, x(XW[0]) + .1, WALEK - .9
@@ -179,6 +185,11 @@ def na_stole():
 
 
 if __name__ == "__main__":
+    if DROBNY:
+        b = na_stole()
+        for f, N in ((TU.parent / "stojak-kotek/dodatek_drobna_regulacja.3mf", ("ramie", "kolo", "pokretlo")), (TU.parent.parent / "english/kitten-phone-stand/fine_adjustment_add_on.3mf", ("arm", "wheel", "knob"))):
+            zapisz(f, [(N[0], b["ramie"], (0, 0)), (N[1], b["kolo"], (32, 20)), (N[2], b["pokretlo"], (36, -12))])
+        sys.exit()
     b = na_stole()
     M = dict(przod=(72, 0), noga=(-28, -30), ramie=(34, 14), pokretlo=(-70, 50), kolek=(-40, 50), kolo=(-10, 50), widelki=(-10, 76))
     for f, N in ((TU.parent / "stojak-kotek/stojak_kotek_pokretlo.3mf", CZESCI), (TU.parent.parent / "english/kitten-phone-stand/kitten_phone_stand_knob.3mf", ("front", "arm", "leg", "wheel", "knob", "pin", "clip"))):

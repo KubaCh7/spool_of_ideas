@@ -39,7 +39,7 @@ Cyfry to tylko podziałka. Możesz stanąć w dowolnym miejscu, np. między 4 a 
 
 ## Druk (Bambu Lab P2S)
 
-Otwórz `stojak_kotek_pokretlo.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór. Zużycie: ok. 62 g, ok. 2 h 29 min. Wszystkie siedem części jest na jednej płycie, z jednego koloru.
+Otwórz `stojak_kotek_pokretlo.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór. Zużycie: ok. 62 g, ok. 2 h 30 min. Wszystkie siedem części jest na jednej płycie, z jednego koloru.
 
 ## Składanie (bez kleju)
 
@@ -59,12 +59,26 @@ Otwórz `stojak_kotek_pokretlo.3mf` w Bambu Studio, kliknij **Slice plate** i dr
 3. Nie przestawiaj nogi na siłę ręką, tylko pokrętłem.
 4. Ładowanie: połóż telefon poziomo. Pionowo prosta wtyczka się nie zmieści, pod półką jest tylko ok. 1 cm.
 
-## Dwie wersje
+## Dodatek: drobniejsza regulacja
+
+![Trzy części dodatku: pokrętło, ramię i kółko](dodatek.jpg)
+
+Stojak zatrzymasz w dowolnym miejscu już bez dodatku, cyfry to tylko podziałka. Dodatek sprawia, że pokrętło działa dokładniej: jeden obrót zmienia pochylenie ekranu o ok. 6° zamiast ok. 10°. Możesz go dodrukować kiedyś później.
+
+Pasuje do wersji z jednym pokrętłem. Wymieniasz ramię, kółko i pokrętło, reszta zostaje. Zawsze wymieniaj wszystkie trzy naraz:
+
+1. Wykręć kołek z prawej i wysuń płytę nogi w prawo.
+2. Podważ widełki z tyłu małym śrubokrętem i wyjmij pokrętło.
+3. Wyjmij stare kółko i ramię.
+4. Złóż z powrotem tak samo jak wcześniej, z nowym ramieniem, kółkiem i pokrętłem.
+
+## Dwie wersje i dodatek
 
 | Wersja | Plik i zużycie | |
 |---|---|---|
-| jedno pokrętło, przekładnia, 7 części | [`stojak_kotek_pokretlo.3mf`](stojak_kotek_pokretlo.3mf), 62 g, 2 h 29 min | |
+| jedno pokrętło, przekładnia, 7 części | [`stojak_kotek_pokretlo.3mf`](stojak_kotek_pokretlo.3mf), 62 g, 2 h 30 min | |
 | prostsza: luzujesz, ustawiasz ręką, dokręcasz, 4 części | [`stojak_kotek.3mf`](stojak_kotek.3mf), 56 g, 2 h 8 min | |
+| dodatek do wersji z jednym pokrętłem, 3 części | [`dodatek_drobna_regulacja.3mf`](dodatek_drobna_regulacja.3mf), 13 g, 52 min | |
 
 Prostsza wersja też ma płynny kąt i podziałkę. Składa się ją tak:
 
@@ -72,7 +86,7 @@ Prostsza wersja też ma płynny kąt i podziałkę. Składa się ją tak:
 
 ## Pliki
 
-- `stojak_kotek_pokretlo.3mf` i `stojak_kotek.3mf`: do druku
+- `stojak_kotek_pokretlo.3mf`, `stojak_kotek.3mf` i `dodatek_drobna_regulacja.3mf`: do druku
 - [`../narzedzia/stojak_kotek_przekladnia.py`](../narzedzia/stojak_kotek_przekladnia.py) i [`../narzedzia/stojak_kotek.py`](../narzedzia/stojak_kotek.py): źródła; wymiary zmienisz na górze plików
 
 ## Licencja

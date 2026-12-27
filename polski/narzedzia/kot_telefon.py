@@ -13,14 +13,18 @@ from rzezba import Rzezba
 TU = Path(__file__).resolve().parent
 # ---- telefon (iPhone 17: 71,5 x 149,6 x 7,95) ----
 SZER = 79.0            # miejsce na szerokosc: telefon 71,5 i etui
-GRUB = 13.0            # miejsce na grubosc: telefon 7,95 i etui
+GRUB = 15.0            # miejsce na grubosc: telefon 7,95 i etui; przednia krawedz nie dotyka szyby
+WARGA = 2.5            # o tyle przod wystaje ponad spod telefonu: mniej niz ramka ekranu z etui
 KAT = 15.0             # odchylenie od pionu
-WYS = 52.0             # wysokosc spodu telefonu nad stolem: tyle, zeby kabel skrecal lukiem o promieniu 2 cm
+WYS = 48.0             # wysokosc spodu telefonu nad stolem: tyle, zeby kabel skrecal lagodnym lukiem (promien 1,8 cm)
 # ---- wtyczka USB-C ----
 WT_SZER, WT_GRUB, WT_DL = 14.0, 12.0, 27.0
 KABEL = 5.4            # szczelina na kabel z tylu: wtyczka przez nia nie wypadnie
+SKOS = 29.6            # gdzie na dnie gniazda zaczynaja sie skosy srodkujace telefon
+# ---- widelki: klin od tylu, ktory zaciska wtyczke z bokow ----
+WZ = (26.0, 32.0)      # wysokosc tunelu przy zewnetrznej scianie, dalej daszek 45 stopni
+WX, WY, WT = (-4.0, 28.0), 12.5, np.tan(np.radians(8))
 SKALA = 1.75           # glowa wzgledem malego kota chlebka
-PRZOD = "kwiaty"       # co jest z przodu pod telefonem: kwiaty, kocie, tacka, klebek, napis, bochenek albo "" (gladki)
 
 # ---- kieszonki z tylu na dodatkowe lapki (osobny plik, na wcisk) ----
 KY, KW_, KZ, KX = 25.0, 7.0, (2.6, 8.2), -14.0     # y, szerokosc, od-do wysokosci, jak gleboko
@@ -49,7 +53,7 @@ def ogon():
     return [P0 + T * (u - 14) + N * (2.2 - R) + np.array([0, y, 0]) for (u, y), R in zip(k, r)], r
 
 
-def przody(k):
+def przody(k, en=False, tylko=None):
     """Pomysly na pusty przod pod telefonem: nazwa -> kot z dodatkiem."""
     import shapely.geometry as sg
     from shapely import affinity
@@ -86,18 +90,28 @@ def przody(k):
             u = (i - (ile - 1) / 2) * 5.4
             s_ = np.sqrt(max(R ** 2 - u ** 2, 1)) / R
             kl += ni.scale((s_, s_, 1)).translate((0, 0, u)).rotate(tuple(kat * np.array(os_)))
+    kula_ = kl
     kl = kl.translate(c).trim_by_plane((0, 0, 1), 0)
     t = np.linspace(0, 1, 40)
     p = [np.array([50 + 8 * np.sin(5 * a), 0 + 58 * a, 1.1]) for a in t]
     kl += Manifold.batch_boolean([Manifold.batch_hull([Manifold.sphere(1.5, 12).translate(a), Manifold.sphere(1.5, 12).translate(b)]) for a, b in zip(p, p[1:])], OpType.Add).trim_by_plane((0, 0, 1), 0)
-    w["klebek"] = podparte(k + kl)
+    pod = lambda m: podparte(podparte(podparte(m, .16, pierwsza=.2), .2), .16, pierwsza=.2)                                  # obie wysokosci warstwy
+    if not tylko or "klebek" in tylko:
+        w["klebek"] = pod(k + kl)
     # 5. napis
-    g = napis("MIAU", 20)
-    b = g.bounds
-    w["napis"] = wryj(affinity.translate(g.buffer(.3), -8 - (b[0] + b[2]) / 2, 25 - (b[1] + b[3]) / 2), 1.8)
+    def pismo(wys, y, z):
+        g = napis("MEOW" if en else "MIAU", wys)
+        b = g.bounds
+        return affinity.translate(g.buffer(.3), y - (b[0] + b[2]) / 2, z - (b[1] + b[3]) / 2)
+    w["miau"] = wryj(pismo(17 if en else 20, -8, 25), 1.8)
     # 6. naciecia jak na bochenku
     soc = sg.Point(0, 14).buffer(20, 48).intersection(sg.Point(0, -14).buffer(20, 48))
     w["bochenek"] = wryj(unary_union([affinity.translate(affinity.rotate(affinity.scale(soc, 1.15, .75), 58, origin=(0, 0)), y, 26) for y in (-46, -27, -8, 11, 30)]), 2.2)
+    # 7. wszystko naraz: napis, tacka i klebek
+    o = unary_union([sg.box(0, -26, 40, 40), sg.box(20, -20, 70, 34)]).convex_hull.buffer(-9).buffer(14)
+    kk = kula_.scale((.8, .8, .8)).translate((45, -44, 13.2)).trim_by_plane((0, 0, 1), 0)
+    if not tylko or "wszystko" in tylko:
+        w["wszystko"] = pod((k - (bryla(pismo(13 if en else 15, -6, 35)) - k.translate((-1.8, 0, 0)))) + (prism(o, 0, 15) - prism(o.buffer(-2.4), 2.2, 30)) + kk)
     return w
 
 
@@ -148,17 +162,30 @@ def kot(krok=.4, lekki=False):
         for d in (-3.2, 3.2):                                                      # palce
             x = przod(71 + b * 12.5 + d, 6)
             m.linia([(x - .2, 71 + b * 12.5 + d, 3), (x - .6, 71 + b * 12.5 + d, 9)], [.8, .5], .2, True)
+    # telefon: gladkie gniazdo, wszystkie krawedzie zaokraglone; przed szyba nic nie wystaje
+    def wytnij(a0, a1, b0, b1, y0, y1, zaokr, w):
+        c = P0 + T * (a0 + a1) / 2 + N * (b0 + b1) / 2 + np.array([0, (y0 + y1) / 2, 0])
+        m.klocek(c, ((b1 - b0) / 2, (y1 - y0) / 2, (a1 - a0) / 2), zaokr, w, np.c_[N, (0, 1, 0), T], True)
+    wytnij(13, 190, 0, 60, -95, -30, 3, 5.0)                                       # nasada ogona bez ostrego zalamania
+    # dno gniazda ma skosy 45 stopni pod zaokraglone rogi: telefon w etui i bez zjezdza po nich na srodek, prosto na wtyczke
+    def gniazdo(X, Y, Z):
+        x, z_ = X - P0[0], Z - P0[2]
+        a_, b_ = x * T[0] + z_ * T[2], x * N[0] + z_ * N[2]
+        return np.maximum.reduce(np.broadcast_arrays(-a_, -b_, b_ - GRUB, np.abs(Y) - SZER / 2, (np.abs(Y) - a_ - SKOS) / np.sqrt(2)))
+    m.funkcja(gniazdo, (-50, -42, 40), (30, 42, 158), 0, True)
+    wytnij(WARGA, 190, GRUB - 2, 90, -SZER / 2 + 1, SZER / 2 - 1, 2, 3.0)
+    wytnij(-3.2, 4, 2.0, GRUB - .4, -24, 24, 1.2, .8)                              # rowek pod telefonem: glosnik nie jest zatkany
     m.sciana(0)
     k = m.bryla(.015)
-    # telefon: miejsce od spodu w gore (plecy sa plaskie na ogonie), warga z przodu tylko po bokach
-    k -= pudlo(0, 190, 0, GRUB, -SZER / 2, SZER / 2)
-    k -= pudlo(4.5, 190, 0, 60, -80, SZER / 2)                                    # nic nie zaslania ekranu
-    k -= pudlo(-3.0, 60, 2.0, 60, -25, 25)                                         # srodek otwarty: gest w gore i glosnik
     # gniazdo wtyczki i szczelina na kabel do tylu
     k -= pudlo(-WT_DL, 1, -1.5, WT_GRUB - 1.5, -WT_SZER / 2, WT_SZER / 2)
     x1 = (P0 + N * (WT_GRUB - 1.5) - T * WT_DL)[0]
     k -= Manifold.batch_hull([Manifold.cube((x1 + 60, KABEL, 1)).translate((-60, -KABEL / 2, WYS - WT_DL + 1.5)), Manifold.cube((x1 - 6 + 60, KABEL, 1)).translate((-60, -KABEL / 2, 2.4))])
     k -= Manifold.cube((60 + P0[0] - 4, KABEL, 90)).translate((-60, -KABEL / 2, 2.4)) ^ pudlo(-60, 40, -90, .5, -9, 9)
+    t = lambda Y: [(0, WZ[0]), (Y, WZ[0]), (Y, WZ[1]), (0, WZ[1] + Y)]
+    for b in (-1, 1):                                                              # tunele na widelki, z przodu coraz wezsze
+        pl = lambda x, Y: [(x, b * y_, z_) for y_, z_ in t(Y)]
+        k -= Manifold.hull_points(np.array(pl(-70, WY) + pl(WX[0], WY), float)) + Manifold.hull_points(np.array(pl(WX[0] - .01, WY) + pl(WX[1], WY - (WX[1] - WX[0]) * WT), float))
     k -= sum((Manifold.cube((KX + 70, KW_, KZ[1] - KZ[0])).translate((-70, b * KY - KW_ / 2, KZ[0])) for b in (-1, 1)), Manifold())
     if lekki:
         o = [np.r_[p[0][:2], -1]] + [q_ + N * -1.2 for q_ in p[4:-3:4]]
@@ -180,11 +207,48 @@ def lapka(k):
     m = max(m.decompose(), key=lambda v: v.volume())
     w = KW_ / 2 - .2
     m += Manifold.batch_hull([Manifold.cube((KX - 1.5 - (x - 14), 2 * w, h - KZ[0] - .15)).translate((x - 14, y - w, KZ[0] + .15)), Manifold.cube((KX - .4 - (x - 14), 2 * w - 1.6, 2.6)).translate((x - 14, y - w + .8, KZ[0] + 1.4))])
-    for b in (-1, 1):                                                                      # zeberka: zgniataja sie i trzymaja
-        m += Manifold.batch_hull([Manifold.cylinder(h - KZ[0] - .15, .32, .32, 12).translate((q_, y + b * w, KZ[0] + .15)) for q_ in (x + 6, x + 16)])
+    for b in (-1, 1):                                                                      # garbek z lagodnym najazdem w obie strony: trzyma, a daje sie wyciagnac palcami
+        m += Manifold.batch_hull([Manifold.cube((d_, .01, h - KZ[0] - .15), True).translate((x + 9, y + b * (w + e_), (h + KZ[0] + .15) / 2)) for d_, e_ in ((9.0, -.05), (1.6, .3))])
     for d in (-5, 0, 5):                                                                   # palce
         m -= Manifold.batch_hull([Manifold.sphere(.8, 12).translate((x - LAPA + 1 + abs(d) * .35, y + d, h)), Manifold.sphere(.6, 12).translate((x - LAPA + 9, y + d, h))]) if d else Manifold()
     return m
+
+
+def widelki(t0):
+    """Klin na wtyczke. t0: grubosc koncowki; 3,0 lapie wtyczki 10,4-12,6 mm, 3,9 lapie 8,6-10,8 mm. Czubek w x=0, spod w z=0."""
+    from shapely.geometry import box
+    from bryly import prism
+    h, L = WZ[1] - WZ[0] - .45, 26.0
+    ks = lambda x, yi, yo: [(x, yi, 0), (x, yo, 0), (x, yo, h), (x, yi, h + yo - yi)]
+    R = 9.0                                                                        # zewnetrzna krawedz czubka w spoczynku
+    m = Manifold()
+    for b in (-1, 1):
+        u = lambda P: Manifold.hull_points(np.array([(x, b * y, z_) for x, y, z_ in P], float))
+        kon = R + L * WT
+        m += u(ks(0, R - t0, R) + ks(-L, R - t0, kon))                             # szczeka
+        m += u(ks(-L + 2, 9.0, 11.7) + ks(-78, 9.0, 11.7))                         # sprezysta noga
+    g = box(-86, -13, -77, 13).buffer(-3).buffer(4)
+    m += prism(g, 0, 8) - Manifold.cylinder(20, 2.6, 2.6, 32).translate((-81.6, 0, -1))
+    for b in (-1, 1):                                                              # wciecia pod palce
+        m -= Manifold.cylinder(20, 5, 5, 48).translate((-81.6, b * 17.2, -1))
+    return m
+
+
+def podkladka(h):
+    """Pod wtyczke, do gniazda: nie da jej sie schowac przy dociskaniu telefonu. Wsuwasz ja na kabel z boku."""
+    from shapely.geometry import box
+    from bryly import prism
+    return prism(box(-(WT_GRUB - .5) / 2, -(WT_SZER - .5) / 2, (WT_GRUB - .5) / 2, (WT_SZER - .5) / 2).buffer(-1).buffer(1).difference(box(-20, -KABEL / 2, KABEL / 2, KABEL / 2)), 0, h)
+
+
+def trzymak(k, en=False):
+    """Czesci drukowane od razu obok kota: (nazwa, bryla, miejsce na stole)."""
+    a = ("fork_10-12mm", "fork_8-10mm", "spacer_", "back_foot_") if en else ("widelki_10-12mm", "widelki_8-10mm", "podkladka_", "lapka_")
+    b = k.bounding_box()
+    x = (b[3] - b[0]) / 2 + 18
+    l = max(lapka(k).rotate((180, 0, 90)).simplify(.01).decompose(), key=lambda v: v.volume())
+    return ([(a[0], widelki(3.0).rotate((0, 0, 90)), (x, -62)), (a[1], widelki(3.9).rotate((0, 0, 90)), (x + 31, -62))]
+            + [(f"{a[2]}{h}mm", podkladka(h), (x - 6 + 18 * i, -4)) for i, h in enumerate((2, 3, 5))] + [(f"{a[3]}{i + 1}", l, (x + 31 * i, 48)) for i in range(2)])
 
 
 def telefon(etui=0.0):
@@ -196,14 +260,19 @@ def telefon(etui=0.0):
     return m.transform(np.c_[(0, 1, 0), T, N, P0])
 
 
+NAZWY = {"kwiaty": "flowers", "kocie": "kitten", "tacka": "tray", "klebek": "yarn", "miau": "meow", "bochenek": "bread", "wszystko": "everything"}
+
 if __name__ == "__main__":
-    for lekki in (False, True):
+    PL, EN = TU.parent / "kot-na-telefon", TU.parent.parent / "english/loaf-cat-phone-stand"
+    for lekki in [q_ for q_ in (False, True) if len(sys.argv) < 2 or sys.argv[1] == ("lekkie" if q_ else "ciezsze")]:
         k = kot(lekki=lekki)
-        k = przody(k)[PRZOD] if PRZOD else k
-        for f, n in ((TU.parent / f"kot-na-telefon/kot_na_telefon{'_lekki' * lekki}.3mf", "kot"), (TU.parent.parent / f"english/loaf-cat-phone-stand/loaf_cat_phone_stand{'_light' * lekki}.3mf", "cat")):
-            f.parent.mkdir(exist_ok=True)
-            zapisz(f, [(n, k, (0, 0))])
-    m = lapka(kot())
-    m = m.rotate((180, 0, 90)).simplify(.01)
-    for f, n in ((TU.parent / "kot-na-telefon/lapki_dodatkowe.3mf", "lapka"), (TU.parent.parent / "english/loaf-cat-phone-stand/extra_feet.3mf", "foot")):
-        zapisz(f, [(f"{n}_{i + 1}", m, (30 * i, 0)) for i in range(2)])
+        w, we = przody(k, tylko=sys.argv[2:]), None
+        for pl, en in NAZWY.items():
+            if len(sys.argv) > 2 and pl not in sys.argv[2:]:
+                continue
+            m = w[pl]
+            if pl in ("miau", "wszystko"):
+                we = we or przody(k, True, sys.argv[2:])
+            for f, n, q_ in ((PL / ("lekkie" if lekki else "") / f"kot_{pl}{'_lekki' * lekki}.3mf", "kot", m), (EN / ("light" if lekki else "") / f"cat_{en}{'_light' * lekki}.3mf", "cat", (we or w)[pl] if pl in ("miau", "wszystko") else m)):
+                f.parent.mkdir(exist_ok=True)
+                zapisz(f, [(n, q_, (0, 0))] + trzymak(q_, n == "cat"))

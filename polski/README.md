@@ -734,7 +734,7 @@ Na biurku albo szafce nocnej, przy ładowarce.
 
 <details><summary>Rozwiń listę (38)</summary>
 
-- [Kot chlebek na telefon](kot-na-telefon/): stojak na telefon z kablem USB-C
+- [Kot chlebek na telefon](kot-na-telefon/): stacja ładująca na telefon z USB-C
 - [Stojak na Apple Watch](stojak-watch/): stojak do ładowania Apple Watcha w jednym kawałku, z grawerowanym logo i napisem WATCH
 - [Podstawka pod stojak na Apple Watch](podstawka-zegarek/): ciężka podstawka z logo i napisem WATCH oraz poprzeczka, do stojaka „Modern Apple Watch Charging Stand" (autor: LemonArts, MakerWorld)
 - [Podstawka pod ładowarkę magnetyczną](pomysly/031-podstawka-pod-ladowarke-magnetyczna/): telefon stoi poziomo jak zegar
@@ -1480,7 +1480,7 @@ Na lekcji i przy domowych doświadczeniach.
 | <img src="kable/podglad.jpg" width="320" alt="Organizer kabli"> | [Organizer kabli](kable/) | Trzyma pięć kabli na biurku (48 g, 1 h 18 min) |
 | <img src="kaczka/podglad.jpg" width="320" alt="Kaczka"> | [Kaczka](kaczka/) | Klasyczna, na biurko (20 g, 1 h 00 min) |
 | <img src="kot/podglad.jpg" width="320" alt="Kot chlebek"> | [Kot chlebek](kot/) | Śpiący, z napisem PURRMAGEDDON na spodzie (23 g, 2 h 47 min). Dodatkowo wersja 3x większa (262 g, 6 h 51 min) |
-| <img src="kot-na-telefon/podglad.jpg" width="320" alt="Kot chlebek na telefon"> | [Kot chlebek na telefon](kot-na-telefon/) | iPhone 17 z kablem USB-C, też w etui. Dwie wersje: 156 g i 89 g |
+| <img src="kot-na-telefon/podglad.jpg" width="320" alt="Kot chlebek na telefon"> | [Kot chlebek na telefon](kot-na-telefon/) | Stacja na iPhone'a 17 z kablem USB-C, też w etui. Siedem wersji przodu, od 104 g |
 | <img src="maine-coon/podglad.jpg" width="320" alt="Kot maine coon"> | [Kot maine coon](maine-coon/) | Siedzący, z futrem i pędzelkami na uszach (32 g, 2 h 42 min) |
 | <img src="gyroid/podglad.jpg" width="320" alt="Kostka gyroid"> | [Kostka gyroid](gyroid/) | Matematyczna kostka (50 g, 2 h 47 min) |
 | <img src="menger/podglad.jpg" width="320" alt="Kostka Mengera"> | [Kostka Mengera](menger/) | Fraktal (44 g, 1 h 48 min) |

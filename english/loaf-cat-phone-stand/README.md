@@ -2,48 +2,35 @@
 
 ![Loaf cat with a phone](preview.jpg)
 
-![Back view: the tail holds the phone, the cable leaves through a slit](back.jpg)
+![Back view: the tail holds the phone, the fork holds the plug](back.jpg)
 
-![Without the phone](without_phone.jpg)
+![The dock without a phone: the plug stands in its socket](dock.jpg)
 
-*These are renders, not photos of a print. The model has not been printed yet.*
+![Seven versions of the front](versions.jpg)
 
-**What it is:** a phone stand for a USB-C cable. The phone stands in the cat's back like toast in a toaster, the tail holds it from behind, and the head sleeps next to the screen without covering it. A meadow of flowers is engraved on the front.
+*These are renders, not photos of a print. The model has not been printed yet. The orange parts are the same color as the cat, they only stand out in the picture.*
 
-**What fits:** designed for the iPhone 17 (71.5 x 149.6 x 7.95 mm). The slot is 79 x 13 mm, so it also takes a phone in a case: up to about 78 mm wide and 12 mm thick. **Measure your case before printing.**
+**What it is:** a charging dock for a phone with USB-C. The cable stays in the cat, and you just lower the phone onto the plug and press. The tail holds it from behind, and the head sleeps next to the screen without covering it.
 
-**Plug:** up to 13 mm wide, 11 mm thick and 27 mm long (the rigid part, without the metal tip). Cable up to 5 mm thick.
+**What fits:** designed for the iPhone 17 (71.5 x 149.6 x 7.95 mm). The slot is 79 x 15 mm, so it also takes a phone in a case: up to about 78 mm wide and 13 mm thick. **Measure your case before printing.** The slanted sides of the seat center the phone.
 
-**Size:** 164 x 95 x 135 mm.
+**Plug:** 8.6 to 12.6 mm wide, up to 11 mm thick and 27 mm long (the rigid part, without the metal tip). Cable up to 5 mm thick.
 
-## Two versions, same shape
+**Size:** 164 x 95 x 131 mm.
 
-| File | Filament | Time | What it is |
-|---|---|---|---|
-| `loaf_cat_phone_stand.3mf` | approx. 156 g | approx. 4 h 54 min | heavier, stands firmer, smoother 0.16 mm layers |
-| `loaf_cat_phone_stand_light.3mf` | approx. 89 g | approx. 3 h 20 min | two walls and hollow, with a solid base to keep the weight low (0.20 mm) |
-| `extra_feet.3mf` | approx. 11 g | approx. 28 min | only if the cat tips over, fits both versions |
+## Versions
 
-## If it tips over: back feet
+Every file has everything on one plate: the cat, two feet, two forks and three spacers. The weights are for the whole plate, the cat alone is about 157-175 g (heavier) or 82-97 g (light).
 
-![Two feet that slide into the pockets at the back](extra_feet.jpg)
-
-The cat has two small pockets at the back. If it wobbles when you tap the screen, print `extra_feet.3mf` and press the feet in, toes up, until they touch the cat. No glue, and no need to print the cat again.
-
-Calculated with a phone in a case: the push at the top of the screen that tips the cat backwards.
-
-| | Without feet | With feet |
+| Front | Heavier (stands firmer) | Light |
 |---|---|---|
-| heavier | approx. 0.8 N | approx. 1.7 N |
-| light | approx. 0.6 N | approx. 1.4 N |
-
-## No sharp bends in the cable
-
-![The plug goes in from the top](cable_plug.jpg)
-
-![Section: the cable follows a gentle curve](cable_section.jpg)
-
-There is room under the plug for a curve with a radius of about 2 cm. The cable follows it down to the table and leaves flat at the back.
+| flowers | [`cat_flowers.3mf`](cat_flowers.3mf), 180 g, 5 h 51 min | [`cat_flowers_light.3mf`](light/cat_flowers_light.3mf), 105 g, 3 h 51 min |
+| MEOW | [`cat_meow.3mf`](cat_meow.3mf), 180 g, 5 h 46 min | [`cat_meow_light.3mf`](light/cat_meow_light.3mf), 105 g, 3 h 46 min |
+| tray for small things | [`cat_tray.3mf`](cat_tray.3mf), 194 g, 6 h 3 min | [`cat_tray_light.3mf`](light/cat_tray_light.3mf), 117 g, 4 h 2 min |
+| ball of yarn | [`cat_yarn.3mf`](cat_yarn.3mf), 187 g, 6 h 16 min | [`cat_yarn_light.3mf`](light/cat_yarn_light.3mf), 110 g, 4 h 8 min |
+| kitten | [`cat_kitten.3mf`](cat_kitten.3mf), 188 g, 5 h 58 min | [`cat_kitten_light.3mf`](light/cat_kitten_light.3mf), 110 g, 3 h 57 min |
+| cuts like on a loaf of bread | [`cat_bread.3mf`](cat_bread.3mf), 180 g, 5 h 45 min | [`cat_bread_light.3mf`](light/cat_bread_light.3mf), 104 g, 3 h 46 min |
+| MEOW, tray and yarn together | [`cat_everything.3mf`](cat_everything.3mf), 197 g, 6 h 30 min | [`cat_everything_light.3mf`](light/cat_everything_light.3mf), 120 g, 4 h 22 min |
 
 ## Printing (Bambu Lab P2S)
 
@@ -51,16 +38,31 @@ Open the file in Bambu Studio, click **Slice plate** and print. The settings are
 
 ## How to use it
 
-1. Slide the cable into the slit from behind and lower the plug into its socket from the top. It cannot fall out of the back, because the slit is narrower than the plug.
-2. Put the phone down onto the plug. If that is fiddly, pull the plug up, connect it to the phone and lower both together.
-3. The middle of the front edge is open, so the swipe up works and the speaker is not blocked.
+1. Press the cable into the slit at the back and lower the plug into its socket from the top, metal tip up.
+2. Connect the phone to the plug and stand it in the cat.
+3. If there is a gap under the plug, fill it with the spacers (2, 3 and 5 mm, they slide onto the cable from the side). They stop the plug from sinking when you press the phone down.
+4. With the phone in place, push the fork in from the back until it clamps the plug. There are two: for plugs 8.6-10.8 mm and 10.4-12.6 mm wide.
+5. From now on just lower the phone and press. Hold the cat when you take the phone off.
+
+The fork is held by friction and does not fall out. To remove the cable, grip the notches at the back and pull.
+
+## The cable and the screen
+
+![Section: the cable follows a gentle curve](cable_section.jpg)
+
+The cable turns under the phone in a curve with a radius of about 1.8 cm. The edges of the seat are rounded, the phone leans back, and the front reaches about 3 mm above the bottom of the seat, so no plastic rests against the glass.
+
+## If it tips over: back feet
+
+![Two feet that slide into the pockets at the back](extra_feet.jpg)
+
+The cat has two small pockets low at the back, and the feet print together with it. If it wobbles when you tap the screen, press them in, toes up. A small bump holds them, so they stay in but come out by hand, with no glue. By calculation it is then about twice as hard to tip it backwards.
 
 ## Files
 
-- `loaf_cat_phone_stand.3mf`: for printing, heavier version
-- `loaf_cat_phone_stand_light.3mf`: for printing, version under 90 g
-- `extra_feet.3mf`: two feet to print later, only if needed
-- [`kot_telefon.py`](../../polski/narzedzia/kot_telefon.py): source; change the phone slot, plug size and front pattern at the top of the file
+- `cat_*.3mf`: for printing, heavier versions
+- [`light/`](light/): the same cats with thinner walls
+- [`kot_telefon.py`](../../polski/narzedzia/kot_telefon.py): source; change the phone slot and plug size at the top of the file
 
 ## License
 

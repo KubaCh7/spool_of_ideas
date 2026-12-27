@@ -2,48 +2,35 @@
 
 ![Kot chlebek z telefonem](podglad.jpg)
 
-![Widok z tyłu: ogon podpiera telefon, kabel wychodzi szczeliną](tyl.jpg)
+![Widok z tyłu: ogon podpiera telefon, widełki trzymają wtyczkę](tyl.jpg)
 
-![Bez telefonu](bez_telefonu.jpg)
+![Stacja bez telefonu: wtyczka stoi w gnieździe](stacja.jpg)
 
-*To rendery, nie zdjęcia wydruku. Model nie był jeszcze drukowany.*
+![Siedem wersji przodu](wersje.jpg)
 
-**Co to:** stojak na telefon z kablem USB-C. Telefon stoi w grzbiecie kota jak tost w tosterze, ogon podpiera go z tyłu, a głowa śpi obok ekranu i niczego nie zasłania. Z przodu ma wgłębioną łąkę z kwiatów.
+*To rendery, nie zdjęcia wydruku. Model nie był jeszcze drukowany. Pomarańczowe części są w tym samym kolorze co kot, na obrazku mają się tylko wyróżniać.*
 
-**Do czego pasuje:** zaprojektowany pod iPhone'a 17 (71,5 x 149,6 x 7,95 mm). Miejsce na telefon ma 79 x 13 mm, więc wejdzie też w etui: do ok. 78 mm szerokości i 12 mm grubości. **Zmierz swoje etui przed drukiem.**
+**Co to:** stacja ładująca na telefon z USB-C. Kabel zostaje w kocie, a telefon tylko opuszczasz na wtyczkę i dociskasz. Ogon podpiera go z tyłu, a głowa śpi obok ekranu i niczego nie zasłania.
 
-**Wtyczka:** do 13 mm szerokości, 11 mm grubości i 27 mm długości (sztywna część, bez metalowej końcówki). Kabel do 5 mm grubości.
+**Do czego pasuje:** zaprojektowany pod iPhone'a 17 (71,5 x 149,6 x 7,95 mm). Miejsce na telefon ma 79 x 15 mm, więc wejdzie też w etui: do ok. 78 mm szerokości i 13 mm grubości. **Zmierz swoje etui przed drukiem.** Skośne boki gniazda same ustawiają telefon na środku.
 
-**Wymiary:** 164 x 95 x 135 mm.
+**Wtyczka:** od 8,6 do 12,6 mm szerokości, do 11 mm grubości i 27 mm długości (sztywna część, bez metalowej końcówki). Kabel do 5 mm grubości.
 
-## Dwie wersje, ten sam kształt
+**Wymiary:** 164 x 95 x 131 mm.
 
-| Plik | Filament | Czas | Co to |
-|---|---|---|---|
-| `kot_na_telefon.3mf` | ok. 156 g | ok. 4 h 54 min | cięższy, stoi pewniej, gładsze warstwy (0,16 mm) |
-| `kot_na_telefon_lekki.3mf` | ok. 89 g | ok. 3 h 20 min | dwie ścianki, pusty w środku, za to pełny spód, żeby ciężar był nisko (0,20 mm) |
-| `lapki_dodatkowe.3mf` | ok. 11 g | ok. 28 min | tylko gdyby kot się przewracał, pasują do obu wersji |
+## Wersje
 
-## Jakby się przewracał: łapki z tyłu
+Każdy plik ma na jednej płycie wszystko naraz: kota, dwie łapki, dwie pary widełek i trzy podkładki. Wagi są z całą płytą, sam kot to ok. 157-175 g (cięższy) albo 82-97 g (lekki).
 
-![Dwie łapki wsuwane w kieszonki z tyłu](lapki_dodatkowe.jpg)
-
-Kot ma z tyłu dwie małe kieszonki. Jeśli chwieje się przy stukaniu w ekran, dodrukuj `lapki_dodatkowe.3mf` i wciśnij je, palcami do góry, aż oprą się o kota. Bez kleju. Kota nie trzeba drukować drugi raz.
-
-Z obliczeń, z telefonem w etui: siła, która przewraca kota do tyłu, gdy pchasz górę ekranu.
-
-| | Bez łapek | Z łapkami |
+| Przód | Cięższy (stoi pewniej) | Lekki |
 |---|---|---|
-| cięższy | ok. 0,8 N | ok. 1,7 N |
-| lekki | ok. 0,6 N | ok. 1,4 N |
-
-## Kabel się nie łamie
-
-![Wtyczka wchodzi z góry](kabel_wtyczka.jpg)
-
-![Przekrój: kabel idzie łagodnym łukiem](kabel_przekroj.jpg)
-
-Pod wtyczką jest miejsce na łuk o promieniu ok. 2 cm. Kabel dochodzi nim do stołu i wychodzi płasko z tyłu.
+| kwiaty | [`kot_kwiaty.3mf`](kot_kwiaty.3mf), 180 g, 5 h 51 min | [`kot_kwiaty_lekki.3mf`](lekkie/kot_kwiaty_lekki.3mf), 105 g, 3 h 51 min |
+| napis MIAU | [`kot_miau.3mf`](kot_miau.3mf), 180 g, 5 h 46 min | [`kot_miau_lekki.3mf`](lekkie/kot_miau_lekki.3mf), 105 g, 3 h 46 min |
+| pojemnik na drobiazgi | [`kot_tacka.3mf`](kot_tacka.3mf), 194 g, 6 h 3 min | [`kot_tacka_lekki.3mf`](lekkie/kot_tacka_lekki.3mf), 117 g, 4 h 2 min |
+| kłębek wełny | [`kot_klebek.3mf`](kot_klebek.3mf), 187 g, 6 h 16 min | [`kot_klebek_lekki.3mf`](lekkie/kot_klebek_lekki.3mf), 110 g, 4 h 8 min |
+| kocię | [`kot_kocie.3mf`](kot_kocie.3mf), 188 g, 5 h 58 min | [`kot_kocie_lekki.3mf`](lekkie/kot_kocie_lekki.3mf), 110 g, 3 h 57 min |
+| nacięcia jak na chlebie | [`kot_bochenek.3mf`](kot_bochenek.3mf), 180 g, 5 h 45 min | [`kot_bochenek_lekki.3mf`](lekkie/kot_bochenek_lekki.3mf), 104 g, 3 h 46 min |
+| MIAU, pojemnik i kłębek naraz | [`kot_wszystko.3mf`](kot_wszystko.3mf), 197 g, 6 h 30 min | [`kot_wszystko_lekki.3mf`](lekkie/kot_wszystko_lekki.3mf), 120 g, 4 h 22 min |
 
 ## Druk (Bambu Lab P2S)
 
@@ -51,16 +38,31 @@ Otwórz plik w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w 
 
 ## Jak używać
 
-1. Wsuń kabel od tyłu w szczelinę i opuść wtyczkę od góry do gniazda. Tyłem nie wypadnie, bo szczelina jest od niej węższa.
-2. Postaw telefon na wtyczce. Jeśli trafianie jest niewygodne, wyciągnij wtyczkę do góry, wepnij ją w telefon i wstaw razem.
-3. Środek przedniej krawędzi jest otwarty: gest w górę działa, a głośnik nie jest zatkany.
+1. Wciśnij kabel w szczelinę z tyłu i opuść wtyczkę od góry do gniazda, metalem do góry.
+2. Załóż telefon na wtyczkę i postaw go w kocie.
+3. Jeśli wtyczka ma pod sobą luz, podłóż podkładki (2, 3 i 5 mm, wsuwasz je na kabel z boku). Dzięki nim nie schowa się przy dociskaniu telefonu.
+4. Z telefonem na miejscu wsuń widełki od tyłu, aż zacisną wtyczkę. Są dwie pary: na wtyczki 8,6-10,8 mm i 10,4-12,6 mm.
+5. Od teraz tylko opuszczasz telefon i dociskasz. Przy zdejmowaniu przytrzymaj kota.
+
+Widełki siedzą na wcisk i same nie wypadają. Żeby wyjąć kabel, złap za wcięcia z tyłu i pociągnij.
+
+## Kabel i szyba
+
+![Przekrój: kabel idzie łagodnym łukiem](kabel_przekroj.jpg)
+
+Kabel skręca pod telefonem łukiem o promieniu ok. 1,8 cm. Krawędzie gniazda są zaokrąglone, telefon odchyla się do tyłu, a przód sięga ok. 3 mm nad spód gniazda, więc plastik nie opiera się o szybę.
+
+## Jakby się przewracał: łapki z tyłu
+
+![Dwie łapki wsuwane w kieszonki z tyłu](lapki_dodatkowe.jpg)
+
+Kot ma z tyłu, na dole, dwie małe kieszonki, a łapki drukują się razem z nim. Jeśli chwieje się przy stukaniu w ekran, wciśnij je palcami do góry. Trzyma je mały garbek, więc nie wypadają, a wyciągniesz je ręką, bez kleju. Z obliczeń: przewrócić go do tyłu jest wtedy ok. dwa razy trudniej.
 
 ## Pliki
 
-- `kot_na_telefon.3mf`: do druku, wersja cięższa
-- `kot_na_telefon_lekki.3mf`: do druku, wersja do 90 g
-- `lapki_dodatkowe.3mf`: dwie łapki do dodrukowania, tylko w razie potrzeby
-- [`../narzedzia/kot_telefon.py`](../narzedzia/kot_telefon.py): źródło; miejsce na telefon, wtyczkę i wzór z przodu zmienisz na górze pliku
+- `kot_*.3mf`: do druku, cięższe wersje
+- [`lekkie/`](lekkie/): te same koty z cieńszymi ściankami
+- [`../narzedzia/kot_telefon.py`](../narzedzia/kot_telefon.py): źródło; miejsce na telefon i wtyczkę zmienisz na górze pliku
 
 ## Licencja
 

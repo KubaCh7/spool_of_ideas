@@ -734,7 +734,7 @@ On a desk or bedside table, next to the charger.
 
 <details><summary>Open the list (38)</summary>
 
-- [Loaf cat phone stand](loaf-cat-phone-stand/): a phone stand for a USB-C cable
+- [Loaf cat phone stand](loaf-cat-phone-stand/): a charging dock for a phone with USB-C
 - [Apple Watch Stand](watch-stand/): a one-piece Apple Watch charging stand with an engraved logo and WATCH lettering
 - [Apple Watch Stand Base](watch-stand-base/): a heavy base with a logo and WATCH lettering, plus a crossbar, for the "Modern Apple Watch Charging Stand" (by LemonArts, MakerWorld)
 - [Magnetic charger stand](ideas/031-magnetic-charger-stand/): the phone stands sideways like a clock
@@ -1480,7 +1480,7 @@ In class and in home experiments.
 | <img src="cable-organizer/preview.jpg" width="320" alt="Cable Organizer"> | [Cable Organizer](cable-organizer/) | Holds five cables on your desk (48 g, 1 h 18 min) |
 | <img src="duck/preview.jpg" width="320" alt="Duck"> | [Duck](duck/) | A classic, for your desk (20 g, 1 h 00 min) |
 | <img src="loaf-cat/preview.jpg" width="320" alt="Loaf Cat"> | [Loaf Cat](loaf-cat/) | Asleep, with PURRMAGEDDON on the bottom (23 g, 2 h 47 min). Extra 3x bigger version (262 g, 6 h 51 min) |
-| <img src="loaf-cat-phone-stand/preview.jpg" width="320" alt="Loaf cat phone stand"> | [Loaf cat phone stand](loaf-cat-phone-stand/) | iPhone 17 with a USB-C cable, also in a case. Two versions: 156 g and 89 g |
+| <img src="loaf-cat-phone-stand/preview.jpg" width="320" alt="Loaf cat phone stand"> | [Loaf cat phone stand](loaf-cat-phone-stand/) | Dock for the iPhone 17 with a USB-C cable, also in a case. Seven fronts, from 104 g |
 | <img src="maine-coon-cat/preview.jpg" width="320" alt="Maine Coon Cat"> | [Maine Coon Cat](maine-coon-cat/) | Sitting, with fur and ear tufts (32 g, 2 h 42 min) |
 | <img src="gyroid-cube/preview.jpg" width="320" alt="Gyroid Cube"> | [Gyroid Cube](gyroid-cube/) | Mathematical cube (50 g, 2 h 47 min) |
 | <img src="menger-sponge/preview.jpg" width="320" alt="Menger Sponge"> | [Menger Sponge](menger-sponge/) | Fractal (44 g, 1 h 48 min) |

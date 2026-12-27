@@ -734,7 +734,7 @@ On a desk or bedside table, next to the charger.
 
 <details><summary>Open the list (38)</summary>
 
-- [Loaf cat phone stand](english/loaf-cat-phone-stand/): a phone stand for a USB-C cable
+- [Loaf cat phone stand](english/loaf-cat-phone-stand/): a charging dock for a phone with USB-C
 - [Apple Watch Stand](english/watch-stand/): a one-piece Apple Watch charging stand with an engraved logo and WATCH lettering
 - [Apple Watch Stand Base](english/watch-stand-base/): a heavy base with a logo and WATCH lettering, plus a crossbar, for the "Modern Apple Watch Charging Stand" (by LemonArts, MakerWorld)
 - [Magnetic charger stand](english/ideas/031-magnetic-charger-stand/): the phone stands sideways like a clock
@@ -1480,7 +1480,7 @@ In class and in home experiments.
 | <img src="english/cable-organizer/preview.jpg" width="320" alt="Cable Organizer"> | [Cable Organizer](english/cable-organizer/) | Holds five cables on your desk (48 g, 1 h 18 min) |
 | <img src="english/duck/preview.jpg" width="320" alt="Duck"> | [Duck](english/duck/) | A classic, for your desk (20 g, 1 h 00 min) |
 | <img src="english/loaf-cat/preview.jpg" width="320" alt="Loaf Cat"> | [Loaf Cat](english/loaf-cat/) | Asleep, with PURRMAGEDDON on the bottom (23 g, 2 h 47 min). Extra 3x bigger version (262 g, 6 h 51 min) |
-| <img src="english/loaf-cat-phone-stand/preview.jpg" width="320" alt="Loaf cat phone stand"> | [Loaf cat phone stand](english/loaf-cat-phone-stand/) | iPhone 17 with a USB-C cable, also in a case. Two versions: 156 g and 89 g |
+| <img src="english/loaf-cat-phone-stand/preview.jpg" width="320" alt="Loaf cat phone stand"> | [Loaf cat phone stand](english/loaf-cat-phone-stand/) | Dock for the iPhone 17 with a USB-C cable, also in a case. Seven fronts, from 104 g |
 | <img src="english/maine-coon-cat/preview.jpg" width="320" alt="Maine Coon Cat"> | [Maine Coon Cat](english/maine-coon-cat/) | Sitting, with fur and ear tufts (32 g, 2 h 42 min) |
 | <img src="english/gyroid-cube/preview.jpg" width="320" alt="Gyroid Cube"> | [Gyroid Cube](english/gyroid-cube/) | Mathematical cube (50 g, 2 h 47 min) |
 | <img src="english/menger-sponge/preview.jpg" width="320" alt="Menger Sponge"> | [Menger Sponge](english/menger-sponge/) | Fractal (44 g, 1 h 48 min) |
@@ -2240,7 +2240,7 @@ Na biurku albo szafce nocnej, przy ładowarce.
 
 <details><summary>Rozwiń listę (38)</summary>
 
-- [Kot chlebek na telefon](polski/kot-na-telefon/): stojak na telefon z kablem USB-C
+- [Kot chlebek na telefon](polski/kot-na-telefon/): stacja ładująca na telefon z USB-C
 - [Stojak na Apple Watch](polski/stojak-watch/): stojak do ładowania Apple Watcha w jednym kawałku, z grawerowanym logo i napisem WATCH
 - [Podstawka pod stojak na Apple Watch](polski/podstawka-zegarek/): ciężka podstawka z logo i napisem WATCH oraz poprzeczka, do stojaka „Modern Apple Watch Charging Stand" (autor: LemonArts, MakerWorld)
 - [Podstawka pod ładowarkę magnetyczną](polski/pomysly/031-podstawka-pod-ladowarke-magnetyczna/): telefon stoi poziomo jak zegar
@@ -2986,7 +2986,7 @@ Na lekcji i przy domowych doświadczeniach.
 | <img src="polski/kable/podglad.jpg" width="320" alt="Organizer kabli"> | [Organizer kabli](polski/kable/) | Trzyma pięć kabli na biurku (48 g, 1 h 18 min) |
 | <img src="polski/kaczka/podglad.jpg" width="320" alt="Kaczka"> | [Kaczka](polski/kaczka/) | Klasyczna, na biurko (20 g, 1 h 00 min) |
 | <img src="polski/kot/podglad.jpg" width="320" alt="Kot chlebek"> | [Kot chlebek](polski/kot/) | Śpiący, z napisem PURRMAGEDDON na spodzie (23 g, 2 h 47 min). Dodatkowo wersja 3x większa (262 g, 6 h 51 min) |
-| <img src="polski/kot-na-telefon/podglad.jpg" width="320" alt="Kot chlebek na telefon"> | [Kot chlebek na telefon](polski/kot-na-telefon/) | iPhone 17 z kablem USB-C, też w etui. Dwie wersje: 156 g i 89 g |
+| <img src="polski/kot-na-telefon/podglad.jpg" width="320" alt="Kot chlebek na telefon"> | [Kot chlebek na telefon](polski/kot-na-telefon/) | Stacja na iPhone'a 17 z kablem USB-C, też w etui. Siedem wersji przodu, od 104 g |
 | <img src="polski/maine-coon/podglad.jpg" width="320" alt="Kot maine coon"> | [Kot maine coon](polski/maine-coon/) | Siedzący, z futrem i pędzelkami na uszach (32 g, 2 h 42 min) |
 | <img src="polski/gyroid/podglad.jpg" width="320" alt="Kostka gyroid"> | [Kostka gyroid](polski/gyroid/) | Matematyczna kostka (50 g, 2 h 47 min) |
 | <img src="polski/menger/podglad.jpg" width="320" alt="Kostka Mengera"> | [Kostka Mengera](polski/menger/) | Fraktal (44 g, 1 h 48 min) |

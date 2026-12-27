@@ -21,10 +21,11 @@ def _czesci(g):
     return [q for q in getattr(g, "geoms", [g]) if q.geom_type == "Polygon" and not q.is_empty]
 
 
-def podparte(m, h=.2, obroty=6, stromo=1.0):
+def podparte(m, h=.2, obroty=6, stromo=1.0, pierwsza=None):
+    """pierwsza: grubosc pierwszej warstwy, gdy jest inna niz h."""
     for _ in range(obroty):
         z0, z1 = m.bounding_box()[2], m.bounding_box()[5]
-        Z = np.arange(z0 + h / 2, z1, h)
+        Z = np.arange(z0 + h / 2, z1, h) if pierwsza is None else np.r_[z0 + pierwsza / 2, np.arange(z0 + pierwsza + h / 2, z1, h)]
         P = [przekroj(m, z) for z in Z]
         dod = []
         for i in range(1, len(Z)):

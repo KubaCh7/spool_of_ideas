@@ -12,6 +12,13 @@
 
 Otwórz `podstawka_pod_plyn_do_naczyn.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawienia są w pliku: PLA, dysza 0,4, warstwa 0,20 mm, bez podpór. Zużycie: ok. 58 g, ok. 1 h 28 min.
 
+## Dwa rozmiary
+
+| Rozmiar | Plik i zużycie | |
+|---|---|---|
+| 22,4 x 8,8 cm | [`podstawka_pod_plyn_do_naczyn.3mf`](podstawka_pod_plyn_do_naczyn.3mf), 58 g, 1 h 28 min | |
+| 20 x 10 cm | [`podstawka_20x10.3mf`](podstawka_20x10.3mf), 58 g, 1 h 29 min | |
+
 ## Jak używać
 
 Dwie butelki i gąbka obok siebie. Żeberka trzymają je nad wodą.

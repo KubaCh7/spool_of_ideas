@@ -12,6 +12,13 @@
 
 Open `dish_soap_tray.3mf` in Bambu Studio, click **Slice plate** and print. The settings are in the file: PLA, 0.4 nozzle, 0.20 mm layers, no supports. Usage: approx. 58 g, approx. 1 h 28 min.
 
+## Two sizes
+
+| Size | File and usage | |
+|---|---|---|
+| 22.4 x 8.8 cm | [`dish_soap_tray.3mf`](dish_soap_tray.3mf), 58 g, 1 h 28 min | |
+| 20 x 10 cm | [`tray_20x10.3mf`](tray_20x10.3mf), 58 g, 1 h 29 min | |
+
 ## How to use it
 
 Two bottles and a sponge side by side. The ribs keep them above the water.

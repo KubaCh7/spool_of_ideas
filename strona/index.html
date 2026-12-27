@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Spool of Ideas</title>
+<meta name="description" content="Katalog modeli do druku 3D na Bambu Lab P2S: obrazki, zastosowanie i pliki 3mf.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/ikona.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--card:#1c1c1e;--fill:#2c2c2e;--fill2:#3a3a3c;--knob:#636366;--sep:#38383a;--text:#fff;--sec:#98989f;--accent:#d9822b;
+--font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);color:var(--text);font:17px/1.45 var(--font);-webkit-font-smoothing:antialiased;scrollbar-gutter:stable}
+body{min-height:100dvh}
+img{display:block;width:100%;height:100%;object-fit:cover;background:#b9a88f}
+button,input,select{font:inherit;color:inherit;border:0;background:none}
+button,a.pig,.kaf{cursor:pointer;transition:transform .18s}
+button:active,a.pig:active,.kaf:active{transform:scale(.96)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.w{max-width:1156px;margin:0 auto;padding:0 18px}
+.sec{color:var(--sec)}
+header{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.78);backdrop-filter:blur(20px) saturate(1.6);-webkit-backdrop-filter:blur(20px) saturate(1.6);border-bottom:1px solid transparent}
+header.lin{border-color:var(--sep)}
+header .w{display:flex;align-items:center;gap:8px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;margin-right:auto;white-space:nowrap}
+.logo img{width:28px;height:28px;background:none}
+nav{display:flex;background:var(--fill);border-radius:99px;padding:4px}
+nav a{padding:7px 16px;border-radius:99px;font-size:15px;font-weight:600;color:var(--sec);white-space:nowrap}
+nav a[aria-current]{background:var(--knob);color:#fff}
+.jez{height:38px;padding:0 14px;border-radius:99px;background:var(--fill);font-size:15px;font-weight:600}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.04;letter-spacing:-.03em;font-weight:700;max-width:15ch;text-wrap:balance}
+h2{font-size:32px;letter-spacing:-.02em;line-height:1.12;font-weight:700}
+.start{padding:44px 0 26px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.start p{margin:16px 0 24px;max-width:44ch}
+.szuk{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:99px;padding:0 20px;height:58px;color:var(--sec)}
+.szuk svg{flex:none;width:20px}
+.szuk input{flex:1;min-width:0;height:100%;outline:0;color:#fff}
+input[type=search]::-webkit-search-cancel-button{filter:grayscale(1) brightness(1.6)}
+.szuk input::placeholder{color:var(--sec)}
+.szuk:focus-within{outline:2px solid var(--accent)}
+.hero{background:var(--card);border-radius:28px;padding:12px;display:block;width:100%;text-align:left}
+.hero .im{aspect-ratio:4/3;border-radius:18px;overflow:hidden}
+.hero .o{padding:16px 10px 8px;display:flex;justify-content:space-between;gap:16px;align-items:end}
+.hero b{font-size:22px;letter-spacing:-.01em;display:block;line-height:1.2}
+.hero .waga{font-size:22px;font-weight:700;white-space:nowrap}
+.gr{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:34px 0 16px}
+.kats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kaf{background:var(--card);border-radius:22px;overflow:hidden;display:block}
+.kaf .im{aspect-ratio:4/3;overflow:hidden}
+.kaf .o{padding:13px 16px 15px;display:flex;justify-content:space-between;gap:10px;line-height:1.25}
+.kaf b{font-weight:600}.kaf span{color:var(--sec);font-variant-numeric:tabular-nums}
+.kaf.duza{grid-column:span 2}.kaf.duza .im{aspect-ratio:8/4.13}
+.filtry{padding:28px 0 6px}
+.filtry .szuk{margin:18px 0 14px}
+.chipy{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:2px 18px}
+.chipy::-webkit-scrollbar{display:none}
+.chip{background:var(--card);border-radius:99px;padding:9px 16px;font-size:15px;font-weight:600;white-space:nowrap;color:#d6d6da}
+.chip[aria-pressed=true]{background:#fff;color:#000}
+.rz{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0 14px;font-variant-numeric:tabular-nums}
+.sel{position:relative;flex:none}
+.sel select{appearance:none;background:var(--fill);border-radius:99px;padding:9px 38px 9px 16px;font-size:15px;font-weight:600;cursor:pointer;max-width:56vw}
+.sel option{background:#1c1c1e}
+.sel svg{position:absolute;right:14px;top:14px;width:12px;pointer-events:none}
+.lista{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.poz{background:var(--card);border-radius:28px;padding:12px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,300px) minmax(0,1fr);gap:12px;width:100%;text-align:left;content-visibility:auto;contain-intrinsic-size:auto 250px}
+.poz .im{aspect-ratio:4/3;border-radius:18px;overflow:hidden;position:relative}
+.pod{position:absolute;left:10px;bottom:10px;background:rgba(20,20,22,.78);border-radius:99px;padding:4px 11px;font-size:13px;font-weight:600}
+.poz .o{padding:8px 12px 8px 10px;display:flex;flex-direction:column;gap:9px;min-width:0}
+.poz h3{font-size:21px;line-height:1.18;letter-spacing:-.01em}
+.poz p{font-size:15.5px;line-height:1.42}
+.poz p.co{color:#c9c9ce}
+.gdz{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.gdz b,.et{color:var(--accent);font-weight:600}
+.licz{margin-top:auto;color:var(--sec);font-size:15px;font-variant-numeric:tabular-nums}
+.bez2{grid-template-columns:minmax(0,300px) minmax(0,1fr)}
+.pusto{padding:70px 0;text-align:center}
+dialog{border:0;padding:0;color:var(--text);background:var(--card);width:min(1040px,100vw);max-width:none;margin:auto auto 0;max-height:94dvh;border-radius:38px 38px 0 0;overflow:auto;overscroll-behavior:contain}
+dialog[open]{animation:wj .42s cubic-bezier(.2,1.05,.4,1)}
+@keyframes wj{from{transform:translateY(60px);opacity:0}}
+dialog::backdrop{background:rgba(0,0,0,.72)}
+.dg{position:sticky;top:0;z-index:2;background:var(--card);display:grid;grid-template-columns:44px 1fr 44px;align-items:center;gap:10px;padding:14px 18px}
+.dg b{text-align:center;font-size:18px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kol{width:44px;height:44px;border-radius:50%;background:var(--fill);display:grid;place-items:center}
+.kol svg{width:16px}
+.dt{padding:4px 22px 34px;display:grid;grid-template-columns:1.15fr 1fr;gap:26px}
+.gal{display:grid;gap:12px;align-content:start}
+.gal figure{border-radius:18px;overflow:hidden;position:relative;aspect-ratio:4/3}
+.txt{display:flex;flex-direction:column;gap:20px;align-content:start}
+.txt h2{font-size:30px}
+.et{font-size:16px;margin-bottom:4px}
+.txt li{margin:0 0 7px}.txt ol,.txt ul{padding-left:20px}
+.siat{display:grid;grid-template-columns:1fr 1fr;background:var(--fill);border-radius:22px;overflow:hidden}
+.siat div{padding:14px 18px;border-bottom:1px solid var(--sep)}
+.siat div:nth-child(odd){border-right:1px solid var(--sep)}
+.siat .c{grid-column:1/-1;border:0}
+.siat span{color:var(--sec);font-size:15px;display:block}
+.siat b{font-size:22px;letter-spacing:-.01em;font-variant-numeric:tabular-nums}.siat .c b{font-size:17px;font-weight:500}
+.uw{background:var(--fill);border-radius:18px;padding:14px 18px;font-size:15.5px}
+.akc{display:flex;flex-wrap:wrap;gap:10px}
+.pig{background:#fff;color:#000;border-radius:99px;padding:14px 24px;font-weight:600;white-space:nowrap}
+.pig.c{background:var(--fill);color:#fff}
+footer{padding:54px 0 70px;color:var(--sec);font-size:15px;max-width:64ch}
+.widok{animation:wd .35s}@keyframes wd{from{opacity:0;transform:translateY(8px)}}
+@media(max-width:900px){.start{grid-template-columns:1fr;padding-top:26px}.kats{grid-template-columns:1fr 1fr}.kaf.duza{grid-column:auto}.kaf.duza .im{aspect-ratio:4/3}
+.poz{grid-template-columns:1fr 1fr;contain-intrinsic-size:auto 400px}.poz .o{grid-column:1/-1}.bez2{grid-template-columns:1fr}.dt{grid-template-columns:1fr}}
+@media(max-width:560px){#il{white-space:nowrap}.rz{gap:8px}.rz .chip{padding:9px 13px}.sel select{max-width:35vw;text-overflow:ellipsis;padding-left:13px}header .w{gap:6px}.logo span{display:none}nav a{padding:7px 13px}.kaf .o{padding:11px 13px 13px;font-size:15.5px}.gr{margin-top:28px}h2{font-size:27px}
+.hero .o{align-items:start}.dt{padding:4px 16px 30px}.pig{flex:1;text-align:center}.poz .pod{left:7px;bottom:7px;padding:3px 9px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header id="h"><div class="w"><a class="logo" href="#/"><img src="/ikona.svg" alt=""><span>Spool of Ideas</span></a>
+<nav id="nav"><a href="#/" data-w="start"></a><a href="#/all" data-w="all"></a></nav><button class="jez" id="jez"></button></div></header>
+<main class="w" id="m"></main>
+<div class="w"><footer id="f"></footer></div>
+<dialog id="d" aria-labelledby="dn"></dialog>
+<script>
+const GH="https://github.com/KubaCh7/spool_of_ideas/",BR="claude/stoic-einstein-rt5g1r";
+const T={pl:{start:"Kategorie",all:"See all",jez:"EN",h1:"Rzeczy, które da się wydrukować",p:n=>`${n} modeli na Bambu Lab P2S. Każdy ma obrazki, zastosowanie i plik 3mf z ustawieniami.`,sz:"Szukaj, np. kot, kabel, prysznic",kat:"Kategorie",wsz:"Zobacz wszystko",
+wszt:"Wszystko",il:n=>n+" "+(n==1?"rzecz":n%10>1&&n%10<5&&(n%100<10||n%100>20)?"rzeczy":"rzeczy"),sort:["Kolejność z listy","Najlżejsze","Najszybsze"],gdz:"Gdzie",uz:"W użyciu",tyl:"Z tyłu",gdzt:"Gdzie to użyć",jakk:"Jak",jak:"Jak tego używać",fil:"Filament",czas:"Czas druku",wym:"Wymiary",pob:"Pobierz 3mf",git:"Opis na GitHubie",zam:"Zamknij",nic:"Nic takiego tu nie ma. Spróbuj krótszego słowa.",szk:"tylko z obrazkiem użycia",
+foot:"Obrazki to rendery, nie zdjęcia wydruków. Większości modeli nikt jeszcze nie drukował na próbę, więc zacznij od małych. Tylko do użytku własnego, nie na sprzedaż.",render:"To rendery. Ten model mógł nie być jeszcze drukowany."},
+en:{start:"Categories",all:"See all",jez:"PL",h1:"Things worth printing",p:n=>`${n} models for the Bambu Lab P2S. Each one has pictures, a use and a 3mf file with settings.`,sz:"Search, e.g. cat, cable, shower",kat:"Categories",wsz:"See everything",
+wszt:"Everything",il:n=>n+(n==1?" thing":" things"),sort:["List order","Lightest","Fastest"],gdz:"Where",uz:"In use",tyl:"Back",gdzt:"Where to use it",jakk:"How",jak:"How to use it",fil:"Filament",czas:"Print time",wym:"Size",pob:"Download 3mf",git:"Description on GitHub",zam:"Close",nic:"Nothing like that here. Try a shorter word.",szk:"only with a picture in use",
+foot:"The pictures are renders, not photos of prints. Most models have not been test printed yet, so start with small ones. For personal use only, not for sale.",render:"These are renders. This model may not have been printed yet."}};
+let J=(()=>{try{return localStorage.j}catch(e){}})()||"pl",D,K={},S={q:"",kat:"",sort:0,szk:false},ile=0,W=[];
+const $=s=>document.querySelector(s),e=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const im=p=>"/i/"+p.split("/").map(encodeURIComponent).join("/"),obr=(p,a,l=1)=>`<img src="${im(p)}" alt="${e(a)}" width="800" height="600" ${l?'loading="lazy" decoding="async"':''}>`;
+const bz=s=>s.toLowerCase().replace(/ł/g,"l").normalize("NFD").replace(/[\u0300-\u036f]/g,""),min=t=>(+(/(\d+) h/.exec(t)||[0,0])[1])*60+ +(/(\d+) min/.exec(t)||[0,0])[1];
+const duz=s=>s?s[0].toUpperCase()+s.slice(1):"";
+const gdzie=r=>r[J].gdzie?duz(r[J].gdzie):(K[r.kat][J=="pl"?"gpl":"gen"]+".");
+const jakkr=r=>duz(r[J].po||r[J].jak.find(x=>x[0]!="!")||"");
+const LU='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="9" r="6.5"/><path d="m14 14 4 4"/></svg>',X='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2 2l12 12M14 2 2 14"/></svg>',ST='<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 4 4 4 4-4"/></svg>';
+function start(){const t=T[J],h=D.rz.find(r=>r.id=="kot-na-telefon"),c={};D.rz.forEach(r=>c[r.kat]=(c[r.kat]||0)+1);
+$("#m").innerHTML=`<div class="widok"><section class="start"><div><h1>${t.h1}</h1><p class="sec">${t.p(D.rz.length)}</p><form class="szuk" id="sf">${LU}<input type="search" id="q" placeholder="${t.sz}" aria-label="${t.sz}" enterkeyhint="search"></form></div>
+<a class="hero kaf" href="#/r/${h.id}"><div class="im">${obr(h[J].im[0],h[J].n,0)}</div><div class="o"><div><b>${e(h[J].n)}</b><span>iPhone 17, USB-C</span></div><div class="waga">${h[J].g} g</div></div></a></section>
+<div class="gr"><h2>${t.kat}</h2><a class="pig c" href="#/all">${t.wsz}</a></div><div class="kats">${D.kat.map((k,i)=>{const o=D.rz.find(r=>r.id==k.okl);return`<a class="kaf${i==0?" duza":""}" href="#/all/${k.id}"><div class="im">${obr(o[J].uz||o[J].im[0],k[J],i>7)}</div><div class="o"><b>${e(k[J])}</b><span>${c[k.id]}</span></div></a>`}).join("")}</div></div>`;
+$("#sf").onsubmit=v=>{v.preventDefault();S.q=$("#q").value;S.kat="";location.hash="#/all"}}
+function wiersz(r){const q=r[J],t=T[J],dr=q.uz||q.im[1];
+return`<button class="poz${dr?"":" bez2"}" data-r="${r.id}"><div class="im">${obr(q.im[0],q.n)}</div>${dr?`<div class="im">${obr(dr,q.n+", "+(q.uz?t.uz:t.tyl))}<span class="pod">${q.uz?t.uz:t.tyl}</span></div>`:""}<div class="o"><h3>${e(q.n)}</h3><p class="co">${e(duz(q.co))}</p><p class="gdz"><b>${t.gdz}:</b> ${e(gdzie(r))}</p>${jakkr(r)?`<p class="gdz"><b>${t.jakk}:</b> ${e(jakkr(r))}</p>`:""}<p class="licz">${q.g} g, ${q.czas}</p></div></button>`}
+function filtruj(){const s=bz(S.q).split(/\s+/).filter(Boolean);W=D.rz.filter(r=>(!S.kat||r.kat==S.kat)&&(!S.szk||r[J].uz)&&s.every(x=>r.s.includes(x)));
+if(s.length&&!S.sort){const p=r=>s.every(x=>bz(r.pl.n+" "+r.en.n).includes(x))?0:1;W=W.map((r,i)=>[p(r),i,r]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).map(x=>x[2])}
+if(S.sort==1)W=[...W].sort((a,b)=>a[J].g-b[J].g);if(S.sort==2)W=[...W].sort((a,b)=>min(a[J].czas)-min(b[J].czas));
+ile=0;$("#l").innerHTML="";$("#il").textContent=T[J].il(W.length);if(!W.length)$("#l").innerHTML=`<p class="pusto sec">${T[J].nic}</p>`;dalej()}
+function dalej(){if(ile>=W.length)return;$("#l").insertAdjacentHTML("beforeend",W.slice(ile,ile+24).map(wiersz).join(""));ile+=24}
+let ob;function all(){const t=T[J];$("#m").innerHTML=`<div class="widok"><div class="filtry"><h2 id="tyt">${S.kat?e(K[S.kat][J]):t.wszt}</h2><div class="szuk">${LU}<input type="search" id="q" value="${e(S.q)}" placeholder="${t.sz}" aria-label="${t.sz}"></div>
+<div class="chipy"><a class="chip" role="button" href="#/all" aria-pressed="${!S.kat}">${t.wszt}</a>${D.kat.map(k=>`<a class="chip" role="button" href="#/all/${k.id}" aria-pressed="${S.kat==k.id}">${e(k[J])}</a>`).join("")}</div>
+<div class="rz"><span class="sec" id="il" aria-live="polite"></span><div style="display:flex;gap:8px;min-width:0"><button class="chip" id="szk" aria-pressed="${S.szk}">${t.uz}</button><div class="sel"><select id="so" aria-label="Sort">${t.sort.map((x,i)=>`<option value="${i}"${S.sort==i?" selected":""}>${x}</option>`).join("")}</select>${ST}</div></div></div></div><div class="lista" id="l"></div><div id="kon" style="height:1px"></div></div>`;
+let z;$("#q").oninput=v=>{clearTimeout(z);z=setTimeout(()=>{S.q=v.target.value;filtruj()},120)};$("#so").onchange=v=>{S.sort=+v.target.value;filtruj()};
+$("#szk").onclick=v=>{S.szk=!S.szk;v.currentTarget.setAttribute("aria-pressed",S.szk);filtruj()};
+$("#l").onclick=v=>{const b=v.target.closest("[data-r]");if(b)location.hash="#/r/"+b.dataset.r};
+filtruj();ob&&ob.disconnect();ob=new IntersectionObserver(x=>x[0].isIntersecting&&dalej(),{rootMargin:"1400px"});ob.observe($("#kon"));
+const a=$('.chipy [aria-pressed=true]');if(a)a.parentNode.scrollLeft=a.offsetLeft-18}
+function karta(r){const q=r[J],t=T[J],raw=f=>GH+"raw/"+BR+"/"+(q.d+"/"+f).split("/").map(encodeURIComponent).join("/");
+const ob=[...(q.uz?[[q.uz,t.uz]]:[]),...q.im.map((p,i)=>[p,/tyl|back/.test(p)?t.tyl:""])];if(q.uz)ob.unshift(ob.splice(1,1)[0]);
+const kr=q.jak.map(x=>x[0]=="!"?`</ul><p class="et">${e(x.slice(1))}</p><ul>`:`<li>${e(x)}</li>`).join("");
+$("#d").innerHTML=`<div class="dg"><button class="kol" id="x" aria-label="${t.zam}">${X}</button><b>${e(K[r.kat][J])}</b><i></i></div><div class="dt"><div class="gal">${ob.map(([p,l],i)=>`<figure>${obr(p,q.n+(l?", "+l:""),i>1)}${l?`<span class="pod">${l}</span>`:""}</figure>`).join("")}</div>
+<div class="txt"><div><h2 id="dn">${e(q.n)}</h2><p class="sec" style="margin-top:8px">${e(duz(q.co))}</p></div>
+<div><p class="et">${t.gdzt}</p><p>${e(q.gdzie?duz(q.gdzie):K[r.kat][J=="pl"?"gpl":"gen"]+". "+duz(q.po))}</p></div>
+${q.jak.length?`<div><p class="et">${t.jak}</p>${q.jak.length==1?`<p>${e(q.jak[0])}</p>`:`<ul>${kr}</ul>`}</div>`:""}
+${q.uw.map(u=>`<p class="uw">${e(u)}</p>`).join("")}
+<div class="siat"><div><span>${t.fil}</span><b>${q.g} g</b></div><div><span>${t.czas}</span><b>${q.czas}</b></div>${q.wym?`<div class="c"><span>${t.wym}</span><b>${e(q.wym.replace(/\.$/,""))}</b></div>`:""}</div>
+<div class="akc">${q.pliki.map((f,i)=>`<a class="pig" href="${raw(f)}" download>${q.pliki.length>1?e(f):t.pob}</a>`).join("")}<a class="pig c" href="${GH}tree/${BR}/${q.d.split("/").map(encodeURIComponent).join("/")}" target="_blank" rel="noopener">${t.git}</a></div><p class="sec" style="font-size:15px">${t.render}</p></div></div>`;
+$("#x").onclick=()=>$("#d").close();if(!$("#d").open)$("#d").showModal();$("#d").scrollTop=0}
+let tlo="#/";$("#d").addEventListener("close",()=>{if(location.hash.startsWith("#/r/"))history.length>1&&tlo!=null&&wew?history.back():location.hash=tlo});
+$("#d").onclick=v=>{if(v.target==$("#d"))$("#d").close()};
+let wew=false,wid="";
+function trasa(){const[,a,b]=location.hash.split("/"),t=T[J];document.documentElement.lang=J;
+document.querySelectorAll("#nav a").forEach(x=>x.textContent=t[x.dataset.w]);$("#jez").textContent=t.jez;$("#f").textContent=t.foot;
+if(a=="r"){const r=D.rz.find(r=>r.id==decodeURIComponent(b));if(r){if(!wid){wew=false;rys("#/")}karta(r);document.title=r[J].n+" | Spool of Ideas";return}}
+if($("#d").open)$("#d").close();const h=location.hash||"#/";if(h==wid)return naz();rys(h);window.scrollTo(0,0)}
+function naz(){document.title=(wid.startsWith("#/all")?(S.kat?K[S.kat][J]:T[J].wszt)+" | ":"")+"Spool of Ideas"}
+function rys(h){wid=tlo=h;const[,a,b]=h.split("/");if(a=="all"){S.kat=K[b]?b:"";all()}else{S.q="";start()}
+document.querySelectorAll("#nav a").forEach(x=>x.dataset.w==(a=="all"?"all":"start")?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));naz()}
+$("#jez").onclick=()=>{J=J=="pl"?"en":"pl";try{localStorage.j=J}catch(e){}const h=wid;wid="";const r=location.hash.startsWith("#/r/");if(r)rys(h);else trasa()};
+addEventListener("hashchange",()=>{wew=true;trasa()});addEventListener("scroll",()=>$("#h").classList.toggle("lin",scrollY>8),{passive:true});
+fetch("/dane.json").then(r=>r.json()).then(d=>{D=d;d.kat.forEach(k=>K[k.id]=k);d.rz.forEach(r=>{r.id=String(r.id);r.s=bz([r.pl.n,r.en.n,r.pl.co,r.en.co,K[r.kat].pl,K[r.kat].en,r.pl.gdzie||"",r.en.gdzie||""].join(" "))});d.kat.forEach(k=>k.okl=String(k.okl));trasa()});
+</script>
+</body>
+</html>

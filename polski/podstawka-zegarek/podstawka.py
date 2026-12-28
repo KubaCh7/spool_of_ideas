@@ -1,18 +1,17 @@
 """Podstawka przeciw przewracaniu pod stojak "Modern Apple Watch Charging Stand" (LemonArts). Wymiary w mm.
 
-Jedna czesc: stojak wklada sie z gory w gniazdo wyciete pod jego punkty styku (zaokraglony przod i dwie stopy z tylu).
-Gniazdo ma spadek do tylu, wiec srodek ciezkosci z zegarkiem wypada za przednia krawedzia.
-Tylne stopy chwytaja dwie sprezyste blaszki: stoja od samego stolu, wiec zginaja sie wzdluz warstw i nie pekaja.
-Tylko dokladka: stojaka tu nie ma, jest sam obrys miejsc styku. Uklad: x w bok, y w tyl, z=0 to stol.
+Stojak zapada sie w gniazdo wyciete pod jego spod, a bolec wsuniety z boku trzyma go od gory. Bolec ma duzy luz, a gdy dojdzie
+do konca, opada na podciecie i sam nie wyjdzie. Z tylu podstawka opada, zeby zapiety pasek zegarka o nia nie zahaczal.
+Tylko dokladka: stojaka tu nie ma, jest sam obrys. Uklad: x w bok, y w tyl, z=0 to stol.
 Logo, napis i ksztalt podstawy bierze z ../stojak-watch/stojak.py.
 pip install numpy shapely trimesh manifold3d matplotlib svgpathtools lxml networkx
-python podstawka.py  ->  podstawka.3mf
+python podstawka.py  ->  podstawka.3mf (podstawka i bolec)
 """
 import sys
 from pathlib import Path
 import numpy as np
 import trimesh
-from manifold3d import CrossSection, Manifold, OpType
+from manifold3d import CrossSection, Manifold
 from shapely import affinity
 from shapely.geometry import LineString, Point, Polygon, box
 from shapely.geometry.polygon import orient
@@ -22,35 +21,28 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "stojak-watch"))
 from stojak import prism as prism_wiele, squircle, znak  # noqa: E402
 
 # ---- do zmiany ----
-PRZOD, TYL, BOK = 57.0, 34.0, 41.0   # jak daleko siega podstawka od srodka stojaka
-SPADEK = 10.0           # o ile stopni stojak odchyla sie do tylu
+PRZOD, TYL, BOK = 53.0, 33.0, 41.0   # jak daleko siega podstawka od srodka stojaka
+WYS = 15.0              # wysokosc; stojak zapada sie o WYS - DNO
 LUZ = 0.5               # luz stojaka w gniezdzie na strone
+LUZ_B = 0.4             # luz bolca w otworach na strone
 GLEB = 1.6              # glebokosc grawerowania
-DOCISK = 0.6            # o tyle blaszki sie uginaja (mm): mniej = lzej wchodzi, 0 = nie trzymaja
 # -------------------
-WYS, DNO = 4.6, 1.8      # grubosc plyty i dno pod stopami
+DNO = 2.0                # grubosc pod stojakiem
 SZER = 21.0              # pol szerokosci stojaka
-SCIANA = 4.0             # scianki gniazda po bokach
-BLASZKA, WB = 1.4, 8.0   # grubosc i wysokosc blaszki
+RB, FB = 2.8, 0.5        # promien bolca i sciecie, na ktorym lezy w druku
+XG, XK = 31.0, 28.5      # wneka na lebek z prawej, koniec bolca z lewej
+OPAD = 0.6               # o tyle bolec opada na koncu i zaczepia o scianke
+OSB = (-11.8, DNO + 3.5 + 0.3 + RB)   # os bolca na miejscu (y, z); 3,5 to wierzch luku stojaka od srodka
 OUT = Path(__file__).parent
 
 
-def stopy():
-    """Dolna czesc stojaka z boku (y, z): luk przodu i tylna noga. Zmierzone z modelu stojaka."""
-    c, r = (-11.8, 11.3), 12.0
+def spod():
+    """Dolna czesc stojaka z boku (y, z): luk przodu, srodkowa i tylna noga. Zmierzone z modelu stojaka."""
+    c, r = np.array([-11.8, 11.3]), 12.0
     luk = Point(c).buffer(r, 96).intersection(box(-40, 0, 40, 40))
-    n = np.array([-np.sqrt(3) / 2, .5])                                             # przednia scianka, 60 stopni
-    a = np.array(c) + r * n
-    sciana = Polygon([a, a + 12 * np.array([.5, np.sqrt(3) / 2]), np.array(c) + 12 * np.array([.5, np.sqrt(3) / 2]), c])
-    b = np.array(c) - r * n
-    srodek = Polygon([b, b + 20 * np.array([.5, np.sqrt(3) / 2]), np.array(c) + 20 * np.array([.5, np.sqrt(3) / 2]), c])
-    return unary_union([luk, sciana, srodek, box(19.2, 0, 23.7, 26)])
-
-
-def pochyl(g):
-    """Obrot o spadek i ustawienie tak, zeby pieta stala na dnie."""
-    g = affinity.rotate(g, -SPADEK, origin=(0, 0))
-    return affinity.translate(g, 0, DNO + LUZ - affinity.rotate(stopy(), -SPADEK, origin=(0, 0)).bounds[1])
+    n, k = np.array([-np.sqrt(3) / 2, .5]), 22 * np.array([.5, np.sqrt(3) / 2])
+    boki = [Polygon([c + q * r * n, c + q * r * n + k, c + k, c]) for q in (1, -1)]
+    return affinity.translate(unary_union([luk, *boki, box(19.2, 0, 23.7, 30)]), 0, DNO)
 
 
 def cross(g):
@@ -64,61 +56,76 @@ def prism(g, z0, z1):
 
 def wzdluz_x(g, x0, x1):
     """Ksztalt (y, z) wyciagniety od x0 do x1."""
-    m = Manifold()
-    for p in getattr(g, "geoms", [g]):
-        m += Manifold.extrude(cross(p), x1 - x0).rotate((90, 0, 0)).rotate((0, 0, 90)).translate((x0, 0, 0))
-    return m
+    return Manifold.extrude(cross(g), x1 - x0).rotate((90, 0, 0)).rotate((0, 0, 90)).translate((x0, 0, 0))
 
 
 def gniazdo(luz):
-    """Przod: wszystko, co jest nad spodem stojaka. Stojak wchodzi z gory, wzdluz tylnej nogi."""
-    q = stopy().intersection(box(-60, -5, 16, 80)).buffer(luz, 32)
-    a, _, b, _ = q.bounds
-    pkt = [(y, q.intersection(LineString([(y, -5), (y, 80)])).bounds[1]) for y in np.linspace(a + 1e-3, b - 1e-3, 260)]
-    return pochyl(Polygon(pkt + [(b, 90), (a, 90)]).buffer(0))
+    """Wszystko, co jest nad spodem stojaka: dlatego wchodzi prosto z gory."""
+    out = []
+    for y0, y1 in ((-60, 16), (16, 60)):
+        q = spod().intersection(box(y0, -5, y1, 80)).buffer(luz, 32)
+        q = q.intersection(box(y0, DNO, y1, 90))                          # stoi prosto na dnie
+        a, _, b, _ = q.bounds
+        b = min(b, 4.5) if y0 < 0 else b                                   # dalej w tyl srodkowa noga jest juz nad podstawka
+        pkt = [(y, q.intersection(LineString([(y, -5), (y, 90)])).bounds[1]) for y in np.linspace(a + 1e-3, b - 1e-3, 240)]
+        out.append(Polygon(pkt + [(b, 90), (a, 90)]).buffer(0))
+    return out
+
+
+def przekroj_bolca(d=0.0):
+    """Przekroj (y, z) wokol osi; splaszczony od gory, bo na tym boku lezy w druku."""
+    return Point(0, 0).buffer(RB + d, 48).intersection(box(-9, -9, 9, RB - FB + d))
+
+
+def otwor(z0, z1):
+    """Otwor na bolec, ktorego os moze byc na wysokosci od z0 do z1; daszek 45 stopni, zeby druk nie wisial."""
+    y, r = OSB[0], RB + LUZ_B
+    g = unary_union([Point(y, z).buffer(r, 48) for z in np.linspace(z0, z1, 5)])
+    t = r / np.sqrt(2)
+    gora = z1 + RB - FB + LUZ_B
+    return unary_union([g.intersection(box(-60, 0, 60, gora)), Polygon([(y - t, z1 + t), (y + t, z1 + t), (y, z1 + 2 * t)]).intersection(box(-60, 0, 60, gora + .5))]).buffer(0)
 
 
 def podstawka():
-    obrys = affinity.translate(squircle(BOK, (PRZOD + TYL) / 2), 0, (TYL - PRZOD) / 2)
-    r = 2.4                                                                # zaokraglona gorna krawedz
-    h = [prism(obrys.buffer(-0.6), 0, 0.01), prism(obrys, 0.6, 0.61)]
-    for a in np.linspace(0, np.pi / 2, 12):
-        z = WYS - r + r * np.sin(a)
-        h.append(prism(obrys.buffer(-r * (1 - np.cos(a))), z - 0.01, z))
-    m = Manifold.batch_hull(h)
-    # siodlo pod zaokraglony przod: warga z przodu, lagodny zjazd z tylu
-    przod = gniazdo(LUZ)
-    y0 = przod.bounds[0]
-    szczyt = pochyl(Point(-22.0, 4.8)).y
-    zjazd = pochyl(Point(-3.4, 2.4))
-    s = Polygon([(y0 - 8.5, 0), (y0 - 8.5, WYS), (y0 - 2.8, szczyt), (y0 + 3, szczyt), (zjazd.x, zjazd.y), (zjazd.x + 2.5, zjazd.y), (zjazd.x + 9, WYS), (zjazd.x + 9, 0)]).buffer(-1).buffer(1, 16)
-    s = s.union(box(y0 - 8.5, 0, zjazd.x + 9, WYS - .5))
-    k, w = SZER + LUZ, SZER + LUZ + SCIANA
-    rog = lambda a, b, r: prism(box(-w, a, w, b).buffer(-r).buffer(r, 24), 0, 40)          # zaokraglone naroza widziane z gory
-    m += rog(y0 - 8.5, zjazd.x + 9, 7) ^ Manifold.batch_boolean([wzdluz_x(s.intersection(box(-90, 0, 90, z)), -w + d, w - d) for z, d in [(WYS + .4, 0)] + [(szczyt - 1.6 + 1.6 * np.sin(a), 1.6 * (1 - np.cos(a))) for a in np.linspace(0, np.pi / 2, 8)]], OpType.Add)
-    # z tylu: scianka przed stopami, po bokach mocowania blaszek
-    nad = lambda g: g.intersection(box(-90, 0, 90, 90))
-    t0, t1 = 23.7 + .5, 23.7 + .5 + BLASZKA                                # blaszka w ukladzie stojaka
-    ya, yb = pochyl(Point(14.2, 0)).x, pochyl(Point(t1 + 1.6, WB)).x
-    m += rog(ya, yb + 6, 4) ^ wzdluz_x(nad(pochyl(Polygon([(14.2, -9), (15.0, WB - 1), (16, WB), (18.9, WB), (19, WB - 1), (19, -9)]))), -w, w)
-    for q in (-1, 1):
-        a, b = sorted((q * k, q * w))
-        m += rog(ya, yb, 2.5) ^ wzdluz_x(nad(pochyl(Polygon([(18, -9), (18, WB), (t1, WB), (t1 + 1.6, WB - 1.6), (t1 + 1.6, -9)]))), a, b)
-    m -= wzdluz_x(przod, -k, k)
-    for d in np.arange(.2, 1.21, .2):                                      # rant prowadzi stojak do srodka
-        m -= wzdluz_x(box(y0 + 1, szczyt - 1.2 + d, zjazd.x, 90), -k - d, k + d)
-    # stopy; pod blaszka i za nia szczelina na wylot, zeby mogla sie uginac
-    m -= wzdluz_x(pochyl(Polygon([(18.95, -LUZ), (18.95, WB - 1.2), (17.7, WB + .1), (17.7, 60), (t1 + 1.3, 60), (t1 + 1.3, -20), (23.75, -20), (23.75, -LUZ)])), -k, k)
-    for q in (-1, 1):
-        a, b = sorted((q * 4.4, q * (k + .5)))
-        m += wzdluz_x(nad(pochyl(box(t0, -20, t1, WB))), a, b)
-        for i in range(7):                                                 # garb na stope, zaokraglony, z gory skos
-            h = (DOCISK + .5) * np.cos(np.radians(15 * i))
-            c, e = sorted((q * 6.6 - 2.2 * np.sin(np.radians(15 * i)), q * 6.6 + 2.2 * np.sin(np.radians(15 * i))))
-            if i:
-                m += wzdluz_x(nad(pochyl(Polygon([(t0 + .1, -20), (t0 - h, -20), (t0 - h, WB - 2.6), (t0 + .1, WB - .4)]))), c, e)
-    m -= Manifold.cube((6.4, 60, 20)).translate((-3.2, zjazd.x + 9.5, 1.6))                     # rowek na kabel
-    return m - prism_wiele(affinity.translate(znak(), 0, -PRZOD + 13), WYS - GLEB, WYS + 1)
+    a, b = BOK, (PRZOD + TYL) / 2
+    r, h = 9.0, [prism(affinity.translate(squircle(a - .6, b - .6), 0, (TYL - PRZOD) / 2), 0, .01)]
+    for t in np.linspace(0, np.pi / 2, 24):                                # poduszka: szeroko zaokraglony wierzch
+        z, d = WYS - r + r * np.sin(t), r * (1 - np.cos(t))
+        h.append(prism(affinity.translate(squircle(a - d, b - d), 0, (TYL - PRZOD) / 2), z - .01, z))
+    m = Manifold.batch_hull(h + [prism(affinity.translate(squircle(a, b), 0, (TYL - PRZOD) / 2), .6, .61)])
+    bok = Polygon([(-90, -1), (-90, WYS + 1), (-3, WYS + 1), (-3, WYS), (1, WYS), (22, 6.6), (60, 4.6), (60, -1)])
+    m ^= wzdluz_x(bok.buffer(-3, 32).buffer(3, 32), -60, 60)               # spadek do tylu, pod pasek
+    k = SZER + LUZ
+    for g in gniazdo(LUZ):
+        m -= wzdluz_x(g, -k, k)
+    for d in np.arange(.2, 1.01, .2):                                      # fazka na gorze prowadzi stojak do srodka
+        m -= prism(box(-k - d, -24.3 - d, k + d, 4), WYS - 1 + d, 40)
+    m -= wzdluz_x(otwor(OSB[1] + OPAD, OSB[1] + OPAD + .1), 0, 60)                     # z prawej bolec wchodzi wyzej i opada
+    m -= wzdluz_x(otwor(OSB[1] - .1, OSB[1] + OPAD), -XK - .8, 0)
+    wn = Point(OSB[0], OSB[1]).buffer(8.6, 48)
+    m -= wzdluz_x(unary_union([wn, box(OSB[0] - 8.6, OSB[1], OSB[0] + 8.6, 40)]).intersection(box(-60, 1.6, 60, 40)), XG, 60)      # wneka na lebek
+    m -= prism(unary_union([box(-3.4, 2, 3.4, 60)]), 0, 40).trim_by_plane((0, 0, 1), 3.4) ^ wzdluz_x(Polygon([(2, 11), (18, 5), (60, 3.4), (60, 40), (2, 40)]), -10, 10)      # rowek na kabel
+    return m - prism_wiele(affinity.translate(znak(), 0, -36.5), WYS - GLEB, WYS + 1)
+
+
+def bolec():
+    """Na miejscu: os wzdluz x. Lebek z prawej, pod scianka podciecie, na ktore opada."""
+    p = przekroj_bolca()
+    m = wzdluz_x(p, -XK + 3, XG + 1)
+    m += Manifold.batch_hull([wzdluz_x(p, -XK + 2.99, -XK + 3), wzdluz_x(affinity.scale(p, .55, .55, origin=(0, 0)), -XK, -XK + .01)])
+    m -= wzdluz_x(box(-9, -9, 9, -RB + OPAD + .2), SZER + LUZ - .5, XG)
+    g = Point(0, 0).buffer(6.4, 64).intersection(box(-9, -9, 9, RB - FB))
+    leb = Manifold.batch_hull([wzdluz_x(g.buffer(-d), XG + .3 + x, XG + .31 + x) for x, d in ((0, .6), (.6, 0), (5.4, 0), (6.2, .8))])
+    return m + leb
+
+
+def na_miejscu(wysun=0.0, z=0.0):
+    return bolec().translate((wysun, OSB[0], OSB[1] + z))
+
+
+def bolec_na_stole():
+    m = bolec().rotate((180, 0, 0))
+    return m.translate((0, 0, -m.bounding_box()[2]))
 
 
 def to_trimesh(m):
@@ -127,10 +134,10 @@ def to_trimesh(m):
 
 
 if __name__ == "__main__":
-    m = podstawka()
-    assert len(m.decompose()) == 1
-    t = to_trimesh(m)
-    print("podstawka", t.extents.round(1), "szczelna", t.is_watertight, round(t.volume / 1000, 1), "cm3")
     scene = trimesh.Scene()
-    scene.add_geometry(t, geom_name="podstawka")
+    for n, m, y in (("podstawka", podstawka(), 0), ("bolec", bolec_na_stole(), TYL + 13)):
+        assert len(m.decompose()) == 1, n
+        t = to_trimesh(m)
+        print(n, t.extents.round(1), "szczelna", t.is_watertight, round(t.volume / 1000, 1), "cm3")
+        scene.add_geometry(t.apply_translation((0, y, 0)), geom_name=n)
     scene.export(OUT / "podstawka.3mf")

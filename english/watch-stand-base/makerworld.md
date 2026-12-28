@@ -21,21 +21,21 @@ Household
 ## Description
 
 ```
-A one-piece base for the "Modern Apple Watch Charging Stand" by LemonArts. The seat slopes back by 10 degrees and grips the back feet, which keeps the stand from tipping forward with a heavy watch.
+A base with a pin for the "Modern Apple Watch Charging Stand" by LemonArts. The stand sinks into the base and the pin holds it, so it does not tip forward with a heavy watch.
 
 The stand itself is NOT included, get it from its author. This is a fan project, not affiliated with Apple or LemonArts.
 
 PRINT INFO
-- Size: 82 x 91 x 15 mm
+- Size: 82 x 86 x 15 mm
 - Material: PLA, one color, no AMS needed
 - Nozzle: 0.4 mm
 - Layer height: 0.20 mm
 - Supports: none
-- Filament: about 26 g
-- Time: about 56 min on a Bambu Lab P2S
+- Filament: about 32 g
+- Time: about 1 h 6 min on a Bambu Lab P2S
 
 TIPS
-- Lower the stand into the seat from above and press the back down until it reaches the bottom.
+- Lower the stand into the base, then slide the pin in from the right, flat side up, until it drops and catches.
 - No glue needed.
 
 For personal use only. Please do not sell the files or the prints.

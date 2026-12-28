@@ -738,7 +738,7 @@ On a desk or bedside table, next to the charger.
 - [Loaf cat phone bed](english/loaf-cat-phone-bed/): a holder where the phone lies with the screen up, tilted a little towards you
 - [Folding phone stand with a kitten](english/kitten-phone-stand/): a folding phone stand with a kitten and a daisy on the front
 - [Apple Watch Stand](english/watch-stand/): a one-piece Apple Watch charging stand with an engraved logo and WATCH lettering
-- [Apple Watch Stand Base](english/watch-stand-base/): a base with a logo and WATCH lettering for the "Modern Apple Watch Charging Stand" (by LemonArts, MakerWorld)
+- [Apple Watch Stand Base](english/watch-stand-base/): a base with a logo and WATCH lettering, plus a pin, for the "Modern Apple Watch Charging Stand" (by LemonArts, MakerWorld)
 - [Magnetic charger stand](english/ideas/031-magnetic-charger-stand/): the phone stands sideways like a clock
 - [3-in-1 station](english/ideas/032-3-in-1-station/): phone, watch and earbuds charge in one place
 - [Overhead filming arm](english/ideas/033-overhead-filming-arm/): the phone looks down at the desk, for videos of your prints
@@ -2248,7 +2248,7 @@ Na biurku albo szafce nocnej, przy ładowarce.
 - [Kot chlebek, telefon leży](polski/kot-lezy-telefon/): podstawka, na której telefon leży ekranem do góry, lekko pochylony w Twoją stronę
 - [Składany stojak na telefon z kotkiem](polski/stojak-kotek/): składany stojak na telefon z kotkiem i stokrotką na przodzie
 - [Stojak na Apple Watch](polski/stojak-watch/): stojak do ładowania Apple Watcha w jednym kawałku, z grawerowanym logo i napisem WATCH
-- [Podstawka pod stojak na Apple Watch](polski/podstawka-zegarek/): podstawka z logo i napisem WATCH do stojaka „Modern Apple Watch Charging Stand" (autor: LemonArts, MakerWorld)
+- [Podstawka pod stojak na Apple Watch](polski/podstawka-zegarek/): podstawka z logo i napisem WATCH oraz bolec, do stojaka „Modern Apple Watch Charging Stand" (autor: LemonArts, MakerWorld)
 - [Podstawka pod ładowarkę magnetyczną](polski/pomysly/031-podstawka-pod-ladowarke-magnetyczna/): telefon stoi poziomo jak zegar
 - [Stacja 3 w 1](polski/pomysly/032-stacja-3-w-1/): telefon, zegarek i słuchawki ładują się w jednym miejscu
 - [Ramię do filmowania z góry](polski/pomysly/033-ramie-do-filmowania/): telefon patrzy na biurko, do filmów z wydrukami

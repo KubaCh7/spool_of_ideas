@@ -3,6 +3,7 @@ python stojak_kotek_przekladnia.py  -> ../stojak-kotek/stojak_kotek_pokretlo.3mf
 Przekladnia cykloidalna w osi zawiasu: mimosrod pokretla toczy podwojne kolo (6 i 10 fal) po wiencu w walku (7 zebow) i w ramieniu nogi (11 zebow).
 Jeden obrot pokretla to 21,8 stopnia. Czop mimosrodu ma duzo wiekszy promien niz mimosrod, wiec tarcie nie puszcza jej od strony nogi.
 python stojak_kotek_przekladnia.py drobny  -> dodatek: samo ramie, kolo i pokretlo z wiencem 9 zebow, obrot pokretla to wtedy 13,3 stopnia. Reszta czesci pasuje bez zmian.
+python stojak_kotek_przekladnia.py gladki  -> wersja bez wzorow (stojak_gladki_pokretlo.3mf); czesci pasuja do siebie nawzajem.
 Uklad jak w stojak_kotek.py: x w prawo, y w gore po plycie, z do patrzacego. Wymiary w mm."""
 import sys
 from pathlib import Path
@@ -24,6 +25,7 @@ OS = (H, -R)
 MIM = .8                                   # mimosrod
 ZA, RA, FA = 7, 8.0, 1.5                   # wieniec w walku: zeby, promien, promien zeba
 DROBNY = "drobny" in sys.argv[1:]
+GLADKI = "gladki" in sys.argv[1:]           # bez kotka, kwiatkow i lapek
 ZB, RB, FB = (9, 10.3, 1.5) if DROBNY else (11, 10.3, 1.4)      # wieniec w ramieniu
 LA, LB = .11, .11                          # luz na bok
 CZOP, WALEK = 6.3, 3.4                     # promien czopu mimosrodu i walka pokretla
@@ -90,6 +92,8 @@ def przod():
     m -= prism(Polygon([(-13, .02), (13, .02), (14 + WARGA, WARGA + 1), (-14 - WARGA, WARGA + 1)]), KIESZEN - 1.5, 40)
     ok = Polygon([(-8, 3.4), (8, 3.4), (10, 5.4), (10, 11), (8, 13), (-8, 13), (-10, 11), (-10, 5.4)])
     m -= prism(affinity.scale(ok, 1, -1, origin=(0, 0)), -20, 1).rotate((-90, 0, 0)).trim_by_plane((0, -1, 0), -.5)
+    if GLADKI:
+        return m
     for x in np.array((-24, -19, -14, 14, 19, 24)) * SK:
         m -= prism(kreska([(x, 13.5), (x, 24)], 2.2), -20, 5)
     return m - prism(affinity.translate(affinity.scale(rysunek(), SK, SK, origin=(0, 0)), 0, 2), -.6, 5)
@@ -114,7 +118,8 @@ def noga():
     r = RK + .3
     t = r / np.sqrt(2)
     m -= wzdluz(P(0, 0, r).union(Polygon([(-t, t), (t, t), (0, 2 * t)])).intersection(box(-20, -20, 20, r + 1.4)), 0, 60)
-    return m - prism(affinity.translate(lapa(2.9), 0, -.56 * NOGA), -20, 5)
+    okno = box(-22, -.83 * NOGA, 22, -.29 * NOGA).buffer(-9).buffer(9, 24) if GLADKI else affinity.translate(lapa(2.9), 0, -.56 * NOGA)
+    return m - prism(okno, -20, 5)
 
 
 def kolo():
@@ -126,11 +131,15 @@ def kolo():
     return m - Manifold.cylinder(h1 + .01, CZOP + .2, CZOP + .2, 96).translate((0, 0, -.01)) - Manifold.cylinder(k, CZOP + .2, b, 96).translate((0, 0, h1 - .001)) - Manifold.cylinder(40, b, b, 96)
 
 
+def lapka_na_galce(s):
+    return Manifold() if GLADKI else prism(affinity.scale(lapa(s), -1, 1, origin=(0, 0)), -1, .6)
+
+
 def pokretlo():
     """Galka, krazek w ramieniu, czop mimosrodu i walek z rowkiem na widelki. Drukuje sie na galce."""
     g = gladko(P(0, 0, R, 96).difference(unary_union([P((R + 1.9) * np.cos(t), (R + 1.9) * np.sin(t), 3.4) for t in np.linspace(0, 2 * np.pi, 8, endpoint=False)])), .8)
     h, x = 11.0, lambda v: 11.0 + v - (XC - .3)                                      # x(v): wysokosc w druku dla polozenia v
-    m = fazowany(g, 0, h, 1.0) - prism(affinity.scale(lapa(.85), -1, 1, origin=(0, 0)), -1, .6)
+    m = fazowany(g, 0, h, 1.0) - lapka_na_galce(.85)
     m += Manifold.cylinder(x(XC + 2.5) - h + .1, 8.65, 8.65, 96).translate((0, 0, h - .1))
     # mimosrod: gruby czop w duzym kole, stozek i cienszy czop przez male kolo
     c0, r2 = x(XC + 2.4), WALEK + MIM
@@ -157,7 +166,7 @@ def widelki():
 def kolek():
     h = .3 + UP + .3
     g = gladko(P(0, 0, RP, 96).difference(unary_union([P((RP + 1.9) * np.cos(t), (RP + 1.9) * np.sin(t), 3.1) for t in np.linspace(0, 2 * np.pi, 8, endpoint=False)])), .8)
-    return fazowany(g, 0, 5, 1.0) - prism(affinity.scale(lapa(.7), -1, 1, origin=(0, 0)), -1, .6) + Manifold.cylinder(h + .1, RK, RK, 96).translate((0, 0, 4.9)) + koniec(9.5).translate((0, 0, 4.9 + h))
+    return fazowany(g, 0, 5, 1.0) - lapka_na_galce(.7) + Manifold.cylinder(h + .1, RK, RK, 96).translate((0, 0, 4.9)) + koniec(9.5).translate((0, 0, 4.9 + h))
 
 
 CZESCI = ("przod", "ramie", "noga", "kolo", "pokretlo", "kolek", "widelki")
@@ -194,7 +203,11 @@ if __name__ == "__main__":
         sys.exit()
     b = na_stole()
     M = dict(przod=(72, 0), noga=(-28, -30), ramie=(34, 14), pokretlo=(-70, 50), kolek=(-40, 50), kolo=(-10, 50), widelki=(-10, 76))
+    if GLADKI:
+        nazwy = "stojak_gladki_pokretlo", "plain_phone_stand_knob"
+    else:
+        nazwy = "stojak_kotek_pokretlo", "kitten_phone_stand_knob"
     for f, n in ((TU.parent / "stojak-kotek/widelki.3mf", "widelki"), (TU.parent.parent / "english/kitten-phone-stand/clip.3mf", "clip")):
         zapisz(f, [(n, b["widelki"], (0, 0))])
-    for f, N in ((TU.parent / "stojak-kotek/stojak_kotek_pokretlo.3mf", CZESCI), (TU.parent.parent / "english/kitten-phone-stand/kitten_phone_stand_knob.3mf", ("front", "arm", "leg", "wheel", "knob", "pin", "clip"))):
+    for f, N in ((TU.parent / f"stojak-kotek/{nazwy[0]}.3mf", CZESCI), (TU.parent.parent / f"english/kitten-phone-stand/{nazwy[1]}.3mf", ("front", "arm", "leg", "wheel", "knob", "pin", "clip"))):
         zapisz(f, [(n, b[c], M[c]) for n, c in zip(N, CZESCI)])

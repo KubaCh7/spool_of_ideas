@@ -76,11 +76,20 @@ It fits the one knob version. You swap the arm, the wheel and the knob, the rest
 3. Take out the old wheel and arm.
 4. Put it back together the same way as before, with the new arm, wheel and knob.
 
-## Two versions and an add-on
+## Plain version
+
+![Plain stand](plain.jpg)
+
+![Plain stand from the back](plain_back.jpg)
+
+The same mechanism and size, just without the kitten, flowers and paws. Parts of both versions fit each other.
+
+## Versions and an add-on
 
 | Version | File and usage | |
 |---|---|---|
 | one knob, gears, 7 parts | [`kitten_phone_stand_knob.3mf`](kitten_phone_stand_knob.3mf), 62 g, 2 h 30 min | |
+| the same without patterns, plain | [`plain_phone_stand_knob.3mf`](plain_phone_stand_knob.3mf), 60 g, 2 h 21 min | |
 | simpler: loosen, set by hand, tighten, 4 parts | [`kitten_phone_stand.3mf`](kitten_phone_stand.3mf), 56 g, 2 h 8 min | |
 | only the clip for the one knob version | [`clip.3mf`](clip.3mf), 1 g, 9 min | |
 | add-on for the one knob version, 3 parts | [`fine_adjustment_add_on.3mf`](fine_adjustment_add_on.3mf), 13 g, 52 min | |
@@ -91,7 +100,7 @@ The simpler version also has any angle and a scale. You assemble it like this:
 
 ## Files
 
-- `kitten_phone_stand_knob.3mf`, `kitten_phone_stand.3mf`, `clip.3mf` and `fine_adjustment_add_on.3mf`: for printing
+- `kitten_phone_stand_knob.3mf`, `plain_phone_stand_knob.3mf`, `kitten_phone_stand.3mf`, `clip.3mf` and `fine_adjustment_add_on.3mf`: for printing
 - [`stojak_kotek_przekladnia.py`](../../polski/narzedzia/stojak_kotek_przekladnia.py) and [`stojak_kotek.py`](../../polski/narzedzia/stojak_kotek.py): sources; change the sizes at the top of the files
 
 ## License

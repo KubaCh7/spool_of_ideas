@@ -76,11 +76,20 @@ Pasuje do wersji z jednym pokrętłem. Wymieniasz ramię, kółko i pokrętło, 
 3. Wyjmij stare kółko i ramię.
 4. Złóż z powrotem tak samo jak wcześniej, z nowym ramieniem, kółkiem i pokrętłem.
 
-## Dwie wersje i dodatek
+## Wersja bez wzorów
+
+![Gładki stojak](gladki.jpg)
+
+![Gładki stojak z tyłu](gladki_tyl.jpg)
+
+Ten sam mechanizm i te same wymiary, tylko bez kotka, kwiatków i łapek. Części z obu wersji pasują do siebie nawzajem.
+
+## Wersje i dodatek
 
 | Wersja | Plik i zużycie | |
 |---|---|---|
 | jedno pokrętło, przekładnia, 7 części | [`stojak_kotek_pokretlo.3mf`](stojak_kotek_pokretlo.3mf), 62 g, 2 h 30 min | |
+| to samo bez wzorów, gładki | [`stojak_gladki_pokretlo.3mf`](stojak_gladki_pokretlo.3mf), 60 g, 2 h 21 min | |
 | prostsza: luzujesz, ustawiasz ręką, dokręcasz, 4 części | [`stojak_kotek.3mf`](stojak_kotek.3mf), 56 g, 2 h 8 min | |
 | same widełki do wersji z jednym pokrętłem | [`widelki.3mf`](widelki.3mf), 1 g, 9 min | |
 | dodatek do wersji z jednym pokrętłem, 3 części | [`dodatek_drobna_regulacja.3mf`](dodatek_drobna_regulacja.3mf), 13 g, 52 min | |
@@ -91,7 +100,7 @@ Prostsza wersja też ma płynny kąt i podziałkę. Składa się ją tak:
 
 ## Pliki
 
-- `stojak_kotek_pokretlo.3mf`, `stojak_kotek.3mf`, `widelki.3mf` i `dodatek_drobna_regulacja.3mf`: do druku
+- `stojak_kotek_pokretlo.3mf`, `stojak_gladki_pokretlo.3mf`, `stojak_kotek.3mf`, `widelki.3mf` i `dodatek_drobna_regulacja.3mf`: do druku
 - [`../narzedzia/stojak_kotek_przekladnia.py`](../narzedzia/stojak_kotek_przekladnia.py) i [`../narzedzia/stojak_kotek.py`](../narzedzia/stojak_kotek.py): źródła; wymiary zmienisz na górze plików
 
 ## Licencja

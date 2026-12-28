@@ -2,15 +2,20 @@
 Zapisuje ../pomysly/<nr>-<nazwa>/<nazwa>.3mf i ../../english/ideas/<nr>-<nazwa>/<nazwa>.3mf.
 Z katalogiem profili (patrz ustaw_druk.py) dopisuje od razu ustawienia druku."""
 import inspect
+import json
 import os
 import sys
 from pathlib import Path
 from . import REJESTR
 from .wspolne import rozloz, to_trimesh
 from bryly import zapisz
+import pasowanie
 
 PL = Path(__file__).resolve().parent.parent.parent / "pomysly"
 EN = PL.parent.parent / "english" / "ideas"
+
+
+PASUJ = set(json.loads((Path(__file__).parent / "dane" / "pasowanie.json").read_text()))       # numery, w ktorych gniazda byly za ciasne
 
 
 def wczytany_szczelny(plik):
@@ -40,6 +45,8 @@ def zbuduj(nr):
         w = p["fun"](en=bool(j)) if dwa else czesci.get(0) or p["fun"]()
         czesci[0 if not dwa else j] = w
         c = w[0] if isinstance(w, tuple) else w
+        if nr in PASUJ:
+            c = pasowanie.popraw(c, w[1])[0]
         for od in range(9 if nr > 100 else 4):                                # inne uproszczenie, gdy zaokraglenie w pliku otwiera siatke
             zapisz(plik, [(q[0].split("|")[j], szczelna(q[1], nr > 100, od), *q[2:]) for q in rozloz(c)])
             if wczytany_szczelny(plik):

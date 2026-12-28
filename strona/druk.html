@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Druk z telefonu | Spool of Ideas</title><meta name="theme-color" content="#000"><link rel="icon" href="/ikona.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<style>
+:root{--card:#1c1c1e;--fill:#2c2c2e;--sep:#38383a;--sec:#98989f;--accent:#d9822b}
+*{box-sizing:border-box;margin:0}body{background:#000;color:#fff;font:17px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;padding:28px 18px 60px;-webkit-font-smoothing:antialiased}
+main{max-width:560px;margin:auto;display:grid;gap:16px}h1{font-size:32px;line-height:1.12;letter-spacing:-.02em;font-weight:700;text-wrap:balance}h2{font-size:20px;font-weight:700;margin-bottom:10px;line-height:1.25}
+.sec{color:var(--sec)}.k{background:var(--card);border-radius:28px;padding:22px}.k img{width:100%;display:block;border-radius:16px;margin-bottom:16px;aspect-ratio:4/3;object-fit:cover}
+ol{padding-left:22px;display:grid;gap:8px}ol+p{margin-top:12px}
+.p{display:grid;place-items:center;width:100%;min-height:54px;border:0;border-radius:99px;background:#fff;color:#000;font:600 18px/1.2 inherit;font-family:inherit;text-decoration:none;padding:0 22px;cursor:pointer}.p.c{background:var(--fill);color:#fff}.p+.p{margin-top:10px}.p:active{transform:scale(.97)}.p:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.e{color:var(--accent);font-weight:600;font-size:15px;margin-bottom:4px}a.l{color:#fff}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main>
+<header><h1 id="t"></h1><p class="sec" id="i" style="margin-top:8px"></p></header>
+<section class="k"><img id="z" alt="" hidden><a class="p" id="pob" download>Pobierz plik do druku</a><button class="p c" id="ud" hidden>Udostępnij do Bambu Handy</button><p class="sec" id="s" role="status" style="margin-top:12px;font-size:15px">Plik jest już pocięty pod P2S, dyszę 0,4 i złotą płytę Textured PEI.</p></section>
+<section class="k"><p class="e">Spróbuj najpierw tego</p><h2>Prosto w Handy</h2><ol><li>Pobierz plik.</li><li>Znajdź go w pobranych, przytrzymaj i wybierz „Udostępnij” albo „Otwórz w”.</li><li>Jeśli na liście jest Bambu Handy, wybierz go i kliknij druk.</li></ol><p class="sec">Zależy od wersji apki. Jak Handy nie ma na liście, użyj sposobu niżej.</p></section>
+<section class="k"><p class="e">Działa bez komputera i bez konta</p><h2>Pendrive</h2><ol><li>Podłącz pendrive do telefonu (USB-C albo przejściówka).</li><li>Skopiuj na niego pobrany plik. Nie zmieniaj końcówki nazwy <b>.gcode.3mf</b>.</li><li>Włóż pendrive do drukarki.</li><li>Na ekranie drukarki wejdź w Print Files, potem USB, i wybierz plik.</li></ol></section>
+<section class="k"><h2>Przez MakerWorld</h2><ol><li>Wejdź na <a class="l" href="https://makerworld.com" target="_blank" rel="noopener">makerworld.com</a> i zaloguj się tym samym kontem co w Handy.</li><li>Wrzuć pobrany plik jako nowy model i ustaw widoczność <b>Private</b>.</li><li>Otwórz Handy, znajdź go w swoich modelach i kliknij druk.</li></ol></section>
+<a class="p c" href="/">Wróć do wszystkich rzeczy</a>
+</main><script>
+const BR="claude/stoic-einstein-rt5g1r",q=new URLSearchParams(location.search),$=s=>document.querySelector(s);
+const D={f:"polski/stojak-kotek/stojak_gladki_i_2_widelki.gcode.3mf",t:"Stojak bez wzorów i dwa bolce",i:"61 g, 2 h 22 min, wszystko na jednej płycie",z:"polski/stojak-kotek/gladki.jpg"};
+// tylko pociete pliki z tego repo
+const ok=f=>/^(polski|english)\/[\w\/-]+\.gcode\.3mf$/.test(f||""),wl=ok(q.get("f")),f=wl?q.get("f"):D.f,raw=p=>"https://raw.githubusercontent.com/KubaCh7/spool_of_ideas/"+BR+"/"+p.split("/").map(encodeURIComponent).join("/");
+const inny=wl&&f!==D.f,n=f.split("/").pop();
+$("#t").textContent=inny?(q.get("n")||n).slice(0,80):D.t;$("#i").textContent=inny?(q.get("i")||"").slice(0,60):D.i;
+if(!inny){$("#z").src=raw(D.z);$("#z").alt="Gładki stojak na telefon";$("#z").hidden=false}
+$("#pob").href=raw(f);
+// udostepnianie pliku: pokazuje sie tylko tam, gdzie przegladarka to potrafi
+let P=null;fetch(raw(f)).then(r=>r.ok?r.blob():null).then(b=>{if(!b)return;const p=new File([b],n,{type:"application/octet-stream"});if(navigator.canShare&&navigator.canShare({files:[p]})){P=p;$("#ud").hidden=false}}).catch(()=>{});
+$("#ud").onclick=()=>P&&navigator.share({files:[P]}).catch(e=>{if(e.name!=="AbortError")$("#s").textContent="Telefon nie pozwolił udostępnić pliku. Pobierz go przyciskiem wyżej."});
+</script></body></html>

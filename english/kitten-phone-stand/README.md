@@ -90,6 +90,7 @@ The same mechanism and size, just without the kitten, flowers and paws. Parts of
 |---|---|---|
 | one knob, gears, 7 parts | [`kitten_phone_stand_knob.3mf`](kitten_phone_stand_knob.3mf), 62 g, 2 h 30 min | |
 | the same without patterns, plain | [`plain_phone_stand_knob.3mf`](plain_phone_stand_knob.3mf), 60 g, 2 h 21 min | |
+| plain with two clips on one plate | [`plain_stand_and_2_clips.3mf`](plain_stand_and_2_clips.3mf), 61 g, 2 h 22 min | |
 | simpler: loosen, set by hand, tighten, 4 parts | [`kitten_phone_stand.3mf`](kitten_phone_stand.3mf), 56 g, 2 h 8 min | |
 | only the clip for the one knob version | [`clip.3mf`](clip.3mf), 1 g, 9 min | |
 | add-on for the one knob version, 3 parts | [`fine_adjustment_add_on.3mf`](fine_adjustment_add_on.3mf), 13 g, 52 min | |

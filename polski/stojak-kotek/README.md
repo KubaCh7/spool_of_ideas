@@ -90,6 +90,7 @@ Ten sam mechanizm i te same wymiary, tylko bez kotka, kwiatków i łapek. Częś
 |---|---|---|
 | jedno pokrętło, przekładnia, 7 części | [`stojak_kotek_pokretlo.3mf`](stojak_kotek_pokretlo.3mf), 62 g, 2 h 30 min | |
 | to samo bez wzorów, gładki | [`stojak_gladki_pokretlo.3mf`](stojak_gladki_pokretlo.3mf), 60 g, 2 h 21 min | |
+| gładki i dwa bolce (widełki) na jednej płycie | [`stojak_gladki_i_2_widelki.3mf`](stojak_gladki_i_2_widelki.3mf), 61 g, 2 h 22 min | |
 | prostsza: luzujesz, ustawiasz ręką, dokręcasz, 4 części | [`stojak_kotek.3mf`](stojak_kotek.3mf), 56 g, 2 h 8 min | |
 | same widełki do wersji z jednym pokrętłem | [`widelki.3mf`](widelki.3mf), 1 g, 9 min | |
 | dodatek do wersji z jednym pokrętłem, 3 części | [`dodatek_drobna_regulacja.3mf`](dodatek_drobna_regulacja.3mf), 13 g, 52 min | |

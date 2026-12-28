@@ -5,7 +5,7 @@
 <!-- kategorie -->
 ## Everything by category
 
-**1143 things to print.** Click a category, then open its list. Every name leads to pictures, a description and the 3mf file. Most of these models have not been test printed yet: the pictures are renders.
+**1144 things to print.** Click a category, then open its list. Every name leads to pictures, a description and the 3mf file. Most of these models have not been test printed yet: the pictures are renders.
 
 Everything with pictures and search: **[catalog site](https://spool-of-ideas.vercel.app)**.
 
@@ -17,7 +17,7 @@ Everything with pictures and search: **[catalog site](https://spool-of-ideas.ver
 <td align="center" valign="top" width="25%"><a href="#cleaning"><img src="ideas/226-broom-holder/preview.jpg" width="200" alt="Cleaning"><br><b>Cleaning</b></a><br>25</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="#wardrobe-and-hallway"><img src="ideas/278-shoe-stacker/preview.jpg" width="200" alt="Wardrobe and hallway"><br><b>Wardrobe and hallway</b></a><br>51</td>
+<td align="center" valign="top" width="25%"><a href="#wardrobe-and-hallway"><img src="ideas/278-shoe-stacker/preview.jpg" width="200" alt="Wardrobe and hallway"><br><b>Wardrobe and hallway</b></a><br>52</td>
 <td align="center" valign="top" width="25%"><a href="#living-room-bedroom-and-windows"><img src="ideas/310-cat-bookends/preview.jpg" width="200" alt="Living room, bedroom and windows"><br><b>Living room, bedroom and windows</b></a><br>78</td>
 <td align="center" valign="top" width="25%"><a href="#furniture-and-repairs"><img src="ideas/404-table-corner-guards/preview.jpg" width="200" alt="Furniture and repairs"><br><b>Furniture and repairs</b></a><br>50</td>
 <td align="center" valign="top" width="25%"><a href="#cables-and-power"><img src="ideas/354-cable-name-tags/preview.jpg" width="200" alt="Cables and power"><br><b>Cables and power</b></a><br>27</td>
@@ -285,8 +285,9 @@ In the utility cupboard, under the sink or by the vacuum.
 
 In the wardrobe, by the coat hooks and at the front door.
 
-<details><summary>Open the list (51)</summary>
+<details><summary>Open the list (52)</summary>
 
+- [Cabinet organizer 50 x 35 cm](cabinet-organizer/): a set for one cabinet shelf: a rack for notebooks and books with four slots, two bins that pull out like drawers and one flat bin at the back
 - [Over-door hook](ideas/087-over-door-hook/): hangs from the top, no drilling
 - [Cascading hanger links](ideas/251-cascading-hanger-links/): five hangers in one column
 - [Hanger shoulder grips](ideas/252-hanger-shoulder-grips/): tops stop sliding off
@@ -1492,6 +1493,7 @@ In class and in home experiments.
 | <img src="rocket/preview.jpg" width="320" alt="Rocket"> | [Rocket](rocket/) | Retro, 11 cm (25 g, 1 h 44 min) |
 | <img src="skadis-box-hooks/preview.jpg" width="320" alt="SKÅDIS Box Hooks"> | [SKÅDIS Box Hooks](skadis-box-hooks/) | For the IKEA 36x56 pegboard: MacBook, iPhone, watch and AirPods boxes, no glue (53 g, 1 h 50 min) |
 | <img src="windowsill-organizer/preview.jpg" width="320" alt="Windowsill Organizer"> | [Windowsill Organizer](windowsill-organizer/) | Nine compartments for scissors, tape measure, headlamp, wipes and small things (51 g, 3 h 15 min) |
+| <img src="cabinet-organizer/preview.jpg" width="320" alt="Cabinet organizer 50 x 35 cm"> | [Cabinet organizer 50 x 35 cm](cabinet-organizer/) | Notebook rack and pull-out bins for one shelf (237 g in three prints) |
 
 ## Info
 

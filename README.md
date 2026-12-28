@@ -5,7 +5,7 @@
 <!-- kategorie -->
 ## Everything by category
 
-**1143 things to print.** Click a category, then open its list. Every name leads to pictures, a description and the 3mf file. Most of these models have not been test printed yet: the pictures are renders.
+**1144 things to print.** Click a category, then open its list. Every name leads to pictures, a description and the 3mf file. Most of these models have not been test printed yet: the pictures are renders.
 
 Everything with pictures and search: **[catalog site](https://spool-of-ideas.vercel.app)**.
 
@@ -17,7 +17,7 @@ Everything with pictures and search: **[catalog site](https://spool-of-ideas.ver
 <td align="center" valign="top" width="25%"><a href="#cleaning"><img src="english/ideas/226-broom-holder/preview.jpg" width="200" alt="Cleaning"><br><b>Cleaning</b></a><br>25</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="#wardrobe-and-hallway"><img src="english/ideas/278-shoe-stacker/preview.jpg" width="200" alt="Wardrobe and hallway"><br><b>Wardrobe and hallway</b></a><br>51</td>
+<td align="center" valign="top" width="25%"><a href="#wardrobe-and-hallway"><img src="english/ideas/278-shoe-stacker/preview.jpg" width="200" alt="Wardrobe and hallway"><br><b>Wardrobe and hallway</b></a><br>52</td>
 <td align="center" valign="top" width="25%"><a href="#living-room-bedroom-and-windows"><img src="english/ideas/310-cat-bookends/preview.jpg" width="200" alt="Living room, bedroom and windows"><br><b>Living room, bedroom and windows</b></a><br>78</td>
 <td align="center" valign="top" width="25%"><a href="#furniture-and-repairs"><img src="english/ideas/404-table-corner-guards/preview.jpg" width="200" alt="Furniture and repairs"><br><b>Furniture and repairs</b></a><br>50</td>
 <td align="center" valign="top" width="25%"><a href="#cables-and-power"><img src="english/ideas/354-cable-name-tags/preview.jpg" width="200" alt="Cables and power"><br><b>Cables and power</b></a><br>27</td>
@@ -285,8 +285,9 @@ In the utility cupboard, under the sink or by the vacuum.
 
 In the wardrobe, by the coat hooks and at the front door.
 
-<details><summary>Open the list (51)</summary>
+<details><summary>Open the list (52)</summary>
 
+- [Cabinet organizer 50 x 35 cm](english/cabinet-organizer/): a set for one cabinet shelf: a rack for notebooks and books with four slots, two bins that pull out like drawers and one flat bin at the back
 - [Over-door hook](english/ideas/087-over-door-hook/): hangs from the top, no drilling
 - [Cascading hanger links](english/ideas/251-cascading-hanger-links/): five hangers in one column
 - [Hanger shoulder grips](english/ideas/252-hanger-shoulder-grips/): tops stop sliding off
@@ -1492,6 +1493,7 @@ In class and in home experiments.
 | <img src="english/rocket/preview.jpg" width="320" alt="Rocket"> | [Rocket](english/rocket/) | Retro, 11 cm (25 g, 1 h 44 min) |
 | <img src="english/skadis-box-hooks/preview.jpg" width="320" alt="SKÅDIS Box Hooks"> | [SKÅDIS Box Hooks](english/skadis-box-hooks/) | For the IKEA 36x56 pegboard: MacBook, iPhone, watch and AirPods boxes, no glue (53 g, 1 h 50 min) |
 | <img src="english/windowsill-organizer/preview.jpg" width="320" alt="Windowsill Organizer"> | [Windowsill Organizer](english/windowsill-organizer/) | Nine compartments for scissors, tape measure, headlamp, wipes and small things (51 g, 3 h 15 min) |
+| <img src="english/cabinet-organizer/preview.jpg" width="320" alt="Cabinet organizer 50 x 35 cm"> | [Cabinet organizer 50 x 35 cm](english/cabinet-organizer/) | Notebook rack and pull-out bins for one shelf (237 g in three prints) |
 
 ## Info
 
@@ -1515,7 +1517,7 @@ In class and in home experiments.
 <!-- kategorie -->
 ## Wszystko w kategoriach
 
-**1143 rzeczy do druku.** Kliknij kategorię, a potem rozwiń jej listę. Nazwa prowadzi do obrazków, opisu i pliku 3mf. Większości tych modeli nikt jeszcze nie drukował na próbę: obrazki to rendery.
+**1144 rzeczy do druku.** Kliknij kategorię, a potem rozwiń jej listę. Nazwa prowadzi do obrazków, opisu i pliku 3mf. Większości tych modeli nikt jeszcze nie drukował na próbę: obrazki to rendery.
 
 Wszystko ze zdjęciami i wyszukiwarką: **[strona z katalogiem](https://spool-of-ideas.vercel.app)**.
 
@@ -1527,7 +1529,7 @@ Wszystko ze zdjęciami i wyszukiwarką: **[strona z katalogiem](https://spool-of
 <td align="center" valign="top" width="25%"><a href="#sprzątanie"><img src="polski/pomysly/226-uchwyt-na-miotle/podglad.jpg" width="200" alt="Sprzątanie"><br><b>Sprzątanie</b></a><br>25</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="#szafa-i-przedpokój"><img src="polski/pomysly/278-polka-na-buty-jeden-nad-drugim/podglad.jpg" width="200" alt="Szafa i przedpokój"><br><b>Szafa i przedpokój</b></a><br>51</td>
+<td align="center" valign="top" width="25%"><a href="#szafa-i-przedpokój"><img src="polski/pomysly/278-polka-na-buty-jeden-nad-drugim/podglad.jpg" width="200" alt="Szafa i przedpokój"><br><b>Szafa i przedpokój</b></a><br>52</td>
 <td align="center" valign="top" width="25%"><a href="#salon-sypialnia-i-okna"><img src="polski/pomysly/310-podporki-do-ksiazek-koty/podglad.jpg" width="200" alt="Salon, sypialnia i okna"><br><b>Salon, sypialnia i okna</b></a><br>78</td>
 <td align="center" valign="top" width="25%"><a href="#meble-i-naprawy"><img src="polski/pomysly/404-narozniki-na-stol/podglad.jpg" width="200" alt="Meble i naprawy"><br><b>Meble i naprawy</b></a><br>50</td>
 <td align="center" valign="top" width="25%"><a href="#kable-i-prąd"><img src="polski/pomysly/354-metki-na-kable/podglad.jpg" width="200" alt="Kable i prąd"><br><b>Kable i prąd</b></a><br>27</td>
@@ -1795,8 +1797,9 @@ W schowku, pod zlewem albo przy odkurzaczu.
 
 W szafie, przy wieszakach i przy drzwiach wejściowych.
 
-<details><summary>Rozwiń listę (51)</summary>
+<details><summary>Rozwiń listę (52)</summary>
 
+- [Organizer do szafki 50 x 35 cm](polski/organizer-szafka/): zestaw na jedną półkę w szafce: stojak na zeszyty i książki z czterema przegrodami, dwa pojemniki wysuwane jak szuflady i jeden płaski z tyłu
 - [Hak na drzwi](polski/pomysly/087-hak-na-drzwi/): zakładany od góry, bez wiercenia
 - [Schodkowe haczyki na wieszak](polski/pomysly/251-schodkowe-haczyki-na-wieszak/): pięć wieszaków w jednym pionie
 - [Nakładki antypoślizgowe na wieszak](polski/pomysly/252-nakladki-antyposlizgowe-na-wieszak/): bluzki nie spadają
@@ -3002,6 +3005,7 @@ Na lekcji i przy domowych doświadczeniach.
 | <img src="polski/rakieta/podglad.jpg" width="320" alt="Rakieta"> | [Rakieta](polski/rakieta/) | Retro, 11 cm (25 g, 1 h 44 min) |
 | <img src="polski/pudelka-skadis/podglad.jpg" width="320" alt="Haki na pudełka SKÅDIS"> | [Haki na pudełka SKÅDIS](polski/pudelka-skadis/) | Na tablicę IKEA 36x56: pudełka po MacBooku, iPhone'ach, zegarku i AirPodsach, bez kleju (53 g, 1 h 50 min) |
 | <img src="polski/organizer-parapet/podglad.jpg" width="320" alt="Organizer na parapet"> | [Organizer na parapet](polski/organizer-parapet/) | Dziewięć przegródek na nożyczki, miarkę, czołówkę, ściereczki i drobiazgi (51 g, 3 h 15 min) |
+| <img src="polski/organizer-szafka/podglad.jpg" width="320" alt="Organizer do szafki 50 x 35 cm"> | [Organizer do szafki 50 x 35 cm](polski/organizer-szafka/) | Stojak na zeszyty i wysuwane pojemniki na jedną półkę (237 g w trzech wydrukach) |
 
 ## Info
 

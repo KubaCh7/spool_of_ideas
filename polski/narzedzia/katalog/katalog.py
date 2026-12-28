@@ -16,7 +16,7 @@ KAT = [
     ("kuchnia", "Kuchnia", "Kitchen", "W kuchni: w szafkach, na blacie i przy zlewie", "In the kitchen: in cupboards, on the worktop and by the sink", [1, 2, 3], [], ["klips"], [85], 104),
     ("lazienka", "Łazienka i pranie", "Bathroom and laundry", "W łazience i przy pralce", "In the bathroom and by the washing machine", [4, 5], [], [], [84, 86], 177),
     ("sprzatanie", "Sprzątanie", "Cleaning", "W schowku, pod zlewem albo przy odkurzaczu", "In the utility cupboard, under the sink or by the vacuum", [6], [], [], [], 226),
-    ("szafa", "Szafa i przedpokój", "Wardrobe and hallway", "W szafie, przy wieszakach i przy drzwiach wejściowych", "In the wardrobe, by the coat hooks and at the front door", [7, 8], [], [], [87], 278),
+    ("szafa", "Szafa i przedpokój", "Wardrobe and hallway", "W szafie, przy wieszakach i przy drzwiach wejściowych", "In the wardrobe, by the coat hooks and at the front door", [7, 8], [], ["organizer-szafka"], [87], 278),
     ("pokoj", "Salon, sypialnia i okna", "Living room, bedroom and windows", "W salonie, przy łóżku i na parapecie", "In the living room, by the bed and on the windowsill", [9, 10, 12], [], ["organizer-parapet"], [83, 89], 310),
     ("meble", "Meble i naprawy", "Furniture and repairs", "Przy meblach i tam, gdzie coś się urwało", "On furniture and wherever something broke", [13, 14], [], [], [], 404),
     ("kable", "Kable i prąd", "Cables and power", "Przy biurku, listwie i gniazdkach", "By the desk, power strip and sockets", [11], [], ["kable"], [88], 354),

@@ -5,7 +5,7 @@
 <!-- kategorie -->
 ## Wszystko w kategoriach
 
-**1143 rzeczy do druku.** Kliknij kategorię, a potem rozwiń jej listę. Nazwa prowadzi do obrazków, opisu i pliku 3mf. Większości tych modeli nikt jeszcze nie drukował na próbę: obrazki to rendery.
+**1144 rzeczy do druku.** Kliknij kategorię, a potem rozwiń jej listę. Nazwa prowadzi do obrazków, opisu i pliku 3mf. Większości tych modeli nikt jeszcze nie drukował na próbę: obrazki to rendery.
 
 Wszystko ze zdjęciami i wyszukiwarką: **[strona z katalogiem](https://spool-of-ideas.vercel.app)**.
 
@@ -17,7 +17,7 @@ Wszystko ze zdjęciami i wyszukiwarką: **[strona z katalogiem](https://spool-of
 <td align="center" valign="top" width="25%"><a href="#sprzątanie"><img src="pomysly/226-uchwyt-na-miotle/podglad.jpg" width="200" alt="Sprzątanie"><br><b>Sprzątanie</b></a><br>25</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="#szafa-i-przedpokój"><img src="pomysly/278-polka-na-buty-jeden-nad-drugim/podglad.jpg" width="200" alt="Szafa i przedpokój"><br><b>Szafa i przedpokój</b></a><br>51</td>
+<td align="center" valign="top" width="25%"><a href="#szafa-i-przedpokój"><img src="pomysly/278-polka-na-buty-jeden-nad-drugim/podglad.jpg" width="200" alt="Szafa i przedpokój"><br><b>Szafa i przedpokój</b></a><br>52</td>
 <td align="center" valign="top" width="25%"><a href="#salon-sypialnia-i-okna"><img src="pomysly/310-podporki-do-ksiazek-koty/podglad.jpg" width="200" alt="Salon, sypialnia i okna"><br><b>Salon, sypialnia i okna</b></a><br>78</td>
 <td align="center" valign="top" width="25%"><a href="#meble-i-naprawy"><img src="pomysly/404-narozniki-na-stol/podglad.jpg" width="200" alt="Meble i naprawy"><br><b>Meble i naprawy</b></a><br>50</td>
 <td align="center" valign="top" width="25%"><a href="#kable-i-prąd"><img src="pomysly/354-metki-na-kable/podglad.jpg" width="200" alt="Kable i prąd"><br><b>Kable i prąd</b></a><br>27</td>
@@ -285,8 +285,9 @@ W schowku, pod zlewem albo przy odkurzaczu.
 
 W szafie, przy wieszakach i przy drzwiach wejściowych.
 
-<details><summary>Rozwiń listę (51)</summary>
+<details><summary>Rozwiń listę (52)</summary>
 
+- [Organizer do szafki 50 x 35 cm](organizer-szafka/): zestaw na jedną półkę w szafce: stojak na zeszyty i książki z czterema przegrodami, dwa pojemniki wysuwane jak szuflady i jeden płaski z tyłu
 - [Hak na drzwi](pomysly/087-hak-na-drzwi/): zakładany od góry, bez wiercenia
 - [Schodkowe haczyki na wieszak](pomysly/251-schodkowe-haczyki-na-wieszak/): pięć wieszaków w jednym pionie
 - [Nakładki antypoślizgowe na wieszak](pomysly/252-nakladki-antyposlizgowe-na-wieszak/): bluzki nie spadają
@@ -1492,6 +1493,7 @@ Na lekcji i przy domowych doświadczeniach.
 | <img src="rakieta/podglad.jpg" width="320" alt="Rakieta"> | [Rakieta](rakieta/) | Retro, 11 cm (25 g, 1 h 44 min) |
 | <img src="pudelka-skadis/podglad.jpg" width="320" alt="Haki na pudełka SKÅDIS"> | [Haki na pudełka SKÅDIS](pudelka-skadis/) | Na tablicę IKEA 36x56: pudełka po MacBooku, iPhone'ach, zegarku i AirPodsach, bez kleju (53 g, 1 h 50 min) |
 | <img src="organizer-parapet/podglad.jpg" width="320" alt="Organizer na parapet"> | [Organizer na parapet](organizer-parapet/) | Dziewięć przegródek na nożyczki, miarkę, czołówkę, ściereczki i drobiazgi (51 g, 3 h 15 min) |
+| <img src="organizer-szafka/podglad.jpg" width="320" alt="Organizer do szafki 50 x 35 cm"> | [Organizer do szafki 50 x 35 cm](organizer-szafka/) | Stojak na zeszyty i wysuwane pojemniki na jedną półkę (237 g w trzech wydrukach) |
 
 ## Info
 

@@ -70,6 +70,8 @@ for _p, _s in (("podstawka-zegarek/podstawka", "widelki"), ("../english/watch-st
     PROJEKTY[f"{_p}.3mf"] = (_W[20], {**TYL, "wall_loops": "3", "sparse_infill_pattern": "gyroid", "sparse_infill_density": "10%"}, {_s: {"wall_loops": "6", "sparse_infill_density": "100%"}})
 for _p, _s in (("stojak-kotek/widelki", "widelki"), ("../english/kitten-phone-stand/clip", "clip")):
     PROJEKTY[f"{_p}.3mf"] = (_W[20], {**TYL, "wall_loops": "4"}, {_s: {"brim_type": "outer_only", "brim_width": "4"}})
+for _p in ("organizer-szafka/stojak_na_zeszyty", "organizer-szafka/dwa_pojemniki", "organizer-szafka/pojemnik_z_tylu", "../english/cabinet-organizer/notebook_rack", "../english/cabinet-organizer/two_bins", "../english/cabinet-organizer/back_bin"):
+    PROJEKTY[f"{_p}.3mf"] = (_W[20], TYL, {})
 PROJEKTY["../english/loaf-cat/loaf_cat.3mf"], PROJEKTY["../english/loaf-cat/loaf_cat_3x.3mf"] = PROJEKTY["kot/kot.3mf"], PROJEKTY["kot/kot_3x.3mf"]   # napis po angielsku
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",
         "compatible_printers", "compatible_prints", "compatible_printers_condition", "compatible_prints_condition"}

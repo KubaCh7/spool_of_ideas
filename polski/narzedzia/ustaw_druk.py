@@ -30,7 +30,6 @@ PROJEKTY = {                           # plik: (profil, zmiany, ustawienia pojed
         [f"kolek_{k}_nr{i}" for i in range(1, 5) for k in (1, 2)], BRIM)),
     "czolg-maciek/czolg_maciek.3mf": ("0.12mm High Quality @BBL P2S", {}, {"lufa": BRIM, "zatrzask": BRIM}),
     "czolg-maciek/podkladki.3mf": ("0.12mm High Quality @BBL P2S", {"layer_height": "0.1", "initial_layer_print_height": "0.2"}, {}),   # grubosci co 0,1
-    "podstawka-zegarek/podstawka.3mf": ("0.20mm Standard @BBL P2S", {}, {"podstawka": {"bottom_shell_layers": "60"}}),   # pelna w srodku: ma wazyc
     "stojak-watch/stojak.3mf": ("0.20mm Standard @BBL P2S", {}, {"stojak": {"bottom_shell_layers": "40", "wall_loops": "4"}}),   # podstawa pelna
     "obrazek-kwiaty/obrazek.3mf": ("0.20mm Standard @BBL P2S", {}, {"stojak": {"bottom_shell_layers": "70"}}),   # stojak pelny: ma wazyc
     "miseczka-kwiat/miseczka.3mf": ("0.16mm Standard @BBL P2S", TYL, {}),
@@ -66,6 +65,7 @@ _K = {"wall_loops": "4", "sparse_infill_density": "25%"}                 # przek
 for _p, _s in (("stojak-kotek/stojak_kotek_pokretlo", ("ramie", "kolo", "pokretlo", "kolek", "widelki")), ("../english/kitten-phone-stand/kitten_phone_stand_knob", ("arm", "wheel", "knob", "pin", "clip"))):
     PROJEKTY[f"{_p}.3mf"] = (_W[20], {**TYL, "wall_loops": "2", "sparse_infill_pattern": "gyroid", "sparse_infill_density": "12%"}, dict.fromkeys(_s, _K))
 PROJEKTY["stojak-kotek/dodatek_drobna_regulacja.3mf"] = PROJEKTY["../english/kitten-phone-stand/fine_adjustment_add_on.3mf"] = (_W[20], {**TYL, "sparse_infill_pattern": "gyroid", **_K}, {})
+PROJEKTY["podstawka-zegarek/podstawka.3mf"] = PROJEKTY["../english/watch-stand-base/watch_stand_base.3mf"] = (_W[20], {**TYL, "wall_loops": "3", "sparse_infill_density": "15%"}, {})
 PROJEKTY["../english/loaf-cat/loaf_cat.3mf"], PROJEKTY["../english/loaf-cat/loaf_cat_3x.3mf"] = PROJEKTY["kot/kot.3mf"], PROJEKTY["kot/kot_3x.3mf"]   # napis po angielsku
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",
         "compatible_printers", "compatible_prints", "compatible_printers_condition", "compatible_prints_condition"}

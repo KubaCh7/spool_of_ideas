@@ -738,7 +738,7 @@ On a desk or bedside table, next to the charger.
 - [Loaf cat phone bed](loaf-cat-phone-bed/): a holder where the phone lies with the screen up, tilted a little towards you
 - [Folding phone stand with a kitten](kitten-phone-stand/): a folding phone stand with a kitten and a daisy on the front
 - [Apple Watch Stand](watch-stand/): a one-piece Apple Watch charging stand with an engraved logo and WATCH lettering
-- [Apple Watch Stand Base](watch-stand-base/): a heavy base with a logo and WATCH lettering, plus a crossbar, for the "Modern Apple Watch Charging Stand" (by LemonArts, MakerWorld)
+- [Apple Watch Stand Base](watch-stand-base/): a base with a logo and WATCH lettering for the "Modern Apple Watch Charging Stand" (by LemonArts, MakerWorld)
 - [Magnetic charger stand](ideas/031-magnetic-charger-stand/): the phone stands sideways like a clock
 - [3-in-1 station](ideas/032-3-in-1-station/): phone, watch and earbuds charge in one place
 - [Overhead filming arm](ideas/033-overhead-filming-arm/): the phone looks down at the desk, for videos of your prints

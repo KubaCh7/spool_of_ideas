@@ -21,21 +21,21 @@ Household
 ## Description
 
 ```
-A heavy base with a crossbar for the "Modern Apple Watch Charging Stand" by LemonArts. It keeps the stand from tipping forward with a heavy watch.
+A one-piece base for the "Modern Apple Watch Charging Stand" by LemonArts. The seat slopes back by 10 degrees and grips the back feet, which keeps the stand from tipping forward with a heavy watch.
 
 The stand itself is NOT included, get it from its author. This is a fan project, not affiliated with Apple or LemonArts.
 
 PRINT INFO
-- Size: 82 x 82 x 23 mm
+- Size: 82 x 91 x 15 mm
 - Material: PLA, one color, no AMS needed
 - Nozzle: 0.4 mm
 - Layer height: 0.20 mm
 - Supports: none
-- Filament: about 39 g
-- Time: about 1 h 10 min on a Bambu Lab P2S
+- Filament: about 26 g
+- Time: about 56 min on a Bambu Lab P2S
 
 TIPS
-- Lower the stand into the base, then slide the crossbar in from the side, under the cable.
+- Lower the stand into the seat from above and press the back down until it reaches the bottom.
 - No glue needed.
 
 For personal use only. Please do not sell the files or the prints.

@@ -65,8 +65,10 @@ _K = {"wall_loops": "4", "sparse_infill_density": "25%"}                 # przek
 for _p, _s in (("stojak-kotek/stojak_kotek_pokretlo", ("ramie", "kolo", "pokretlo", "kolek", "widelki")), ("../english/kitten-phone-stand/kitten_phone_stand_knob", ("arm", "wheel", "knob", "pin", "clip"))):
     PROJEKTY[f"{_p}.3mf"] = (_W[20], {**TYL, "wall_loops": "2", "sparse_infill_pattern": "gyroid", "sparse_infill_density": "12%"}, dict.fromkeys(_s, _K))
 PROJEKTY["stojak-kotek/dodatek_drobna_regulacja.3mf"] = PROJEKTY["../english/kitten-phone-stand/fine_adjustment_add_on.3mf"] = (_W[20], {**TYL, "sparse_infill_pattern": "gyroid", **_K}, {})
-for _p, _s in (("podstawka-zegarek/podstawka", "bolec"), ("../english/watch-stand-base/watch_stand_base", "pin")):
-    PROJEKTY[f"{_p}.3mf"] = (_W[20], {**TYL, "wall_loops": "3", "sparse_infill_pattern": "gyroid", "sparse_infill_density": "10%"}, {_s: {"wall_loops": "4", "sparse_infill_density": "40%"}})
+for _p, _s in (("podstawka-zegarek/podstawka", "widelki"), ("../english/watch-stand-base/watch_stand_base", "clip")):
+    PROJEKTY[f"{_p}.3mf"] = (_W[20], {**TYL, "wall_loops": "3", "sparse_infill_pattern": "gyroid", "sparse_infill_density": "10%"}, {_s: {"wall_loops": "6", "sparse_infill_density": "100%"}})
+for _p, _s in (("stojak-kotek/widelki", "widelki"), ("../english/kitten-phone-stand/clip", "clip")):
+    PROJEKTY[f"{_p}.3mf"] = (_W[20], {**TYL, "wall_loops": "4"}, {_s: {"brim_type": "outer_only", "brim_width": "4"}})
 PROJEKTY["../english/loaf-cat/loaf_cat.3mf"], PROJEKTY["../english/loaf-cat/loaf_cat_3x.3mf"] = PROJEKTY["kot/kot.3mf"], PROJEKTY["kot/kot_3x.3mf"]   # napis po angielsku
 OPIS = {"type", "name", "inherits", "from", "setting_id", "instantiation", "description", "include", "filament_id",
         "compatible_printers", "compatible_prints", "compatible_printers_condition", "compatible_prints_condition"}

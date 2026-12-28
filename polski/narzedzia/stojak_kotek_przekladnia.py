@@ -146,10 +146,12 @@ def pokretlo():
 
 
 def widelki():
-    """Trzymaja pokretlo: wchodza od tylu walka w rowek. Lezy plasko, os pokretla w (0, 0)."""
+    """Trzymaja pokretlo: wchodza od tylu walka w rowek. Lezy plasko, os pokretla w (0, 0). Uszko wystaje, zeby bylo za co zlapac."""
     r = WALEK - .9
-    g = box(-5.1, -R + .5, 5.1, 3.6).intersection(P(0, 0, R - .3)).difference(unary_union([P(0, 0, r + .12), box(-r + .28, 0, r - .28, 9), Polygon([(-r - .5, 3.7), (r + .5, 3.7), (r - .28, 2.6), (-r + .28, 2.6)])]))
-    return fazowany(g.difference(box(-2.5, -R - 1, 2.5, -R + 1.6)), 0, XW[0] - XW[1] - .25, .2)
+    g = box(-4.8, -R - 1.6, 4.8, 3.4).intersection(unary_union([P(0, 0, R - .4), box(-4, -R - 1.6, 4, -6)]))
+    g = g.difference(unary_union([P(0, 0, r + .22), box(-r + .1, 0, r - .1, 9), Polygon([(-r - .9, 3.5), (r + .9, 3.5), (r - .1, 1.8), (-r + .1, 1.8)])]))
+    g = g.difference(unary_union([Polygon([(q * 4.9, 3.5), (q * 3.9, 3.5), (q * 4.9, 1.6)]) for q in (-1, 1)]))        # skosy na czubkach
+    return fazowany(g, 0, XW[0] - XW[1] - .5, .3)
 
 
 def kolek():
@@ -173,7 +175,7 @@ def zloz(kat, bryly=None):
             "kolo": na(x(b["kolo"].rotate((0, 0, -t / (ZA - 1))), XC + 2.7).translate((0, MIM * np.cos(q), MIM * np.sin(q)))),
             "pokretlo": na(x(b["pokretlo"].rotate((0, 0, t)), XC - .3 - 11)),
             "kolek": na(b["kolek"].rotate((0, -90, 0)).translate((B / 2 + .3 + UP + .3 + 5, 0, 0))),
-            "widelki": na(x(b["widelki"].translate((0, 0, .12)), XW[1]))}
+            "widelki": na(x(b["widelki"].translate((0, 0, .25)), XW[1]))}
 
 
 def na_stole():
@@ -192,5 +194,7 @@ if __name__ == "__main__":
         sys.exit()
     b = na_stole()
     M = dict(przod=(72, 0), noga=(-28, -30), ramie=(34, 14), pokretlo=(-70, 50), kolek=(-40, 50), kolo=(-10, 50), widelki=(-10, 76))
+    for f, n in ((TU.parent / "stojak-kotek/widelki.3mf", "widelki"), (TU.parent.parent / "english/kitten-phone-stand/clip.3mf", "clip")):
+        zapisz(f, [(n, b["widelki"], (0, 0))])
     for f, N in ((TU.parent / "stojak-kotek/stojak_kotek_pokretlo.3mf", CZESCI), (TU.parent.parent / "english/kitten-phone-stand/kitten_phone_stand_knob.3mf", ("front", "arm", "leg", "wheel", "knob", "pin", "clip"))):
         zapisz(f, [(n, b[c], M[c]) for n, c in zip(N, CZESCI)])

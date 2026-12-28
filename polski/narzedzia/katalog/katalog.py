@@ -56,11 +56,12 @@ def czytaj(d, en):
     uw = [goly(u) for u in re.findall(r"^(\*\*(?:Zanim wydrukujesz|Measure first|Dokup|Extra part|Materiał|Material)[^\n]*)$", t, re.M)]
     g = re.search(r"(?:Zużycie|Usage|Zużycie:|Uses)[^\d]{0,24}(\d+) g[^\d]{0,14}((?:\d+ h ?)?(?:\d+ min)?)", t)
     pl = [str(f.relative_to(d)) for k in ("lekkie/*.3mf", "light/*.3mf", "*.3mf") for f in sorted(d.glob(k)) if ".gcode" not in f.name]
+    gc = [f.name for f in sorted(d.glob("*.gcode.3mf"))]                              # pociete pliki, do druku z telefonu
     wagi = {a: [int(b), c.strip()] for a, b, c in re.findall(r"\]\(([^)]+\.3mf)\), (\d+) g, ([^|]+?) \|", t)}
     uz = next((rel(b) for a, b in im if "1000/" in b), None)
     ob = [rel(b) for a, b in im if "1000/" not in b]
     return {"n": naz, "co": goly(co[1]) if co else "", "po": goly(po[1]) if po else "", "wym": goly(wy[1]) if wy else "", "jak": [goly(re.sub(r"^(\d+\.|-) ", "", x)) for x in jak[1].strip().split("\n") if x.strip() and not x.startswith(("|", "<", "!"))] if jak else [],
-            "uw": uw, "g": int(g[1]) if g else None, "czas": g[2].strip() if g else "", "pliki": pl, **({"wagi": wagi} if wagi else {}), "d": str(d.relative_to(R)), "im": ob, "uz": uz}
+            "uw": uw, "g": int(g[1]) if g else None, "czas": g[2].strip() if g else "", "pliki": pl, **({"wagi": wagi} if wagi else {}), **({"gc": gc} if gc else {}), "d": str(d.relative_to(R)), "im": ob, "uz": uz}
 
 
 def main():

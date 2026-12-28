@@ -48,9 +48,13 @@ Open `kitten_phone_stand_knob.3mf` in Bambu Studio, click **Slice plate** and pr
 1. Slide the arm onto the left end of the barrel (where the numbers are).
 2. Put the gear wheel in, smaller side first. Wiggle it until it drops between the teeth.
 3. Push the knob all the way in while turning it both ways.
-4. Press the clip into the slot at the back of the barrel. It holds the knob, so pull the knob to check.
+4. Slide the clip into the slot at the back of the barrel, open side first. Without it the knob slides out and stops moving the leg, so pull the knob to check.
 5. Slide the leg plate from the right into the arm, with its ear over the end of the barrel.
 6. Screw the pin in on the right, all the way. You leave it alone after that.
+
+![The clip: where and how](clip.jpg)
+
+Does your old clip not go in? Print just [`clip.3mf`](clip.3mf), it has more clearance and a tab to grab. Push the knob against the arm first. If the leg covers the slot, unscrew the right pin and slide the leg out.
 
 ## How to use it
 
@@ -78,6 +82,7 @@ It fits the one knob version. You swap the arm, the wheel and the knob, the rest
 |---|---|---|
 | one knob, gears, 7 parts | [`kitten_phone_stand_knob.3mf`](kitten_phone_stand_knob.3mf), 62 g, 2 h 30 min | |
 | simpler: loosen, set by hand, tighten, 4 parts | [`kitten_phone_stand.3mf`](kitten_phone_stand.3mf), 56 g, 2 h 8 min | |
+| only the clip for the one knob version | [`clip.3mf`](clip.3mf), 1 g, 9 min | |
 | add-on for the one knob version, 3 parts | [`fine_adjustment_add_on.3mf`](fine_adjustment_add_on.3mf), 13 g, 52 min | |
 
 The simpler version also has any angle and a scale. You assemble it like this:
@@ -86,7 +91,7 @@ The simpler version also has any angle and a scale. You assemble it like this:
 
 ## Files
 
-- `kitten_phone_stand_knob.3mf`, `kitten_phone_stand.3mf` and `fine_adjustment_add_on.3mf`: for printing
+- `kitten_phone_stand_knob.3mf`, `kitten_phone_stand.3mf`, `clip.3mf` and `fine_adjustment_add_on.3mf`: for printing
 - [`stojak_kotek_przekladnia.py`](../../polski/narzedzia/stojak_kotek_przekladnia.py) and [`stojak_kotek.py`](../../polski/narzedzia/stojak_kotek.py): sources; change the sizes at the top of the files
 
 ## License

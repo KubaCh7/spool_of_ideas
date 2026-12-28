@@ -738,7 +738,7 @@ Na biurku albo szafce nocnej, przy ładowarce.
 - [Kot chlebek, telefon leży](kot-lezy-telefon/): podstawka, na której telefon leży ekranem do góry, lekko pochylony w Twoją stronę
 - [Składany stojak na telefon z kotkiem](stojak-kotek/): składany stojak na telefon z kotkiem i stokrotką na przodzie
 - [Stojak na Apple Watch](stojak-watch/): stojak do ładowania Apple Watcha w jednym kawałku, z grawerowanym logo i napisem WATCH
-- [Podstawka pod stojak na Apple Watch](podstawka-zegarek/): podstawka z logo i napisem WATCH oraz bolec, do stojaka „Modern Apple Watch Charging Stand" (autor: LemonArts, MakerWorld)
+- [Podstawka pod stojak na Apple Watch](podstawka-zegarek/): podstawka z logo i napisem WATCH oraz widełki, do stojaka „Modern Apple Watch Charging Stand" (autor: LemonArts, MakerWorld)
 - [Podstawka pod ładowarkę magnetyczną](pomysly/031-podstawka-pod-ladowarke-magnetyczna/): telefon stoi poziomo jak zegar
 - [Stacja 3 w 1](pomysly/032-stacja-3-w-1/): telefon, zegarek i słuchawki ładują się w jednym miejscu
 - [Ramię do filmowania z góry](pomysly/033-ramie-do-filmowania/): telefon patrzy na biurko, do filmów z wydrukami

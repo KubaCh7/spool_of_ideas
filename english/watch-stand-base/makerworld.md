@@ -21,7 +21,7 @@ Household
 ## Description
 
 ```
-A base with a pin for the "Modern Apple Watch Charging Stand" by LemonArts. The stand sinks into the base and the pin holds it, so it does not tip forward with a heavy watch.
+A base with a clip for the "Modern Apple Watch Charging Stand" by LemonArts. The stand sinks into the base and the clip holds it, so it does not tip forward with a heavy watch.
 
 The stand itself is NOT included, get it from its author. This is a fan project, not affiliated with Apple or LemonArts.
 
@@ -35,7 +35,7 @@ PRINT INFO
 - Time: about 1 h 6 min on a Bambu Lab P2S
 
 TIPS
-- Lower the stand into the base, then slide the pin in from the right, flat side up, until it drops and catches.
+- Lower the stand into the base, then slide the clip in from the right, ridges up, until it clicks.
 - No glue needed.
 
 For personal use only. Please do not sell the files or the prints.

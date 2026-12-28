@@ -48,9 +48,13 @@ Otwórz `stojak_kotek_pokretlo.3mf` w Bambu Studio, kliknij **Slice plate** i dr
 1. Nasuń ramię na lewy koniec wałka (tam, gdzie cyfry).
 2. Włóż kółko przekładni, mniejszą stroną do środka. Pokręć nim lekko, aż wpadnie między zęby.
 3. Włóż pokrętło do oporu, kręcąc nim w obie strony.
-4. Wciśnij widełki w szczelinę z tyłu wałka. Trzymają pokrętło, więc pociągnij je na próbę.
+4. Wsuń widełki w szczelinę z tyłu wałka, otwartą stroną do środka. Bez nich pokrętło się wysuwa i przestaje kręcić nogą, więc pociągnij je na próbę.
 5. Wsuń płytę nogi z prawej strony w szynę ramienia, a jej ucho na koniec wałka.
 6. Wkręć kołek z prawej do końca. Potem go nie ruszasz.
+
+![Widełki: gdzie i jak](widelki.jpg)
+
+Masz stare widełki, które nie chcą wejść? Dodrukuj same [`widelki.3mf`](widelki.3mf), mają większy luz i uszko do złapania. Najpierw dociśnij pokrętło do ramienia. Gdyby noga zasłaniała szczelinę, wykręć prawy kołek i wysuń ją.
 
 ## Jak używać
 
@@ -78,6 +82,7 @@ Pasuje do wersji z jednym pokrętłem. Wymieniasz ramię, kółko i pokrętło, 
 |---|---|---|
 | jedno pokrętło, przekładnia, 7 części | [`stojak_kotek_pokretlo.3mf`](stojak_kotek_pokretlo.3mf), 62 g, 2 h 30 min | |
 | prostsza: luzujesz, ustawiasz ręką, dokręcasz, 4 części | [`stojak_kotek.3mf`](stojak_kotek.3mf), 56 g, 2 h 8 min | |
+| same widełki do wersji z jednym pokrętłem | [`widelki.3mf`](widelki.3mf), 1 g, 9 min | |
 | dodatek do wersji z jednym pokrętłem, 3 części | [`dodatek_drobna_regulacja.3mf`](dodatek_drobna_regulacja.3mf), 13 g, 52 min | |
 
 Prostsza wersja też ma płynny kąt i podziałkę. Składa się ją tak:
@@ -86,7 +91,7 @@ Prostsza wersja też ma płynny kąt i podziałkę. Składa się ją tak:
 
 ## Pliki
 
-- `stojak_kotek_pokretlo.3mf`, `stojak_kotek.3mf` i `dodatek_drobna_regulacja.3mf`: do druku
+- `stojak_kotek_pokretlo.3mf`, `stojak_kotek.3mf`, `widelki.3mf` i `dodatek_drobna_regulacja.3mf`: do druku
 - [`../narzedzia/stojak_kotek_przekladnia.py`](../narzedzia/stojak_kotek_przekladnia.py) i [`../narzedzia/stojak_kotek.py`](../narzedzia/stojak_kotek.py): źródła; wymiary zmienisz na górze plików
 
 ## Licencja

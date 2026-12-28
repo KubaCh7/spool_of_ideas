@@ -6,9 +6,9 @@
 
 *To rendery, nie zdjęcia wydruku.*
 
-**Co to:** podstawka z logo i napisem WATCH oraz bolec, do stojaka „Modern Apple Watch Charging Stand" (autor: LemonArts, MakerWorld). Stojak zapada się w środek podstawki, a bolec trzyma go od góry. Samego stojaka tu nie ma, pobierz go u autora.
+**Co to:** podstawka z logo i napisem WATCH oraz widełki, do stojaka „Modern Apple Watch Charging Stand" (autor: LemonArts, MakerWorld). Stojak zapada się w środek podstawki, a widełki trzymają go od góry. Samego stojaka tu nie ma, pobierz go u autora.
 
-**Po co:** z ciężkim zegarkiem stojak przewraca się do przodu, bo środek ciężkości wypada przed miejscem, w którym styka się ze stołem. Stojak siedzi 13 mm w podstawce, w gnieździe wyciętym pod jego spód, i nie wyjdzie, dopóki nie wyjmiesz bolca. Płyta sięga dalej do przodu, a z tyłu opada, żeby zapięty pasek o nią nie zahaczał. Policzona pod Apple Watch Ultra 2 z paskiem.
+**Po co:** z ciężkim zegarkiem stojak przewraca się do przodu, bo środek ciężkości wypada przed miejscem, w którym styka się ze stołem. Stojak siedzi 13 mm w podstawce, w gnieździe wyciętym pod jego spód, i nie wyjdzie, dopóki nie wyjmiesz widełek. Płyta sięga dalej do przodu, a z tyłu opada, żeby zapięty pasek o nią nie zahaczał. Policzona pod Apple Watch Ultra 2 z paskiem.
 
 **Wymiary:** 82 x 86 x 15 mm.
 
@@ -21,20 +21,20 @@ Otwórz `podstawka.3mf` w Bambu Studio, kliknij **Slice plate** i drukuj. Ustawi
 | Filament | PLA |
 | Dysza | 0,4 mm |
 | Warstwa | 0,20 mm |
-| Wypełnienie | podstawka 10%, bolec 40% |
+| Wypełnienie | podstawka 10%, widełki pełne |
 | Podpory | wyłączone |
 | Zużycie | ok. 32 g, ok. 1 h 6 min |
 
 ## Składanie (bez kleju)
 
-![Montaż krok po kroku: podstawka ciemna, stojak jasny, bolec pomarańczowy](montaz.jpg)
+![Montaż krok po kroku: podstawka ciemna, stojak jasny, widełki pomarańczowe](montaz.jpg)
 
 Jasny stojak na obrazku to model LemonArts, pokazany tylko po to, żeby było widać, gdzie wchodzi.
 
 1. Przeciągnij kabel ładowarki przez stojak i wyprowadź go tyłem, przez rowek.
 2. Wpuść stojak z góry w podstawkę, aż dojdzie do dna. Napis ma być z przodu.
-3. Wsuń bolec z prawej strony, płaską stroną do góry, pod kablem. Ma wchodzić luźno, bez wciskania.
-4. Na końcu bolec sam opada i zaczepia się o ściankę. Żeby go wyjąć, unieś łebek i pociągnij.
+3. Wsuń widełki z prawej strony, karbami do góry, pod kablem. Na końcu klikną za lewą ścianką.
+4. Żeby je wyjąć, ściśnij palcami dwie końcówki z lewej i wypchnij je w prawo.
 
 ## Pliki
 

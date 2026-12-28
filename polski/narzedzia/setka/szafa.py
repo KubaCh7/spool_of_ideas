@@ -403,7 +403,7 @@ def licznik(en=False):
     P_ = 9.0
     lew = fazowany(b, 0, 7, 1) + walec(P_, 6.9, 81.5, n=64)
     lew -= klocek(-1.3, 1.3, -20, 20, 60, 90)
-    pra = fazowany(b, 0, 9, 1) - walec(P_ + .1, 2, 20, n=64)
+    pra = fazowany(b, 0, 9, 1) - walec(P_ + .16, 2, 20, n=64)
     p = fazowany(R(100, 30, 4), 0, 4, .6) - prism(zmiesc("DAYS WITH KEYS" if en else "DNI Z KLUCZAMI", 9, 90), 3.3, 9)
     wid = stoi(lew, -45) + suma(k.rotate((0, 90, 0)).translate((-36 + 24.6 * i, 0, 0)) for i in range(3)) + stoi(pra.mirror((0, 0, 1)), 46)
     return [("wspornik_z_walkiem|stand_with_bar", lew), ("wspornik|stand", pra)] + wiele("pierscien|ring", k, 3) + [("tabliczka|sign", p)], wid + p.rotate((60, 0, 0)).translate((0, -34, -30))

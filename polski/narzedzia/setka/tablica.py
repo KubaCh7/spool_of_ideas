@@ -24,7 +24,7 @@ def kieszenie(m, xs=(-20, 20)):
         s = HAK / 2
         m -= klocek(x - s - .2, x + s + .2, -1, 2.6, -DNO - 1, SZ + SZYJA + .2)
         m -= klocek(x - s - .2, x + s + .2, 2.6, 6.4, -DNO - 1, 14)
-        m -= klocek(x - s - .075, x + s + .075, 2.6, 6.4, 13, SZ + 16.6)
+        m -= klocek(x - s - .14, x + s + .14, 2.6, 6.4, 13, SZ + 16.6)
     return m
 
 

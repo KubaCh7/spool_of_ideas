@@ -282,7 +282,7 @@ def miarka_wzrostu():
     s, r = sylwetki()[1]
     kot = fazowany(gladko(s.union(LineString([(6, 20), (22, 20)]).buffer(2.6)), .5), 0, 4.4, .7)
     kot -= prism(r, 3.7, 9)
-    kot -= suma(klocek(x - 1.3, x + 1.3, 6 - .15, 18.15, -1, 9) for x in (-7, 5))
+    kot -= suma(klocek(x - 1.35, x + 1.35, 6 - .16, 18.16, -1, 9) for x in (-7, 5))
     c = box(-19.6, -1.6, 19.6, 4.6).difference(box(-17.4, 0, 17.4, 2.5)).difference(box(-13.5, 2, 13.5, 9)).union(box(-8.2, -5.7, -5.8, -1)).union(box(3.8, -5.7, 6.2, -1))
     suw = prism(gladko(c, .3), 0, 12)
     out += [("kot|cat", kot), ("suwak|slider", suw)]

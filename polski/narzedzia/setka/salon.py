@@ -134,7 +134,8 @@ def parapet():
     m = profil(g, 6)
     q = P(0, 0, 58, 96)
     t = prism(q, 0, 2.4) + prism(q.difference(q.buffer(-1.8)), 2.2, 10)
-    t -= suma(klocek(s * 26 - 3.1, s * 26 + 3.1, y - 9.12, y + 9.12, -1, 5) for s in (-1, 1) for y in (-31, 31))
+    t -= suma(klocek(s * 26 - 3.16, s * 26 + 3.16, y - 9.16, y + 9.16, -1, 5) for s in (-1, 1) for y in (-31, 31))
+    t -= suma(klocek(s * 26 - 3.5, s * 26 + 3.5, y - 9.5, y + 9.5, -1, .4) for s in (-1, 1) for y in (-31, 31))         # miejsce na zaokraglenie u nasady zaczepow
     return wiele("wspornik|bracket", m, 2) + [("tacka|tray", t)], suma(stoi(m, s * 26 - 3) for s in (-1, 1)) + t.translate((0, -56, 5))
 
 

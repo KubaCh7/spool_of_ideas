@@ -388,9 +388,9 @@ def leniwiec():
     m -= suma(g(s * 5.2, 1, 15.6, 1.1, n=12) for s in (-1, 1)) + (prism(LineString([(-5, -7.4), (0, -9.4), (5, -7.4)]).buffer(.6), 9, 30) - g(0, -1, 3, 14.2, 11.8, 11.6))
     # hak osobno, na wcisk w plecy
     h, sz, na = hak_plytki(T, 24, 20, gr=5.0)
-    m -= klocek(-12.12, 12.12, 24 - .06 - 10, 24 + 3.46 - 10, -1, 5.1)
+    m -= klocek(-12.16, 12.16, 24 - .14 - 10, 24 + 3.54 - 10, -1, 5.1)
     be = prism(gladko(box(-26, 8, 26, 24), 3), 0, 6)
-    m = m + be - klocek(-12.12, 12.12, 13.94, 17.46, -1, 9)
+    m = m + be - klocek(-12.16, 12.16, 13.86, 17.54, -1, 9)
     h2, sz2, na2 = hak_plytki(T, 24, 20, gr=6.0)
     w = m
     hw = h2.transform(np.array([[0, 0, 1, -12], [0, 1, 0, 14], [-1, 0, 0, 0]], float))

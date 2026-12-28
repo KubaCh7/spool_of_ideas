@@ -609,7 +609,7 @@ def komin():
     k -= ce
     b = kula(0, 0, 14, 17.6, 14, 15) + kula(0, 0, 33, 12.4, 12, 12) + Manifold.batch_hull([walec(13.2, 38, 40, n=40), kula(4, 0, 57, 3, n=16)]) + obrot([(9, 37), (14.6, 37), (15.4, 39.4), (14.6, 42), (9, 42)], 48) + kula(6.4, 0, 60, 4, n=20)
     b += Manifold.batch_hull([kula(-6, -8, 29, 6, 5, 5, n=20), kula(6, -8, 29, 6, 5, 5, n=20), kula(0, -11.4, 17, 4, 3, 4, n=16)]) + kula(0, -12.4, 32.4, 2.6, n=16) + suma(kula(s * 4.6, -11, 35.6, 1.5, n=12) for s in (-1, 1)) + obrot([(12, 8), (18.4, 9.4), (18.4, 13), (12, 14.4)], 48).scale((1, .8, 1)) + klocek(-4, 4, -16.4, -12, 7.4, 15)
-    b = b.trim_by_plane((0, 0, 1), 0) - walec(5.05, -1, 12, n=8)
+    b = b.trim_by_plane((0, 0, 1), 0) - walec(5.1, -1, 12, n=8)
     d = drazek(64, 4.95)
     return [("komin|chimney", k), ("mikolaj|santa", b), ("drazek|stick", d)], k.translate((0, 0, 24)) + b.translate((0, 0, 24 + 44)) + d.rotate((0, 90, 0)).translate((-4.6, 0, 80))
 

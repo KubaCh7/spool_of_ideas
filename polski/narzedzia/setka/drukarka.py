@@ -137,7 +137,7 @@ def klej():
     D, T = 28.0, 8.0
     y = D / 2 + 3.4
     m = walec(D / 2 + 2, 0, 46, n=96) + klocek(-14, 14, 4, y, 0, 66) - walec(D / 2 + .4, 2, 99, n=96)
-    m -= klocek(-11.12, 11.12, y - 3.4, y + 1, 54, 57.52) + klocek(-60, 60, -60, y - 2.9, 46, 99)
+    m -= klocek(-11.16, 11.16, y - 3.4, y + 1, 53.92, 57.6) + klocek(-60, 60, -60, y - 2.9, 46, 99)
     h, _, _ = hak_plytki(T, 22)
     w = h.transform(np.array([[0, 0, 1, -11], [1, 0, 0, y], [0, 1, 0, 54.06]], float))
     return [("uchwyt|holder", m), ("hak|hook", h)], m + w
@@ -599,7 +599,7 @@ def filtry():
 
 @dom(785, "Słupek 20 cm z podziałką co centymetr i ruchomym wskaźnikiem. Zapamiętujesz wysokość i kąt.", "A 20 cm post with centimetre marks and a sliding pointer, plus angle marks on the base.", kam=(-60, 18), tyl=False)
 def znacznik_kam():
-    b = fazowany(P(0, 0, 32, 96), 0, 6, 1) - klocek(-10.1, 10.1, -4.1, 4.1, 1.6, 9) - prism(unary_union([affinity.rotate(box(-.4, 24, .4, 30), 15 * i, origin=(0, 0)) for i in range(24)]), 5.4, 9)
+    b = fazowany(P(0, 0, 32, 96), 0, 6, 1) - klocek(-10.16, 10.16, -4.16, 4.16, 1.6, 9) - prism(unary_union([affinity.rotate(box(-.4, 24, .4, 30), 15 * i, origin=(0, 0)) for i in range(24)]), 5.4, 9)
     s_ = fazowany(box(0, -10, 206, 10), 0, 8, .5) - prism(unary_union([box(10 * i - .3 + 4, 4 if i % 5 else 0, 10 * i + .3 + 4, 11) for i in range(21)] + [N(str(i), 5, 9, 10 * i + 4, -5, -90) for i in range(0, 21, 5)]), 7.4, 9)
     k = prism(gladko(box(-14, -8, 14, 8), 2).union(Polygon([(13, -6), (24, 0), (13, 6)])).difference(box(-10.2, -4.2, 10.2, 4.2)).difference(box(-.6, -9, .6, -4)), 0, 10)
     return [("podstawa|base", b), ("slupek|post", s_), ("wskaznik|pointer", k)], b + s_.rotate((0, -90, 0)).translate((4, 0, 1.6)) + k.translate((0, 0, 120))
@@ -632,8 +632,8 @@ def mikrofon():
     g = unary_union([c, box(D / 2 + 1, -9, D / 2 + 18, 9)])
     a = fazowany(gladko(g, .8), 0, 18, 1.2)
     n = fazowany(P(0, 0, 46, 96), 0, 6, 1) + Manifold.batch_hull([klocek(-11, 11, -13, 13, 5.9, 6), klocek(-9, 9, -11, 11, 66, 67)])
-    gn = klocek(0, 40, -9.12, 9.12, -9.12, 9.12).rotate((0, -45, 0)).rotate((0, 0, 180))
-    n = fazowany(P(0, 0, 46, 96), 0, 6, 1) + klocek(-14, 14, -13, 13, 5.9, 70) - klocek(-9.12, 9.12, -9.12, 9.12, -.1, 40).rotate((0, 45, 0)).translate((-2, 0, 56))
+    gn = klocek(0, 40, -9.16, 9.16, -9.16, 9.16).rotate((0, -45, 0)).rotate((0, 0, 180))
+    n = fazowany(P(0, 0, 46, 96), 0, 6, 1) + klocek(-14, 14, -13, 13, 5.9, 70) - klocek(-9.16, 9.16, -9.16, 9.16, -.1, 40).rotate((0, 45, 0)).translate((-2, 0, 56))
     A = np.array([[0, 0, 1, 0], [0, 1, 0, 0], [-1, 0, 0, 0]], float)
     s_ = np.sin(np.pi / 4)
     w = a.translate((-(D / 2 + 18), 0, -9)).rotate((0, 0, 180)).rotate((0, -45, 0)).translate((-2, 0, 56))

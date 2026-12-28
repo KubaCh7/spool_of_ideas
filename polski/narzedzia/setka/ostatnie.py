@@ -487,9 +487,9 @@ def dna():
         return m
     A, C_ = para("AT"), para("CG")
     n = 16
-    b = fazowany(P(0, 0, 30, 96), 0, 6, 1) - walec(3.06, 1.2, 20, n=48)
+    b = fazowany(P(0, 0, 30, 96), 0, 6, 1) - walec(3.14, 1.2, 20, n=48)
     pr = drazek(n * h + 10, 3.0)
-    cz = fazowany(P(0, 0, 6.4, 48), 0, 6, 1) - walec(3.06, -1, 4.4, n=48)
+    cz = fazowany(P(0, 0, 6.4, 48), 0, 6, 1) - walec(3.14, -1, 4.4, n=48)
     w = b + suma((A if (3 * i) % 5 < 2 else C_).rotate((0, 0, 36 * i)).translate((0, 0, 6.1 + h * i)) for i in range(n)) + cz.translate((0, 0, 6.2 + n * h))
     na = sum(1 for i in range(n) if (3 * i) % 5 < 2)
     return wiele("para_AT|pair_AT", A, na) + wiele("para_CG|pair_CG", C_, n - na) + [("podstawka|base", b), ("pret|rod", pr), ("czapka|cap", cz)], w
@@ -892,7 +892,7 @@ def liczydlo():
     n, p = 10, 18.0
     H = n * p + 10
     W = 150.0
-    b = prism(gladko(box(-6, 0, 6, H), 2), 0, 12) - suma(walec(2.62, 3.4, 20, 0, 5 + p * (i + .5), n=8) for i in range(n))
+    b = prism(gladko(box(-6, 0, 6, H), 2), 0, 12) - suma(walec(2.72, 3.4, 20, 0, 5 + p * (i + .5), n=8) for i in range(n))
     r = drazek(W + 17, 2.58)
     k = fazowany(P(0, 0, 6.8, 12).union(P(0, 0, 6.8, 3)), 0, 9, 2) - walec(2.95, -1, 20, n=32)
     st_ = prism(gladko(box(-26, 0, 26, 12), 3), 0, 0.1)

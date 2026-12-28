@@ -40,7 +40,7 @@ def stacja():
     wid = Manifold()
     for q, x, w, g in ((tel, -66, 76, 9.4), (zeg, 80, 42, 8.4)):
         c = bok(gladko(Polygon([(-2, 0), (30, 0), (30, 8), (22, 16), (-.5, 16)]), .6), -w / 2 - 4, w / 2 + 4)
-        gn = klocek(-w / 2 - .15, w / 2 + .15, -.12, g + .12, 3.0, 60).rotate((-t, 0, 0)).translate((0, 6, 0))
+        gn = klocek(-w / 2 - .18, w / 2 + .18, -.16, g + .16, 3.0, 60).rotate((-t, 0, 0)).translate((0, 6, 0))
         kan = klocek(-3.4, 3.4, -40, 9, 4.6, 60)
         m += c.translate((x, 0, 0))
         m -= gn.translate((x, 0, 0)) + kan.translate((x, 0, 0))

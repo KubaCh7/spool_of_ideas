@@ -256,7 +256,7 @@ def miliony():
     pi = zl + galka(3.4, 8, 17, 0, h - .4)
     pl = fazowany(gladko(P(0, 0, 15).union(P(C, 0, 15)).union(box(0, -9, C, 9)), 2), 0, 4, .8)
     pl += walec(2.65, 3.9, 4 + 9 * h + 3, 0, 0, n=32) + walec(5, 3.9, 4.6, n=32) + walec(2.65, 3.9, 4 + 10 * h + 3, C, 0, n=32) + walec(5, 3.9, 4.6 + h, C, 0, n=32)
-    n = fazowany(P(0, 0, 5.4, 32), 0, 5, .6) - walec(2.72, 1, 20, n=32)
+    n = fazowany(P(0, 0, 5.4, 32), 0, 5, .6) - walec(2.79, 1, 20, n=32)
     out = [("podstawka|base", pl), ("kolo_01|gear_01", pi)] + [(f"kolo_{i + 1:02d}|gear_{i + 1:02d}", zl) for i in range(1, 9)] + [("kolo_10|gear_10", kd - prism(P(15, 0, 3), h - 1.2, 20))] + wiele("czapka|cap", n, 2)
     wid = pl
     for i, (_, g) in enumerate(out[1:11]):

@@ -212,7 +212,7 @@ def kaczka():
     k = k.trim_by_plane((0, 0, 1), 5) + klocek(-26, 26, -13, 13, 5, 16)
     k = k.translate((0, 0, -5)) - suma(Manifold.sphere(2.2, 16).translate((34.6, s * 7.6, 51)) for s in (-1, 1))
     k -= suma(przod(P(x, 5.4, 3.35).union(Polygon([(x - 2.4, 7.7), (x + 2.4, 7.7), (x, 10.1)])), -40, 40) for x in (-17, 17)) + bok(P(0, 22, 1.6), 24, 60) + walec(4, 0, 8, n=8).rotate((0, 0, 0)).translate((0, 0, -20))
-    ko = fazowany(P(0, 0, 15, 96), 0, 8, 1) - walec(3.06, 1.6, 20, 5, 0, n=8) - prism(unary_union([P(-6, 0, 3.4)]), -1, .8)
+    ko = fazowany(P(0, 0, 15, 96), 0, 8, 1) - walec(3.13, 1.6, 20, 5, 0, n=8) - prism(unary_union([P(-6, 0, 3.4)]), -1, .8)
     o = drazek(45, 3.0)
     w = k.translate((0, 0, 8)) + suma(ko.translate((-5, 0, 0)).rotate((90, 0, 0)).translate((x, s * 19 + (8 if s > 0 else 0), 13.4)) for x in (-17, 17) for s in (-1, 1)) + suma(o.rotate((0, 0, 90)).translate((x, 0, 13.4 - 2.8)) for x in (-17, 17))
     return [("kaczka|duck", k)] + wiele("kolo|wheel", ko, 4) + wiele("os|axle", o, 2), w

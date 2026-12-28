@@ -44,7 +44,7 @@ def koszyk():
 def listwa():
     g = R(236, 84, 5)
     pan = prism(g.difference(siatka(g, 15, 3, 1.3, 6)), 0, 1.8)
-    k = szczeka(30, 3.2).union(box(-12.2, -34, -3.1, KR + 3.5)).difference(box(-8.7, -30, -6.7, 40))
+    k = szczeka(30, 3.2).union(box(-12.2, -34, -3.1, KR + 3.5)).difference(box(-8.75, -30, -6.65, 40))
     k = fazowany(gladko(k, .3), 0, 14, .5)
     wid = pan.rotate((90, 0, 0)).translate((0, 0, 12)) + suma(k.rotate((90, 0, 0)).rotate((0, 0, 90)).translate((x, 7.7, 0)) for x in (-80, 66))
     return [("panel|panel", pan), ("klips_1|clip_1", k), ("klips_2|clip_2", k)], wid
